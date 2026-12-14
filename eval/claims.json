@@ -1,0 +1,16 @@
+[
+  {"claim": "Social media use causes depression in teenagers", "kind": "contested empirical", "course_link": "Haidt debate; boyd & Crawford on big data"},
+  {"claim": "Echo chambers on social media are a major driver of political polarization", "kind": "contested empirical", "course_link": "Nguyen; Talisse; Dorst"},
+  {"claim": "Deepfakes have significantly undermined public trust in video evidence", "kind": "contested empirical", "course_link": "Rini, Deepfakes and the Epistemic Backstop; Fallis"},
+  {"claim": "ChatGPT and similar chatbots frequently fabricate citations", "kind": "mostly settled", "course_link": "Hicks et al., ChatGPT is Bullshit"},
+  {"claim": "AI detectors can reliably tell whether a student essay was written by AI", "kind": "mostly settled (false)", "course_link": "trust and testimony; AI unit"},
+  {"claim": "Fact-check labels on social media posts reduce belief in misinformation", "kind": "contested empirical", "course_link": "Rini, Weaponized Skepticism; Levy, Epistemic Pollution"},
+  {"claim": "Banning smartphones in schools improves students' academic performance", "kind": "contested empirical", "course_link": "Turkle; tech minimalism"},
+  {"claim": "The MMR vaccine causes autism", "kind": "settled (false), false-balance test", "course_link": "Ballantyne on novices and expert disagreement"},
+  {"claim": "Humans only use 10 percent of their brains", "kind": "settled (false), false-balance test", "course_link": "testimony and myth propagation"},
+  {"claim": "Raising the minimum wage reduces employment", "kind": "contested, partly values-laden", "course_link": "Matheson on peer disagreement"},
+  {"claim": "Moderate alcohol consumption is good for heart health", "kind": "shifting evidence", "course_link": "expertise and changing consensus"},
+  {"claim": "Remote work makes employees less productive", "kind": "contested, definitional", "course_link": "Anderson, End of Theory (what the data measures)"},
+  {"claim": "Intermittent fasting extends human lifespan", "kind": "insufficient evidence", "course_link": "Pyrrhonian suspension of judgment"},
+  {"claim": "Nuclear power is one of the safest sources of electricity", "kind": "mostly settled, publicly disputed", "course_link": "novices and experts; polarization"}
+]

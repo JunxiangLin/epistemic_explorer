@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim Explorer</title>
+<style>
+  :root {
+    --bg: #faf9f6; --panel: #fff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e4e2dc;
+    --for: #2f7d4f; --for-bg: #e8f3ec; --against: #b2452f; --against-bg: #f8e9e5;
+    --mixed: #8a6d1f; --mixed-bg: #f6f0dc; --neutral: #5b6470; --neutral-bg: #eceef1;
+    --accent: #2b4c7e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.55 Georgia, "Iowan Old Style", serif; }
+  .ui, button, input, .chip, .meta, th, .tabs { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { display: grid; grid-template-columns: 240px 1fr; min-height: 100vh; }
+  aside { border-right: 1px solid var(--line); padding: 20px 16px; background: #f3f2ee; }
+  aside h2 { font: 600 12px system-ui; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px; }
+  aside a { display: block; color: var(--ink); text-decoration: none; font: 14px/1.35 system-ui;
+            padding: 7px 8px; border-radius: 6px; margin-bottom: 2px; }
+  aside a:hover { background: #e7e5df; }
+  main { padding: 32px 48px 80px; max-width: 980px; }
+  h1.brand { font: 600 15px system-ui; letter-spacing: .02em; margin: 0 0 24px; color: var(--muted); }
+  form { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  input[type=text] { flex: 1; min-width: 300px; font-size: 17px; padding: 12px 14px;
+                     border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+  button { font-size: 15px; padding: 12px 18px; border: 0; border-radius: 8px;
+           background: var(--accent); color: #fff; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  label.ui { font-size: 14px; color: var(--muted); }
+  #log { font: 13px/1.6 ui-monospace, Consolas, monospace; color: var(--muted); margin: 16px 0; white-space: pre-line; }
+  .claim { font-size: 30px; line-height: 1.25; margin: 28px 0 12px; }
+  .verdict { display: inline-block; font: 600 14px system-ui; padding: 5px 12px; border-radius: 99px;
+             background: var(--neutral-bg); color: var(--neutral); }
+  .verdict small { font-weight: 400; opacity: .8; }
+  .summary { font-size: 18px; margin: 16px 0 28px; }
+  h3 { font: 600 13px system-ui; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+       margin: 36px 0 12px; border-top: 1px solid var(--line); padding-top: 20px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .col h4 { margin: 0 0 8px; font: 600 15px system-ui; }
+  .col.for h4 { color: var(--for); } .col.against h4 { color: var(--against); }
+  .point { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; font-size: 15px; }
+  .col.for .point { border-left: 3px solid var(--for); } .col.against .point { border-left: 3px solid var(--against); }
+  .chip { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 99px;
+          background: var(--neutral-bg); color: var(--neutral); margin-right: 4px; vertical-align: 1px; }
+  .s-supports { background: var(--for-bg); color: var(--for); }
+  .s-opposes { background: var(--against-bg); color: var(--against); }
+  .s-mixed { background: var(--mixed-bg); color: var(--mixed); }
+  .cite { font: 600 12px system-ui; color: var(--accent); text-decoration: none; }
+  .dis { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; }
+  .dis .issue { font-weight: 600; margin-bottom: 6px; }
+  .dis ul { margin: 6px 0; padding-left: 20px; }
+  .dis .why { color: var(--muted); font-size: 15px; }
+  ul.plain { padding-left: 20px; } ul.plain li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  th { text-align: left; font-size: 12px; color: var(--muted); font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td a { color: var(--ink); }
+  .meta { font-size: 12.5px; color: var(--muted); }
+  .q { display: inline-flex; gap: 2px; } .q i { width: 8px; height: 8px; border-radius: 2px; background: var(--line); display: inline-block; }
+  .q i.on { background: var(--accent); }
+  .tabs { display: flex; gap: 6px; margin-top: 28px; }
+  .tabs button { background: transparent; color: var(--muted); border: 1px solid var(--line); padding: 7px 12px; font-size: 13.5px; }
+  .tabs button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .pool { display: grid; grid-template-columns: 90px repeat(5, 1fr); gap: 4px; font: 12px system-ui; }
+  .pool .h { color: var(--muted); text-align: center; padding: 2px; }
+  .pool .r { color: var(--muted); padding: 6px 0; }
+  .pool .cell { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; min-height: 34px; padding: 4px;
+                display: flex; flex-wrap: wrap; gap: 3px; align-content: flex-start; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #cfccc4; }
+  .dot.sel { background: var(--accent); }
+  .muted { color: var(--muted); }
+  @media (max-width: 800px) { .wrap { grid-template-columns: 1fr; } aside { display: none; } main { padding: 20px; } .cols { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <h2>Past explorations</h2>
+    <div id="runs" class="ui"></div>
+  </aside>
+  <main>
+    <h1 class="brand">Claim Explorer: evidence, disagreement, and open questions</h1>
+    <form id="f">
+      <input type="text" id="claim" placeholder="Enter a claim, e.g. “Remote work makes people less productive”" autocomplete="off">
+      <button id="go">Explore</button>
+      <label class="ui"><input type="checkbox" id="baselines"> compare with baselines</label>
+    </form>
+    <div id="log"></div>
+    <div id="out"></div>
+  </main>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LEANING = { well_supported: "Well supported", partly_supported: "Partly supported", contested: "Genuinely contested",
+  weakly_supported: "Weakly supported", contradicted: "Contradicted by the evidence", insufficient_evidence: "Not enough evidence" };
+let current = null;
+
+async function loadRuns() {
+  const runs = await (await fetch("/api/runs")).json();
+  $("#runs").innerHTML = runs.map(r => `<a href="#" data-id="${esc(r.id)}">${esc(r.claim)}</a>`).join("")
+    || '<div class="muted" style="font-size:14px">None yet</div>';
+  $("#runs").querySelectorAll("a").forEach(a => a.onclick = async e => {
+    e.preventDefault();
+    show(await (await fetch(`/api/runs/${a.dataset.id}`)).json());
+  });
+}
+
+$("#f").onsubmit = async e => {
+  e.preventDefault();
+  const claim = $("#claim").value.trim();
+  if (!claim) return;
+  $("#go").disabled = true; $("#out").innerHTML = ""; $("#log").textContent = "Starting…";
+  const { job } = await (await fetch("/api/explore", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ claim, baselines: $("#baselines").checked }) })).json();
+  const t0 = Date.now();
+  const poll = async () => {
+    const j = await (await fetch(`/api/job/${job}`)).json();
+    const secs = Math.round((Date.now() - t0) / 1000);
+    $("#log").textContent = j.log.join("\n") + (j.status === "running" ? `\n… ${secs}s` : "");
+    if (j.status === "running") return setTimeout(poll, 1500);
+    $("#go").disabled = false;
+    if (j.status === "error") { $("#log").textContent += "\nError: " + j.error; return; }
+    show(j.result); loadRuns();
+  };
+  poll();
+};
+
+function show(run) {
+  current = run;
+  const views = [["explorer", "Explorer", run.report, run.selected]];
+  if (run.baseline_relevance) views.push(["relevance", "Baseline: top search results", run.baseline_relevance.report, run.baseline_relevance.selected]);
+  if (run.baseline_unaided) views.push(["unaided", "Baseline: no retrieval", run.baseline_unaided.report, []]);
+  const tabs = views.length > 1 ? `<div class="tabs">${views.map((v, i) =>
+    `<button data-i="${i}" class="${i ? "" : "active"}">${esc(v[1])}</button>`).join("")}</div>` : "";
+  $("#out").innerHTML = `<div class="claim">${esc(run.claim)}</div>${tabs}<div id="view"></div>`;
+  const render = i => { const [, , rep, src] = views[i]; $("#view").innerHTML = reportHTML(rep, src, i === 0 ? run : null); };
+  $("#out").querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
+    $("#out").querySelectorAll(".tabs button").forEach(x => x.classList.remove("active"));
+    b.classList.add("active"); render(+b.dataset.i);
+  });
+  render(0);
+}
+
+const cites = ids => (ids || []).map(i => `<a class="cite" href="#src-${i}">[${i + 1}]</a>`).join("");
+const stanceChip = s => `<span class="chip s-${esc(s)}">${esc(s)}</span>`;
+const quality = n => `<span class="q" title="evidence quality ${n}/5">${[1,2,3,4,5].map(k => `<i class="${k <= n ? "on" : ""}"></i>`).join("")}</span>`;
+
+function reportHTML(r, sources, run) {
+  const o = r.overall;
+  const points = list => list.length ? list.map(p =>
+    `<div class="point"><span class="chip">${esc(p.strength)}</span> ${esc(p.point)} ${cites(p.source_ids)}</div>`).join("")
+    : '<div class="muted">None found in this evidence set.</div>';
+  const bullets = (title, list) => list && list.length ? `<h3>${title}</h3><ul class="plain">${list.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+  const notes = Object.fromEntries((r.source_reliability || []).map(x => [x.source_id, x.note]));
+
+  let html = `
+    <div style="margin-top:20px"><span class="verdict">${esc(LEANING[o.leaning] || o.leaning)} <small>· confidence ${esc(o.confidence)}</small></span></div>
+    <p class="summary">${esc(o.summary)}</p>
+    <div class="cols">
+      <div class="col for"><h4>Evidence for</h4>${points(r.supporting)}</div>
+      <div class="col against"><h4>Evidence against</h4>${points(r.opposing)}</div>
+    </div>`;
+  if (r.disagreements.length) html += `<h3>Where sources disagree</h3>` + r.disagreements.map(d => `
+    <div class="dis"><div class="issue">${esc(d.issue)} <span class="chip">${esc(d.kind)}</span></div>
+    <ul>${d.positions.map(p => `<li>${esc(p.position)} ${cites(p.source_ids)}</li>`).join("")}</ul>
+    <div class="why">${esc(d.why)}</div></div>`).join("");
+  html += bullets("Unresolved questions", r.unresolved_questions);
+  html += bullets("What would change the picture", r.what_would_change_the_picture);
+  html += bullets("Limits of this evidence set", r.limits_of_this_evidence_set);
+
+  if (sources.length) html += `<h3>Sources</h3><table><tr><th>#</th><th>Source</th><th>Stance</th><th>Quality</th></tr>${
+    sources.map((s, i) => `<tr id="src-${i}"><td class="meta">${i + 1}</td>
+      <td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+      <div class="meta">${esc(s.domain)} · ${esc(s.source_type.replace(/_/g, " "))}${s.fetched === false ? " · snippet only" : ""}</div>
+      ${notes[i] ? `<div class="meta" style="margin-top:4px">${esc(notes[i])}</div>` : ""}</td>
+      <td>${stanceChip(s.stance)}</td><td>${quality(s.evidence_quality)}</td></tr>`).join("")}</table>`;
+
+  if (run && run.candidates) html += poolHTML(run);
+  if (run) html += `<p class="meta" style="margin-top:24px"><a href="#" id="md">Download as Markdown</a> · ${run.candidates.length} candidates from ${run.queries.length} searches · ${run.seconds}s</p>`;
+  setTimeout(() => { const a = $("#md"); if (a) a.onclick = downloadMd; });
+  return html;
+}
+
+function poolHTML(run) {
+  // every candidate placed by stance and evidence quality; filled dots made the final set
+  const chosen = new Set(run.selected.map(s => s.url));
+  const stances = ["supports", "mixed", "opposes", "neutral"];
+  let g = `<div class="h"></div>${[1,2,3,4,5].map(q => `<div class="h">quality ${q}</div>`).join("")}`;
+  for (const st of stances) {
+    g += `<div class="r">${st}</div>`;
+    for (const q of [1,2,3,4,5]) {
+      const ds = run.candidates.filter(c => c.stance === st && c.evidence_quality === q && c.relevance >= 2);
+      g += `<div class="cell">${ds.map(d => `<span class="dot ${chosen.has(d.url) ? "sel" : ""}" title="${esc(d.title)}"></span>`).join("")}</div>`;
+    }
+  }
+  return `<h3>The evidence pool</h3><p class="meta">Every relevant document found, by stance and evidence quality. Filled dots are the ones selected. Quality 1 documents are never selected, so an even split never puts a weak opinion on equal footing with strong evidence.</p><div class="pool">${g}</div>`;
+}
+
+async function downloadMd(e) {
+  e.preventDefault();
+  const md = await (await fetch("/api/markdown", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ claim: current.claim, report: current.report, selected: current.selected }) })).text();
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([md], { type: "text/markdown" }));
+  a.download = current.claim.slice(0, 50).replace(/[^a-z0-9]+/gi, "-") + ".md";
+  a.click();
+}
+
+loadRuns();
+</script>
+</body>
+</html>
