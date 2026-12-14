@@ -1,0 +1,1497 @@
+{
+  "claim": "Humans only use 10 percent of their brains",
+  "queries": [
+    {
+      "query": "Humans only use 10 percent of their brains",
+      "angle": "claim as written"
+    },
+    {
+      "angle": "Strongest evidence FOR (origins and apparent support)",
+      "query": "origin of the \"ten percent of the brain\" myth William James Lashley ablation Flourens silent cortex history"
+    },
+    {
+      "angle": "Strongest evidence AGAINST (neuroimaging)",
+      "query": "fMRI PET whole-brain activation across daily tasks no inactive regions evidence against 10 percent brain use"
+    },
+    {
+      "angle": "Systematic reviews / expert and institutional assessments",
+      "query": "review neuromyth prevalence \"10% of brain\" teachers general public survey Dekker Howard-Jones"
+    },
+    {
+      "angle": "Primary research / data (lesion and clinical evidence)",
+      "query": "focal brain lesion stroke injury deficits any cortical region damage consequences Beyerstein \"Whence cometh the myth that we only use ten percent\""
+    },
+    {
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "query": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth"
+    },
+    {
+      "angle": "Fact-checks and explainers mapping the debate",
+      "query": "Scientific American OR Snopes OR Britannica 10 percent of brain myth debunked explainer what is true about unused brain capacity neuroplasticity silent areas"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Ten-percent-of-the-brain myth",
+      "url": "https://www.wikipedia.org/wiki/Ten_percent_of_brain_myth",
+      "snippet": "Wikipedia article on the myth. No page text was retrieved, so this entry is title-only.",
+      "domain": "wikipedia.org",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Cites sources including Scientific American, Beyerstein's lines of evidence (brain damage, imaging, energy cost, evolution), and textbook authors; snippet truncated",
+      "main_point": "The 10% brain claim is a myth with documented origins in self-help culture, and lesion studies, imaging and metabolic/evolutionary arguments show nearly all the brain is used.",
+      "concerns": "Crowd-edited encyclopedia; secondary summary; some origin claims speculative; snippet cut off."
+    },
+    {
+      "title": "The 10-Percent-of-Your-Brain Myth That Just Won\u2019t Die",
+      "url": "https://www.discovermagazine.com/the-10-percent-of-your-brain-myth-that-just-wont-die-42817",
+      "snippet": "Discover Magazine article, titled \"The 10 percent of your brain myth that just won't die\" in its URL. The search returned only the link text \"skip to main content,\" so no snippet was retrieved.",
+      "domain": "discovermagazine.com",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Interviews neuroscientist Sandra Aamodt; cites fMRI findings, Beyerstein, brain stimulation during epilepsy surgery, and historical lesion studies",
+      "main_point": "The 10% claim is false: every part of the brain has a function and is active, and the myth persists because it is appealing and was popularized by self-help.",
+      "concerns": "Popular magazine; relies largely on one expert's statements without linked primary studies."
+    },
+    {
+      "title": "Do we only use 10 percent of our brain?",
+      "url": "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
+      "snippet": "MIT McGovern Institute article. Per the search summary, it says scientists believe we use our entire brain every day. Page text was not opened.",
+      "domain": "mit.edu",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Institutional explainer from MIT McGovern Institute quoting a grad student neuroscientist; cites brain energy use (20% of calories), sleep activity, plasticity",
+      "main_point": "The whole brain is in use daily and consumes large energy, so the 10% claim is a myth, though plasticity explains why people survive brain damage.",
+      "concerns": "Quotes a grad student rather than primary data; no linked studies; some speculation on cognitive limits."
+    },
+    {
+      "title": "Do People Only Use 10 Percent of Their Brains?",
+      "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+      "snippet": "Scientific American article. No page text was retrieved, so this entry is title-only.",
+      "domain": "scientificamerican.com",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Quotes neurologists Barry Gordon (Johns Hopkins) and John Henley (Mayo Clinic); cites imaging research, brain energy use, and functional mapping",
+      "main_point": "The 10% claim is nearly laughable: virtually all brain regions are active over a day, with the brain using about 20% of the body's energy.",
+      "concerns": "Expert quotes without linked primary studies; the statement that we may use 10% at rest is loose; some details (brain 3% of weight) differ from other sources."
+    },
+    {
+      "title": "Neuroscience For Kids",
+      "url": "https://faculty.washington.edu/chudler/tenper.html",
+      "snippet": "University of Washington Neuroscience for Kids page on the 10% myth. No page text was retrieved, so this entry is title-only.",
+      "domain": "washington.edu",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Neuroscientist's educational page using lesion evidence, imaging, evolutionary reasoning, redundancy and development arguments, with a reading list including Higbee & Clay 1998 and Beyerstein",
+      "main_point": "There is no scientific evidence for the 10% claim; lesion effects, imaging, evolution and use-it-or-lose-it development show the whole brain is used.",
+      "concerns": "Educational/personal page aimed at kids; mostly reasoning rather than cited data in the text; the author admits not tracking down the myth's source."
+    },
+    {
+      "title": "Brain myths",
+      "url": "https://www.nature.com/neuro/journal/v6/n2/full/nn0203-99.html",
+      "snippet": "Nature Neuroscience article (v6, n2). The search returned only the title \"nn0203 99\"; no snippet was retrieved.",
+      "domain": "nature.com",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Editorial in Nature Neuroscience citing a Brazilian survey (Herculano-Houzel 2002), Beyerstein's chapter on origins, and historical sources",
+      "main_point": "The 10% brain claim is a persistent myth of uncertain origin, spread by self-help and paranormal advocates, and neuroscientists should use its popularity to educate the public.",
+      "concerns": "Editorial, not primary research; focuses on origins and prevalence rather than directly presenting evidence that the whole brain is used."
+    },
+    {
+      "title": "Great myths of the brain: We only use 10 per cent",
+      "url": "https://thepsychologist.bps.org.uk/great-myths-brain-we-only-use-10-cent",
+      "snippet": "The Psychologist (British Psychological Society) article on the myth. No page text was retrieved, so this entry is title-only.",
+      "domain": "bps.org.uk",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Book review by a neuroscientist plus an extract from Jarrett's Great Myths of the Brain; cites examples from films, advertising and Wanjek; the extract is truncated",
+      "main_point": "Jarrett's book catalogues brain myths including the 10% claim, which is described as a stubborn, appealing falsehood exploited by advertisers, films and gurus.",
+      "concerns": "Mostly a book review; the visible extract covers cultural spread, not the scientific refutation; truncated text."
+    },
+    {
+      "title": "Why the myth that we only use 10 per cent of our brain needs to die",
+      "url": "https://www.sciencefocus.com/author/deanburnett/news/myth-use-10-per-cent-brain",
+      "snippet": "BBC Science Focus piece by Dean Burnett. No page text was retrieved, so this entry is title-only.",
+      "domain": "sciencefocus.com",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Neuroscientist's opinion piece using evolutionary and metabolic arguments (brain uses ~20% of body energy) and analogies; vague references to 'some studies'",
+      "main_point": "The 10% myth is nonsense because the whole brain is used for something, the brain is too energetically costly to be mostly idle, and the myth enables pseudoscience.",
+      "concerns": "No citations; the '3% activated at once' claim is dubious and unsourced; analogies and a casual tone; the origin theories are speculative."
+    },
+    {
+      "title": "Do we really use only 10 percent of our brains?",
+      "url": "https://www.scientificamerican.com/article/do-we-really-use-only-10/",
+      "snippet": "Per the search summary, reports that Lowell Thomas popularized the figure in a 1936 foreword to Dale Carnegie's How to Win Friends and Influence People. Also reports that James spoke of undeveloped potential and never tied it to a specific amount of gray matter. Snippet is from the search summary, not from opening the page.",
+      "domain": "scientificamerican.com",
+      "found_by": "origin of the \"ten percent of the brain\" myth William James Lashley ablation Flourens silent cortex history",
+      "angle": "Strongest evidence FOR (origins and apparent support)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Expert explainer by a neuroscientist (Beyerstein) drawing on evolutionary logic, clinical neurology of lesions, stimulation studies, imaging, and historical origin research",
+      "main_point": "The 10% claim is implausible because of metabolic cost, the effects of brain damage, stimulation mapping and imaging, which found no dormant areas, and it likely arose from misquoted William James and misread 'silent cortex'.",
+      "concerns": "Few explicit citations in the visible text; text is truncated; older piece (c. 1999-2004)."
+    },
+    {
+      "title": "faculty.washington.edu (chudler tenper.pdf)",
+      "url": "https://faculty.washington.edu/chudler/pdf/tenper.pdf",
+      "snippet": "No page content was returned, only the link. The search summary associates the Chudler material with Lashley's rat lesion work and the misreading of Flourens in the 1800s, but I did not confirm that from this PDF itself.",
+      "domain": "washington.edu",
+      "found_by": "origin of the \"ten percent of the brain\" myth William James Lashley ablation Flourens silent cortex history",
+      "angle": "Strongest evidence FOR (origins and apparent support)",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a search-snippet summary that the document itself did not confirm",
+      "main_point": "Possibly a Chudler PDF on the 10% myth and its origins (Lashley, Flourens), but its content could not be verified.",
+      "concerns": "No full text; stance and content unverified."
+    },
+    {
+      "title": "Debunking Neuromyths",
+      "url": "https://news.cnrs.fr/node/1245",
+      "snippet": "No page content was returned, only the title and link.",
+      "domain": "cnrs.fr",
+      "found_by": "origin of the \"ten percent of the brain\" myth William James Lashley ablation Flourens silent cortex history",
+      "angle": "Strongest evidence FOR (origins and apparent support)",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Reasoning from evolutionary energy cost, lesion studies and imaging; no specific studies cited",
+      "main_point": "The 10% claim is a neuromyth; the brain's high energy cost, lesion findings and absence of silent regions show we use all of it.",
+      "concerns": "Commentary-style piece with no named citations; some overreach (e.g., 'proves'); mentions Lashley and epilepsy loosely; opinion disclaimer."
+    },
+    {
+      "title": "Do we only use 10 percent of our brain?",
+      "url": "https://mcgovern.mit.edu/?p=29228",
+      "snippet": "No page content was returned, only the title and link.",
+      "domain": "mit.edu",
+      "found_by": "origin of the \"ten percent of the brain\" myth William James Lashley ablation Flourens silent cortex history",
+      "angle": "Strongest evidence FOR (origins and apparent support)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Interview with a neuroscience grad student at MIT McGovern Institute; brain energy use, plasticity, history of the myth",
+      "main_point": "The 10% idea is a myth, as the whole brain is constantly active and uses 20% of the body's calories, and plasticity explains why people can function after injury.",
+      "concerns": "Explainer from an institutional site relying on one researcher's statements; no linked primary studies."
+    },
+    {
+      "title": "Monday\u2019s medical myth: we only use 10% of our brain",
+      "url": "https://theconversation.com/mondays-medical-myth-we-only-use-10-of-our-brain-1613",
+      "snippet": "Per the search summary, a researcher describes a resting-state PET study showing widespread metabolic activity well above 10%, with no dark (inactive) areas, and fMRI during the Tower of London task, where task-specific areas become more active.",
+      "domain": "theconversation.com",
+      "found_by": "fMRI PET whole-brain activation across daily tasks no inactive regions evidence against 10 percent brain use",
+      "angle": "Strongest evidence AGAINST (neuroimaging)",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Cites Beyerstein's book and the authors' own PET resting-state and fMRI Tower of London studies, without data or methods",
+      "main_point": "Brain imaging shows all brain areas are active even at rest, and even simple tasks use far more than 10%, so the 10% claim is false.",
+      "concerns": "Short article; own studies described informally with no data or links; a few specifics are asserted rather than shown."
+    },
+    {
+      "title": "Do We Really Only Use 10 Percent of Our Brains?",
+      "url": "https://www.livescience.com/32571-do-we-really-only-use-10-percent-of-our-brains-.html",
+      "snippet": "Per the search summary, if unused brain parts existed, damage to them should have minor effects, yet head trauma, stroke, and other injuries cause severe impairment. Notes that people don't use all parts at the same time.",
+      "domain": "livescience.com",
+      "found_by": "fMRI PET whole-brain activation across daily tasks no inactive regions evidence against 10 percent brain use",
+      "angle": "Strongest evidence AGAINST (neuroimaging)",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Cites psychologist Barry Beyerstein and the book '50 Great Myths of Popular Psychology'; imaging and brain-damage reasoning",
+      "main_point": "Imaging shows the entire brain is used over a typical day, and brain injury effects contradict the idea of unused 90%.",
+      "concerns": "Older, brief popular article with no linked primary studies."
+    },
+    {
+      "title": "Do we really use only 10% of our brains?",
+      "url": "https://www.livescience.com/health/neuroscience/do-we-really-use-only-10-of-our-brains",
+      "snippet": "Title only. The search returned no page text for this result.",
+      "domain": "livescience.com",
+      "found_by": "fMRI PET whole-brain activation across daily tasks no inactive regions evidence against 10 percent brain use",
+      "angle": "Strongest evidence AGAINST (neuroimaging)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Interviews with neuroscientists (Hecht, Fratantoni); explains fMRI and baseline neuronal activity; the history of the quote",
+      "main_point": "The 10% claim is indisputably false because the whole brain is always active at least at baseline, and plasticity redefines the 'whole' after injury.",
+      "concerns": "Expert quotes but no linked studies; some tangential material on mental energy and subjectivity."
+    },
+    {
+      "title": "ten percent of brain",
+      "url": "https://science.howstuffworks.com/life/inside-the-mind/human-brain/ten-percent-of-brain.htm",
+      "snippet": "Title only. The search returned no page text for this result.",
+      "domain": "howstuffworks.com",
+      "found_by": "fMRI PET whole-brain activation across daily tasks no inactive regions evidence against 10 percent brain use",
+      "angle": "Strongest evidence AGAINST (neuroimaging)",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Title only; no page text available",
+      "main_point": "Only the title 'ten percent of brain' is visible, so the page's position cannot be determined.",
+      "concerns": "No content to assess; any inference from the title or domain would be speculation."
+    },
+    {
+      "title": "Myth: We Only Use 10% of Our Brains",
+      "url": "https://www.psychologicalscience.org/?p=146522",
+      "snippet": "Title only. The search returned no page text for this result.",
+      "domain": "psychologicalscience.org",
+      "found_by": "fMRI PET whole-brain activation across daily tasks no inactive regions evidence against 10 percent brain use",
+      "angle": "Strongest evidence AGAINST (neuroimaging)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Explains PET/fMRI evidence showing whole-brain activity; cites Hughes et al. 2013, Dekker et al. 2012, William James 1907 and a Business Insider article",
+      "main_point": "The 10% claim is a widespread myth: brain scans show the whole brain is active, and its likely origin in William James's remark was misread.",
+      "concerns": "It is a teaching resource, not primary research. It leans partly on a Business Insider piece. Its PET scan slides are not shown in the text."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3475349",
+      "snippet": "Search returned only the title and URL, no page text. Not verified as covering the '10% of brain' item.",
+      "domain": "nih.gov",
+      "found_by": "review neuromyth prevalence \"10% of brain\" teachers general public survey Dekker Howard-Jones",
+      "angle": "Systematic reviews / expert and institutional assessments",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only a browser-check interstitial; no article content",
+      "main_point": "The page is a 'Checking your browser' bot-check screen with no article content.",
+      "concerns": "The URL suggests a PMC article, but its content cannot be assessed."
+    },
+    {
+      "title": "Dekkeretal12 neuromyths (PDF copy hosted at nd.edu)",
+      "url": "https://www3.nd.edu/~ghaeffel/Dekkeretal12_neuromyths.pdf",
+      "snippet": "Search returned only the title and URL, no page text. Appears to be a copy of the Dekker et al. (2012) paper; not opened.",
+      "domain": "nd.edu",
+      "found_by": "review neuromyth prevalence \"10% of brain\" teachers general public survey Dekker Howard-Jones",
+      "angle": "Systematic reviews / expert and institutional assessments",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Title and URL only; not opened",
+      "main_point": "A copy of Dekker et al. (2012) on neuromyths, but no text was retrieved, so its content here is unknown.",
+      "concerns": "Snippet only. The paper is probably peer-reviewed, but nothing in this document supports that."
+    },
+    {
+      "title": "Frontiers in Psychology, Dekker et al. 2012 (PDF)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/pdf",
+      "snippet": "Search returned only the title and URL, no page text. Search summary said the study surveyed 242 UK primary and secondary teachers on 32 brain statements, 15 of them neuromyths. Not verified from the page.",
+      "domain": "frontiersin.org",
+      "found_by": "review neuromyth prevalence \"10% of brain\" teachers general public survey Dekker Howard-Jones",
+      "angle": "Systematic reviews / expert and institutional assessments",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title and URL only; an unverified search summary mentions a survey of 242 UK teachers on 32 brain statements, 15 of them neuromyths",
+      "main_point": "Dekker et al. (2012) is a teacher survey on neuromyths. It would bear on how common the belief is, not on whether it is true.",
+      "concerns": "Snippet only, with an unverified summary. Even if verified, it measures belief in the myth, not brain use."
+    },
+    {
+      "title": "Neuromyths in Education: Prevalence and Predictors of Misconceptions among Teachers",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full",
+      "snippet": "Search returned only the title and URL, no page text. Full-text HTML version of the Dekker et al. (2012) study; not opened.",
+      "domain": "frontiersin.org",
+      "found_by": "review neuromyth prevalence \"10% of brain\" teachers general public survey Dekker Howard-Jones",
+      "angle": "Systematic reviews / expert and institutional assessments",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Online survey of 242 teachers in UK and Netherlands; 32 brain statements, 15 neuromyths; names the 10% claim as a neuromyth",
+      "main_point": "The study found teachers commonly believe neuromyths and lists 'we only use 10% of our brain' as a neuromyth, but it does not test the claim itself.",
+      "concerns": "The 10% myth is mentioned only in passing as an example. The sample is self-selected and interested in neuroscience, so it is not representative. The paper measures belief in myths, not brain usage."
+    },
+    {
+      "title": "neuromyths in education prevalence and predictors of misconceptions (University of Bristol research portal)",
+      "url": "https://research-information.bris.ac.uk/en/publications/neuromyths-in-education-prevalence-and-predictors-of-misconceptio/",
+      "snippet": "Search returned only the title and URL, no page text. Institutional record for the same study; title is truncated in the search result.",
+      "domain": "bris.ac.uk",
+      "found_by": "review neuromyth prevalence \"10% of brain\" teachers general public survey Dekker Howard-Jones",
+      "angle": "Systematic reviews / expert and institutional assessments",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "Title and URL only; no text retrieved",
+      "main_point": "This is an institutional record for the Dekker et al. neuromyths study, and no content is available to assess.",
+      "concerns": "No content. It cannot be assessed for the 10% claim, and it is a duplicate record of Document 20."
+    },
+    {
+      "title": "Neuromyths in Education: Prevalence and Predictors of Misconceptions among Teachers (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23087664/",
+      "snippet": "Search returned only the title and URL, no page text. PubMed record for the Dekker et al. (2012) study; abstract not retrieved.",
+      "domain": "nih.gov",
+      "found_by": "review neuromyth prevalence \"10% of brain\" teachers general public survey Dekker Howard-Jones",
+      "angle": "Systematic reviews / expert and institutional assessments",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "Title and URL only; abstract not retrieved",
+      "main_point": "This is a PubMed record for the Dekker et al. (2012) neuromyths study, and no content is available to assess.",
+      "concerns": "No content. It is a duplicate record of Document 20 and says nothing specific on the 10% claim."
+    },
+    {
+      "title": "neuromyths in education prevalence and predictors of misconceptions (Utrecht University research portal)",
+      "url": "https://research-portal.uu.nl/en/publications/neuromyths-in-education-prevalence-and-predictors-of-misconceptio/",
+      "snippet": "Search returned only the title and URL, no page text. Institutional record for the same study; abstract not retrieved.",
+      "domain": "uu.nl",
+      "found_by": "review neuromyth prevalence \"10% of brain\" teachers general public survey Dekker Howard-Jones",
+      "angle": "Systematic reviews / expert and institutional assessments",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "Title and URL only; abstract not retrieved",
+      "main_point": "This is a university repository record for the same neuromyths study, and no content is available to assess.",
+      "concerns": "No content. It is a duplicate record of Document 20."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5554523",
+      "snippet": "Search returned only the title and URL, no page text. Search summary described it as a later review of neuromyth studies, but that was not checked against the page.",
+      "domain": "nih.gov",
+      "found_by": "review neuromyth prevalence \"10% of brain\" teachers general public survey Dekker Howard-Jones",
+      "angle": "Systematic reviews / expert and institutional assessments",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Browser check page; no article content",
+      "main_point": "This is a bot-check interstitial page with no substantive content.",
+      "concerns": "No content retrieved, so it cannot be assessed."
+    },
+    {
+      "title": "Uncovering \"Brainscams\"",
+      "url": "https://www.scientificamerican.com/article/uncovering-brainscams/",
+      "snippet": "No snippet returned by the search; page not opened. Title as returned is a site banner; the URL path refers to 'uncovering brainscams.'",
+      "domain": "scientificamerican.com",
+      "found_by": "focal brain lesion stroke injury deficits any cortical region damage consequences Beyerstein \"Whence cometh the myth that we only use ten percent\"",
+      "angle": "Primary research / data (lesion and clinical evidence)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Expert column citing functional imaging, lesion studies, and the history of the myth (William James misinterpretation, silent cortex)",
+      "main_point": "The 10 percent brain claim is a debunked neuromyth: imaging shows no permanently inactive region, damage to almost any area causes deficits, and the myth likely came from misreading William James.",
+      "concerns": "Popular column with no linked primary studies; the excerpt is truncated. Authors are credible psychologists."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6092772",
+      "snippet": "Result title is only the domain. No page text was returned for this link, so the search summary is the only content available; it does not say what this article covers.",
+      "domain": "nih.gov",
+      "found_by": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth",
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser check page",
+      "main_point": "The page shows only a bot-check message, so nothing about the claim can be assessed.",
+      "concerns": "No usable content"
+    },
+    {
+      "title": "How Much Energy Does the Brain Use?",
+      "url": "https://www.brainfacts.org/Brain-Anatomy-and-Function/Anatomy/2019/How-Much-Energy-Does-the-Brain-Use-020119",
+      "snippet": "Brainfacts Q&A on how much energy the brain uses. Per the search summary, it cites mouse cortex data, with roughly a quarter of energy going to maintenance and about 75% to signaling. No page text was returned to confirm this.",
+      "domain": "brainfacts.org",
+      "found_by": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth",
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Interview with Cambridge professor Simon Laughlin on brain energetics; society-run BrainFacts/SfN explainer",
+      "main_point": "The brain uses about 20% of the body's energy and never shuts off, and the 10% claim is called a myth, though the piece says many neurons are silent at any moment to save energy.",
+      "concerns": "The myth is a brief aside, not the main topic. The silent-neurons remark could be misread as partial support. No citations to primary data."
+    },
+    {
+      "title": "You\u2019re a Dim Bulb (And I mean that in the best possible way)",
+      "url": "https://www.nationalgeographic.com/science/article/youre-a-dim-bulb-and-i-mean-that-in-the-best-possible-way",
+      "snippet": "National Geographic article on brain energy use. Per the search summary, it says the 10% myth is based on a misinterpretation of 1930s studies. No page text was returned to confirm this.",
+      "domain": "nationalgeographic.com",
+      "found_by": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth",
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Blogger's own statements and an expert email (Bill Leonard) on brain wattage; the myth is dismissed in passing",
+      "main_point": "The ten-percent myth is called a misinterpretation of 1930s studies, though the author notes the cortex's energy budget can only power about 1% of neurons at once.",
+      "concerns": "The myth is mentioned only in passing and the author gives no source for the 1% figure. The post is mostly about brain wattage. The 1% figure could be misread as support."
+    },
+    {
+      "title": "discovery-pp.ucl.ac.uk",
+      "url": "https://discovery-pp.ucl.ac.uk/1368741/1/1368741.pdf",
+      "snippet": "UCL-hosted PDF, title is only the domain. No page text was returned, so its content is unknown from the search results.",
+      "domain": "ucl.ac.uk",
+      "found_by": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth",
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No text available; only a URL and domain title",
+      "main_point": "Nothing is known about the content, so it can't be assessed for the claim.",
+      "concerns": "Snippet only, no content"
+    },
+    {
+      "title": "Here\u2019s Why Your Brain Seems Mostly Dormant",
+      "url": "https://nautil.us/heres-why-your-brain-seems-mostly-dormant-235570",
+      "snippet": "Nautilus article on why the brain seems mostly dormant. Per the search summary, it cites research that a small minority of neurons produce most of the activity and the rest fire only a few times per minute or less. No page text was returned to confirm this.",
+      "domain": "nautil.us",
+      "found_by": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth",
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Cites neuroscience literature on microelectrode recordings, energy budgets, and sparse coding with numbered references",
+      "main_point": "The 10 percent myth is false since all brain regions are active, though a small minority of neurons produce most spikes, which is the grain of truth behind it.",
+      "concerns": "Popular-science magazine; some references are not visible in the excerpt; the energy-based estimates are theoretical; the 'sparse activity' nuance could be misread as support for the myth."
+    },
+    {
+      "title": "Using Just 10% of Your Brain?",
+      "url": "https://www.psychologytoday.com/us/blog/the-fallible-mind/201311/using-just-10-of-your-brain",
+      "snippet": "Psychology Today blog post, The Fallible Mind, on the 10% of the brain myth. No page text was returned, so its specific claims are unverified from these results.",
+      "domain": "psychologytoday.com",
+      "found_by": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth",
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Author commentary citing survey figures, brain energy facts, and history, with little explicit sourcing",
+      "main_point": "The 10% myth is false and has historical roots in misreading silent brain areas, though energy limits mean far fewer neurons can fire at once.",
+      "concerns": "Blog post with few formal citations; some figures are questionable (e.g., 44% of daily glucose); the argument that far less than 10% is active may confuse the debunking; tangent on multitasking."
+    },
+    {
+      "title": "discovery.ucl.ac.uk",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1466835/1/tjp6567.pdf",
+      "snippet": "UCL-hosted PDF, title is only the domain. No page text was returned, so its content is unknown from the search results.",
+      "domain": "ucl.ac.uk",
+      "found_by": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth",
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available, only a domain-name title",
+      "main_point": "The content is unknown because only a PDF link was returned with no text.",
+      "concerns": "No text available, so it cannot be assessed."
+    },
+    {
+      "title": "Scaling of Brain Metabolism with a Fixed Energy Budget per Neuron: Implications for Neuronal Activity, Plasticity and Evolution",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3046985",
+      "snippet": "Result title is only the domain. No page text was returned for this link, so the search summary is the only content available; it does not say what this article covers.",
+      "domain": "nih.gov",
+      "found_by": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth",
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Analysis of published glucose/oxygen metabolic rates and neuron counts across six rodent and primate species",
+      "main_point": "Glucose use per neuron is roughly constant across species, so the human brain's 20% energy use is explained by its neuron count.",
+      "concerns": "Does not address the 10% claim directly; the energy-budget link is only inferential; few species."
+    },
+    {
+      "title": "Fact check: How much of our brain do we actually use?",
+      "url": "https://www.unibas.ch/en/News-Events/Uni-Nova/Uni-Nova-148/Uni-Nova-148-Fact-check-do-we-only-use-10-percent-of-our-brain-neuroscience.html",
+      "snippet": "University of Basel Uni Nova fact check. No page text was returned. The search summary says brain scans show activity across the whole brain, including at rest.",
+      "domain": "unibas.ch",
+      "found_by": "Scientific American OR Snopes OR Britannica 10 percent of brain myth debunked explainer what is true about unused brain capacity neuroplasticity silent areas",
+      "angle": "Fact-checks and explainers mapping the debate",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "fact_check",
+      "evidence_basis": "Expert neurobiologist's summary citing fMRI findings and the history of the myth, with no links to specific studies",
+      "main_point": "The 10 percent claim has been disproven because imaging shows nearly all brain areas are active, and the brain's real reserve lies in neuroplasticity.",
+      "concerns": "Short university magazine piece with no explicit citations; the author is credentialed but the article drifts toward exercise advice."
+    },
+    {
+      "title": "1.7: Biological Psychology Myths",
+      "url": "https://pressbooks.cuny.edu/psy320/?p=38",
+      "snippet": "CUNY psychology textbook page (PSY 320) returned for the query. No page text was returned, so its content on the myth is unconfirmed.",
+      "domain": "cuny.edu",
+      "found_by": "Scientific American OR Snopes OR Britannica 10 percent of brain myth debunked explainer what is true about unused brain capacity neuroplasticity silent areas",
+      "angle": "Fact-checks and explainers mapping the debate",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Textbook chapter by a PhD author; Ramachandran traffic-light analogy and general neuroscience reasoning, no citations",
+      "main_point": "The 10% claim is wildly inaccurate because every brain part is used and most of the brain is active most of the time, though not all at once.",
+      "concerns": "No formal references or data cited; analogy-based reasoning; short myth-listing format; the statement 'most active most of the time' is loosely supported."
+    },
+    {
+      "title": "Myth: We Only Use 10% of Our Brains",
+      "url": "https://www.psychologicalscience.org/teaching/myth-we-only-use-10-of-our-brains.html",
+      "snippet": "Association for Psychological Science teaching page on the myth. No page text was returned. The search summary says the brain's real potential lies in neuroplasticity, its capacity to adapt its structure and networks.",
+      "domain": "psychologicalscience.org",
+      "found_by": "Scientific American OR Snopes OR Britannica 10 percent of brain myth debunked explainer what is true about unused brain capacity neuroplasticity silent areas",
+      "angle": "Fact-checks and explainers mapping the debate",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Cites PET/fMRI imaging evidence, survey studies (Hughes et al. 2013; Dekker et al. 2012), and traces the origin to a William James passage; references listed",
+      "main_point": "Brain imaging shows the whole brain is active, even in sleep, so the 10% myth is false, and it likely stems from a misreading of William James.",
+      "concerns": "Teaching lesson plan rather than primary research; relies on a Business Insider piece for the case study; the imaging argument is explained but not backed with actual data in the text."
+    },
+    {
+      "title": "10 Brain Myths Busted",
+      "url": "https://www.popsci.com/10-brain-myths-busted?image=7",
+      "snippet": "Popular Science article listing brain myths, including the 10% claim. No page text was returned, so its content is unconfirmed.",
+      "domain": "popsci.com",
+      "found_by": "Scientific American OR Snopes OR Britannica 10 percent of brain myth debunked explainer what is true about unused brain capacity neuroplasticity silent areas",
+      "angle": "Fact-checks and explainers mapping the debate",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Popular science magazine feature; neuroscience grad students and expert quote; a few cited studies about brain health, but the myth debunking is mostly in an unseen gallery",
+      "main_point": "The 10% claim, as in the film Lucy, is untrue, and the article is part of a broader set of neuromyths debunked by neuroscience students.",
+      "concerns": "Only a snippet is available; the specific debunking of the 10% myth is not shown; the main text is about brain-health tips and other myths; limited sourcing."
+    }
+  ],
+  "selected": [
+    {
+      "title": "Ten-percent-of-the-brain myth",
+      "url": "https://www.wikipedia.org/wiki/Ten_percent_of_brain_myth",
+      "snippet": "Wikipedia article on the myth. No page text was retrieved, so this entry is title-only.",
+      "domain": "wikipedia.org",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Cites sources including Scientific American, Beyerstein's lines of evidence (brain damage, imaging, energy cost, evolution), and textbook authors; snippet truncated",
+      "main_point": "The 10% brain claim is a myth with documented origins in self-help culture, and lesion studies, imaging and metabolic/evolutionary arguments show nearly all the brain is used.",
+      "concerns": "Crowd-edited encyclopedia; secondary summary; some origin claims speculative; snippet cut off."
+    },
+    {
+      "title": "Here\u2019s Why Your Brain Seems Mostly Dormant",
+      "url": "https://nautil.us/heres-why-your-brain-seems-mostly-dormant-235570",
+      "snippet": "Nautilus article on why the brain seems mostly dormant. Per the search summary, it cites research that a small minority of neurons produce most of the activity and the rest fire only a few times per minute or less. No page text was returned to confirm this.",
+      "domain": "nautil.us",
+      "found_by": "brain energy budget metabolic cost sparse neuronal firing rates glia neurons ratio misinterpretation 10 percent myth",
+      "angle": "Critiques of methods behind popular evidence (glia, energy, sparse coding)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Cites neuroscience literature on microelectrode recordings, energy budgets, and sparse coding with numbered references",
+      "main_point": "The 10 percent myth is false since all brain regions are active, though a small minority of neurons produce most spikes, which is the grain of truth behind it.",
+      "concerns": "Popular-science magazine; some references are not visible in the excerpt; the energy-based estimates are theoretical; the 'sparse activity' nuance could be misread as support for the myth."
+    },
+    {
+      "title": "Do we only use 10 percent of our brain?",
+      "url": "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
+      "snippet": "MIT McGovern Institute article. Per the search summary, it says scientists believe we use our entire brain every day. Page text was not opened.",
+      "domain": "mit.edu",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Institutional explainer from MIT McGovern Institute quoting a grad student neuroscientist; cites brain energy use (20% of calories), sleep activity, plasticity",
+      "main_point": "The whole brain is in use daily and consumes large energy, so the 10% claim is a myth, though plasticity explains why people survive brain damage.",
+      "concerns": "Quotes a grad student rather than primary data; no linked studies; some speculation on cognitive limits."
+    },
+    {
+      "title": "Fact check: How much of our brain do we actually use?",
+      "url": "https://www.unibas.ch/en/News-Events/Uni-Nova/Uni-Nova-148/Uni-Nova-148-Fact-check-do-we-only-use-10-percent-of-our-brain-neuroscience.html",
+      "snippet": "University of Basel Uni Nova fact check. No page text was returned. The search summary says brain scans show activity across the whole brain, including at rest.",
+      "domain": "unibas.ch",
+      "found_by": "Scientific American OR Snopes OR Britannica 10 percent of brain myth debunked explainer what is true about unused brain capacity neuroplasticity silent areas",
+      "angle": "Fact-checks and explainers mapping the debate",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "fact_check",
+      "evidence_basis": "Expert neurobiologist's summary citing fMRI findings and the history of the myth, with no links to specific studies",
+      "main_point": "The 10 percent claim has been disproven because imaging shows nearly all brain areas are active, and the brain's real reserve lies in neuroplasticity.",
+      "concerns": "Short university magazine piece with no explicit citations; the author is credentialed but the article drifts toward exercise advice."
+    },
+    {
+      "title": "Brain myths",
+      "url": "https://www.nature.com/neuro/journal/v6/n2/full/nn0203-99.html",
+      "snippet": "Nature Neuroscience article (v6, n2). The search returned only the title \"nn0203 99\"; no snippet was retrieved.",
+      "domain": "nature.com",
+      "found_by": "Humans only use 10 percent of their brains",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Editorial in Nature Neuroscience citing a Brazilian survey (Herculano-Houzel 2002), Beyerstein's chapter on origins, and historical sources",
+      "main_point": "The 10% brain claim is a persistent myth of uncertain origin, spread by self-help and paranormal advocates, and neuroscientists should use its popularity to educate the public.",
+      "concerns": "Editorial, not primary research; focuses on origins and prevalence rather than directly presenting evidence that the whole brain is used."
+    },
+    {
+      "title": "Do We Really Only Use 10 Percent of Our Brains?",
+      "url": "https://www.livescience.com/32571-do-we-really-only-use-10-percent-of-our-brains-.html",
+      "snippet": "Per the search summary, if unused brain parts existed, damage to them should have minor effects, yet head trauma, stroke, and other injuries cause severe impairment. Notes that people don't use all parts at the same time.",
+      "domain": "livescience.com",
+      "found_by": "fMRI PET whole-brain activation across daily tasks no inactive regions evidence against 10 percent brain use",
+      "angle": "Strongest evidence AGAINST (neuroimaging)",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Cites psychologist Barry Beyerstein and the book '50 Great Myths of Popular Psychology'; imaging and brain-damage reasoning",
+      "main_point": "Imaging shows the entire brain is used over a typical day, and brain injury effects contradict the idea of unused 90%.",
+      "concerns": "Older, brief popular article with no linked primary studies."
+    },
+    {
+      "title": "Do we really use only 10 percent of our brains?",
+      "url": "https://www.scientificamerican.com/article/do-we-really-use-only-10/",
+      "snippet": "Per the search summary, reports that Lowell Thomas popularized the figure in a 1936 foreword to Dale Carnegie's How to Win Friends and Influence People. Also reports that James spoke of undeveloped potential and never tied it to a specific amount of gray matter. Snippet is from the search summary, not from opening the page.",
+      "domain": "scientificamerican.com",
+      "found_by": "origin of the \"ten percent of the brain\" myth William James Lashley ablation Flourens silent cortex history",
+      "angle": "Strongest evidence FOR (origins and apparent support)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Expert explainer by a neuroscientist (Beyerstein) drawing on evolutionary logic, clinical neurology of lesions, stimulation studies, imaging, and historical origin research",
+      "main_point": "The 10% claim is implausible because of metabolic cost, the effects of brain damage, stimulation mapping and imaging, which found no dormant areas, and it likely arose from misquoted William James and misread 'silent cortex'.",
+      "concerns": "Few explicit citations in the visible text; text is truncated; older piece (c. 1999-2004)."
+    },
+    {
+      "title": "Myth: We Only Use 10% of Our Brains",
+      "url": "https://www.psychologicalscience.org/teaching/myth-we-only-use-10-of-our-brains.html",
+      "snippet": "Association for Psychological Science teaching page on the myth. No page text was returned. The search summary says the brain's real potential lies in neuroplasticity, its capacity to adapt its structure and networks.",
+      "domain": "psychologicalscience.org",
+      "found_by": "Scientific American OR Snopes OR Britannica 10 percent of brain myth debunked explainer what is true about unused brain capacity neuroplasticity silent areas",
+      "angle": "Fact-checks and explainers mapping the debate",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Cites PET/fMRI imaging evidence, survey studies (Hughes et al. 2013; Dekker et al. 2012), and traces the origin to a William James passage; references listed",
+      "main_point": "Brain imaging shows the whole brain is active, even in sleep, so the 10% myth is false, and it likely stems from a misreading of William James.",
+      "concerns": "Teaching lesson plan rather than primary research; relies on a Business Insider piece for the case study; the imaging argument is explained but not backed with actual data in the text."
+    }
+  ],
+  "excluded": {
+    "off_topic": 13,
+    "below_quality_floor": {},
+    "not_selected": 17
+  },
+  "report": {
+    "overall": {
+      "summary": "The claim is contradicted by every source supplied. They converge on the view that essentially all brain regions are used over a day and that no large dormant region exists. Lesion and stimulation evidence, imaging, energy cost and evolutionary reasoning all point the same way. The sources also explain why the myth persists: it began as a vague remark by William James, and it is easily confused with the true finding that many individual neurons fire sparsely. The set is consistent but mostly secondary or popular, with little primary data. Confidence therefore rests on the convergence of independent lines of argument, not on any single strong study.",
+      "confidence": "high",
+      "leaning": "contradicted"
+    },
+    "supporting": [
+      {
+        "point": "A kernel of truth may feed the myth. Many cortical neurons spike rarely, and a small minority produces most of the activity. This is a fact about sparse firing within active circuits, not evidence that 90% of the brain is unused. Source [1] says explicitly that it is not that 90% of the brain goes unused. Halgren in [2] makes a similar point. This is the only partial support the sources offer, and they treat it as a source of confusion.",
+        "source_ids": [
+          1,
+          2
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "William James did say people use only 'a small part of our possible mental and physical resources', the probable seed of the myth. That is a claim about untapped potential and effort, not about unused brain tissue. Sources [3], [4] and [7] note that James gave no percentage and made no anatomical claim, so it does not support the 10% figure.",
+        "source_ids": [
+          0,
+          3,
+          4,
+          7
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "Clinical neurology: losing far less than 90% of the brain is catastrophic, and no brain area can be destroyed by stroke or trauma without some functional deficit. If most of the brain were idle, damage to it should be trivial.",
+        "source_ids": [
+          5,
+          6
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "Direct electrical stimulation during neurosurgery has found no dormant areas, because every point stimulated elicits some percept, emotion or movement. Functional mapping has also assigned functions to a vast number of regions, and no quiet areas awaiting new assignments have emerged.",
+        "source_ids": [
+          5,
+          6
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "Imaging with PET and fMRI shows activity throughout the brain, including during sleep and in people with degenerative disease. Not everything is active at once, but over a typical day all areas are used, much as all muscles are used over a day.",
+        "source_ids": [
+          3,
+          5,
+          6,
+          7
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Energy and evolutionary argument: the brain is about 2% of body mass but uses about 20% of calories, and this changes little across tasks or sleep. Natural selection is unlikely to have permitted such costly tissue to sit mostly idle. Energy-budget estimates imply that the average neuron spikes less than once per second, which is low but not zero.",
+        "source_ids": [
+          1,
+          2,
+          6
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Plasticity and the apparent counterexamples are consistent with full use. The brain adapts to injury, for example after hemisphere removal in early childhood. Reserve capacity lies in neuroplasticity, not in unused regions. 'Silent cortex' and the difficulty of finding lesion effects probably led early researchers to misread regions as unused.",
+        "source_ids": [
+          2,
+          3,
+          4
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The myth's history is documented as a self-help and popular-culture meme, not a scientific finding. It began with James's vague remark and was popularised in the 1920s-30s with a falsely precise percentage. It persists widely: about half of college-educated people in Rio and about half of teachers across cultures endorse it. This shows prevalence, not truth.",
+        "source_ids": [
+          0,
+          4,
+          7
+        ],
+        "strength": "moderate"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Wikipedia is a crowd-edited secondary summary. Its origin stories are partly speculative, but it cites Scientific American and textbook authors. Useful for history, less so for evidence."
+      },
+      {
+        "source_id": 1,
+        "note": "Popular-science magazine with numbered references to recording and energy-budget literature. Its nuance on sparse firing is the most technically informative item here. The energy-based estimates are theoretical."
+      },
+      {
+        "source_id": 2,
+        "note": "MIT McGovern Institute explainer quoting a graduate student. Institutionally credible but cites no primary data. Some remarks on cognitive limits are speculative."
+      },
+      {
+        "source_id": 3,
+        "note": "Short piece by a credentialed neurobiologist. No explicit citations, and its fMRI claim is stated rather than demonstrated. A reasonable expert summary."
+      },
+      {
+        "source_id": 4,
+        "note": "Nature Neuroscience editorial, a high-prestige venue. It addresses origins and prevalence rather than presenting evidence about brain use, so it is strong on why the myth persists and weaker on whether it is false."
+      },
+      {
+        "source_id": 5,
+        "note": "Brief popular article relying on Beyerstein and a textbook. It repeats the same lines of evidence as [6], so it is not independent of it."
+      },
+      {
+        "source_id": 6,
+        "note": "Beyerstein's expert explainer is the fullest presentation of the lesion, stimulation, imaging and evolutionary arguments. Older and sparsely cited, but authoritative and widely echoed."
+      },
+      {
+        "source_id": 7,
+        "note": "APS lesson plan. It cites prevalence surveys and explains the PET logic, but shows no actual data. It gives James's original passage, which is useful for the origin question."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "What does 'use' mean in 'use 10% of the brain'?",
+        "positions": [
+          {
+            "position": "Use means any activity over a typical day. On this definition essentially all regions are used and the claim is false.",
+            "source_ids": [
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "position": "Use could mean the share of neurons that are highly active at a given moment. Under that reading a minority of neurons does most of the spiking, though this does not support the myth in its popular form.",
+            "source_ids": [
+              1,
+              2
+            ]
+          }
+        ],
+        "kind": "definitional",
+        "why": "The claim is true or false depending on whether 'use' means regional activity over a day or the fraction of individual neurons firing heavily. The sources disagree in emphasis rather than in facts."
+      },
+      {
+        "issue": "Where did the myth originate?",
+        "positions": [
+          {
+            "position": "It is a misreading of William James's remarks about untapped mental and physical resources, then popularised by the self-help movement.",
+            "source_ids": [
+              0,
+              3,
+              4,
+              7
+            ]
+          },
+          {
+            "position": "It may come from misunderstood neuroscience: 'silent cortex', interneurons or glia taken as spare tissue, and Lashley's failure to find lesion effects.",
+            "source_ids": [
+              0,
+              4
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "The origin is uncertain, and the sources themselves say so. The explanations are not mutually exclusive, and none is conclusively documented."
+      },
+      {
+        "issue": "Is there any limit or untapped reserve in the brain?",
+        "positions": [
+          {
+            "position": "Reserve capacity lies in plasticity and learning, not in unused tissue. Some problems may lie beyond human cognition, but this is still contested.",
+            "source_ids": [
+              2,
+              3
+            ]
+          },
+          {
+            "position": "The 10% claim is used by self-help and paranormal proponents to imply a large untapped reservoir of potential. The sources reject that inference.",
+            "source_ids": [
+              4,
+              6
+            ]
+          }
+        ],
+        "kind": "values",
+        "why": "This is partly about what counts as 'potential'. The sources agree there is no unused tissue but differ in how they frame the room for improvement."
+      }
+    ],
+    "unresolved_questions": [
+      "How much of the brain is active at any single moment, and does that vary much across tasks? The sources say the brain's energy use changes little across tasks, but they give no quantitative breakdown.",
+      "What do the many quiet cortical neurons contribute? Source [1] describes sparse coding, but the sources do not settle how these neurons are used.",
+      "What are the limits of human cognition, and can brainpower be raised? Source [2] calls the first question contested and gives no firm answer, and source [3] points to learning and exercise for the second.",
+      "Source [7] mentions a man who has only 10% of his brain, and source [2] mentions hemisphere removal. How much tissue loss can be tolerated, and with what deficits? The sources do not give the data."
+    ],
+    "what_would_change_the_picture": [
+      "Replicated whole-brain imaging or recording showing large regions that stay silent across a wide range of behaviours, sleep and stimulation.",
+      "Lesion studies showing that large areas of the brain, possibly around 90%, can be removed without functional loss, which would contradict the clinical-neurology argument.",
+      "A definition of 'use' that is agreed and measurable, such as a threshold of firing rate or energy use, applied consistently across studies."
+    ],
+    "limits_of_this_evidence_set": [
+      "All eight sources oppose the claim, so there is no steelman of the 10% position to weigh. The agreement is real, but it does not reflect a balanced sample.",
+      "The sources are mostly secondary or popular. Only [4] comes from a peer-reviewed venue, and it is an editorial. None presents primary imaging, lesion or recording data, and the original studies were not examined.",
+      "Several sources are truncated, so some arguments and caveats may be missing. Beyerstein is cited in [0], [5] and [6], so these sources are not independent.",
+      "Source [3] carries an issue date of November 2026, later than the other sources. This does not alter the substance but is worth noting when judging currency.",
+      "The sources give no precise figures for how much of the brain is active at any moment, and their treatment of sparse neuronal firing is theoretical and based on energy estimates."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Ten-percent-of-the-brain myth",
+        "url": "https://www.wikipedia.org/wiki/Ten_percent_of_brain_myth",
+        "snippet": "Wikipedia article on the myth. No page text was retrieved, so this entry is title-only.",
+        "domain": "wikipedia.org",
+        "found_by": "Humans only use 10 percent of their brains",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "reference",
+        "evidence_basis": "Cites sources including Scientific American, Beyerstein's lines of evidence (brain damage, imaging, energy cost, evolution), and textbook authors; snippet truncated",
+        "main_point": "The 10% brain claim is a myth with documented origins in self-help culture, and lesion studies, imaging and metabolic/evolutionary arguments show nearly all the brain is used.",
+        "concerns": "Crowd-edited encyclopedia; secondary summary; some origin claims speculative; snippet cut off."
+      },
+      {
+        "title": "The 10-Percent-of-Your-Brain Myth That Just Won\u2019t Die",
+        "url": "https://www.discovermagazine.com/the-10-percent-of-your-brain-myth-that-just-wont-die-42817",
+        "snippet": "Discover Magazine article, titled \"The 10 percent of your brain myth that just won't die\" in its URL. The search returned only the link text \"skip to main content,\" so no snippet was retrieved.",
+        "domain": "discovermagazine.com",
+        "found_by": "Humans only use 10 percent of their brains",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Interviews neuroscientist Sandra Aamodt; cites fMRI findings, Beyerstein, brain stimulation during epilepsy surgery, and historical lesion studies",
+        "main_point": "The 10% claim is false: every part of the brain has a function and is active, and the myth persists because it is appealing and was popularized by self-help.",
+        "concerns": "Popular magazine; relies largely on one expert's statements without linked primary studies."
+      },
+      {
+        "title": "Do we only use 10 percent of our brain?",
+        "url": "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
+        "snippet": "MIT McGovern Institute article. Per the search summary, it says scientists believe we use our entire brain every day. Page text was not opened.",
+        "domain": "mit.edu",
+        "found_by": "Humans only use 10 percent of their brains",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "government_or_ngo",
+        "evidence_basis": "Institutional explainer from MIT McGovern Institute quoting a grad student neuroscientist; cites brain energy use (20% of calories), sleep activity, plasticity",
+        "main_point": "The whole brain is in use daily and consumes large energy, so the 10% claim is a myth, though plasticity explains why people survive brain damage.",
+        "concerns": "Quotes a grad student rather than primary data; no linked studies; some speculation on cognitive limits."
+      },
+      {
+        "title": "Do People Only Use 10 Percent of Their Brains?",
+        "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+        "snippet": "Scientific American article. No page text was retrieved, so this entry is title-only.",
+        "domain": "scientificamerican.com",
+        "found_by": "Humans only use 10 percent of their brains",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Quotes neurologists Barry Gordon (Johns Hopkins) and John Henley (Mayo Clinic); cites imaging research, brain energy use, and functional mapping",
+        "main_point": "The 10% claim is nearly laughable: virtually all brain regions are active over a day, with the brain using about 20% of the body's energy.",
+        "concerns": "Expert quotes without linked primary studies; the statement that we may use 10% at rest is loose; some details (brain 3% of weight) differ from other sources."
+      },
+      {
+        "title": "Neuroscience For Kids",
+        "url": "https://faculty.washington.edu/chudler/tenper.html",
+        "snippet": "University of Washington Neuroscience for Kids page on the 10% myth. No page text was retrieved, so this entry is title-only.",
+        "domain": "washington.edu",
+        "found_by": "Humans only use 10 percent of their brains",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 2,
+        "source_type": "blog_or_opinion",
+        "evidence_basis": "Neuroscientist's educational page using lesion evidence, imaging, evolutionary reasoning, redundancy and development arguments, with a reading list including Higbee & Clay 1998 and Beyerstein",
+        "main_point": "There is no scientific evidence for the 10% claim; lesion effects, imaging, evolution and use-it-or-lose-it development show the whole brain is used.",
+        "concerns": "Educational/personal page aimed at kids; mostly reasoning rather than cited data in the text; the author admits not tracking down the myth's source."
+      },
+      {
+        "title": "Brain myths",
+        "url": "https://www.nature.com/neuro/journal/v6/n2/full/nn0203-99.html",
+        "snippet": "Nature Neuroscience article (v6, n2). The search returned only the title \"nn0203 99\"; no snippet was retrieved.",
+        "domain": "nature.com",
+        "found_by": "Humans only use 10 percent of their brains",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Editorial in Nature Neuroscience citing a Brazilian survey (Herculano-Houzel 2002), Beyerstein's chapter on origins, and historical sources",
+        "main_point": "The 10% brain claim is a persistent myth of uncertain origin, spread by self-help and paranormal advocates, and neuroscientists should use its popularity to educate the public.",
+        "concerns": "Editorial, not primary research; focuses on origins and prevalence rather than directly presenting evidence that the whole brain is used."
+      },
+      {
+        "title": "Great myths of the brain: We only use 10 per cent",
+        "url": "https://thepsychologist.bps.org.uk/great-myths-brain-we-only-use-10-cent",
+        "snippet": "The Psychologist (British Psychological Society) article on the myth. No page text was retrieved, so this entry is title-only.",
+        "domain": "bps.org.uk",
+        "found_by": "Humans only use 10 percent of their brains",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 2,
+        "source_type": "blog_or_opinion",
+        "evidence_basis": "Book review by a neuroscientist plus an extract from Jarrett's Great Myths of the Brain; cites examples from films, advertising and Wanjek; the extract is truncated",
+        "main_point": "Jarrett's book catalogues brain myths including the 10% claim, which is described as a stubborn, appealing falsehood exploited by advertisers, films and gurus.",
+        "concerns": "Mostly a book review; the visible extract covers cultural spread, not the scientific refutation; truncated text."
+      },
+      {
+        "title": "Why the myth that we only use 10 per cent of our brain needs to die",
+        "url": "https://www.sciencefocus.com/author/deanburnett/news/myth-use-10-per-cent-brain",
+        "snippet": "BBC Science Focus piece by Dean Burnett. No page text was retrieved, so this entry is title-only.",
+        "domain": "sciencefocus.com",
+        "found_by": "Humans only use 10 percent of their brains",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 2,
+        "source_type": "blog_or_opinion",
+        "evidence_basis": "Neuroscientist's opinion piece using evolutionary and metabolic arguments (brain uses ~20% of body energy) and analogies; vague references to 'some studies'",
+        "main_point": "The 10% myth is nonsense because the whole brain is used for something, the brain is too energetically costly to be mostly idle, and the myth enables pseudoscience.",
+        "concerns": "No citations; the '3% activated at once' claim is dubious and unsourced; analogies and a casual tone; the origin theories are speculative."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The claim is contradicted by all seven sources. They agree that essentially the whole brain is used and has function, that no scientific evidence supports a 10% figure, and that the myth's origins are self-help and folklore rather than research. The evidence is mostly expert explanation, not primary studies, so the case rests on converging lines of reasoning (lesion effects, imaging, energy cost, evolution) rather than on one decisive dataset. The only real nuance is definitional: at any instant, not all regions fire at once, and one source even speculates that the fraction active at once could be lower than 10%.",
+        "confidence": "high",
+        "leaning": "contradicted"
+      },
+      "supporting": [
+        {
+          "point": "A sliver of truth that may have fed the myth: at any given moment not all regions fire concurrently, and during rest one might be using only ~10% (a loose statement). Some sources say the myth may have grown from truncating the idea that people use a small share of the brain at a time, or from James's vague claim that we use only a small part of our potential mental resources. This supports a narrow reading of 'use', not the claim as usually meant.",
+          "source_ids": [
+            0,
+            3,
+            7
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "William James's claim about untapped 'mental and physical resources' is plausibly an ancestor of the idea, but it concerns potential or effort, not the percentage of brain tissue in use. The 10% number has not been found in his writings.",
+          "source_ids": [
+            0,
+            1,
+            5,
+            3
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Some neurons fire very infrequently, and the brain can compensate after early damage. These are cited as possible sources of the myth, not as support for it.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Imaging shows that most or all brain regions are active over a day, even during sleep. Neurologist John Henley (Mayo Clinic) says over a day you use 100% of the brain, and Aamodt says fMRI shows all parts active during various activities. This is a direct empirical refutation, though it is reported through expert quotes rather than linked studies.",
+          "source_ids": [
+            1,
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Energy cost: the brain is about 2\u20133% of body weight but uses about 20% of the body's calories, and this does not change much across tasks or during sleep. Metabolically costly tissue that was 90% idle would be implausible.",
+          "source_ids": [
+            2,
+            3,
+            7
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Lesion and mapping evidence: even small areas of damage, such as strokes, can cause devastating deficits, so 90% of the brain cannot be dispensable. Neurosurgeons map function before removing tissue, and war-injury studies and electrical stimulation during surgery assigned functions to brain regions.",
+          "source_ids": [
+            1,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Evolutionary argument: a large, energetically expensive brain is unlikely to have evolved if 90% of it were unused. Redundancy and plasticity explain why some damage is tolerated without implying unused tissue.",
+          "source_ids": [
+            4,
+            2,
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The myth's history is documented as self-help and marketing folklore (1920s almanac, Carnegie's 1936 foreword, suggestopedia, advertising, paranormal justification) and is not derived from any measurement. The 10% figure was never traced to data. It persists widely, with about half of college-educated respondents in a Rio survey believing it.",
+          "source_ids": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Plausible scientific misreadings that could have seeded the myth: 'silent cortex' misread as unused cortex, Lashley's lesion results, interneurons and glia misunderstood, and early staining methods. Each was a misunderstanding that later work corrected.",
+          "source_ids": [
+            0,
+            5,
+            7
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Crowd-edited secondary summary, quality 3/5. Useful for the origin history and for Beyerstein's lines of evidence. Origin claims are speculative and the snippet is truncated."
+        },
+        {
+          "source_id": 1,
+          "note": "Popular magazine, 3/5. Leans on one neuroscientist (Aamodt) and Beyerstein, with no primary studies linked. Its confident 'no room for doubt' framing matches the broader consensus."
+        },
+        {
+          "source_id": 2,
+          "note": "Institutional explainer (MIT McGovern), 3/5, quoting a grad student. The energy and plasticity points are sound but not tied to primary data. Its speculation on cognitive limits is off-topic."
+        },
+        {
+          "source_id": 3,
+          "note": "Scientific American with quotes from two named neurologists, 3/5. Probably the strongest direct source for the imaging claim, but still quotes only. Its 'may use only 10% at rest' remark is loose and could be misread as support for the claim."
+        },
+        {
+          "source_id": 4,
+          "note": "University of Washington educational page for kids, 2/5. Mostly reasoning, and the author admits not tracing the myth's source. The reasoning is sound but it adds little independent evidence."
+        },
+        {
+          "source_id": 5,
+          "note": "Nature Neuroscience editorial, 3/5. Strong venue and a real survey (Herculano-Houzel), but it addresses origins and prevalence, not direct proof that the whole brain is used."
+        },
+        {
+          "source_id": 6,
+          "note": "Book review plus an extract, 2/5. Visible text is cultural, not scientific. It is weak evidence on its own, though it points to Jarrett's book as a fuller treatment."
+        },
+        {
+          "source_id": 7,
+          "note": "Opinion piece, 2/5, with no citations. Its claim that only about 3% of the brain can be activated at once is unsourced and dubious. Treat that part with caution."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Whether 'using' a brain region means it is active at some point or active at the same moment",
+          "positions": [
+            {
+              "position": "Use means a region has a function and is active over time. Over a day or in sleep, nearly all of the brain is engaged, so the claim is false.",
+              "source_ids": [
+                3,
+                1,
+                2
+              ]
+            },
+            {
+              "position": "Use means activated to complete a task. On that reading, only a small fraction (even ~3%) may be active at once, so the 10% figure would be too high and the myth is 'wrong twice'. This rests on unsourced 'some studies'.",
+              "source_ids": [
+                7
+              ]
+            },
+            {
+              "position": "At rest or at any moment not all regions fire, but this does not mean the other regions are unused.",
+              "source_ids": [
+                3,
+                1
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "The claim is vague about 'use'. The answer depends on the time window (instant vs day) and on whether 'used' means firing, having a function, or being needed."
+        },
+        {
+          "issue": "Where the myth came from",
+          "positions": [
+            {
+              "position": "William James's 'small part of our resources' remarks, later made catchier by Carnegie and the self-help movement.",
+              "source_ids": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "position": "Early neuroscience misreadings: silent cortex, interneurons, glia, Lashley's lesion studies, staining methods.",
+              "source_ids": [
+                0,
+                5,
+                7
+              ]
+            },
+            {
+              "position": "Origin is uncertain and the 10% figure was never found in James.",
+              "source_ids": [
+                4,
+                5,
+                7
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "There is no definitive documentary record, so the sources offer plausible stories. This does not affect the verdict on the claim itself."
+        },
+        {
+          "issue": "Whether the brain can tolerate large losses, and what that implies",
+          "positions": [
+            {
+              "position": "Plasticity means the brain uses 100% of what it has and can make do with less after damage, so tolerance of loss does not show spare capacity.",
+              "source_ids": [
+                2
+              ]
+            },
+            {
+              "position": "Early observations of people functioning after injury (e.g. Phineas Gage, Lashley's rats) seemed to show large unused regions. Later work shows even small lesions can be devastating.",
+              "source_ids": [
+                2,
+                4,
+                5
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "Early lesion studies were crude and could not detect subtle deficits. Better mapping and imaging reversed the interpretation."
+        }
+      ],
+      "unresolved_questions": [
+        "What fraction of neurons or regions is active at any single instant, and how does that vary by task? One source gives ~3%, but it is unsourced.",
+        "What functions do some poorly understood regions serve? The sources say the exact mechanisms of memory and consciousness are not fully described.",
+        "Where did the specific '10%' figure first appear? No source traces it to a primary scientific origin.",
+        "How much unused cognitive potential, in the sense of learning capacity, could training unlock? Source 2 says brainpower can be increased but the quote is cut off, and limits are 'still in contention'."
+      ],
+      "what_would_change_the_picture": [
+        "Primary imaging or metabolic studies showing large brain regions persistently inactive and dispensable across normal human life.",
+        "Evidence that removing most of the brain leaves function intact, beyond early-childhood hemispherectomy with plasticity.",
+        "A well-defined operational definition of 'use' (e.g. a time-resolved fraction of neurons spiking) that gives about 10% and is accepted by the field.",
+        "A documented original scientific source for the 10% number."
+      ],
+      "limits_of_this_evidence_set": [
+        "No primary studies are included. Every source is a secondary explainer, editorial, or opinion piece, and the imaging and metabolic claims are given only as quotes from experts.",
+        "All seven sources oppose the claim, so there is no defender of it to test the arguments against. The agreement reflects genuine consensus but also a selection of sources written to debunk it.",
+        "Several sources are truncated, so some of their arguments are not visible.",
+        "Sources overlap and likely draw on the same references (Beyerstein, James), so they are not fully independent confirmations.",
+        "Quality ratings are at most 3/5, and some details differ across sources (e.g. the brain as 2% vs 3% of body weight, James's quote dated 1906, 1907 or 1908)."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "The claim, in its literal form, is contradicted by a large and convergent body of neuroscience. Imaging, lesion studies, metabolic reasoning and cellular physiology all indicate that people use essentially all of their brain, though not all regions are maximally active at the same moment. The myth survives because of a few plausible-sounding misreadings and because it appeals to ideas of untapped potential. A charitable reinterpretation (people could learn or perform better, or only a small fraction of neurons fire at any instant) is partly defensible, but that is a different claim from the one stated.",
+        "confidence": "high",
+        "leaning": "contradicted"
+      },
+      "supporting": [
+        {
+          "point": "Sparse firing: at any moment only a small percentage of neurons are firing quickly, and average firing rates are low (on the order of a few hertz). A loose reading of this could be turned into a '10 percent' statement, though it concerns instantaneous activity, not capacity or usage over time.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Glial cells outnumber or roughly equal neurons (about 1:1 by modern estimates), and one often-repeated version of the myth muddles neurons with glia. This explains the origin of the myth but does not support it, since glia are also functional.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Brain plasticity and rehabilitation research shows that people can improve skills with training. This supports the vague idea of 'untapped potential', not that 90 percent of tissue is idle.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Functional imaging (fMRI, PET) shows activity across virtually all brain regions over the course of a day, and even during sleep many areas stay active. No large silent region has been found.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Lesion and stroke evidence: damage to almost any part of the brain produces some deficit in movement, perception, memory, language, emotion or regulation. If 90 percent were unused, most damage would be harmless.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Energy economics: the brain is about 2 percent of body mass but uses roughly 20 percent of resting energy. Evolution would be unlikely to maintain such an expensive organ if 90 percent were dormant.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Cellular and anatomical evidence: unused neurons degenerate (as seen in deprivation and disuse studies), and single-neuron recording and microstructural studies find no large population of silent cells. Brain mapping has assigned functions to nearly all cortical areas.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "The myth's origins are murky (misquotes of early psychologists such as William James, who spoke of unrealized human potential, and early studies of glial cells and neuron counts), and no empirical work ever established the figure.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "What 'use' means",
+          "positions": [
+            {
+              "position": "Use means any tissue involved in function over time. By that definition people use close to 100 percent.",
+              "source_ids": []
+            },
+            {
+              "position": "Use means simultaneous high activity. By that definition only a fraction of neurons is active at once, but this is a design feature of efficient, sparse coding and not unused capacity.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "The claim becomes true or false depending on whether 'use' is measured over time, at one instant, or as a share of theoretical maximum capacity."
+        },
+        {
+          "issue": "Whether humans have large untapped cognitive potential",
+          "positions": [
+            {
+              "position": "Training, education and neuroplasticity show considerable room for improvement, so there is untapped potential in a loose sense.",
+              "source_ids": []
+            },
+            {
+              "position": "Improvement reflects reorganisation and learning within tissue that is already in use, not recruitment of idle tissue, and is bounded by biological constraints.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "People differ in how much weight they give to the motivational reading of the myth versus its literal anatomical meaning."
+        }
+      ],
+      "unresolved_questions": [
+        "How much of the brain's activity is functionally necessary versus metabolic housekeeping or noise?",
+        "How should cognitive 'capacity' be defined, so that a claim of unused potential can be tested?",
+        "How much redundancy and reserve does the brain hold (for example, cognitive reserve in ageing and recovery after injury) and does that count as 'unused'?"
+      ],
+      "what_would_change_the_picture": [
+        "Evidence of a large, anatomically distinct brain region that can be removed with no measurable functional or behavioural effect.",
+        "Imaging or recording showing that most neurons remain silent over a lifetime yet persist without degeneration.",
+        "A reframing of the claim with a measurable definition of 'use' (for example, fraction of theoretical information-processing capacity) and data showing that humans reach only about 10 percent of it."
+      ],
+      "limits_of_this_evidence_set": [
+        "No sources were supplied; this assessment rests on my general knowledge of neuroscience and has not been checked against specific papers or datasets.",
+        "Details such as the exact neuron-to-glia ratio and the brain's share of resting energy are approximate and can differ between estimates.",
+        "The history of the myth's origin is uncertain, and attributions to particular people are commonly repeated but poorly documented."
+      ]
+    }
+  },
+  "seconds": 150.7
+}

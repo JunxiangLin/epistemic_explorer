@@ -1,0 +1,1749 @@
+{
+  "claim": "Raising the minimum wage reduces employment",
+  "queries": [
+    {
+      "query": "Raising the minimum wage reduces employment",
+      "angle": "claim as written"
+    },
+    {
+      "query": "Neumark Wascher minimum wage disemployment effects teen employment elasticity evidence",
+      "angle": "Strongest evidence FOR the claim: research finding negative employment effects (Neumark & Wascher, Clemens & Wither, Seattle $13 studies)"
+    },
+    {
+      "query": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss"
+    },
+    {
+      "query": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias"
+    },
+    {
+      "query": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions"
+    },
+    {
+      "query": "Seattle minimum wage study University of Washington vs Berkeley Jardim Reich comparison synthetic control methodological critique",
+      "angle": "Critiques of methods behind popular evidence: synthetic control, control group choice, hours vs jobs, and why Seattle studies disagreed"
+    },
+    {
+      "query": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "What does the scholarly research say about whether raising the minimum wage negatively impacts employment?",
+      "url": "https://whatweknow.inequality.cornell.edu/topics/does-raising-the-minimum-wage-negatively-impact-employment",
+      "snippet": "Cornell's What We Know overview of research on whether minimum wage increases hurt employment. Per the search summary, the evidence is contested, with recent studies mostly finding small or null effects from modest increases. Page content was not retrieved directly.",
+      "domain": "cornell.edu",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Curated list of dozens of peer-reviewed studies (23 minimal, 8 mixed, 19 negative effect) with abstracts; the visible excerpt shows only minimal-impact studies",
+      "main_point": "A Cornell inequality-center page catalogs scholarly studies on minimum wage employment effects, with more studies finding minimal impact than negative, though the literature is split.",
+      "concerns": "Curation/selection by the hosting center is not a systematic review and no weighting by quality; snippet shows only the minimal-effect group; the page's framing may lean toward small effects."
+    },
+    {
+      "title": "impacts of minimum wages review of the international evidence Arindrajit Dube web",
+      "url": "https://assets.publishing.service.gov.uk/media/6960e4e656321405090869aa/impacts_of_minimum_wages_review_of_the_international_evidence_Arindrajit_Dube_web.pdf?",
+      "snippet": "PDF review of international minimum wage evidence by Arindrajit Dube. Per the search summary, it concludes the overall evidence implies an employment impact close to zero. Page content was not retrieved directly.",
+      "domain": "service.gov.uk",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Review of international minimum wage evidence by economist Arindrajit Dube, published on gov.uk; only the search summary is available",
+      "main_point": "Dube's review concludes the overall international evidence points to an employment impact close to zero.",
+      "concerns": "Full text not seen; conclusion known only from a search summary; Dube is a prominent author of studies finding small effects, so his review may reflect his own position; conservative quality rating."
+    },
+    {
+      "title": "nber.org",
+      "url": "https://www.nber.org/system/files/working_papers/w29264/w29264.pdf",
+      "snippet": "NBER working paper PDF (w29264). The search returned only the domain as its title, so the topic was not confirmed. Page content was not retrieved directly.",
+      "domain": "nber.org",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content retrieved; only an NBER working paper number (w29264)",
+      "main_point": "The topic of this NBER working paper could not be confirmed from the snippet, so it provides no usable evidence on the claim.",
+      "concerns": "No visible content; relevance and stance are unknown."
+    },
+    {
+      "title": "Employment effects of minimum wages",
+      "url": "https://wol.iza.org/articles/employment-effects-of-minimum-wages/long",
+      "snippet": "IZA World of Labor article on employment effects of minimum wages. Page content was not retrieved directly, so its findings are not confirmed here.",
+      "domain": "iza.org",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Literature review of accumulated US evidence on employment elasticities, with theory discussion (IZA World of Labor, by a labor economist)",
+      "main_point": "The article argues that most US evidence shows higher minimum wages reduce jobs for low-skill workers, while acknowledging that findings are not unanimous.",
+      "concerns": "Single-author narrative review, not a formal meta-analysis; it appears to emphasize the disemployment literature; the snippet is truncated; the author is known for the minimum-wage-skeptical side of the debate."
+    },
+    {
+      "title": "nber.org",
+      "url": "https://www.nber.org/papers/w25434.pdf",
+      "snippet": "NBER working paper PDF (w25434). The search returned only the domain as its title, so the topic was not confirmed. Page content was not retrieved directly.",
+      "domain": "nber.org",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content retrieved; only an NBER working paper number (w25434)",
+      "main_point": "The topic of this NBER working paper could not be confirmed from the snippet, so it provides no usable evidence on the claim.",
+      "concerns": "No visible content; relevance and stance are unknown."
+    },
+    {
+      "title": "impacts of minimum wages review of the international evidence Arindrajit Dube web",
+      "url": "https://assets.publishing.service.gov.uk/media/5dc0312940f0b637a03ffa96/impacts_of_minimum_wages_review_of_the_international_evidence_Arindrajit_Dube_web.pdf",
+      "snippet": "Another copy of the Arindrajit Dube international minimum wage review, hosted on GOV.UK. Page content was not retrieved directly.",
+      "domain": "service.gov.uk",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Title only; appears to be Dube's review of international minimum wage evidence for the UK government, but content not retrieved",
+      "main_point": "Appears to be a review of international evidence on minimum wage impacts, commissioned for the UK government; its conclusions are not visible in the snippet.",
+      "concerns": "Only a snippet is available, so findings are unverified. Quality is rated conservatively. This is a duplicate of Doc 6."
+    },
+    {
+      "title": "impacts of minimum wages review of the international evidence Arindrajit Dube web",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/844350/impacts_of_minimum_wages_review_of_the_international_evidence_Arindrajit_Dube_web.pdf",
+      "snippet": "Another copy of the Arindrajit Dube international minimum wage review, hosted on GOV.UK. Page content was not retrieved directly.",
+      "domain": "service.gov.uk",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Title only; appears to be Dube's review of international minimum wage evidence for the UK government, but content not retrieved",
+      "main_point": "Appears to be a duplicate copy of the Dube review of international minimum wage evidence; its conclusions are not visible in the snippet.",
+      "concerns": "Only a snippet is available, so findings are unverified. Quality is rated conservatively. This is a duplicate of Doc 5."
+    },
+    {
+      "title": "nber.org",
+      "url": "https://www.nber.org/system/files/working_papers/w12663/w12663.pdf",
+      "snippet": "NBER working paper PDF (w12663). The search returned only the domain as its title, so the topic was not confirmed. Page content was not retrieved directly.",
+      "domain": "nber.org",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "No content retrieved; only an NBER working paper URL (w12663)",
+      "main_point": "The topic is unconfirmed; the snippet gives only the NBER domain and a working paper number.",
+      "concerns": "No visible content, so relevance and findings cannot be assessed."
+    },
+    {
+      "title": "Revisiting the Minimum Wage-Employment Debate: Throwing Out the Baby with the Bathwater?",
+      "url": "https://www.nber.org/papers/W18681",
+      "snippet": "No page content was returned for this link. The search summary described the Neumark-Salas-Wascher argument that newer methods that let the data pick control groups give stronger evidence of disemployment effects. Whether this NBER page is that paper was not checked.",
+      "domain": "nber.org",
+      "found_by": "Neumark Wascher minimum wage disemployment effects teen employment elasticity evidence",
+      "angle": "Strongest evidence FOR the claim: research finding negative employment effects (Neumark & Wascher, Clemens & Wither, Seattle $13 studies)",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Empirical panel data analysis of US teen employment, published in ILR Review. It tests the research designs used in rival studies and reports elasticities near -0.3.",
+      "main_point": "Neumark, Salas and Wascher argue that studies finding no job losses use flawed control groups. They report teen employment elasticities near -0.3 and say minimum wages trade higher pay for some against job losses for others.",
+      "concerns": "Only the abstract was seen, not the methods. The paper is a rebuttal in an ongoing debate, and the authors are well known for finding disemployment effects. Results are for teens and may not generalize to all workers. Other researchers dispute the findings."
+    },
+    {
+      "title": "feds 1995 053 (Federal Reserve Board/FRASER PDF)",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/bog_feds/feds_1995-053.pdf",
+      "snippet": "No page content or title was returned by the search. Only the URL was listed. Its title is a file name, so its relevance to the topic is unverified.",
+      "domain": "stlouisfed.org",
+      "found_by": "Neumark Wascher minimum wage disemployment effects teen employment elasticity evidence",
+      "angle": "Strongest evidence FOR the claim: research finding negative employment effects (Neumark & Wascher, Clemens & Wither, Seattle $13 studies)",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "No content retrieved; only a Federal Reserve Board FEDS 1995 file name",
+      "main_point": "The topic is unverified. It is a 1995 Federal Reserve working paper, but the snippet gives no content.",
+      "concerns": "No visible content, so relevance and findings cannot be assessed."
+    },
+    {
+      "title": "escholarship qt3hk7s3fw (PDF)",
+      "url": "https://escholarship.org/content/qt3hk7s3fw/qt3hk7s3fw.pdf",
+      "snippet": "No page content or title was returned by the search. Only the URL was listed.",
+      "domain": "escholarship.org",
+      "found_by": "Neumark Wascher minimum wage disemployment effects teen employment elasticity evidence",
+      "angle": "Strongest evidence FOR the claim: research finding negative employment effects (Neumark & Wascher, Clemens & Wither, Seattle $13 studies)",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a URL",
+      "main_point": "No content was returned, so nothing can be said about its position on minimum wage and employment.",
+      "concerns": "Snippet is empty; the URL alone gives no basis for assessment."
+    },
+    {
+      "title": "Employment Effects of Minimum and Subminimum Wages: Reply to Card, Katz and Krueger",
+      "url": "https://www.nber.org/papers/w4570.bib",
+      "snippet": "This link is a BibTeX citation file, not the paper itself. The search summary described the paper as a reply to Card, Katz and Krueger. Its contents were not returned.",
+      "domain": "nber.org",
+      "found_by": "Neumark Wascher minimum wage disemployment effects teen employment elasticity evidence",
+      "angle": "Strongest evidence FOR the claim: research finding negative employment effects (Neumark & Wascher, Clemens & Wither, Seattle $13 studies)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Authors' rebuttal reanalysis of state panel data; the abstract reports elasticities of -0.1 to -0.2 for teens and young adults",
+      "main_point": "Neumark and Wascher defend their finding that minimum wages reduce teen and young-adult employment (elasticities -0.1 to -0.2) against Card, Katz and Krueger's critique.",
+      "concerns": "This is an author's reply in a debate, so it is self-defending. Only the abstract is shown, so methods can't be checked. The 1993 working paper is dated, and the effects are for youth only. The citation metadata is muddled."
+    },
+    {
+      "title": "Evidence on Employment Effects of Minimum Wages and Subminimum Wage Provisions From Panel Data on State Minimum Wage Laws",
+      "url": "https://nber.org/papers/w3859",
+      "snippet": "No page content or title was returned by the search. Only the URL was listed.",
+      "domain": "nber.org",
+      "found_by": "Neumark Wascher minimum wage disemployment effects teen employment elasticity evidence",
+      "angle": "Strongest evidence FOR the claim: research finding negative employment effects (Neumark & Wascher, Clemens & Wither, Seattle $13 studies)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "State-level panel data on minimum wage laws and economic conditions; teen and young-adult employment-to-population elasticities of -0.1 to -0.2",
+      "main_point": "Panel data on state minimum wages give teen and young-adult employment elasticities of roughly -0.1 to -0.2, which fits the earlier time-series consensus, and youth subminimum wages soften the effect.",
+      "concerns": "This is an early-1990s study, and later work (e.g. Card and Krueger) disputes its results. It covers youth only, and only the abstract is shown. The published version listed is mismatched."
+    },
+    {
+      "title": "neumark,salas,wascher ilrr 14 (PDF)",
+      "url": "https://sites.socsci.uci.edu/%7Edneumark/neumark,salas,wascher-ilrr-14.pdf",
+      "snippet": "No page content was returned for this link. The search summary described it as the Neumark-Salas-Wascher paper reporting teen employment elasticities near -0.15 in the published ILRR version. That figure was not checked against the PDF.",
+      "domain": "uci.edu",
+      "found_by": "Neumark Wascher minimum wage disemployment effects teen employment elasticity evidence",
+      "angle": "Strongest evidence FOR the claim: research finding negative employment effects (Neumark & Wascher, Clemens & Wither, Seattle $13 studies)",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Search summary only; it mentions teen employment elasticities near -0.15, which was not verified against the PDF",
+      "main_point": "The Neumark-Salas-Wascher ILRR paper is said to report teen employment elasticities near -0.15, but this was not checked.",
+      "concerns": "Snippet only, and the figure is unverified. The summary is secondhand. The study is probably a real peer-reviewed paper, but this document offers no visible evidence."
+    },
+    {
+      "title": "2013cpemw paper7 e (Banco de Portugal PDF)",
+      "url": "https://www.bportugal.pt/sites/default/files/2013cpemw_paper7_e.pdf",
+      "snippet": "No page content or title was returned by the search. Only the URL was listed.",
+      "domain": "bportugal.pt",
+      "found_by": "Neumark Wascher minimum wage disemployment effects teen employment elasticity evidence",
+      "angle": "Strongest evidence FOR the claim: research finding negative employment effects (Neumark & Wascher, Clemens & Wither, Seattle $13 studies)",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a URL",
+      "main_point": "No content was returned. The URL suggests a Banco de Portugal minimum wage conference paper, but its position is unknown.",
+      "concerns": "Snippet is empty, so the document can't be assessed."
+    },
+    {
+      "title": "conference.nber.org",
+      "url": "https://conference.nber.org/conf_papers/f113239.pdf",
+      "snippet": "Search returned only the title and URL for this PDF. No page text was returned, so no snippet is available.",
+      "domain": "nber.org",
+      "found_by": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only title and URL of an NBER conference paper",
+      "main_point": "No content retrieved, so its position on minimum wage employment effects cannot be determined.",
+      "concerns": "No text available; cannot assess. Relevance is a guess from the NBER conference context."
+    },
+    {
+      "title": "aeaweb.org",
+      "url": "https://aeaweb.org/conference/2018/preliminary/paper/DSbE66Rs",
+      "snippet": "Search returned only the title and URL for this 2018 AEA conference preliminary paper. No page text was returned, so no snippet is available.",
+      "domain": "aeaweb.org",
+      "found_by": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only title and URL of a 2018 AEA conference preliminary paper",
+      "main_point": "No content retrieved, so its position cannot be determined.",
+      "concerns": "No text available; cannot assess. It is a preliminary conference paper and may not be peer reviewed."
+    },
+    {
+      "title": "The Effect of Minimum Wages on Low-Wage Jobs: Evidence from the United States Using a Bunching Estimator",
+      "url": "https://www.nber.org/papers/w25434",
+      "snippet": "NBER working paper page for the Cengiz, Dube, Lindner, and Zipperer study. Per the search summary, it estimates excess jobs at or just above the new minimum against missing jobs below it, using 138 state-level minimum wage changes from 1979 to 2016, and finds that the number of low-wage jobs remained essentially unchanged.",
+      "domain": "nber.org",
+      "found_by": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_basis": "Bunching estimator applied to 138 state minimum wage changes from 1979 to 2016, using wage distribution data (CPS)",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "main_point": "Minimum wage increases left the total number of low-wage jobs essentially unchanged over five years. The authors found some reduced employment in tradable sectors.",
+      "concerns": "This is an NBER working paper abstract, so the full methods are not shown. The method is novel and contested. Results are for moderate increases. The tradable-sector job losses partly qualify the null result."
+    },
+    {
+      "title": "CDLZ qje",
+      "url": "https://discovery-pp.ucl.ac.uk/10072209/1/CDLZ_qje.pdf",
+      "snippet": "Search returned only the title and URL for this PDF, which appears to be the QJE version of the Cengiz, Dube, Lindner, and Zipperer paper. No page text was returned, so no snippet is available.",
+      "domain": "ucl.ac.uk",
+      "found_by": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_basis": "Presumably the QJE version of the Cengiz et al. bunching study; no text was retrieved",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "main_point": "This appears to be the published version of the bunching study, which finds no net loss of low-wage jobs from minimum wage increases.",
+      "concerns": "Only the title and URL are available, so the content is inferred. The quality score is conservative because of that."
+    },
+    {
+      "title": "The effect of minimum wages on low-wage jobs: evidence from the United States using a bunching estimator",
+      "url": "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=5758",
+      "snippet": "LSE Centre for Economic Performance abstract page for the study. Search returned only the title and URL; no page text was returned, so no snippet is available.",
+      "domain": "lse.ac.uk",
+      "found_by": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_basis": "Washington state administrative wage data case study plus an event study of 138 state minimum wage increases (1979\u20132016)",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "main_point": "Pooled event studies and a Washington case study show that the number of low-wage jobs did not fall after minimum wage increases. Conventional methods may give misleading results.",
+      "concerns": "This is the 2018 CEP discussion paper, an earlier version of the same study as the other documents, so it is not independent evidence. Only the abstract is shown. Some tradable-sector job losses were found. The authors' critique of conventional methods is contested."
+    },
+    {
+      "title": "The Effect of Minimum Wages on Low-Wage Jobs: Evidence from",
+      "url": "https://ideas.repec.org/p/nbr/nberwo/25434.html",
+      "snippet": "RePEc/IDEAS listing for NBER working paper 25434 on the bunching estimator. Search returned only the title and URL; no page text was returned, so no snippet is available.",
+      "domain": "repec.org",
+      "found_by": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "IDEAS/RePEc bibliographic record of Cengiz et al. NBER paper (bunching estimator); only title and reference list visible, no abstract or results",
+      "main_point": "Record for a paper that studies minimum wage effects on low-wage jobs with a bunching estimator, but the page shows no findings (the paper itself is known to find little job loss).",
+      "concerns": "Snippet shows only a reference list; any stance comes from outside knowledge of the paper, not from this page. Be conservative on quality."
+    },
+    {
+      "title": "The effect of minimum wages on low-wage jobs: evidence from",
+      "url": "https://ideas.repec.org/p/ehl/lserod/88682.html",
+      "snippet": "RePEc/IDEAS listing for the LSE Research Online version of the bunching-estimator paper. Search returned only the title and URL; no page text was returned, so no snippet is available.",
+      "domain": "repec.org",
+      "found_by": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "IDEAS/RePEc bibliographic record of the LSE version of Cengiz et al.; only title and reference list visible, no abstract or results",
+      "main_point": "Another version of the bunching-estimator paper on minimum wages and low-wage jobs; the page lists references but shows no results.",
+      "concerns": "No abstract or findings shown, so the stance is inferred from the known paper. Duplicate of document 20."
+    },
+    {
+      "title": "Publication Selection Bias in Minimum\u00e2Wage Research? A Meta\u00e2Regression Analysis",
+      "url": "https://econpapers.repec.org/RePEc:bla:brjirl:v:47:y:2009:i:2:p:406-428",
+      "snippet": "Doucouliagos and Stanley (2009) meta-regression of US minimum-wage employment studies. Per the search summary: finds publication selection bias slightly larger than the average reported minimum-wage effect, and little or no evidence of a negative employment association remains after correcting for bias. No page text was returned directly.",
+      "domain": "repec.org",
+      "found_by": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Meta-regression analysis of 64 US minimum-wage studies, with abstract visible (full text not seen)",
+      "main_point": "After correcting for publication selection bias, the literature shows little or no evidence of a negative link between minimum wages and employment.",
+      "concerns": "Only the abstract is available, so methods can't be checked. The sample is of 2009-era US studies, mostly time-series. Its conclusions have been contested (e.g. by Neumark and Wascher). Authors are meta-analysis specialists with no obvious conflict."
+    },
+    {
+      "title": "Publication selection bias in minimum-wage research: A meta-regression analysis",
+      "url": "https://dro.deakin.edu.au/articles/journal_contribution/Publication_selection_bias_in_minimum-wage_research_A_meta-regression_analysis/21052921",
+      "snippet": "Deakin University repository record for the Doucouliagos and Stanley meta-regression on publication selection bias in minimum-wage research. No snippet returned by the search.",
+      "domain": "deakin.edu.au",
+      "found_by": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "Repository record with no snippet or text",
+      "main_point": "Deakin repository entry for the Doucouliagos and Stanley meta-regression on publication selection bias in minimum-wage research; no content is shown.",
+      "concerns": "No content to assess. Duplicate of document 22."
+    },
+    {
+      "title": "Publication selection bias in minimum-wage research: A meta-regression analysis (figshare record)",
+      "url": "https://deakin.figshare.com/articles/journal_contribution/Publication_selection_bias_in_minimum-wage_research_A_meta-regression_analysis/21052921",
+      "snippet": "Figshare mirror of the Deakin record. The search result notes the file is under permanent embargo, so the full text may not be available here. No other snippet returned.",
+      "domain": "figshare.com",
+      "found_by": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "Figshare mirror record; file embargoed, no snippet",
+      "main_point": "Figshare mirror of the Deakin record for the same meta-regression paper; no content is available.",
+      "concerns": "Embargoed with no content. Duplicate of documents 22 and 23."
+    },
+    {
+      "title": "Integrated analysis of informality, minimum wage, and monopsony power: A synthesis of meta-analyses with unified theoretical underpinnings",
+      "url": "https://arxiv.org/pdf/2509.20465",
+      "snippet": "arXiv preprint that synthesizes several meta-analyses of minimum wage, informality and monopsony power. No snippet returned by the search.",
+      "domain": "arxiv.org",
+      "found_by": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Preprint synthesizing several meta-analyses of minimum wage, informality and monopsony; only title/description available, no snippet text",
+      "main_point": "Appears to integrate meta-analytic evidence on minimum wage effects with informality and monopsony theory, which would imply employment effects depend on market conditions, but findings are not visible.",
+      "concerns": "Only a title-level description; preprint not peer reviewed; conclusions unverified. Stance inferred and conservative."
+    },
+    {
+      "title": "Making sure you're not a bot!",
+      "url": "https://hdl.handle.net/10419/115362",
+      "snippet": "Handle record for a minimum-wage meta-analysis in the Deakin/RePEc working-paper series. No snippet returned by the search.",
+      "domain": "handle.net",
+      "found_by": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_basis": "Anubis bot-check page; no content from the underlying document",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "main_point": "The page is only an anti-bot challenge screen and contains no information about minimum wages or employment.",
+      "concerns": "No substantive content; the underlying EconStor item is not visible."
+    },
+    {
+      "title": "UK MinWage BEMA",
+      "url": "https://hendrix.edu/uploadedFiles/Departments_and_Programs/Business_and_Economics/AMAES/UK-MinWage-BEMA.pdf",
+      "snippet": "Hendrix College PDF on UK minimum-wage meta-analysis (BEMA). Per the search summary, the UK meta-regression by Leonard, Stanley and Doucouliagos found no evidence of publication or reporting bias. No page text was returned directly.",
+      "domain": "hendrix.edu",
+      "found_by": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Meta-regression of UK minimum wage studies (Leonard, Stanley, Doucouliagos) per search summary; no text retrieved",
+      "main_point": "A meta-analysis of UK minimum wage studies reportedly finds no evidence of publication bias, which is relevant to whether reported employment effects are reliable; the direction of the effect is not stated.",
+      "concerns": "Snippet only; the summary reports on publication bias, not the employment effect size. The hosting site is a college course page, not the original journal."
+    },
+    {
+      "title": "2008 14eco",
+      "url": "https://www.deakin.edu.au/__data/assets/pdf_file/0015/405024/2008_14eco.pdf",
+      "snippet": "Deakin University economics working paper PDF (2008, no. 14). No snippet returned by the search; contents not verified.",
+      "domain": "deakin.edu.au",
+      "found_by": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a Deakin working paper URL and number",
+      "main_point": "The contents are unknown; this is a 2008 Deakin economics working paper whose topic cannot be verified.",
+      "concerns": "No snippet; relevance and stance are guesses from the URL and context."
+    },
+    {
+      "title": "2006 16eco",
+      "url": "https://www.deakin.edu.au/__data/assets/pdf_file/0012/897339/2006-16eco.pdf",
+      "snippet": "Deakin University economics working paper PDF (2006, no. 16). No snippet returned by the search; contents not verified.",
+      "domain": "deakin.edu.au",
+      "found_by": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a Deakin working paper URL and number",
+      "main_point": "The contents are unknown; this is a 2006 Deakin economics working paper whose topic cannot be verified.",
+      "concerns": "No snippet; relevance and stance are guesses from the URL and context."
+    },
+    {
+      "title": "The Effects on Employment and Family Income of Increasing the Federal Minimum Wage",
+      "url": "https://cbo.gov/publication/55410",
+      "snippet": "CBO publication on the employment and family-income effects of a higher federal minimum wage. The search summary ties this to CBO's July 2019 $15 estimate. Snippet based on search summary; page not opened.",
+      "domain": "cbo.gov",
+      "found_by": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "CBO institutional report on employment and family income effects (only search snippet seen; tied to July 2019 $15 estimate)",
+      "main_point": "CBO analysis projects that raising the federal minimum wage would raise family incomes for many while reducing employment, per the snippet's tie to its $15 estimate.",
+      "concerns": "Only a snippet; contents not verified. Projections are modeled and uncertain, and the snippet does not show the ranges. Conservative quality rating."
+    },
+    {
+      "title": "$15 Minimum Wage Would Boost 17 Million Workers, Cut 1.3 Million Jobs, CBO Says",
+      "url": "https://www.npr.org/2019/07/08/739607964/-15-minimum-wage-would-boost-17-million-workers-cut-1-3-million-jobs-cbo-says",
+      "snippet": "NPR coverage of the 2019 CBO report, with the headline figures of 17 million workers boosted and 1.3 million jobs cut. Snippet based on title; page not opened.",
+      "domain": "npr.org",
+      "found_by": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports CBO 2019 projections (17M workers boosted, 1.3M jobs cut); based on title only",
+      "main_point": "NPR reports that CBO estimated a $15 minimum wage would raise pay for 17 million workers while eliminating about 1.3 million jobs.",
+      "concerns": "Only the title was seen; secondary reporting of a projection, not an empirical observation. CBO's central estimate has a wide range, including possible zero job loss."
+    },
+    {
+      "title": "$15 Minimum Wage Would Reduce Poverty But Cost Jobs, CBO Says",
+      "url": "https://www.npr.org/2021/02/08/965483266/-15-minimum-wage-would-reduce-poverty-but-cost-jobs-cbo-says",
+      "snippet": "NPR coverage of the February 2021 CBO report, which describes a poverty reduction alongside job losses. Snippet based on title; page not opened.",
+      "domain": "npr.org",
+      "found_by": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports February 2021 CBO estimate; based on title only",
+      "main_point": "NPR reports that CBO's 2021 estimate shows a $15 minimum wage would cut poverty but cost jobs.",
+      "concerns": "Only the title was seen; details unverified. It is a modeled projection reported secondhand. Jobs-loss magnitude and uncertainty not visible."
+    },
+    {
+      "title": "cbo.gov",
+      "url": "https://cbo.gov/publication/57049",
+      "snippet": "CBO publication with no descriptive title in the search results; the search output does not show which estimate it covers. Page not opened.",
+      "domain": "cbo.gov",
+      "found_by": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_basis": "Unknown; CBO URL with no title or content shown",
+      "main_point": "The search result gives no content, so what this CBO publication estimates is unknown.",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "concerns": "No descriptive title or content; cannot assess. Likely a CBO minimum wage item but this is unconfirmed."
+    },
+    {
+      "title": "CBO finds $15 minimum wage would reduce poverty, increase federal debt",
+      "url": "https://www.pbs.org/newshour/politics/cbo-finds-15-minimum-wage-would-reduce-poverty-increase-federal-debt",
+      "snippet": "PBS NewsHour coverage of CBO's findings on poverty reduction and federal debt. Snippet based on title; page not opened.",
+      "domain": "pbs.org",
+      "found_by": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "AP reporting on the Feb 2021 CBO report: employment down about 1.4M, poverty down about 900,000, deficit up $54B",
+      "main_point": "AP reports that CBO projects a $15 federal minimum wage would reduce employment by about 1.4 million while lifting wages for millions and cutting poverty.",
+      "concerns": "Secondary reporting of a modeled projection, not empirical evidence. It does not report the CBO's uncertainty range or the wider economics literature. Much of the article covers politics and other COVID-relief items. Quotes politicians and business groups on both sides."
+    },
+    {
+      "title": "CBO Weighs in on a $15 Minimum Wage",
+      "url": "https://www.nationalreview.com/corner/cbo-report-15-dollar-minimum-wage/",
+      "snippet": "National Review piece on the CBO report on a $15 federal minimum wage. Snippet based on title; page not opened.",
+      "domain": "nationalreview.com",
+      "found_by": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Relies on CBO's 2021 report estimates (1.3M job loss, 0.8%) with author's own interpretation",
+      "main_point": "Citing CBO's estimate that a $15 minimum wage would cost 1.3 million jobs, the author argues the tradeoff is poor policy.",
+      "concerns": "Opinion piece from a conservative outlet; the policy conclusion is a value judgment; it admits the CBO estimates are speculative; and it frames job loss as certain."
+    },
+    {
+      "title": "Low-wage workers will see huge gains from minimum wage hike, CBO finds",
+      "url": "https://www.epi.org/?p=171222",
+      "snippet": "Economic Policy Institute piece presenting the CBO findings as large gains for low-wage workers. Snippet based on title; page not opened.",
+      "domain": "epi.org",
+      "found_by": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "advocacy",
+      "evidence_basis": "Snippet only, based on title; presumably CBO findings, but the page was not opened",
+      "main_point": "EPI presents the CBO findings as emphasizing large gains for low-wage workers, which downplays job loss.",
+      "concerns": "Only a title/snippet is available; EPI is a labor-aligned advocacy group; content was not verified."
+    },
+    {
+      "title": "$15 minimum wage would cost 1.4 million jobs\u2014but could lift 900,000 Americans out of poverty",
+      "url": "https://fortune.com/2021/02/08/federal-minimum-wage-us-employment-poverty-line-congressional-budget-office/",
+      "snippet": "Fortune article from February 2021 on the federal minimum wage, employment, and the poverty line in the CBO analysis. Snippet based on title; page not opened.",
+      "domain": "fortune.com",
+      "found_by": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports CBO 2021 estimates: 1.4M jobs lost (0.9%), 900k lifted out of poverty, 17M workers affected",
+      "main_point": "Fortune reports that CBO projects a $15 federal minimum wage by 2025 would cut 1.4 million jobs but lift 900,000 people out of poverty and raise pay for millions.",
+      "concerns": "Secondary reporting of a projection, not an empirical study; the headline stresses job loss; the CBO's uncertainty range is not discussed in the excerpt."
+    },
+    {
+      "title": "Column: New study says the minimum wage hike in Seattle is bad for low-wage workers",
+      "url": "https://www.pbs.org/newshour/economy/column-new-study-says-minimum-wage-hike-seattle-bad-low-wage-workers",
+      "snippet": "Not verified: no page text was retrieved, so this snippet is based on the title alone. The title suggests an opinion column arguing that the Seattle minimum wage increase hurt low-wage workers, likely citing the Berkeley (Jardim et al.) study.",
+      "domain": "pbs.org",
+      "found_by": "Seattle minimum wage study University of Washington vs Berkeley Jardim Reich comparison synthetic control methodological critique",
+      "angle": "Critiques of methods behind popular evidence: synthetic control, control group choice, hours vs jobs, and why Seattle studies disagreed",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Op-ed by an economist describing the UW Seattle working paper (synthetic control, administrative data) that found hours losses",
+      "main_point": "Economist Jonathan Meer argues the UW Seattle study shows the $13 minimum wage cut low-wage hours and pay, and that the opposing Berkeley study and critics are biased.",
+      "concerns": "Author is a known minimum-wage skeptic; the study is a non-peer-reviewed working paper that was later disputed; the column is one-sided and partisan about opponents; the excerpt is truncated."
+    },
+    {
+      "title": "escholarship.org",
+      "url": "https://escholarship.org/content/qt5zj7k9bs/qt5zj7k9bs.pdf?t=qp4u4x",
+      "snippet": "Not verified: no page text was retrieved and the result has no title. It is an eScholarship PDF, probably a working paper on Seattle's minimum wage. Its content was not checked.",
+      "domain": "escholarship.org",
+      "found_by": "Seattle minimum wage study University of Washington vs Berkeley Jardim Reich comparison synthetic control methodological critique",
+      "angle": "Critiques of methods behind popular evidence: synthetic control, control group choice, hours vs jobs, and why Seattle studies disagreed",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Snippet only with no text retrieved; it is likely a Seattle minimum wage working paper but this is unverified",
+      "main_point": "The content is unknown; it is possibly a working paper on Seattle's minimum wage.",
+      "concerns": "Nothing was verified, there is no title, and the stance cannot be determined."
+    },
+    {
+      "title": "aeaweb.org",
+      "url": "https://aeaweb.org/conference/2018/preliminary/paper/yF7THHDY",
+      "snippet": "Not verified: no page text was retrieved and the result has no title. It is an AEA 2018 conference preliminary paper page, probably on minimum wage effects in Seattle. Its content was not checked.",
+      "domain": "aeaweb.org",
+      "found_by": "Seattle minimum wage study University of Washington vs Berkeley Jardim Reich comparison synthetic control methodological critique",
+      "angle": "Critiques of methods behind popular evidence: synthetic control, control group choice, hours vs jobs, and why Seattle studies disagreed",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No page text retrieved; only URL and unverified guess it is an AEA 2018 conference paper page",
+      "main_point": "Likely a conference paper page on Seattle minimum wage effects, but content is unverified.",
+      "concerns": "Snippet only; no content checked; topic and findings are speculation."
+    },
+    {
+      "title": "conference.nber.org",
+      "url": "https://conference.nber.org/conf_papers/f99777/f99777.pdf",
+      "snippet": "Not verified: no page text was retrieved and the result has no title. It is an NBER conference paper PDF, probably an economics paper on the Seattle minimum wage. Its content was not checked.",
+      "domain": "nber.org",
+      "found_by": "Seattle minimum wage study University of Washington vs Berkeley Jardim Reich comparison synthetic control methodological critique",
+      "angle": "Critiques of methods behind popular evidence: synthetic control, control group choice, hours vs jobs, and why Seattle studies disagreed",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No page text retrieved; only URL and unverified guess it is an NBER conference paper",
+      "main_point": "Possibly an economics paper on Seattle's minimum wage, but its content and findings are unknown.",
+      "concerns": "Snippet only; no content checked; cannot judge stance or methods."
+    },
+    {
+      "title": "Column: Fighting trickle-down economics in Seattle",
+      "url": "https://www.pbs.org/newshour/amp/economy/column-fighting-trickle-economics-seattle",
+      "snippet": "Not verified: no page text was retrieved, so this snippet is based on the title alone. The title suggests an opinion column defending the Seattle minimum wage policy against trickle-down economic arguments. It is advocacy, not a methods review.",
+      "domain": "pbs.org",
+      "found_by": "Seattle minimum wage study University of Washington vs Berkeley Jardim Reich comparison synthetic control methodological critique",
+      "angle": "Critiques of methods behind popular evidence: synthetic control, control group choice, hours vs jobs, and why Seattle studies disagreed",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Op-ed by minimum wage advocate citing the Berkeley and UW Seattle studies and criticizing UW paper's methods",
+      "main_point": "Hanauer argues the UW Seattle study showing reduced hours is flawed (wide low-wage definition, excluded multi-location firms) and that other studies find no job losses from the wage increase.",
+      "concerns": "Author is an advocate who sat on the Seattle wage advisory committee; selective presentation; text truncated; the editor's note frames it as one side of a debate."
+    },
+    {
+      "title": "fairmodel.econ.yale.edu",
+      "url": "https://fairmodel.econ.yale.edu/ec438/seat1.pdf",
+      "snippet": "Not verified: no page text was retrieved and the result has no title. It is a Yale course-file PDF (ec438), possibly teaching material on the Seattle minimum wage. Its content was not checked.",
+      "domain": "yale.edu",
+      "found_by": "Seattle minimum wage study University of Washington vs Berkeley Jardim Reich comparison synthetic control methodological critique",
+      "angle": "Critiques of methods behind popular evidence: synthetic control, control group choice, hours vs jobs, and why Seattle studies disagreed",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No page text retrieved; guess based on URL as a Yale course file",
+      "main_point": "Possibly course material on Seattle minimum wage, but content is unknown.",
+      "concerns": "Snippet only; no content checked; stance unknown."
+    },
+    {
+      "title": "Study: Seattle's $13 wage law cost poor workers $125 a month",
+      "url": "https://www.axios.com/study-seattles-13-wage-law-cost-poor-workers-125-a-month-1513303247-75a93a13-fa59-4e91-a9ac-accd028bcce0.html",
+      "snippet": "Not verified: no page text was retrieved, so this snippet is based on the title alone. The title reports a study finding that Seattle's $13 minimum wage cost low-income workers about $125 a month. It is press coverage of a working paper.",
+      "domain": "axios.com",
+      "found_by": "Seattle minimum wage study University of Washington vs Berkeley Jardim Reich comparison synthetic control methodological critique",
+      "angle": "Critiques of methods behind popular evidence: synthetic control, control group choice, hours vs jobs, and why Seattle studies disagreed",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Title only; press coverage of a UW working paper on Seattle's $13 minimum wage reducing hours and low-wage workers' income",
+      "main_point": "Reports a study finding Seattle's $13 minimum wage reduced hours and cost low-wage workers about $125 a month.",
+      "concerns": "No text retrieved; assessed from title alone; the underlying working paper was contested (excluded multi-location firms, broad low-wage definition)."
+    },
+    {
+      "title": "www.escholarship.org",
+      "url": "https://www.escholarship.org/uc/item/7xt8716f.pdf",
+      "snippet": "Not verified: no page text was retrieved and the result has no title. It is an eScholarship PDF, probably a working paper on the Seattle minimum wage. Its content was not checked.",
+      "domain": "escholarship.org",
+      "found_by": "Seattle minimum wage study University of Washington vs Berkeley Jardim Reich comparison synthetic control methodological critique",
+      "angle": "Critiques of methods behind popular evidence: synthetic control, control group choice, hours vs jobs, and why Seattle studies disagreed",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No text retrieved; only a URL suggesting an eScholarship PDF, possibly on Seattle minimum wage",
+      "main_point": "Content unverified; possibly a working paper on Seattle's minimum wage, but nothing can be assessed.",
+      "concerns": "No page text or title; cannot judge content, methods, or stance."
+    },
+    {
+      "title": "Appreciating the new economics of the minimum wage",
+      "url": "https://equitablegrowth.org/equitablog/appreciating-new-economics-minimum-wage/",
+      "snippet": "Search returned the title only; page not opened. Search summary linked this page to the claim that the average employment effect of minimum wage increases in studies since 2000 is pretty small.",
+      "domain": "equitablegrowth.org",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Cites IGM economist poll, Card and Krueger's book, and an unspecified review of post-2000 studies",
+      "main_point": "Economists' views have shifted away from assuming minimum wage hikes cut jobs, since studies since 2000 find small average employment effects, though large increases like $15 remain uncertain.",
+      "concerns": "Short blog post from an advocacy-leaning think tank (Equitable Growth); doesn't show the studies behind its claim; dated 2016; acknowledges some studies find sizable negative effects."
+    },
+    {
+      "title": "Appreciating the new economics of the minimum wage",
+      "url": "https://equitablegrowth.org/appreciating-new-economics-minimum-wage/",
+      "snippet": "Search returned the title only; page not opened. Same title as the Equitable Growth equitablog post, at a second URL on the same site.",
+      "domain": "equitablegrowth.org",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Cites IGM economist poll, Card and Krueger's book, and an unspecified review of post-2000 studies",
+      "main_point": "Economists' views have shifted away from assuming minimum wage hikes cut jobs, since studies since 2000 find small average employment effects, though large increases like $15 remain uncertain.",
+      "concerns": "Duplicate of document 46. Short blog post from an advocacy-leaning think tank; doesn't show the studies behind its claim; dated 2016."
+    },
+    {
+      "title": "Raise the Wage?",
+      "url": "https://www.richmondfed.org/publications/research/econ_focus/2014/q3/feature3",
+      "snippet": "Search returned no title or snippet beyond the domain; page not opened. Search summary linked this Richmond Fed Econ Focus piece to the point that economists disagree on how plausible monopsony is in low-wage labor markets.",
+      "domain": "richmondfed.org",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Literature overview citing Neumark and Wascher's 2006 survey of 102 studies, Belman and Wolfson's meta-analysis, Card and Krueger, and economist surveys",
+      "main_point": "The old consensus that minimum wages cut low-skill employment has weakened; evidence ranges from negative to slightly positive, with monopsony offered as one explanation.",
+      "concerns": "Snippet truncated; Fed bank magazine from 2014, so dated; presents both sides without resolving them."
+    },
+    {
+      "title": "Through the Minimum Wage Looking Glass: Economic Consensus Unrealized",
+      "url": "https://anderson-review.ucla.edu/minimum-wage-primer-leamer/",
+      "snippet": "Search returned the title only; page not opened.",
+      "domain": "ucla.edu",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Explainer reviewing the research literature, including the conflicting Seattle studies from UW and Berkeley, guided by economist Edward Leamer",
+      "main_point": "Research on whether minimum wage laws reduce employment goes both ways, with flawed study designs and political influences keeping consensus out of reach.",
+      "concerns": "Snippet truncated; school magazine from about 2018; Leamer is described as not a fan of hikes; limited visible citations."
+    },
+    {
+      "title": "Monopsony Power in Labor Markets",
+      "url": "https://www.nber.org/reporter/2024number1/monopsony-power-labor-markets",
+      "snippet": "Search returned the title only; page not opened. Search summary linked this NBER Reporter article to monopsony power in labor markets.",
+      "domain": "nber.org",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "NBER Reporter summary of the authors' own research and the wider literature on quasi-experimental labor supply elasticities, firm-specific wages, concentration",
+      "main_point": "Pervasive employer monopsony power in labor markets helps explain why minimum wage effects on employment are small or mixed, contradicting the simple competitive model's prediction of job loss.",
+      "concerns": "Summary essay, not a direct test of the minimum wage's employment effects; authors promote their own research agenda; the minimum wage is only a side topic; the excerpt is truncated."
+    },
+    {
+      "title": "making sense minimum wage roadmap navigating recent research",
+      "url": "https://cato.org/policy-analysis/making-sense-minimum-wage-roadmap-navigating-recent-research",
+      "snippet": "Search returned the title only; page not opened. Search summary linked this Cato piece to a critique that economists' empirical methods have blind spots.",
+      "domain": "cato.org",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Title and a search summary only; page not opened",
+      "main_point": "A Cato policy analysis on navigating recent minimum wage research, reportedly critiquing blind spots in economists' empirical methods; its actual conclusion is unknown.",
+      "concerns": "Snippet only, so no content to assess. Cato is a libertarian think tank, which suggests a possible lean, but the stance cannot be confirmed."
+    },
+    {
+      "title": "Bloomberg Article Misleads by Omitting Key Detail about Economists Surveyed on $15 Minimum Wage",
+      "url": "https://fee.org/articles/bloomberg-article-misleads-by-omitting-key-detail-about-economists-surveyed-on-15-minimum-wage/",
+      "snippet": "Search returned the title only, which is a generic site label; page not opened. The URL slug indicates a FEE critique that a Bloomberg article omitted key detail about economists surveyed on the $15 minimum wage.",
+      "domain": "fee.org",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "advocacy",
+      "evidence_basis": "Reinterprets the IGM economist survey (45% agree, 14% disagree), cites Neumark and Shirley's NBER review, a Kroger store-closure anecdote, and appeals to basic theory",
+      "main_point": "Argues that the economics profession still largely believes a $15 minimum wage would cut employment, and that theory and the evidence point to job losses.",
+      "concerns": "FEE is a free-market advocacy group. It uses selective framing, such as excluding the 'not sure' responses to get 76%. Surveys of opinion are not evidence of effects. It relies on a single anecdote and on theory as proof, and it includes a personal anecdote and a normative argument. It mentions the contrary literature only to dismiss it."
+    },
+    {
+      "title": "Bloomberg Article Misleads by Omitting Key Detail about Economists Surveyed on $15 Minimum Wage",
+      "url": "https://fee.org/?p=8502",
+      "snippet": "Search returned only the generic site label 'All Commentary'; page not opened. Listed in the same search as the FEE Bloomberg critique.",
+      "domain": "fee.org",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "advocacy",
+      "evidence_basis": "Same FEE article (duplicate URL): IGM survey reinterpretation, Neumark and Shirley review, Kroger closure anecdote, economic theory",
+      "main_point": "Argues that the economics profession still largely believes a $15 minimum wage would cut employment, and that theory and the evidence point to job losses.",
+      "concerns": "Duplicate of Document 52. It is advocacy with selective survey framing, anecdotal evidence, and theory presented as proof."
+    }
+  ],
+  "selected": [
+    {
+      "title": "Employment effects of minimum wages",
+      "url": "https://wol.iza.org/articles/employment-effects-of-minimum-wages/long",
+      "snippet": "IZA World of Labor article on employment effects of minimum wages. Page content was not retrieved directly, so its findings are not confirmed here.",
+      "domain": "iza.org",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Literature review of accumulated US evidence on employment elasticities, with theory discussion (IZA World of Labor, by a labor economist)",
+      "main_point": "The article argues that most US evidence shows higher minimum wages reduce jobs for low-skill workers, while acknowledging that findings are not unanimous.",
+      "concerns": "Single-author narrative review, not a formal meta-analysis; it appears to emphasize the disemployment literature; the snippet is truncated; the author is known for the minimum-wage-skeptical side of the debate."
+    },
+    {
+      "title": "The Effect of Minimum Wages on Low-Wage Jobs: Evidence from the United States Using a Bunching Estimator",
+      "url": "https://www.nber.org/papers/w25434",
+      "snippet": "NBER working paper page for the Cengiz, Dube, Lindner, and Zipperer study. Per the search summary, it estimates excess jobs at or just above the new minimum against missing jobs below it, using 138 state-level minimum wage changes from 1979 to 2016, and finds that the number of low-wage jobs remained essentially unchanged.",
+      "domain": "nber.org",
+      "found_by": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_basis": "Bunching estimator applied to 138 state minimum wage changes from 1979 to 2016, using wage distribution data (CPS)",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "main_point": "Minimum wage increases left the total number of low-wage jobs essentially unchanged over five years. The authors found some reduced employment in tradable sectors.",
+      "concerns": "This is an NBER working paper abstract, so the full methods are not shown. The method is novel and contested. Results are for moderate increases. The tradable-sector job losses partly qualify the null result."
+    },
+    {
+      "title": "What does the scholarly research say about whether raising the minimum wage negatively impacts employment?",
+      "url": "https://whatweknow.inequality.cornell.edu/topics/does-raising-the-minimum-wage-negatively-impact-employment",
+      "snippet": "Cornell's What We Know overview of research on whether minimum wage increases hurt employment. Per the search summary, the evidence is contested, with recent studies mostly finding small or null effects from modest increases. Page content was not retrieved directly.",
+      "domain": "cornell.edu",
+      "found_by": "Raising the minimum wage reduces employment",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Curated list of dozens of peer-reviewed studies (23 minimal, 8 mixed, 19 negative effect) with abstracts; the visible excerpt shows only minimal-impact studies",
+      "main_point": "A Cornell inequality-center page catalogs scholarly studies on minimum wage employment effects, with more studies finding minimal impact than negative, though the literature is split.",
+      "concerns": "Curation/selection by the hosting center is not a systematic review and no weighting by quality; snippet shows only the minimal-effect group; the page's framing may lean toward small effects."
+    },
+    {
+      "title": "Publication Selection Bias in Minimum\u00e2Wage Research? A Meta\u00e2Regression Analysis",
+      "url": "https://econpapers.repec.org/RePEc:bla:brjirl:v:47:y:2009:i:2:p:406-428",
+      "snippet": "Doucouliagos and Stanley (2009) meta-regression of US minimum-wage employment studies. Per the search summary: finds publication selection bias slightly larger than the average reported minimum-wage effect, and little or no evidence of a negative employment association remains after correcting for bias. No page text was returned directly.",
+      "domain": "repec.org",
+      "found_by": "minimum wage employment elasticity meta-analysis publication bias Doucouliagos Stanley",
+      "angle": "Systematic reviews / meta-analyses: pooled elasticity estimates and publication bias",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Meta-regression analysis of 64 US minimum-wage studies, with abstract visible (full text not seen)",
+      "main_point": "After correcting for publication selection bias, the literature shows little or no evidence of a negative link between minimum wages and employment.",
+      "concerns": "Only the abstract is available, so methods can't be checked. The sample is of 2009-era US studies, mostly time-series. Its conclusions have been contested (e.g. by Neumark and Wascher). Authors are meta-analysis specialists with no obvious conflict."
+    },
+    {
+      "title": "The effect of minimum wages on low-wage jobs: evidence from the United States using a bunching estimator",
+      "url": "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=5758",
+      "snippet": "LSE Centre for Economic Performance abstract page for the study. Search returned only the title and URL; no page text was returned, so no snippet is available.",
+      "domain": "lse.ac.uk",
+      "found_by": "Card Krueger New Jersey Pennsylvania fast food minimum wage no employment effect Cengiz Dube Lindner Zipperer bunching estimator",
+      "angle": "Strongest evidence AGAINST the claim: natural experiments and border-discontinuity/bunching studies finding little or no job loss",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_basis": "Washington state administrative wage data case study plus an event study of 138 state minimum wage increases (1979\u20132016)",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "main_point": "Pooled event studies and a Washington case study show that the number of low-wage jobs did not fall after minimum wage increases. Conventional methods may give misleading results.",
+      "concerns": "This is the 2018 CEP discussion paper, an earlier version of the same study as the other documents, so it is not independent evidence. Only the abstract is shown. Some tradable-sector job losses were found. The authors' critique of conventional methods is contested."
+    },
+    {
+      "title": "Through the Minimum Wage Looking Glass: Economic Consensus Unrealized",
+      "url": "https://anderson-review.ucla.edu/minimum-wage-primer-leamer/",
+      "snippet": "Search returned the title only; page not opened.",
+      "domain": "ucla.edu",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Explainer reviewing the research literature, including the conflicting Seattle studies from UW and Berkeley, guided by economist Edward Leamer",
+      "main_point": "Research on whether minimum wage laws reduce employment goes both ways, with flawed study designs and political influences keeping consensus out of reach.",
+      "concerns": "Snippet truncated; school magazine from about 2018; Leamer is described as not a fan of hikes; limited visible citations."
+    },
+    {
+      "title": "CBO Weighs in on a $15 Minimum Wage",
+      "url": "https://www.nationalreview.com/corner/cbo-report-15-dollar-minimum-wage/",
+      "snippet": "National Review piece on the CBO report on a $15 federal minimum wage. Snippet based on title; page not opened.",
+      "domain": "nationalreview.com",
+      "found_by": "CBO effects of raising federal minimum wage to $15 employment estimate jobs lost lifted out of poverty",
+      "angle": "Expert / institutional assessment: CBO and similar official projections, with their ranges and assumptions",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Relies on CBO's 2021 report estimates (1.3M job loss, 0.8%) with author's own interpretation",
+      "main_point": "Citing CBO's estimate that a $15 minimum wage would cost 1.3 million jobs, the author argues the tradeoff is poor policy.",
+      "concerns": "Opinion piece from a conservative outlet; the policy conclusion is a value judgment; it admits the CBO estimates are speculative; and it frames job loss as certain."
+    },
+    {
+      "title": "Raise the Wage?",
+      "url": "https://www.richmondfed.org/publications/research/econ_focus/2014/q3/feature3",
+      "snippet": "Search returned no title or snippet beyond the domain; page not opened. Search summary linked this Richmond Fed Econ Focus piece to the point that economists disagree on how plausible monopsony is in low-wage labor markets.",
+      "domain": "richmondfed.org",
+      "found_by": "minimum wage employment debate explainer monopsony fact check economists survey IGM Forum",
+      "angle": "Fact-checks, explainers, and expert opinion surveys mapping the debate (monopsony theory, competitive model, economist consensus), plus primary data sources like BLS QCEW",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Literature overview citing Neumark and Wascher's 2006 survey of 102 studies, Belman and Wolfson's meta-analysis, Card and Krueger, and economist surveys",
+      "main_point": "The old consensus that minimum wages cut low-skill employment has weakened; evidence ranges from negative to slightly positive, with monopsony offered as one explanation.",
+      "concerns": "Snippet truncated; Fed bank magazine from 2014, so dated; presents both sides without resolving them."
+    }
+  ],
+  "excluded": {
+    "off_topic": 16,
+    "below_quality_floor": {
+      "supports": 1,
+      "neutral": 4,
+      "opposes": 1
+    },
+    "not_selected": 24
+  },
+  "report": {
+    "overall": {
+      "summary": "The evidence is contested. Higher-quality sources split: a skeptical narrative review [0] and Neumark's view as quoted in [7] say US evidence mostly shows job losses, especially for the least-skilled. A large event study [1][4] finds little change in total low-wage jobs for moderate increases, with some losses in tradable sectors. A meta-regression [3] finds little or no effect once publication bias is corrected. The claim is best read as 'sometimes, for some groups and at some levels', not as a general rule. The set cannot show how large effects are at high minimum wages. The CBO figure in [6] (0.8% job loss at $15, a point estimate) is a modelled projection, not a new finding.",
+      "confidence": "low",
+      "leaning": "contested"
+    },
+    "supporting": [
+      {
+        "point": "A literature review by a labor economist concludes that, especially for the US, evidence suggests minimum wages reduce jobs for low-skill workers. The strongest effects appear in studies focused on the least-skilled. The author concedes findings are not unanimous.",
+        "source_ids": [
+          0
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Standard competitive-labor-market theory predicts that a binding wage floor reduces employment, and the historical economist consensus followed from this. Neumark is quoted saying most evidence shows disemployment effects, and that calling the evidence 'all over the map' is misleading.",
+        "source_ids": [
+          7,
+          5,
+          0
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The Cornell curated list includes 19 studies finding negative effects, alongside 23 minimal-effect and 8 mixed. So a sizeable body of negative findings exists.",
+        "source_ids": [
+          2
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "CBO's central estimate, reported in an opinion piece, is that a $15 federal minimum wage would cost about 1.3 million jobs (0.8%) while raising pay for 17 million. The piece itself calls this speculative, and it adds no new evidence. It still shows that a mainstream scorekeeper expects some job loss at high levels.",
+        "source_ids": [
+          6
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "The bunching study found some reduced employment in tradable sectors. This partly qualifies its null result.",
+        "source_ids": [
+          1,
+          4
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "A bunching-estimator study of 138 state increases (1979-2016) finds the overall number of low-wage jobs essentially unchanged over five years. It finds no disemployment even at higher minimum wage levels, and the lack of job loss is not explained by substituting between worker groups. It is a large, recent design, but still a working paper.",
+        "source_ids": [
+          1,
+          4
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "A meta-regression of 64 US studies finds publication selection bias roughly as large as the average reported negative effect. Once it is corrected, little or no negative association remains. This directly challenges the claim that the literature as a whole shows job loss.",
+        "source_ids": [
+          3
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Several studies in the Cornell list, using county-level trend controls, find little or no disemployment in restaurants and retail. One argues that employment trends were already lower in states that later raised their minimum wages, so the negative estimates are biased.",
+        "source_ids": [
+          2
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The research record 'goes both ways', with little consensus after about 60 years. Economist agreement on job loss fell from 90% to 73.5% by 2000. Two Seattle studies reached opposite conclusions.",
+        "source_ids": [
+          5,
+          7
+        ],
+        "strength": "moderate"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Peer-reviewed policy review, but single-author and narrative, not a formal meta-analysis. Author is on the skeptical side, and the review emphasizes disemployment findings. The snippet is truncated."
+      },
+      {
+        "source_id": 1,
+        "note": "NBER working paper with a novel but contested method and a large sample. Abstract only. Its critique of conventional methods is disputed."
+      },
+      {
+        "source_id": 2,
+        "note": "A curated list from a hosting center, with no quality weighting. Only the minimal-effect group is visible here. Counts (23/8/19) are not a vote that settles the question."
+      },
+      {
+        "source_id": 3,
+        "note": "Meta-regression, abstract only. Its sample is 2009-era US studies, and its conclusions have been contested by Neumark and Wascher. Dated."
+      },
+      {
+        "source_id": 4,
+        "note": "Earlier 2018 version of the same study as [1]. It is not independent evidence, so it should not be counted twice. It adds a Washington state administrative-data case study."
+      },
+      {
+        "source_id": 5,
+        "note": "Magazine explainer, about 2018, so secondary and dated. Useful for describing the dispute. Its guide is described as skeptical of hikes."
+      },
+      {
+        "source_id": 6,
+        "note": "Opinion piece from a conservative outlet. Valuable only for relaying CBO numbers. Its policy conclusion is a value judgment."
+      },
+      {
+        "source_id": 7,
+        "note": "Regional Fed magazine, 2014. Balanced, but dated and secondary, and the snippet is truncated before Belman and Wolfson's finding."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Do conventional panel studies or bunching/trend-controlled designs give the right answer?",
+        "kind": "methodological",
+        "why": "Both sides use the same US minimum wage changes but differ on how to control for regional trends and where to measure employment. Estimates flip depending on that choice.",
+        "positions": [
+          {
+            "position": "Conventional estimates, especially for teens and the least-skilled, show job loss. Newer designs may mask it.",
+            "source_ids": [
+              0,
+              7
+            ]
+          },
+          {
+            "position": "Conventional studies can be misled by spurious trends and by employment changes higher in the wage distribution. Better controls reduce or eliminate the negative estimates.",
+            "source_ids": [
+              1,
+              4,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "issue": "Does publication bias explain the negative findings?",
+        "kind": "methodological",
+        "why": "Meta-analytic bias corrections depend on modelling assumptions, and rival reviewers disagree on whether they are valid.",
+        "positions": [
+          {
+            "position": "Correcting for selection bias leaves little or no negative effect.",
+            "source_ids": [
+              3
+            ]
+          },
+          {
+            "position": "Most evidence still shows disemployment, and this meta-analysis is contested.",
+            "source_ids": [
+              7,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "issue": "Does the size of the increase matter?",
+        "kind": "empirical",
+        "why": "Most historical variation is in moderate increases, so evidence on very large increases is thin and partly projected.",
+        "positions": [
+          {
+            "position": "No disemployment even at higher levels in the covered sample, which is mostly moderate increases.",
+            "source_ids": [
+              1,
+              4
+            ]
+          },
+          {
+            "position": "Large increases such as $15 are expected to cost some jobs. CBO's figure is a model-based projection.",
+            "source_ids": [
+              6,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "issue": "Does 'reduces employment' mean any measurable loss, or a large loss that outweighs the gains?",
+        "kind": "definitional",
+        "why": "The claim is ambiguous. Sources judge it by different thresholds, and some also bring in policy values about trade-offs.",
+        "positions": [
+          {
+            "position": "Even small job losses support the claim and create a policy trade-off.",
+            "source_ids": [
+              0,
+              6
+            ]
+          },
+          {
+            "position": "Near-zero overall effects mean the claim is not supported in practice.",
+            "source_ids": [
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "unresolved_questions": [
+      "How do employment effects vary with the size of the increase relative to the local median wage?",
+      "Are effects on hours, hiring, or tradable sectors present even when headcount is unchanged?",
+      "Do effects differ between the least-skilled or teen workers and the wider low-wage workforce?",
+      "Do the results hold up outside the US and for the very large increases now being tried?",
+      "What did the full Neumark and Wascher, Belman and Wolfson, and Cornell negative-effect studies show? Their details are truncated here."
+    ],
+    "what_would_change_the_picture": [
+      "Replication of the bunching results with independent data and methods, or a credible rebuttal showing they miss job loss.",
+      "A formal, updated meta-analysis of post-2010 studies that accounts for publication bias and study design.",
+      "Clear evidence of job or hours losses at high minimum wages relative to local wages, in several settings.",
+      "Full-text review of the truncated sources, mainly the negative-effect group in [2] and the meta-analysis in [7]."
+    ],
+    "limits_of_this_evidence_set": [
+      "Eight sources, and [1] and [4] are versions of one study, so independent evidence is thinner than it looks.",
+      "Several sources are abstracts or truncated snippets, so methods and effect sizes can't be checked.",
+      "Sources [3] and [7] are older. [5] and [7] are secondary summaries.",
+      "Six further documents were excluded for low evidence quality (1 supporting, 4 neutral, 1 opposing). Excluding them probably doesn't change the picture much, but this set is not the full literature.",
+      "Most evidence is about the US, and the strongest negative-effect evidence is not directly presented, only summarized by [0] and [7]."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "What does the scholarly research say about whether raising the minimum wage negatively impacts employment?",
+        "url": "https://whatweknow.inequality.cornell.edu/topics/does-raising-the-minimum-wage-negatively-impact-employment",
+        "snippet": "Cornell's What We Know overview of research on whether minimum wage increases hurt employment. Per the search summary, the evidence is contested, with recent studies mostly finding small or null effects from modest increases. Page content was not retrieved directly.",
+        "domain": "cornell.edu",
+        "found_by": "Raising the minimum wage reduces employment",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 3,
+        "source_type": "reference",
+        "evidence_basis": "Curated list of dozens of peer-reviewed studies (23 minimal, 8 mixed, 19 negative effect) with abstracts; the visible excerpt shows only minimal-impact studies",
+        "main_point": "A Cornell inequality-center page catalogs scholarly studies on minimum wage employment effects, with more studies finding minimal impact than negative, though the literature is split.",
+        "concerns": "Curation/selection by the hosting center is not a systematic review and no weighting by quality; snippet shows only the minimal-effect group; the page's framing may lean toward small effects."
+      },
+      {
+        "title": "impacts of minimum wages review of the international evidence Arindrajit Dube web",
+        "url": "https://assets.publishing.service.gov.uk/media/6960e4e656321405090869aa/impacts_of_minimum_wages_review_of_the_international_evidence_Arindrajit_Dube_web.pdf?",
+        "snippet": "PDF review of international minimum wage evidence by Arindrajit Dube. Per the search summary, it concludes the overall evidence implies an employment impact close to zero. Page content was not retrieved directly.",
+        "domain": "service.gov.uk",
+        "found_by": "Raising the minimum wage reduces employment",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "government_or_ngo",
+        "evidence_basis": "Review of international minimum wage evidence by economist Arindrajit Dube, published on gov.uk; only the search summary is available",
+        "main_point": "Dube's review concludes the overall international evidence points to an employment impact close to zero.",
+        "concerns": "Full text not seen; conclusion known only from a search summary; Dube is a prominent author of studies finding small effects, so his review may reflect his own position; conservative quality rating."
+      },
+      {
+        "title": "nber.org",
+        "url": "https://www.nber.org/system/files/working_papers/w29264/w29264.pdf",
+        "snippet": "NBER working paper PDF (w29264). The search returned only the domain as its title, so the topic was not confirmed. Page content was not retrieved directly.",
+        "domain": "nber.org",
+        "found_by": "Raising the minimum wage reduces employment",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": false,
+        "relevance": 1,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content retrieved; only an NBER working paper number (w29264)",
+        "main_point": "The topic of this NBER working paper could not be confirmed from the snippet, so it provides no usable evidence on the claim.",
+        "concerns": "No visible content; relevance and stance are unknown."
+      },
+      {
+        "title": "Employment effects of minimum wages",
+        "url": "https://wol.iza.org/articles/employment-effects-of-minimum-wages/long",
+        "snippet": "IZA World of Labor article on employment effects of minimum wages. Page content was not retrieved directly, so its findings are not confirmed here.",
+        "domain": "iza.org",
+        "found_by": "Raising the minimum wage reduces employment",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 4,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Literature review of accumulated US evidence on employment elasticities, with theory discussion (IZA World of Labor, by a labor economist)",
+        "main_point": "The article argues that most US evidence shows higher minimum wages reduce jobs for low-skill workers, while acknowledging that findings are not unanimous.",
+        "concerns": "Single-author narrative review, not a formal meta-analysis; it appears to emphasize the disemployment literature; the snippet is truncated; the author is known for the minimum-wage-skeptical side of the debate."
+      },
+      {
+        "title": "nber.org",
+        "url": "https://www.nber.org/papers/w25434.pdf",
+        "snippet": "NBER working paper PDF (w25434). The search returned only the domain as its title, so the topic was not confirmed. Page content was not retrieved directly.",
+        "domain": "nber.org",
+        "found_by": "Raising the minimum wage reduces employment",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": false,
+        "relevance": 1,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content retrieved; only an NBER working paper number (w25434)",
+        "main_point": "The topic of this NBER working paper could not be confirmed from the snippet, so it provides no usable evidence on the claim.",
+        "concerns": "No visible content; relevance and stance are unknown."
+      },
+      {
+        "title": "impacts of minimum wages review of the international evidence Arindrajit Dube web",
+        "url": "https://assets.publishing.service.gov.uk/media/5dc0312940f0b637a03ffa96/impacts_of_minimum_wages_review_of_the_international_evidence_Arindrajit_Dube_web.pdf",
+        "snippet": "Another copy of the Arindrajit Dube international minimum wage review, hosted on GOV.UK. Page content was not retrieved directly.",
+        "domain": "service.gov.uk",
+        "found_by": "Raising the minimum wage reduces employment",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 3,
+        "source_type": "government_or_ngo",
+        "evidence_basis": "Title only; appears to be Dube's review of international minimum wage evidence for the UK government, but content not retrieved",
+        "main_point": "Appears to be a review of international evidence on minimum wage impacts, commissioned for the UK government; its conclusions are not visible in the snippet.",
+        "concerns": "Only a snippet is available, so findings are unverified. Quality is rated conservatively. This is a duplicate of Doc 6."
+      },
+      {
+        "title": "impacts of minimum wages review of the international evidence Arindrajit Dube web",
+        "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/844350/impacts_of_minimum_wages_review_of_the_international_evidence_Arindrajit_Dube_web.pdf",
+        "snippet": "Another copy of the Arindrajit Dube international minimum wage review, hosted on GOV.UK. Page content was not retrieved directly.",
+        "domain": "service.gov.uk",
+        "found_by": "Raising the minimum wage reduces employment",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 3,
+        "source_type": "government_or_ngo",
+        "evidence_basis": "Title only; appears to be Dube's review of international minimum wage evidence for the UK government, but content not retrieved",
+        "main_point": "Appears to be a duplicate copy of the Dube review of international minimum wage evidence; its conclusions are not visible in the snippet.",
+        "concerns": "Only a snippet is available, so findings are unverified. Quality is rated conservatively. This is a duplicate of Doc 5."
+      },
+      {
+        "title": "nber.org",
+        "url": "https://www.nber.org/system/files/working_papers/w12663/w12663.pdf",
+        "snippet": "NBER working paper PDF (w12663). The search returned only the domain as its title, so the topic was not confirmed. Page content was not retrieved directly.",
+        "domain": "nber.org",
+        "found_by": "Raising the minimum wage reduces employment",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": false,
+        "relevance": 1,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "No content retrieved; only an NBER working paper URL (w12663)",
+        "main_point": "The topic is unconfirmed; the snippet gives only the NBER domain and a working paper number.",
+        "concerns": "No visible content, so relevance and findings cannot be assessed."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The evidence set is thin and split. The only source with visible substantive content that bears directly on the claim is the Cornell curated list [0], whose visible excerpt shows only small-effect studies. It says the list holds 23 minimal-effect, 8 mixed and 19 negative-effect studies. Against that, the IZA review [3] argues that US evidence increasingly shows job losses, especially for the least-skilled. A summary of Dube's review [1] reportedly puts the overall effect near zero, but that is unverified. Three NBER entries [2][4][7] have no content and cannot be used. The fair reading is that the claim is contested. Large across-the-board job losses are not well supported here. Modest or group-specific disemployment, particularly for low-skill workers, is not ruled out. Which reading wins depends on methods, mainly how local trends are controlled and which workers are examined.",
+        "confidence": "low",
+        "leaning": "contested"
+      },
+      "supporting": [
+        {
+          "point": "The IZA World of Labor review concludes that, especially for the US, evidence suggests minimum wages reduce jobs for low-skill workers. It says studies focused on the least-skilled workers find the strongest job-loss evidence. It also says increasing amounts of US evidence point to fewer jobs.",
+          "source_ids": [
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The Cornell list includes 19 studies it classifies as finding a negative employment impact. That is a sizeable minority of the roughly 50 studies listed, so the disemployment finding is not fringe. The excerpt does not show those studies, so their quality is unknown.",
+          "source_ids": [
+            0
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Standard competitive-labor-market theory predicts that a binding minimum wage lowers employment. The IZA review sets out this prediction as the baseline. Another source [0] describes the Addison et al. restaurant-and-bar models as consistent with a simple competitive model, though it found no job loss there.",
+          "source_ids": [
+            3,
+            0
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "The Cornell curated list shows 23 studies with minimal employment impact, against 19 negative and 8 mixed. This is the largest group in the list, though a curated count is not a weighted systematic review.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The Addison, Blackburn & Cotti papers on retail and restaurants/bars find little evidence of disemployment once county-specific trends are controlled for. The 2015 paper says nonlinear trend controls do not overturn this. They argue that negative estimates may come from pre-existing downward employment trends in states that raise their minimum wage. The sources give only abstracts, and the authors are a single research group.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Dube's international review reportedly concludes that the overall evidence implies an employment impact close to zero. This comes only from a search summary of a review by an author who has published small-effect studies, so it is weak evidence here.",
+          "source_ids": [
+            1
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "A curated list of peer-reviewed abstracts. Its range of studies is useful, but it is not a systematic review and does not weight quality. The visible excerpt covers only the minimal-effect group, so the count of 19 negative studies cannot be checked."
+        },
+        {
+          "source_id": 1,
+          "note": "Content is known only from a search summary. The author is a prominent small-effects researcher. Treat the 'close to zero' conclusion as provisional."
+        },
+        {
+          "source_id": 2,
+          "note": "No content was retrieved, so it cannot be used as evidence."
+        },
+        {
+          "source_id": 3,
+          "note": "A single-author narrative review in a peer-reviewed policy series. It has a useful discussion of theory and methods, but the author is associated with the skeptical side, the review appears selective, and the snippet is truncated. It is not a formal meta-analysis."
+        },
+        {
+          "source_id": 4,
+          "note": "No content was retrieved, so it cannot be used as evidence."
+        },
+        {
+          "source_id": 5,
+          "note": "A duplicate of the Dube review, with title only and no content. It adds no independent information."
+        },
+        {
+          "source_id": 6,
+          "note": "A duplicate of the Dube review, with title only and no content. It adds no independent information."
+        },
+        {
+          "source_id": 7,
+          "note": "No content was retrieved, so it cannot be used as evidence."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Does a higher minimum wage reduce employment overall?",
+          "positions": [
+            {
+              "position": "Yes, especially for low-skill workers, and US evidence increasingly shows this.",
+              "source_ids": [
+                3
+              ]
+            },
+            {
+              "position": "Effects are minimal or near zero once local trends are properly controlled.",
+              "source_ids": [
+                0,
+                1
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "The split centers on identification. Addison et al. argue that states raising minimum wages already had downward employment trends, which biases estimates toward job loss. Reviews that favor disemployment emphasize studies of the least-skilled and weigh the research methods differently. The sources give no way to settle which controls are right."
+        },
+        {
+          "issue": "Which workers and outcomes count as the relevant test of 'reduces employment'",
+          "positions": [
+            {
+              "position": "Focus on the least-skilled or most affected groups, where job losses show up most clearly.",
+              "source_ids": [
+                3
+              ]
+            },
+            {
+              "position": "Focus on employment in low-wage sectors such as restaurants and retail, where little effect is found.",
+              "source_ids": [
+                0
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "The claim does not say whom it covers or whether it means total employment, group employment or hours. The answer can differ by population and sector."
+        },
+        {
+          "issue": "How to read a count of studies",
+          "positions": [
+            {
+              "position": "A plurality of studies show minimal effects (23 of 50).",
+              "source_ids": [
+                0
+              ]
+            },
+            {
+              "position": "A substantial body of studies still show negative effects (19), and the best-identified ones may deserve more weight.",
+              "source_ids": [
+                0,
+                3
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "Counting studies treats them as equal. It ignores differences in quality, data, the size of the wage increase and publication selection."
+        }
+      ],
+      "unresolved_questions": [
+        "What do the 19 negative-effect and 8 mixed studies in the Cornell list actually find, and how strong is their design?",
+        "How large are the effects where they are found, for example elasticities, and are they economically meaningful?",
+        "Do effects depend on the size of the increase relative to the local median wage?",
+        "Do effects differ over the short and long run, for example through reduced hours, slower hiring or automation, which employment-level studies might miss?",
+        "What do the three NBER working papers [2][4][7] and the full Dube review say?"
+      ],
+      "what_would_change_the_picture": [
+        "Full text of the Dube review and the NBER papers, to check whether they back near-zero effects or specific disemployment findings.",
+        "A formal meta-analysis that corrects for publication bias and weights studies by quality.",
+        "Evidence on larger minimum wage increases, where effects may differ from those in typical small increases.",
+        "Direct evidence on whether pre-existing local trends explain negative estimates, to resolve the dispute between the Addison et al. papers and the IZA review."
+      ],
+      "limits_of_this_evidence_set": [
+        "Only two sources, the Cornell list [0] and the IZA review [3], have substantive visible content, and both are truncated.",
+        "Three NBER entries [2][4][7] have no content, and the three Dube entries [1][5][6] are duplicates with, at most, a search summary. Together this is effectively two independent sources of substance.",
+        "The Cornell excerpt shows only the minimal-effect studies, so the balance in the visible text tilts toward small effects, and the negative group cannot be assessed.",
+        "No primary study with full methods or effect sizes is available, so strength can only be judged from abstracts and reviews.",
+        "The sources are mostly US-focused, with international evidence available only through an unverified summary."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "The claim is partly supported. Standard theory predicts that a binding wage floor lowers employment in competitive labor markets. Modern empirical work finds that moderate increases, in the range of recent US state and federal experience, usually cause small or statistically indistinguishable employment effects. Most estimates of the elasticity of employment with respect to the minimum wage cluster between roughly 0 and -0.2. Larger or more sudden increases, increases relative to local median wages, and increases in low-wage regions carry more risk of job loss. Effects also show up in hours, hiring, hiring of the least skilled, automation, and prices, not only in headcount. Whether the claim holds depends on the size of the increase, the local labor market, and the margin measured. As a blanket statement it overstates the evidence, and so does the flat claim that there is never any effect.",
+        "confidence": "moderate",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Basic competitive-market theory predicts that a binding price floor above the market-clearing wage reduces the quantity of labor demanded. This prediction is the foundation of the claim.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Some studies find disemployment effects, especially for teenagers, the least skilled, and workers in low-wage areas. Examples include work using state panels with more flexible controls, and analyses of large increases such as Seattle's move toward $13 and above, where some estimates showed reduced hours in low-wage jobs. Neumark and Wascher's reviews argue that most of the literature points to negative effects.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Bunching-at-the-threshold designs, such as Cengiz et al. (2019), find that jobs just below the new minimum disappear, but they find offsetting increases just above it. Other work finds that very high minimums relative to the local median wage produce more negative effects. Large increases are therefore plausibly harmful even if small ones are not.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Adjustment can occur on margins other than headcount. Employers may cut hours, reduce hiring of new entrants, slow job growth, reduce benefits or training, or automate. These effects may not appear in standard employment counts but still reduce labor input.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Card and Krueger's 1994 New Jersey\u2013Pennsylvania fast-food study and many later border-county designs (Dube, Lester, and Reich) find little or no employment loss from moderate increases. Many US minimum wage studies show employment effects close to zero.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Monopsony and search-friction models predict that employment may not fall, or may even rise, when the wage floor is modest. Evidence of employer wage-setting power in low-wage labor markets, and of lower turnover after increases, supports this.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "The UK's national minimum wage introduction and later increases produced little detectable job loss according to the Low Pay Commission's monitoring. The Congressional Budget Office has estimated sizable job losses for a $15 federal minimum, but with wide uncertainty, and its central estimates for smaller increases are modest.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Critiques of the negative-effect studies argue that some designs compare areas that were already on different economic trends. Controlling for these trends, for example with synthetic controls or border-pair designs, often removes the estimated job loss.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "Whether the average effect on employment is negative or approximately zero",
+          "positions": [
+            {
+              "position": "Effects are negative, typically with an elasticity around -0.1 to -0.3 for teenagers and low-skill workers, and the literature leans that way.",
+              "source_ids": []
+            },
+            {
+              "position": "Effects are near zero for the increases actually observed, and apparent job losses come from flawed controls for regional trends.",
+              "source_ids": []
+            }
+          ],
+          "kind": "methodological",
+          "why": "The two camps use different control groups, such as all other states versus contiguous border counties, and the choice can change the sign and size of the estimate. Each side argues the other's design is biased."
+        },
+        {
+          "issue": "What counts as 'reducing employment'",
+          "positions": [
+            {
+              "position": "Headcount of jobs is the right measure, and it barely changes.",
+              "source_ids": []
+            },
+            {
+              "position": "Hours, hiring, and job quality matter too, and reductions in these count as lost employment.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "The claim does not specify the outcome. Jobs, hours, new hires, and total labor income can move in different directions."
+        },
+        {
+          "issue": "Whether small employment losses are an acceptable cost for higher pay for most low-wage workers",
+          "positions": [
+            {
+              "position": "A modest loss of jobs is a serious cost, especially for the most vulnerable workers.",
+              "source_ids": []
+            },
+            {
+              "position": "Gains for the many who keep their jobs and see higher incomes outweigh a small loss for a few.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "Even where both sides accept the same estimates, they weigh the distribution of gains and losses differently."
+        }
+      ],
+      "unresolved_questions": [
+        "At what level relative to the local median wage do effects turn clearly negative?",
+        "How large are long-run effects, such as automation and business entry and exit, compared with short-run effects?",
+        "Do effects differ in rural, low-wage regions versus high-wage cities?",
+        "How do effects vary by business cycle conditions and by indexed versus one-time increases?",
+        "Which workers lose from reduced hours or hiring, and are they offset by gains for others?"
+      ],
+      "what_would_change_the_picture": [
+        "Consistent evidence from large increases, tested with credible designs, showing clear job loss at high bite levels, which would strengthen the claim.",
+        "Resolution of the control-group dispute, such as showing which method better predicts pre-trends, would settle the size of the average effect.",
+        "Long-run studies that track firm exit, automation, and new-entrant hiring after increases.",
+        "Replication across many countries and periods showing a stable elasticity near zero would weaken the claim."
+      ],
+      "limits_of_this_evidence_set": [
+        "This exploration relies on my background knowledge of the literature, with no sources retrieved or checked for this session, so specific figures and study details may be imprecise.",
+        "Coverage is weighted toward US and UK evidence, and findings may not carry over to developing economies with large informal sectors.",
+        "I did not check studies published recently, so the latest evidence may be missing."
+      ]
+    }
+  },
+  "seconds": 175.6
+}

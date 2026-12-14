@@ -1,0 +1,1721 @@
+{
+  "claim": "Fact-check labels on social media posts reduce belief in misinformation",
+  "queries": [
+    {
+      "query": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written"
+    },
+    {
+      "angle": "Strongest evidence FOR: meta-analysis of corrections/labels reducing belief",
+      "query": "meta-analysis fact-checking corrections effect on misinformation belief warning labels randomized experiments"
+    },
+    {
+      "angle": "Strongest evidence FOR: field/platform data on labels",
+      "query": "Twitter Facebook misinformation warning labels field experiment reduced sharing and belief of flagged posts"
+    },
+    {
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "query": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check"
+    },
+    {
+      "angle": "Systematic reviews and institutional assessments",
+      "query": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report"
+    },
+    {
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "query": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset"
+    },
+    {
+      "angle": "Methodological critiques of popular evidence",
+      "query": "critique external validity misinformation correction experiments survey experiments demand effects belief vs sharing behavior real-world exposure"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Warning labels from fact checkers work \u2014 even if you don\u2019t trust them",
+      "url": "https://mitsloan.mit.edu/press/warning-labels-fact-checkers-work-even-if-you-dont-trust-them",
+      "snippet": "Per the search summary (not verified on the page): MIT researchers' 2024 meta-analysis, published in Nature Human Behaviour, found warning labels reduced belief in false headlines even among people who distrust fact-checkers. The summary cites 21 studies and about 14,000 adults, with labels cutting belief in false headlines by nearly 30%. The title in the results is an image credit caption, not the article headline.",
+      "domain": "mit.edu",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "University press release describing Nature Human Behaviour paper; experiments with 14,000+ US participants, no-label control",
+      "main_point": "Fact-checker warning labels reduced belief in and sharing of false headlines across the political spectrum, even among those distrusting fact-checkers, with no backfire.",
+      "concerns": "Press release by authors' institution; secondary summary without full methods; online survey headline experiments, not real-world behavior; authors' own prior work cited."
+    },
+    {
+      "title": "Warning labels from fact checkers work \u2014 even if you don\u2019t trust them",
+      "url": "https://mitsloan.mit.edu/node/48209",
+      "snippet": "No snippet returned; only the site name was given as the title. Likely a related MIT Sloan page, but its content was not checked.",
+      "domain": "mit.edu",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "University press release describing Nature Human Behaviour paper; experiments with 14,000+ US participants",
+      "main_point": "Warning labels from fact-checkers reduce belief in and sharing of misinformation broadly, including among fact-checker skeptics.",
+      "concerns": "Duplicate of Document 0; institutional promotion; no full methods; lab-style survey experiments."
+    },
+    {
+      "title": "10 21 24 research brief final (MIT Initiative on the Digital Economy research brief, PDF)",
+      "url": "https://ide.mit.edu/wp-content/uploads/2024/10/10-21-24-research-brief-final.pdf",
+      "snippet": "Per the search summary (not verified on the page): reports similar findings to the MIT meta-analysis, including a roughly 25% drop in misinformation sharing. The title in the results is a filename, not a descriptive title.",
+      "domain": "mit.edu",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Search snippet only, unverified summary mentioning ~25% drop in sharing",
+      "main_point": "A research brief reportedly reports findings similar to the MIT meta-analysis, including about a 25% reduction in misinformation sharing.",
+      "concerns": "Full text unavailable; unverified snippet; title is a filename; mainly sharing, not belief; likely same underlying research."
+    },
+    {
+      "title": "Fact checks work \u2014 whether you believe in them or not",
+      "url": "https://www.bps.org.uk/research-digest/fact-checks-work-whether-you-believe-them-or-not",
+      "snippet": "No page text returned; the result title is a section label ('Psychologist logo'), and the page title above is taken from the URL slug. Per the search summary, this digest covers the MIT finding that fact-checks help even among those who distrust fact-checkers.",
+      "domain": "bps.org.uk",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Research digest summarizing Martel & Rand 2024 (21 studies, n=14,133), citing effect sizes with DOI link",
+      "main_point": "Warning labels cut belief in false headlines by nearly 30% overall, and still by about 13% among those with zero trust in fact-checkers.",
+      "concerns": "Secondary summary of single research group's pooled studies; survey experiments with headlines, not real feeds; effects vary by trust."
+    },
+    {
+      "title": "Journalistic interventions matter: Understanding how Americans perceive fact-checking labels",
+      "url": "https://misinforeview.hks.harvard.edu/article/journalistic-interventions-matter-understanding-how-americans-perceive-fact-checking-labels/",
+      "snippet": "No page text returned; the result title is a label ('Peer Reviewed'), and the page title above is taken from the URL slug. Per the search summary, it reports that labels from Republicans were rated less effective than those from Democrats.",
+      "domain": "harvard.edu",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_basis": "National survey N=1,003 on perceived efficacy of labels by source",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "main_point": "Americans see labels from professional fact checkers as more effective than those from algorithms or users, with Republicans rating all labels lower; it also notes mixed prior findings on label effects.",
+      "concerns": "Measures perceived efficacy, not actual belief change; cross-sectional self-report survey; only indirectly tests the claim."
+    },
+    {
+      "title": "How can we combat online misinformation? A systematic overview of current interventions and their efficacy",
+      "url": "https://arxiv.org/pdf/2212.11864",
+      "snippet": "Per the search summary (not verified on the page): a 2023 review reporting that fact-check labels generally improve accuracy judgments, while noting that human fact-checkers struggle to keep up with the volume of content.",
+      "domain": "arxiv.org",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Search snippet only: a 2023 systematic review of misinformation interventions (unverified summary)",
+      "main_point": "A systematic overview reportedly finds fact-check labels generally improve accuracy judgments, though fact-checkers cannot keep pace with content volume.",
+      "concerns": "Only a snippet, not verified on the page. Accuracy judgments are not the same as belief persistence. The arXiv preprint may not be peer reviewed. Scalability caveat noted."
+    },
+    {
+      "title": "Are Fact-checks Effective Even for Those Who Distrust Fact-checkers?",
+      "url": "https://dspace.mit.edu/handle/1721.1/152791",
+      "snippet": "No snippet returned; only the repository name was given as the title. Content not checked.",
+      "domain": "mit.edu",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "MIT thesis with literature review, a correlational study (N=1,000), and meta-analyses of 21 experiments (N=15,983)",
+      "main_point": "Warning labels on false headlines reduce belief and sharing on average, including among people who distrust fact-checkers, though trust moderates the effect on accuracy judgments.",
+      "concerns": "Master's thesis, not journal peer reviewed. Experiments are mostly online survey settings with a high proportion of labeled false content. Effects are on perceived accuracy and sharing intentions, not real-world behavior. Author's advisor is a leading researcher in this area, so the work may be pooled from the lab's own studies."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11109-019-09533-0.pdf",
+      "snippet": "No page text returned; the title is a DOI-style filename. Per the search summary, this is a 2019 political science study measuring general warnings and fact-check tags on fake stories. Its findings were not retrieved.",
+      "domain": "springer.com",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; JavaScript block page",
+      "main_point": "The page returned only a browser challenge message, so there is no usable content.",
+      "concerns": "The URL suggests a Political Behavior article from 2019, but the content cannot be assessed."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12397989",
+      "snippet": "No snippet returned by the search for this page.",
+      "domain": "nih.gov",
+      "found_by": "meta-analysis fact-checking corrections effect on misinformation belief warning labels randomized experiments",
+      "angle": "Strongest evidence FOR: meta-analysis of corrections/labels reducing belief",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check page",
+      "main_point": "The page returned only a browser verification message, so there is no usable content.",
+      "concerns": "No content to assess."
+    },
+    {
+      "title": "Fact-check? True!: Tracking Verification Requests and the Absence of Truth Verdicts across Correction Systems",
+      "url": "https://arxiv.org/pdf/2610.17068",
+      "snippet": "No snippet returned by the search. The title suggests it covers fact-check verdicts rather than a meta-analysis of effects.",
+      "domain": "arxiv.org",
+      "found_by": "meta-analysis fact-checking corrections effect on misinformation belief warning labels randomized experiments",
+      "angle": "Strongest evidence FOR: meta-analysis of corrections/labels reducing belief",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No snippet; title only",
+      "main_point": "The title suggests a study of verification requests and fact-check verdicts across correction systems, not the effect of labels on belief.",
+      "concerns": "No content available. The arXiv ID looks unusual (2610), so the URL's validity is doubtful."
+    },
+    {
+      "title": "A meta analysis of correction effects in science relevant misinformation",
+      "url": "https://asc.upenn.edu/sites/default/files/2023-06/A meta-analysis of correction effects in science-relevant misinformation.pdf",
+      "snippet": "Attributed in the search summary to Chan and Albarrac\u00edn (2023). Pooled 205 effect sizes from 74 reports (N = 60,861). Overall effect was small (d = 0.19, P = 0.131), with a confidence interval including zero.",
+      "domain": "upenn.edu",
+      "found_by": "meta-analysis fact-checking corrections effect on misinformation belief warning labels randomized experiments",
+      "angle": "Strongest evidence FOR: meta-analysis of corrections/labels reducing belief",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Meta-analysis of 205 effect sizes from 74 reports, N=60,861 (snippet only)",
+      "main_point": "Pooled corrections of science-relevant misinformation showed only a small overall effect (d=0.19) with a confidence interval including zero, suggesting weak or uncertain correction effects.",
+      "concerns": "Snippet only; the reported statistic is odd (d=0.19 with P=0.131). It covers science-related corrections generally, not social media fact-check labels. Attribution comes from the search summary."
+    },
+    {
+      "title": "How to Unring the Bell: A Meta-Analytic Approach to Correction of Misinformation",
+      "url": "https://repository.chds.hsph.harvard.edu/repository/3725/",
+      "snippet": "No snippet returned by the search for this page.",
+      "domain": "harvard.edu",
+      "found_by": "meta-analysis fact-checking corrections effect on misinformation belief warning labels randomized experiments",
+      "angle": "Strongest evidence FOR: meta-analysis of corrections/labels reducing belief",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Meta-analysis of misinformation correction studies (Communication Monographs 2018), abstract only",
+      "main_point": "Corrections have a moderate effect on belief in misinformation, but they work less well in politics and marketing and for real-world misinformation.",
+      "concerns": "Only the abstract is shown. It is not specific to social media labels, and fact-checking is reported as less effective than coherence appeals. It is an older meta-analysis."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/10.1038/s41562-023-01623-8",
+      "snippet": "No snippet returned by the search. The DOI corresponds to a 2023 Nature Human Behaviour article; its content was not verified.",
+      "domain": "springer.com",
+      "found_by": "meta-analysis fact-checking corrections effect on misinformation belief warning labels randomized experiments",
+      "angle": "Strongest evidence FOR: meta-analysis of corrections/labels reducing belief",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; bot-check/JavaScript error page",
+      "main_point": "The page is a browser challenge with no article content, so it offers no evidence.",
+      "concerns": "No usable content. The URL suggests a Nature Human Behaviour paper, but nothing can be assessed."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449384",
+      "snippet": "No snippet returned by the search for this page.",
+      "domain": "nih.gov",
+      "found_by": "meta-analysis fact-checking corrections effect on misinformation belief warning labels randomized experiments",
+      "angle": "Strongest evidence FOR: meta-analysis of corrections/labels reducing belief",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser verification page",
+      "main_point": "The page is only a browser-check interstitial with no article content.",
+      "concerns": "No usable content to assess."
+    },
+    {
+      "title": "Fact-checker warning labels are effective even for those who",
+      "url": "https://ideas.repec.org/a/nat/nathum/v8y2024i10d10.1038_s41562-024-01973-x.html",
+      "snippet": "No snippet returned for this page. The search summary attributes a warning-label meta-analysis to Martel and Rand (2024), pooling 21 randomized experiments (N = 14,133); this record was not confirmed as that paper.",
+      "domain": "repec.org",
+      "found_by": "meta-analysis fact-checking corrections effect on misinformation belief warning labels randomized experiments",
+      "angle": "Strongest evidence FOR: meta-analysis of corrections/labels reducing belief",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Title and bibliographic listing only (RePEc record of Nature Human Behaviour 2024 article); no abstract or methods",
+      "main_point": "By its title, the paper finds fact-checker warning labels are effective even for people who distrust fact-checkers, which supports the claim.",
+      "concerns": "The page has no abstract, data, or methods, so the finding rests on the title alone. It is mostly citation metadata. The title is also truncated."
+    },
+    {
+      "title": "Does the Source of a Warning Matter? Examining the Effectiveness of Veracity Warning Labels Across Warners",
+      "url": "https://arxiv.org/html/2407.21592v1",
+      "snippet": "Search summary: a between-subjects survey experiment (2,049 participants) found warnings from other users had no significant effect on sharing intentions, while AI, fact-checker, and platform labels did, and labels reduced trust in false information. This is a survey experiment, not a live-platform field test.",
+      "domain": "arxiv.org",
+      "found_by": "Twitter Facebook misinformation warning labels field experiment reduced sharing and belief of flagged posts",
+      "angle": "Strongest evidence FOR: field/platform data on labels",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Online between-subjects randomized experiment, N=2,049, four warner conditions vs control",
+      "main_point": "Veracity warning labels from platforms, fact checkers, AI, and other users all reduced trust in false information, and all but user warnings reduced sharing intentions, with AI labels modestly most effective.",
+      "concerns": "Preprint; self-reported trust and sharing intentions in a survey, not real behavior; effects moderated by prior media trust and content; short-term effects only."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-71210-4_4",
+      "snippet": "Search returned only the URL and no page text. The search summary describes a simulated Facebook-style interface study (about 1,500 users) on Russia-Ukraine misinformation labels, but its wording was garbled, so treat that description as unverified.",
+      "domain": "springer.com",
+      "found_by": "Twitter Facebook misinformation warning labels field experiment reduced sharing and belief of flagged posts",
+      "angle": "Strongest evidence FOR: field/platform data on labels",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; bot-challenge/JavaScript error page",
+      "main_point": "The page is a browser challenge screen with no article content, so nothing can be assessed about the claim.",
+      "concerns": "No usable content retrieved."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/doi/10.1007/S11109-019-09533-0",
+      "snippet": "Search returned only the title and URL, with no description. The DOI suggests a Springer journal article (the 2019 political-science DOI prefix S11109), but I did not check its content.",
+      "domain": "springer.com",
+      "found_by": "Twitter Facebook misinformation warning labels field experiment reduced sharing and belief of flagged posts",
+      "angle": "Strongest evidence FOR: field/platform data on labels",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; bot-challenge/JavaScript error page",
+      "main_point": "The page is a browser challenge screen with no article content, so nothing can be assessed about the claim.",
+      "concerns": "No usable content retrieved; cannot infer the paper from the DOI."
+    },
+    {
+      "title": "Accessibility settings",
+      "url": "https://www.jmir.org/2023/1/e45583",
+      "snippet": "Search summary: three field studies using a browser extension on Twitter's native feed (about 1,424 users) found that a misinformation flag combined with social cues from personal networks reduced sharing of misleading content. The search did not show a flag-only effect. The page title returned was a site UI label, not the article title.",
+      "domain": "jmir.org",
+      "found_by": "Twitter Facebook misinformation warning labels field experiment reduced sharing and belief of flagged posts",
+      "angle": "Strongest evidence FOR: field/platform data on labels",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet only: three field studies with browser extension on Twitter, about 1,424 users",
+      "main_point": "A misinformation flag paired with social cues from personal networks reduced sharing of misleading content, but the snippet shows no flag-only effect.",
+      "concerns": "Snippet only; outcome is sharing, not belief; effect appears to depend on social cues rather than the flag alone; summary secondhand."
+    },
+    {
+      "title": "jmir.org",
+      "url": "https://jmir.org/2023/1/e45583/PDF",
+      "snippet": "Search returned only the URL and domain name. It is the PDF version of the same JMIR 2023 study (article e45583) described in the entry above; I did not open it.",
+      "domain": "jmir.org",
+      "found_by": "Twitter Facebook misinformation warning labels field experiment reduced sharing and belief of flagged posts",
+      "angle": "Strongest evidence FOR: field/platform data on labels",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only a URL/domain returned; PDF not opened; duplicate of the same JMIR article as Document 18",
+      "main_point": "This is the PDF of the same JMIR 2023 article, but no content was retrieved to assess.",
+      "concerns": "No content available; duplicate of Document 18."
+    },
+    {
+      "title": "wp2040 0",
+      "url": "https://kingcenter.stanford.edu/sites/g/files/sbiybj16611/files/media/file/wp2040_0.pdf",
+      "snippet": "Search returned only the title and URL, with no description. It is a Stanford King Center working paper PDF; its content on misinformation labels is unverified.",
+      "domain": "stanford.edu",
+      "found_by": "Twitter Facebook misinformation warning labels field experiment reduced sharing and belief of flagged posts",
+      "angle": "Strongest evidence FOR: field/platform data on labels",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only title and URL available; no content retrieved",
+      "main_point": "Stanford King Center working paper whose content on misinformation labels could not be verified.",
+      "concerns": "No content visible; relevance and stance cannot be judged beyond the guess from the host."
+    },
+    {
+      "title": "utheses-gateway.univie.ac.at",
+      "url": "https://utheses-gateway.univie.ac.at/api/document/get/file/61351",
+      "snippet": "Search returned only the URL and domain name, with no description. It appears to be a University of Vienna thesis file; its content on misinformation labels is unverified.",
+      "domain": "ac.at",
+      "found_by": "Twitter Facebook misinformation warning labels field experiment reduced sharing and belief of flagged posts",
+      "angle": "Strongest evidence FOR: field/platform data on labels",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only URL/domain available; appears to be a University of Vienna thesis, content unknown",
+      "main_point": "Unverified University of Vienna thesis file; its connection to misinformation labels is unknown.",
+      "concerns": "No content visible; a student thesis would likely be lower-tier evidence even if relevant."
+    },
+    {
+      "title": "pubsonline.informs.org",
+      "url": "https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.2019.3478",
+      "snippet": "No page content was retrieved, so no snippet is available. The search summary attributes the implied truth effect research to Pennycook and colleagues, but this result was not opened to confirm that this specific PDF is that paper.",
+      "domain": "informs.org",
+      "found_by": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check",
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "No content retrieved; the search summary attributes implied truth effect research to Pennycook et al. but the PDF was not opened",
+      "main_point": "Likely the Management Science paper on the implied truth effect, where warning labels on some false headlines may raise belief in unlabeled false ones, though this is unconfirmed.",
+      "concerns": "Not verified as that paper; the quality score is held down because no methods or results were seen. If it is that paper, it would be stronger evidence."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9758464/",
+      "snippet": "No page content was retrieved, so no snippet is available.",
+      "domain": "nih.gov",
+      "found_by": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check",
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only a browser-check interstitial; no article content",
+      "main_point": "The page is a browser verification screen with no substantive content about fact-check labels.",
+      "concerns": "No usable content."
+    },
+    {
+      "title": "study facebooks fake news labels have a fatal flaw",
+      "url": "https://fastcompany.com/90471349/study-facebooks-fake-news-labels-have-a-fatal-flaw",
+      "snippet": "No page content was retrieved, so no snippet is available. The title indicates a news article on a study of Facebook fake-news labels having a flaw, which fits the implied truth topic, but this was not verified by opening the page.",
+      "domain": "fastcompany.com",
+      "found_by": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check",
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Title only; no page content retrieved. Title suggests news coverage of a study finding a flaw in Facebook fake-news labels",
+      "main_point": "The title suggests a news article saying labels on some false stories make unlabeled false stories seem more credible, but this is unverified.",
+      "concerns": "Snippet only. Stance and content are inferred from the title, so be conservative."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/10.1038/s41598-022-25649-6",
+      "snippet": "No page content was retrieved, so no snippet is available. The same DOI also appears as a Nature PDF link in the results (https://www.nature.com/articles/s41598-022-25649-6.pdf), which was left out as a duplicate.",
+      "domain": "springer.com",
+      "found_by": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check",
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; JavaScript/bot challenge page only",
+      "main_point": "The page is a browser challenge with no article content, so nothing can be assessed about the claim.",
+      "concerns": "No content retrieved; the DOI hints at a Scientific Reports paper but nothing can be verified."
+    },
+    {
+      "title": "fake news solutions",
+      "url": "https://sites.dartmouth.edu/nyhan/files/2021/03/fake-news-solutions.pdf",
+      "snippet": "No page content was retrieved, so no snippet is available. The title suggests a Dartmouth/Nyhan document on fake-news solutions; the search summary links Dartmouth-related work on general versus specific warnings to this area, but the PDF was not opened to confirm.",
+      "domain": "dartmouth.edu",
+      "found_by": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check",
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content retrieved; only the title and URL are known",
+      "main_point": "Unopened PDF from Nyhan's Dartmouth site on fake news solutions; its content and position are unknown.",
+      "concerns": "No content available; any inference about its findings would be speculation."
+    },
+    {
+      "title": "The catch to putting warning labels on fake news",
+      "url": "https://news.mit.edu/index%2Ephp/2020/warning-labels-fake-news-trustworthy-0303",
+      "snippet": "No page content was retrieved, so no snippet is available. The URL as returned has malformed encoding (%2E in place of a dot); the same result also appeared with %2e and was not separately verified.",
+      "domain": "mit.edu",
+      "found_by": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check",
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "University news report on Pennycook et al. Management Science experiments (n=6,739 MTurkers) with quotes from the author",
+      "main_point": "Warning labels reduced sharing intent for tagged false headlines (29.8% to 16.1%), but untagged false headlines rose (36.2%), an implied truth effect that verification labels offset.",
+      "concerns": "Secondary reporting from the author's own institution. Outcome is sharing intent, not belief. MTurk samples; lab-style experiment."
+    },
+    {
+      "title": "The Implied Truth Effect: Attaching Warnings to a Subset of Fake News Headlines Increases Perceived Accuracy of Headlines Without Warnings",
+      "url": "https://dspace.mit.edu/handle/1721.1/130380?show=full",
+      "snippet": "No page content was retrieved, so no snippet is available. This is an MIT DSpace repository record, which may hold the research paper behind the MIT warning-labels news item, but this was not verified.",
+      "domain": "mit.edu",
+      "found_by": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check",
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Peer-reviewed Management Science paper; two online experiments (n=5,271 and n=1,568 MTurkers) plus a formal Bayesian model; abstract only seen",
+      "main_point": "Warnings modestly reduce perceived accuracy of tagged false headlines, but cause untagged false headlines to be seen as more accurate; adding verification labels removes this effect.",
+      "concerns": "MTurk samples, artificial feed setting, short-term effects; only the abstract was available here, so methods details were not checked."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8299168",
+      "snippet": "No page content was retrieved, so no snippet is available.",
+      "domain": "nih.gov",
+      "found_by": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check",
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check page only",
+      "main_point": "The page is a browser verification interstitial with no article content, so nothing can be assessed about the claim.",
+      "concerns": "No content retrieved."
+    },
+    {
+      "title": "The Landscape of User-centered Misinformation Interventions - A Systematic Literature Review",
+      "url": "https://arxiv.org/html/2301.06517v2",
+      "snippet": "Per the search summary: transparently helping users assess misinformation for themselves is more promising than a top-down approach that only tags posts as misinformation. Snippet is from the search summary, not the fetched page.",
+      "domain": "arxiv.org",
+      "found_by": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report",
+      "angle": "Systematic reviews and institutional assessments",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Systematic literature review, 5,700 screened, N=163 included; taxonomy of interventions",
+      "main_point": "Maps the landscape of user-centered misinformation interventions (including labels and corrections) into a taxonomy and identifies research challenges, without (in the excerpt) giving an effect estimate for labels.",
+      "concerns": "Preprint; excerpt shows only abstract/intro, no findings on label effectiveness; a mapping review rather than an effect synthesis."
+    },
+    {
+      "title": "653f0619fdfa7c01070c225a SR2023.2 - FINAL",
+      "url": "https://westminsterresearch.westminster.ac.uk/download/c24f55ad1f0ef344823347e86984dc19a26d32a2b0e085b91a3a4b1bee95f423/2700734/653f0619fdfa7c01070c225a_SR2023.2%20-%20FINAL.pdf",
+      "snippet": "Title only. The search returned no body text for this PDF. It is from the University of Westminster repository. Its link to the IPIE report named in the summary is not confirmed.",
+      "domain": "westminster.ac.uk",
+      "found_by": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report",
+      "angle": "Systematic reviews and institutional assessments",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Title only; no body text available",
+      "main_point": "No content available; cannot determine what it says about fact-check labels.",
+      "concerns": "No text; link to the IPIE report unconfirmed."
+    },
+    {
+      "title": "653f05e1786750c378ea4663 SFP2023.1 - FINAL",
+      "url": "https://westminsterresearch.westminster.ac.uk/download/b0b532d60e9cffb3d38ed24c18ad9c49667f2fd7b2d902acd9eaaccdb5e978cc/464468/653f05e1786750c378ea4663_SFP2023.1%20-%20FINAL.pdf",
+      "snippet": "Title only. The search returned no body text for this PDF. It is from the University of Westminster repository. Its link to the IPIE report named in the summary is not confirmed.",
+      "domain": "westminster.ac.uk",
+      "found_by": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report",
+      "angle": "Systematic reviews and institutional assessments",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Title only; no body text available",
+      "main_point": "No content available; cannot determine what it says about fact-check labels.",
+      "concerns": "No text; link to the IPIE report unconfirmed."
+    },
+    {
+      "title": "Toolbox of individual-level interventions against online misinformation",
+      "url": "https://www.nature.com/articles/s41562-024-01881-0.pdf",
+      "snippet": "Per the search summary: a 2024 review covering nine intervention types, including accuracy prompts, inoculation, debunking, and source-credibility and warning labels. Snippet is from the search summary, not the fetched page.",
+      "domain": "nature.com",
+      "found_by": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report",
+      "angle": "Systematic reviews and institutional assessments",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Review of 81 scientific papers; nine intervention types including warning and fact-checking labels; data on OSF",
+      "main_point": "Presents a toolbox cataloging nine individual-level interventions, including warning and fact-checking labels, and summarizes the empirical evidence for each.",
+      "concerns": "Only abstract and references are visible, with no label-specific findings. It is a catalog, not a quantitative meta-analysis."
+    },
+    {
+      "title": "Interventions to Combat Misinformation (Chapter 7) - The Psychology of Misinformation",
+      "url": "https://cambridge.org/core/product/identifier/9781009214414%23CN-BP-7/type/BOOK_PART",
+      "snippet": "Per the search summary: a Cambridge book chapter that says there is still an evidence gap on fact-check labels over time and in real-life settings. The search did not confirm this page is that chapter.",
+      "domain": "cambridge.org",
+      "found_by": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report",
+      "angle": "Systematic reviews and institutional assessments",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Scholarly book chapter reviewing interventions research (fact-checking, content labelling, etc.)",
+      "main_point": "Reviews anti-misinformation interventions including debunking and content labels, noting that many work in lab studies but evidence on durability and real-world effectiveness is lacking.",
+      "concerns": "Only the abstract is available. Labels are lumped with other interventions, and the chapter has no specific effect sizes."
+    },
+    {
+      "title": "Interventions to Combat Misinformation (Chapter 7) - The Psychology of Misinformation",
+      "url": "https://resolve.cambridge.org/core/books/psychology-of-misinformation/interventions-to-combat-misinformation/FCD74AF8BD30397DCF5A244DB55172A4",
+      "snippet": "Title only. The search returned no body text for this page. Its title matches the chapter topic named in the summary.",
+      "domain": "cambridge.org",
+      "found_by": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report",
+      "angle": "Systematic reviews and institutional assessments",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Book chapter reviewing literature on anti-misinformation interventions including fact-checking and content labels (abstract only visible)",
+      "main_point": "Many interventions including fact-checks and labels work in lab studies, but evidence on durability and real-world effectiveness on social media is lacking.",
+      "concerns": "Only abstract available; review is narrative, not a systematic meta-analysis; mostly caveats about lab-vs-field gap."
+    },
+    {
+      "title": "usaid.gov",
+      "url": "https://pdf.usaid.gov/pdf_docs/PA0215DH.pdf",
+      "snippet": "Title only. The search returned only the domain name, so I cannot say what this document covers.",
+      "domain": "usaid.gov",
+      "found_by": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report",
+      "angle": "Systematic reviews and institutional assessments",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Title only; no content visible",
+      "main_point": "Nothing can be determined about the document's content from the domain name alone.",
+      "concerns": "No content available; cannot assess."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212665/",
+      "snippet": "Pre-registered survey of 1,810 politically balanced U.S. residents comparing expert flags, community flags, and community notes. Notes were rated more trustworthy, mainly due to the explanatory context, and they improved identification of misleading posts. (From search summary; page not opened.)",
+      "domain": "nih.gov",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Browser check page only; no article content",
+      "main_point": "The page returned only a bot-check interstitial, with no content about the claim.",
+      "concerns": "No usable content; PMC article not accessible."
+    },
+    {
+      "title": "Title not returned by search (arXiv 2409.08781, www.arxiv.org)",
+      "url": "https://www.arxiv.org/pdf/2409.08781",
+      "snippet": "Observational study on X: dataset of time-series repost counts and fact-check histories for 237,677 posts fact-checked on Community Notes, used to estimate real-world effects. Field design, not a randomized experiment. (From search summary; page not opened.)",
+      "domain": "arxiv.org",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Observational field data, 237,677 X posts with Community Notes histories (snippet only)",
+      "main_point": "The study uses real-world X data on repost time series to estimate the effect of Community Notes fact-checks on spread of posts.",
+      "concerns": "Snippet only; result direction unknown; observational design limits causal inference; measures reposts, not belief; preprint status unclear."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478135/",
+      "snippet": "Estimates causal effects of notes on how users interact with noted posts. Cites prior lab work finding that fact-check warning labels reduce self-reported belief in and willingness to share misinformation. (From search summary; page not opened.)",
+      "domain": "nih.gov",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Browser check page only; no article content",
+      "main_point": "The page returned only a bot-check interstitial, with no content about the claim.",
+      "concerns": "No usable content; PMC article not accessible."
+    },
+    {
+      "title": "Community Moderation and the New Epistemology of Fact Checking on Social Media",
+      "url": "https://arxiv.org/pdf/2505.20067",
+      "snippet": "Review noting one cited study found community notes and news article suggestions equally effective at reducing belief in and intention to repost misleading posts, and that no study compared community notes with context written by professional fact-checkers. (From search summary; page not opened.)",
+      "domain": "arxiv.org",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet of a review summarizing a cited study; page not opened",
+      "main_point": "A review notes one study found community notes and news article suggestions equally reduced belief in and reposting of misleading posts, and that no study compared community notes with professional fact-checker context.",
+      "concerns": "Snippet only; secondhand summary of a single study; no direct data; mostly about community notes rather than fact-check labels."
+    },
+    {
+      "title": "Isolde Hegemann, LSE PhD report 2024-25",
+      "url": "https://www.lse.ac.uk/united-states/Assets/Documents/phd-reports-2024-25/Isolde-Hegemann.pdf",
+      "snippet": "Gorilla-based vignette experiment with 1,209 respondents testing whether community notes outperform independent fact-checker labels in reducing engagement with misleading political posts. Results not visible in the search snippet. (From search summary; page not opened.)",
+      "domain": "lse.ac.uk",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_basis": "Vignette experiment, n=1,209, results not visible",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "main_point": "A PhD report describes an experiment comparing community notes with independent fact-checker labels on engagement with misleading political posts, but the snippet shows no results.",
+      "concerns": "No results visible; student report, likely not peer reviewed; snippet only."
+    },
+    {
+      "title": "Can Community Notes Replace Professional Fact-Checkers?",
+      "url": "https://arxiv.org/html/2502.14132v2",
+      "snippet": "Listed in search results for the comparison question; the search returned no descriptive snippet for this page. (Page not opened.)",
+      "domain": "arxiv.org",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "LLM annotation of a large corpus of Twitter/X community notes; observational analysis of cited sources",
+      "main_point": "Community notes rely heavily on professional fact-checking sources, especially for posts tied to broader narratives, so the two approaches are intertwined.",
+      "concerns": "Does not measure effects on belief or spread. Language-model annotation may be error-prone. Preprint with advocacy-leaning conclusions about defunding fact-checkers."
+    },
+    {
+      "title": "Community-based fact-checking reduces the spread of misleading posts on social media",
+      "url": "https://arxiv.org/html/2409.08781v1",
+      "snippet": "Same arXiv paper as the observational X study (2409.08781), HTML version; the search returned no descriptive snippet for this page. (Page not opened.)",
+      "domain": "arxiv.org",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Difference-in-differences on 237,677 X cascades with over 431M reposts; also cites a review of experimental studies on fact-check labels",
+      "main_point": "Community notes on X cut the spread of misleading posts by about 62% on average and raised deletion odds, though notes often arrive too late to affect early viral spread.",
+      "concerns": "Preprint; observational quasi-experimental design with possible confounding. Measures spread rather than belief. Community notes are not professional fact-check labels."
+    },
+    {
+      "title": "Community notes reduce engagement with and diffusion of false information online",
+      "url": "https://arxiv.org/html/2502.13322v2",
+      "snippet": "Listed in search results; the search returned no descriptive snippet, so its relevance to the query is unverified. (Page not opened.)",
+      "domain": "arxiv.org",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Synthetic control analysis of 40,078 X posts; published in PNAS; also cites prior studies and an X A/B test",
+      "main_point": "Attaching community notes cut reposts by 46% and likes by 44% after attachment, though lifetime reductions were smaller (about 5\u201313%).",
+      "concerns": "Observational with synthetic controls. Measures engagement rather than belief. Concerns community notes rather than professional labels. Lifetime effects are modest."
+    },
+    {
+      "title": "Countering Misinformation on Social Media Through Educational Interventions: Evidence from a Randomized Experiment in Pakistan",
+      "url": "https://arxiv.org/pdf/2107.02775",
+      "snippet": "Randomized experiment on misinformation education. The authors ran their own checks and found that experimenter demand effects are unlikely to explain the treatment 2 effects.",
+      "domain": "arxiv.org",
+      "found_by": "critique external validity misinformation correction experiments survey experiments demand effects belief vs sharing behavior real-world exposure",
+      "angle": "Methodological critiques of popular evidence",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Randomized experiment in Pakistan on educational interventions; only a snippet about demand-effect checks is visible",
+      "main_point": "A randomized experiment tests educational interventions against misinformation, and the authors say experimenter demand effects are unlikely to explain the treatment 2 results.",
+      "concerns": "Snippet only. It concerns educational interventions, not fact-check labels on posts. It says nothing about label effects."
+    },
+    {
+      "title": "horvath correcting campaign misinformation 20240205",
+      "url": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2024/02/horvath_correcting_campaign_misinformation_20240205.pdf",
+      "snippet": "Study of correcting campaign misinformation (HKS Misinformation Review, Feb 2024). Search result gave only the title and URL; no page text was retrieved, so the content is not verified.",
+      "domain": "harvard.edu",
+      "found_by": "critique external validity misinformation correction experiments survey experiments demand effects belief vs sharing behavior real-world exposure",
+      "angle": "Methodological critiques of popular evidence",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title and URL only; no content retrieved",
+      "main_point": "The title suggests a study on correcting campaign misinformation, but no findings are available.",
+      "concerns": "Content unverified, so the direction of its findings is unknown. The topic is corrections, not necessarily fact-check labels on social media."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9283209",
+      "snippet": "PMC article. The search returned only the domain as the title and no snippet; content not verified.",
+      "domain": "nih.gov",
+      "found_by": "critique external validity misinformation correction experiments survey experiments demand effects belief vs sharing behavior real-world exposure",
+      "angle": "Methodological critiques of popular evidence",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None; only a browser-check interstitial page was retrieved",
+      "main_point": "The page is a bot-check screen with no article content.",
+      "concerns": "No usable content."
+    },
+    {
+      "title": "jmummolo.scholar.princeton.edu (document 160)",
+      "url": "https://jmummolo.scholar.princeton.edu/document/160",
+      "snippet": "Mummolo and Peterson-related work. Search summary says they replicated five prominent survey-experiment designs across more than 12,000 respondents and found no evidence of the demand effects tested, even with financial incentives. Snippet is from the search summary, not the page itself.",
+      "domain": "princeton.edu",
+      "found_by": "critique external validity misinformation correction experiments survey experiments demand effects belief vs sharing behavior real-world exposure",
+      "angle": "Methodological critiques of popular evidence",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Search summary of replications of five survey-experiment designs, over 12,000 respondents",
+      "main_point": "Mummolo and Peterson-related work reportedly found no evidence of the demand effects they tested in survey experiments, even with financial incentives.",
+      "concerns": "Snippet only, taken from a search summary. It is about methodology (demand effects), not fact-check labels. It matters only indirectly, as a check on the validity of survey-experiment findings."
+    },
+    {
+      "title": "mummolo peterson 2019 0",
+      "url": "https://jmummolo.scholar.princeton.edu/sites/g/files/toruqf3341/files/mummolo_peterson_2019_0.pdf",
+      "snippet": "Mummolo and Peterson (2019) PDF on demand effects in survey experiments. Search summary says they note online pools may have high capacity to produce demand effects, so they also tested more representative samples. Snippet is from the search summary, not the page itself.",
+      "domain": "princeton.edu",
+      "found_by": "critique external validity misinformation correction experiments survey experiments demand effects belief vs sharing behavior real-world exposure",
+      "angle": "Methodological critiques of popular evidence",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Search summary of Mummolo and Peterson (2019) on demand effects in survey experiments",
+      "main_point": "The paper examines demand effects in survey experiments. It notes that online pools may be prone to them, so it also tested more representative samples.",
+      "concerns": "Snippet only, from a search summary. It is a methods paper with no direct bearing on fact-check labels. It offers only indirect support for the validity of experimental evidence."
+    },
+    {
+      "title": "nyhan fraud exposure online",
+      "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/nyhan-fraud-exposure-online.pdf",
+      "snippet": "Columbia study of 2020 and 2022 U.S. election fraud beliefs. Search summary says skewed online information diets are rare, survey self-reports overstate news consumption compared with behavioral data, and persistent fraud beliefs are tied to low attention and differential exposure to congenial content. Snippet is from the search summary, not the page itself.",
+      "domain": "columbia.edu",
+      "found_by": "critique external validity misinformation correction experiments survey experiments demand effects belief vs sharing behavior real-world exposure",
+      "angle": "Methodological critiques of popular evidence",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Search summary only: Columbia study of 2020/2022 election fraud beliefs using survey and behavioral data; full text not seen",
+      "main_point": "Persistent election fraud beliefs are linked to low attention and selective exposure to congenial content rather than widespread skewed information diets, and it says nothing visible about fact-check labels.",
+      "concerns": "Only a search summary available; no evidence on fact-check labels; relevance to the claim is indirect."
+    },
+    {
+      "title": "power of the crowd",
+      "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/E9F015A2DCA75A16EB2A8180AC31FA12/9781009677172AR.pdf/power_of_the_crowd.pdf",
+      "snippet": "Cambridge Elements-style PDF titled 'power of the crowd'. Search returned only the title and URL; content not verified.",
+      "domain": "cambridge.org",
+      "found_by": "critique external validity misinformation correction experiments survey experiments demand effects belief vs sharing behavior real-world exposure",
+      "angle": "Methodological critiques of popular evidence",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only title and URL; content not verified",
+      "main_point": "Title 'power of the crowd' suggests a Cambridge Elements text possibly on crowd-based approaches to misinformation, but nothing about its content or position can be confirmed.",
+      "concerns": "No content available; any link to fact-check labels is speculative."
+    }
+  ],
+  "selected": [
+    {
+      "title": "Are Fact-checks Effective Even for Those Who Distrust Fact-checkers?",
+      "url": "https://dspace.mit.edu/handle/1721.1/152791",
+      "snippet": "No snippet returned; only the repository name was given as the title. Content not checked.",
+      "domain": "mit.edu",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "MIT thesis with literature review, a correlational study (N=1,000), and meta-analyses of 21 experiments (N=15,983)",
+      "main_point": "Warning labels on false headlines reduce belief and sharing on average, including among people who distrust fact-checkers, though trust moderates the effect on accuracy judgments.",
+      "concerns": "Master's thesis, not journal peer reviewed. Experiments are mostly online survey settings with a high proportion of labeled false content. Effects are on perceived accuracy and sharing intentions, not real-world behavior. Author's advisor is a leading researcher in this area, so the work may be pooled from the lab's own studies."
+    },
+    {
+      "title": "Interventions to Combat Misinformation (Chapter 7) - The Psychology of Misinformation",
+      "url": "https://resolve.cambridge.org/core/books/psychology-of-misinformation/interventions-to-combat-misinformation/FCD74AF8BD30397DCF5A244DB55172A4",
+      "snippet": "Title only. The search returned no body text for this page. Its title matches the chapter topic named in the summary.",
+      "domain": "cambridge.org",
+      "found_by": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report",
+      "angle": "Systematic reviews and institutional assessments",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Book chapter reviewing literature on anti-misinformation interventions including fact-checking and content labels (abstract only visible)",
+      "main_point": "Many interventions including fact-checks and labels work in lab studies, but evidence on durability and real-world effectiveness on social media is lacking.",
+      "concerns": "Only abstract available; review is narrative, not a systematic meta-analysis; mostly caveats about lab-vs-field gap."
+    },
+    {
+      "title": "Community notes reduce engagement with and diffusion of false information online",
+      "url": "https://arxiv.org/html/2502.13322v2",
+      "snippet": "Listed in search results; the search returned no descriptive snippet, so its relevance to the query is unverified. (Page not opened.)",
+      "domain": "arxiv.org",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Synthetic control analysis of 40,078 X posts; published in PNAS; also cites prior studies and an X A/B test",
+      "main_point": "Attaching community notes cut reposts by 46% and likes by 44% after attachment, though lifetime reductions were smaller (about 5\u201313%).",
+      "concerns": "Observational with synthetic controls. Measures engagement rather than belief. Concerns community notes rather than professional labels. Lifetime effects are modest."
+    },
+    {
+      "title": "Fact checks work \u2014 whether you believe in them or not",
+      "url": "https://www.bps.org.uk/research-digest/fact-checks-work-whether-you-believe-them-or-not",
+      "snippet": "No page text returned; the result title is a section label ('Psychologist logo'), and the page title above is taken from the URL slug. Per the search summary, this digest covers the MIT finding that fact-checks help even among those who distrust fact-checkers.",
+      "domain": "bps.org.uk",
+      "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Research digest summarizing Martel & Rand 2024 (21 studies, n=14,133), citing effect sizes with DOI link",
+      "main_point": "Warning labels cut belief in false headlines by nearly 30% overall, and still by about 13% among those with zero trust in fact-checkers.",
+      "concerns": "Secondary summary of single research group's pooled studies; survey experiments with headlines, not real feeds; effects vary by trust."
+    },
+    {
+      "title": "How to Unring the Bell: A Meta-Analytic Approach to Correction of Misinformation",
+      "url": "https://repository.chds.hsph.harvard.edu/repository/3725/",
+      "snippet": "No snippet returned by the search for this page.",
+      "domain": "harvard.edu",
+      "found_by": "meta-analysis fact-checking corrections effect on misinformation belief warning labels randomized experiments",
+      "angle": "Strongest evidence FOR: meta-analysis of corrections/labels reducing belief",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Meta-analysis of misinformation correction studies (Communication Monographs 2018), abstract only",
+      "main_point": "Corrections have a moderate effect on belief in misinformation, but they work less well in politics and marketing and for real-world misinformation.",
+      "concerns": "Only the abstract is shown. It is not specific to social media labels, and fact-checking is reported as less effective than coherence appeals. It is an older meta-analysis."
+    },
+    {
+      "title": "Toolbox of individual-level interventions against online misinformation",
+      "url": "https://www.nature.com/articles/s41562-024-01881-0.pdf",
+      "snippet": "Per the search summary: a 2024 review covering nine intervention types, including accuracy prompts, inoculation, debunking, and source-credibility and warning labels. Snippet is from the search summary, not the fetched page.",
+      "domain": "nature.com",
+      "found_by": "systematic review interventions to counter misinformation social media fact-check labels effectiveness National Academies OR EU OR Royal Society report",
+      "angle": "Systematic reviews and institutional assessments",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Review of 81 scientific papers; nine intervention types including warning and fact-checking labels; data on OSF",
+      "main_point": "Presents a toolbox cataloging nine individual-level interventions, including warning and fact-checking labels, and summarizes the empirical evidence for each.",
+      "concerns": "Only abstract and references are visible, with no label-specific findings. It is a catalog, not a quantitative meta-analysis."
+    },
+    {
+      "title": "Community-based fact-checking reduces the spread of misleading posts on social media",
+      "url": "https://arxiv.org/html/2409.08781v1",
+      "snippet": "Same arXiv paper as the observational X study (2409.08781), HTML version; the search returned no descriptive snippet for this page. (Page not opened.)",
+      "domain": "arxiv.org",
+      "found_by": "Community Notes versus professional fact-checker labels effect on belief and resharing experiment dataset",
+      "angle": "Primary research and data: large-scale or cross-platform studies",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Difference-in-differences on 237,677 X cascades with over 431M reposts; also cites a review of experimental studies on fact-check labels",
+      "main_point": "Community notes on X cut the spread of misleading posts by about 62% on average and raised deletion odds, though notes often arrive too late to affect early viral spread.",
+      "concerns": "Preprint; observational quasi-experimental design with possible confounding. Measures spread rather than belief. Community notes are not professional fact-check labels."
+    },
+    {
+      "title": "The Implied Truth Effect: Attaching Warnings to a Subset of Fake News Headlines Increases Perceived Accuracy of Headlines Without Warnings",
+      "url": "https://dspace.mit.edu/handle/1721.1/130380?show=full",
+      "snippet": "No page content was retrieved, so no snippet is available. This is an MIT DSpace repository record, which may hold the research paper behind the MIT warning-labels news item, but this was not verified.",
+      "domain": "mit.edu",
+      "found_by": "implied truth effect unlabeled false headlines warning labels backfire continued influence effect fact-check",
+      "angle": "Strongest evidence AGAINST: backfire, implied truth effect, and limited durability",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Peer-reviewed Management Science paper; two online experiments (n=5,271 and n=1,568 MTurkers) plus a formal Bayesian model; abstract only seen",
+      "main_point": "Warnings modestly reduce perceived accuracy of tagged false headlines, but cause untagged false headlines to be seen as more accurate; adding verification labels removes this effect.",
+      "concerns": "MTurk samples, artificial feed setting, short-term effects; only the abstract was available here, so methods details were not checked."
+    }
+  ],
+  "excluded": {
+    "off_topic": 26,
+    "below_quality_floor": {
+      "supports": 1,
+      "mixed": 1,
+      "neutral": 2
+    },
+    "not_selected": 14
+  },
+  "report": {
+    "overall": {
+      "summary": "The claim is well supported for self-reported belief and sharing intentions in online survey experiments. Pooled evidence from 21 experiments shows warning labels cut belief in false headlines by about 30%, and the effect persists among people who distrust fact-checkers [0][3]. Evidence from real platforms is thinner. It comes from X's Community Notes, which are crowd-sourced rather than professional labels. It shows reduced engagement and spread, not reduced belief [2][6]. Other sources add caveats: labeling only some posts can raise the perceived accuracy of unlabeled false posts [7], fact-checking-style corrections are less effective than other correction approaches [4], and the evidence for long-term and real-world effects is lacking [1]. The claim holds in controlled settings. It is less established for real feeds, for lasting effects, and for net effects across all content.",
+      "confidence": "moderate",
+      "leaning": "well_supported"
+    },
+    "supporting": [
+      {
+        "point": "Pooled analysis of 21 experiments (N\u224814,000\u201316,000) found warning labels reduced belief in false headlines by nearly 30% and sharing intentions by nearly 25%. This is the strongest direct evidence for belief reduction.",
+        "source_ids": [
+          0,
+          3
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "The effect holds, though smaller, among people who distrust fact-checkers. Belief fell about 20% for the lowest-trust quartile and 12.9% at zero trust. Sharing fell 16.7% for the lowest-trust group. This addresses the worry that labels fail with skeptics.",
+        "source_ids": [
+          0,
+          3
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The pilot experiment in the implied-truth study found warnings produced a modest reduction in perceived accuracy of tagged false headlines compared with control. This is independent, peer-reviewed evidence of a direct effect on labeled items.",
+        "source_ids": [
+          7
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Field data from X show that attaching community fact-checking notes reduces reposts, likes and spread of flagged posts. One study estimates a 46% reduction in reposts after notes are attached and another a 62% reduction in spread. Users also deleted flagged posts more often. This shows behavioral effects outside the lab, though not belief effects.",
+        "source_ids": [
+          2,
+          6
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Literature reviews cited in the field studies state that experimental studies find labels decrease self-reported belief in and willingness to share misinformation.",
+        "source_ids": [
+          2,
+          6
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "A meta-analysis of corrections finds corrective messages have a moderate influence on belief in misinformation. This is consistent with the claim, though it is not specific to social media labels.",
+        "source_ids": [
+          4
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "Selective labeling can backfire. Unlabeled false headlines were rated as more accurate when other headlines carried warnings (the implied truth effect). Because fact-checking cannot cover everything, the net effect on belief in misinformation overall may be smaller than label-level effects suggest. The effect disappeared when some true headlines were also labeled as verified.",
+        "source_ids": [
+          7
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Most evidence comes from lab or survey settings. A review notes a continuing evidence gap on durability over time and on effectiveness in real social media use.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The experimental pools used a high proportion of labeled false content, and the outcomes are perceived accuracy and sharing intentions, not real-world behavior. This may overstate effects in real feeds, where labels are rarer.",
+        "source_ids": [
+          0,
+          3
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "A meta-analysis found that fact-checking appeals were less effective than coherence appeals. Corrections are also harder for political content and for real-world misinformation than for health content or constructed misinformation. This suggests label effects may be weaker for the political, real-world content where labels are mostly used.",
+        "source_ids": [
+          4
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Field evidence measures engagement and diffusion rather than belief. It also concerns crowd-sourced notes, not professional labels. Lifetime reductions in views are small (5.5%), and notes may arrive too late to stop early viral spread.",
+        "source_ids": [
+          2,
+          6
+        ],
+        "strength": "moderate"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Master's thesis from the lab of a leading researcher in this area. It pools the lab's own experiments, so independence is limited. The thesis was not journal peer reviewed, though the same work appears in Nature Human Behaviour per [3]. Strong sample sizes, but online survey outcomes."
+      },
+      {
+        "source_id": 1,
+        "note": "Narrative review, and only the abstract was available. It is useful as a caveat on external validity but gives no quantitative estimates."
+      },
+      {
+        "source_id": 2,
+        "note": "Published in PNAS with large-scale synthetic control analysis. It is observational and measures engagement, not belief. It covers community notes, not professional labels."
+      },
+      {
+        "source_id": 3,
+        "note": "Press-style digest of the Nature Human Behaviour paper. It is useful for effect sizes but is secondary and covers one research group. The reported N (14,133) differs from the thesis N (15,983), probably because of different versions or exclusions."
+      },
+      {
+        "source_id": 4,
+        "note": "Meta-analysis of 2018, abstract only. It covers corrections in general rather than platform labels, so it is only indirectly relevant."
+      },
+      {
+        "source_id": 5,
+        "note": "Review of 81 papers, but only the abstract and references were visible. It reports no label-specific findings, so it adds almost nothing to the argument."
+      },
+      {
+        "source_id": 6,
+        "note": "Large quasi-experimental preprint. Confounding is possible and the intervention is community notes. It measures spread, not belief."
+      },
+      {
+        "source_id": 7,
+        "note": "Peer-reviewed in Management Science, with two experiments and a formal model. It uses MTurk samples and an artificial feed, and only the abstract was seen. It is by the same broad research network as [0]."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Do labels reduce overall belief in misinformation, or only belief in the labeled items?",
+        "positions": [
+          {
+            "position": "Labels reduce belief in false headlines substantially, by about 30% on average.",
+            "source_ids": [
+              0,
+              3
+            ]
+          },
+          {
+            "position": "Labels modestly reduce belief in tagged items but raise belief in untagged false items, so the net effect is uncertain when coverage is partial.",
+            "source_ids": [
+              7
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "The studies test different designs. The pooled experiments mostly compare labeled false headlines with controls. The implied-truth study also measures untagged false items. The pooled experiments had a high share of labeled false content, so they would capture the implied truth effect less."
+      },
+      {
+        "issue": "Whether lab effects generalize to real platforms",
+        "positions": [
+          {
+            "position": "Lab effects are large and consistent, and field data on X show behavioral reductions.",
+            "source_ids": [
+              0,
+              2,
+              6
+            ]
+          },
+          {
+            "position": "There is an evidence gap on durability and real-life effectiveness.",
+            "source_ids": [
+              1
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "Field studies measure engagement with community notes, not belief or professional labels, so the two kinds of evidence do not measure the same outcome."
+      },
+      {
+        "issue": "What counts as a fact-check label",
+        "positions": [
+          {
+            "position": "Professional third-party warning labels, as tested in survey experiments.",
+            "source_ids": [
+              0,
+              3,
+              7
+            ]
+          },
+          {
+            "position": "Crowd-sourced community notes on X.",
+            "source_ids": [
+              2,
+              6
+            ]
+          }
+        ],
+        "kind": "definitional",
+        "why": "Treating community notes as evidence for fact-check labels depends on whether the mechanism and trust dynamics are similar."
+      }
+    ],
+    "unresolved_questions": [
+      "Do the belief reductions last beyond a single session, and do they decay with repeated exposure?",
+      "What is the net effect on belief in real feeds, where labels are rare and many false posts go unlabeled?",
+      "Do labels on real platforms change belief, or only sharing and engagement?",
+      "Do effects differ for professional labels versus community notes in the same setting?",
+      "How much of the pooled evidence comes from one research group, and do independent teams replicate the effect sizes?"
+    ],
+    "what_would_change_the_picture": [
+      "Field experiments, such as platform A/B tests, that measure belief or accuracy judgments for real users exposed to labels.",
+      "Long-term follow-up studies showing belief reductions fade within days or weeks, or persist.",
+      "Replications of the pooled effect sizes by independent labs using lower, more realistic proportions of labeled content.",
+      "Evidence that implied-truth effects occur at scale on real platforms."
+    ],
+    "limits_of_this_evidence_set": [
+      "Four additional documents (one supporting, one mixed, two neutral) were left out because their evidence quality was too low. They could slightly alter the balance, though they are unlikely to outweigh the pooled experiments.",
+      "Several sources were available only as abstracts ([1], [4], [5], [7]), so methods and effect sizes could not be checked.",
+      "The strongest direct evidence on belief [0][3] comes from one research group's pooled studies, and [0] is a thesis, not a journal article.",
+      "No source here reports a randomized field test of professional fact-check labels on real platforms measuring belief.",
+      "Field evidence is about community notes, not professional labels, and concerns engagement, not belief."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Warning labels from fact checkers work \u2014 even if you don\u2019t trust them",
+        "url": "https://mitsloan.mit.edu/press/warning-labels-fact-checkers-work-even-if-you-dont-trust-them",
+        "snippet": "Per the search summary (not verified on the page): MIT researchers' 2024 meta-analysis, published in Nature Human Behaviour, found warning labels reduced belief in false headlines even among people who distrust fact-checkers. The summary cites 21 studies and about 14,000 adults, with labels cutting belief in false headlines by nearly 30%. The title in the results is an image credit caption, not the article headline.",
+        "domain": "mit.edu",
+        "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "University press release describing Nature Human Behaviour paper; experiments with 14,000+ US participants, no-label control",
+        "main_point": "Fact-checker warning labels reduced belief in and sharing of false headlines across the political spectrum, even among those distrusting fact-checkers, with no backfire.",
+        "concerns": "Press release by authors' institution; secondary summary without full methods; online survey headline experiments, not real-world behavior; authors' own prior work cited."
+      },
+      {
+        "title": "Warning labels from fact checkers work \u2014 even if you don\u2019t trust them",
+        "url": "https://mitsloan.mit.edu/node/48209",
+        "snippet": "No snippet returned; only the site name was given as the title. Likely a related MIT Sloan page, but its content was not checked.",
+        "domain": "mit.edu",
+        "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "University press release describing Nature Human Behaviour paper; experiments with 14,000+ US participants",
+        "main_point": "Warning labels from fact-checkers reduce belief in and sharing of misinformation broadly, including among fact-checker skeptics.",
+        "concerns": "Duplicate of Document 0; institutional promotion; no full methods; lab-style survey experiments."
+      },
+      {
+        "title": "10 21 24 research brief final (MIT Initiative on the Digital Economy research brief, PDF)",
+        "url": "https://ide.mit.edu/wp-content/uploads/2024/10/10-21-24-research-brief-final.pdf",
+        "snippet": "Per the search summary (not verified on the page): reports similar findings to the MIT meta-analysis, including a roughly 25% drop in misinformation sharing. The title in the results is a filename, not a descriptive title.",
+        "domain": "mit.edu",
+        "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": false,
+        "relevance": 2,
+        "stance": "supports",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "Search snippet only, unverified summary mentioning ~25% drop in sharing",
+        "main_point": "A research brief reportedly reports findings similar to the MIT meta-analysis, including about a 25% reduction in misinformation sharing.",
+        "concerns": "Full text unavailable; unverified snippet; title is a filename; mainly sharing, not belief; likely same underlying research."
+      },
+      {
+        "title": "Fact checks work \u2014 whether you believe in them or not",
+        "url": "https://www.bps.org.uk/research-digest/fact-checks-work-whether-you-believe-them-or-not",
+        "snippet": "No page text returned; the result title is a section label ('Psychologist logo'), and the page title above is taken from the URL slug. Per the search summary, this digest covers the MIT finding that fact-checks help even among those who distrust fact-checkers.",
+        "domain": "bps.org.uk",
+        "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Research digest summarizing Martel & Rand 2024 (21 studies, n=14,133), citing effect sizes with DOI link",
+        "main_point": "Warning labels cut belief in false headlines by nearly 30% overall, and still by about 13% among those with zero trust in fact-checkers.",
+        "concerns": "Secondary summary of single research group's pooled studies; survey experiments with headlines, not real feeds; effects vary by trust."
+      },
+      {
+        "title": "Journalistic interventions matter: Understanding how Americans perceive fact-checking labels",
+        "url": "https://misinforeview.hks.harvard.edu/article/journalistic-interventions-matter-understanding-how-americans-perceive-fact-checking-labels/",
+        "snippet": "No page text returned; the result title is a label ('Peer Reviewed'), and the page title above is taken from the URL slug. Per the search summary, it reports that labels from Republicans were rated less effective than those from Democrats.",
+        "domain": "harvard.edu",
+        "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 2,
+        "stance": "neutral",
+        "evidence_basis": "National survey N=1,003 on perceived efficacy of labels by source",
+        "evidence_quality": 4,
+        "source_type": "peer_reviewed",
+        "main_point": "Americans see labels from professional fact checkers as more effective than those from algorithms or users, with Republicans rating all labels lower; it also notes mixed prior findings on label effects.",
+        "concerns": "Measures perceived efficacy, not actual belief change; cross-sectional self-report survey; only indirectly tests the claim."
+      },
+      {
+        "title": "How can we combat online misinformation? A systematic overview of current interventions and their efficacy",
+        "url": "https://arxiv.org/pdf/2212.11864",
+        "snippet": "Per the search summary (not verified on the page): a 2023 review reporting that fact-check labels generally improve accuracy judgments, while noting that human fact-checkers struggle to keep up with the volume of content.",
+        "domain": "arxiv.org",
+        "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Search snippet only: a 2023 systematic review of misinformation interventions (unverified summary)",
+        "main_point": "A systematic overview reportedly finds fact-check labels generally improve accuracy judgments, though fact-checkers cannot keep pace with content volume.",
+        "concerns": "Only a snippet, not verified on the page. Accuracy judgments are not the same as belief persistence. The arXiv preprint may not be peer reviewed. Scalability caveat noted."
+      },
+      {
+        "title": "Are Fact-checks Effective Even for Those Who Distrust Fact-checkers?",
+        "url": "https://dspace.mit.edu/handle/1721.1/152791",
+        "snippet": "No snippet returned; only the repository name was given as the title. Content not checked.",
+        "domain": "mit.edu",
+        "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 4,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "MIT thesis with literature review, a correlational study (N=1,000), and meta-analyses of 21 experiments (N=15,983)",
+        "main_point": "Warning labels on false headlines reduce belief and sharing on average, including among people who distrust fact-checkers, though trust moderates the effect on accuracy judgments.",
+        "concerns": "Master's thesis, not journal peer reviewed. Experiments are mostly online survey settings with a high proportion of labeled false content. Effects are on perceived accuracy and sharing intentions, not real-world behavior. Author's advisor is a leading researcher in this area, so the work may be pooled from the lab's own studies."
+      },
+      {
+        "title": "Client Challenge",
+        "url": "https://link.springer.com/content/pdf/10.1007/s11109-019-09533-0.pdf",
+        "snippet": "No page text returned; the title is a DOI-style filename. Per the search summary, this is a 2019 political science study measuring general warnings and fact-check tags on fake stories. Its findings were not retrieved.",
+        "domain": "springer.com",
+        "found_by": "Fact-check labels on social media posts reduce belief in misinformation",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content; JavaScript block page",
+        "main_point": "The page returned only a browser challenge message, so there is no usable content.",
+        "concerns": "The URL suggests a Political Behavior article from 2019, but the content cannot be assessed."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "Within these sources, the claim is reasonably supported for the narrow question of whether labels reduce belief in false headlines in online survey experiments. A pooled analysis of 21 experiments (~14,000-16,000 participants) with no-label controls shows roughly 30% lower belief in labeled false headlines, and effects persist among fact-checker skeptics. Support is weaker for real-world belief change, durability, and unlabeled content. Almost all the evidence traces to one research group (Martel & Rand), and several items are duplicates, press releases, or unverified snippets.",
+        "confidence": "moderate",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Pooled analysis of 21 randomized experiments (N\u224814,133) with no-label controls: warning labels cut belief in false headlines by nearly 30% and sharing intentions by nearly 25%.",
+          "source_ids": [
+            3,
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Effects persisted among people distrusting fact-checkers: ~20% belief reduction in the lowest-trust quartile, 12.9% at zero trust, and 16.7% lower sharing among the lowest-trust group. So the effect is not confined to people who already trust fact-checkers.",
+          "source_ids": [
+            3,
+            6,
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The thesis literature review concludes that prior work shows warning labels typically produce consistent beneficial effects, though magnitude varies with label, content and viewer features. A 2023 systematic review snippet is consistent with this but is unverified.",
+          "source_ids": [
+            6,
+            5
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "A snippet reports a similar ~25% drop in sharing, but it is unverified and likely derives from the same research.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Outcomes are self-reported accuracy ratings and sharing intentions on headlines in online surveys, with a high proportion of false items labeled. None measure real-world belief or behavior on actual feeds, so external validity is uncertain.",
+          "source_ids": [
+            6,
+            0,
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Trust moderates the effect: labels work less well for those who distrust fact-checkers (22% larger effect per trust point). Republicans report lower trust and rate labels as less effective, so benefits are uneven across groups.",
+          "source_ids": [
+            3,
+            4,
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Scalability caveat: human fact-checkers struggle to keep pace with content volume, so most misinformation may go unlabeled (snippet only, unverified).",
+          "source_ids": [
+            5
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Authors themselves note that most people see little misinformation, and raise the possibility that labels could backfire for some groups. Their data suggest this does not occur, but this is the authors' own test.",
+          "source_ids": [
+            0
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "University press release for a Nature Human Behaviour paper. The underlying design is strong (randomized, large N), but this is promotional secondary reporting."
+        },
+        {
+          "source_id": 1,
+          "note": "Duplicate of [0]; adds no independent evidence."
+        },
+        {
+          "source_id": 2,
+          "note": "Unverified search snippet with a filename title; minimal weight."
+        },
+        {
+          "source_id": 3,
+          "note": "Research digest with specific effect sizes; useful but secondary and relying on a single research group."
+        },
+        {
+          "source_id": 4,
+          "note": "Peer-reviewed survey (N=1,003) on perceived efficacy only. It does not measure actual belief change, so it bears on the claim only indirectly, though it shows partisan differences in perceived label efficacy."
+        },
+        {
+          "source_id": 5,
+          "note": "Unverified snippet of a systematic review (arXiv, possibly not peer reviewed). Potentially useful, but cannot be assessed."
+        },
+        {
+          "source_id": 6,
+          "note": "Master's thesis with meta-analysis; the most detailed source. Not journal peer reviewed, and the pooled studies likely come from the advisor's lab. Reports moderation on accuracy but not on sharing."
+        },
+        {
+          "source_id": 7,
+          "note": "Blocked page with no content; unusable."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Do labels work equally well for people who distrust fact-checkers?",
+          "positions": [
+            {
+              "position": "Labels significantly reduce belief and sharing even among the most distrusting.",
+              "source_ids": [
+                0,
+                3,
+                6
+              ]
+            },
+            {
+              "position": "Trust moderates efficacy for belief (larger effects at higher trust), and Republicans view labels as less effective.",
+              "source_ids": [
+                3,
+                4,
+                6
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "Both can be true: effects are smaller but nonzero at low trust. The thesis finds moderation for accuracy but not for sharing intentions, and [3] reports a larger trust-moderated effect on belief than on sharing. Perceived efficacy [4] is also a different measure from actual belief change."
+        },
+        {
+          "source_id_note": "",
+          "issue": "Does survey-experiment evidence establish that labels reduce belief in real-world settings?",
+          "positions": [
+            {
+              "position": "Randomized no-label controls at large scale give credible causal evidence of belief reduction.",
+              "source_ids": [
+                0,
+                3,
+                6
+              ]
+            },
+            {
+              "position": "The designs use headline ratings with many labeled false items; real-world exposure, volume and durability are untested.",
+              "source_ids": [
+                6,
+                5
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "They disagree about how far lab-style outcomes generalize, not about the observed effect."
+        }
+      ],
+      "unresolved_questions": [
+        "Do the effects last beyond the immediate exposure?",
+        "Do labels reduce belief in similar unlabeled false content, or does labeling some items make unlabeled false items seem more credible?",
+        "Do effects replicate in real platform environments and in independent labs, outside the US?",
+        "What do the pooled effects look like when the proportion of labeled false content is realistic?"
+      ],
+      "what_would_change_the_picture": [
+        "Independent field or platform-level studies showing no belief change in naturalistic feeds.",
+        "Evidence of backfire or implied-truth effects on unlabeled content at realistic labeling rates.",
+        "Replication of the pooled results by groups outside Martel and Rand's lab.",
+        "Access to the full systematic review [5] and the page behind [7], which could show contradictory findings."
+      ],
+      "limits_of_this_evidence_set": [
+        "Most sources trace back to a single research group's pooled experiments, so they are not independent confirmations.",
+        "Sources [0] and [1] are identical, and [2], [5] and [7] are unverified or unreadable, which leaves effectively two substantive evidence sources, [6] and [3].",
+        "No source measures real-world belief, long-term persistence, or the effect on unlabeled content.",
+        "Sample is US-only as far as the sources show.",
+        "The sources include no critical or null-result studies."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "Broadly supported in experiments: fact-check labels and corrections usually lower belief in specific false claims or perceived accuracy, at least in the short term. The effects are typically modest. They vary by label design, source trust, and the audience's politics. They can fade. Evidence for effects on real-world belief, and especially on sharing and behavior, is thinner and mixed. Side effects are documented, including an 'implied truth' effect on unlabeled posts and reactance among partisans. The claim holds as 'often, modestly, in controlled settings' but not as a universal statement about platform labels in the wild.",
+        "confidence": "moderate",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Online survey experiments, including meta-analyses of corrections, generally find that corrections reduce belief in the targeted false claim. Effects are usually small to moderate, and larger when the correction is clear and detailed.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Studies of 'disputed' or 'false' flags on headlines (for example Pennycook and colleagues, and Clayton and colleagues) find lower perceived accuracy of flagged items. Rated-false labels worked better than generic 'disputed' tags.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Cross-partisan studies suggest fact-check effects are fairly consistent across ideology. Corrections can work even on politically congenial falsehoods, and backfire effects are rare.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Platform-based field evidence, such as Twitter's warning labels and Community Notes studies, suggests some reduction in resharing or engagement for labeled posts. Community Notes studies report reduced reposting once notes are attached, though often after much of the spread has occurred.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Implied truth effect: labeling only some false posts can make unlabeled false posts seem more credible. Labeling can't cover everything at scale.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Persistence is questionable. Effects often decay within days to weeks, and the continued influence of misinformation can remain after correction. Lab exposure also differs from real feeds, where attention is brief.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Distrust of fact-checkers is polarized. Conservatives in the US often see labels as biased, which can reduce effects or cause reactance toward the platform. Labels on a post may also be less credible when the source is distrusted.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Belief reduction doesn't reliably translate into less sharing or changed attitudes and behavior. Corrections often change factual beliefs without shifting voting intentions or broader attitudes.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Timing and reach limits: labels often arrive after a post has gone viral, and fact-checks reach mostly people who already see them as credible. Real-world field evidence is sparse and mostly observational.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "Do effects in survey experiments generalize to real platforms?",
+          "positions": [
+            {
+              "position": "Experiments show consistent belief reductions, so labels likely work in practice.",
+              "source_ids": []
+            },
+            {
+              "position": "Artificial exposure, quick outcome measures, and lack of real social context limit generalization. Field effects may be much smaller.",
+              "source_ids": []
+            }
+          ],
+          "kind": "methodological",
+          "why": "Randomized lab-like studies have strong internal validity but weak ecological validity. Field data are mostly observational and have confounds."
+        },
+        {
+          "issue": "What counts as 'reducing belief'?",
+          "positions": [
+            {
+              "position": "Lower accuracy ratings of a specific false claim is enough.",
+              "source_ids": []
+            },
+            {
+              "position": "Meaningful reduction requires durable change, reduced sharing, or changed attitudes.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "Studies measure different outcomes (perceived accuracy, sharing intent, actual sharing, attitudes), which gives different answers."
+        },
+        {
+          "issue": "Are labels a worthwhile intervention compared with alternatives such as crowd notes, friction, or removal?",
+          "positions": [
+            {
+              "position": "Labels are a low-cost, speech-preserving measure.",
+              "source_ids": []
+            },
+            {
+              "position": "Labels risk perceived bias and incomplete coverage, so other tools may do better.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "Judgments depend on how one weighs free expression, platform responsibility, and perceived legitimacy of fact-checkers."
+        }
+      ],
+      "unresolved_questions": [
+        "How long do belief reductions last in realistic feed conditions?",
+        "How much does labeling change actual sharing, as opposed to stated intention?",
+        "How large is the implied truth effect outside experiments?",
+        "Do labels from crowd-based systems like Community Notes beat professional fact-check labels in trust and effect?",
+        "How do effects differ across countries and cultures, given that most studies are US-based?"
+      ],
+      "what_would_change_the_picture": [
+        "Large, preregistered field experiments on real platforms showing durable effects on belief and sharing, or the absence of them.",
+        "Platform data showing that labels arrive too late to matter, or that they reduce total exposure.",
+        "Evidence that implied-truth or reactance effects outweigh the benefits at scale.",
+        "Replications in more non-US populations."
+      ],
+      "limits_of_this_evidence_set": [
+        "No sources were consulted. This assessment comes from my general knowledge and may miss recent studies, including any since my knowledge cutoff.",
+        "I cite no specific studies or effect sizes, so the strength ratings are rough judgments, not quantitative syntheses.",
+        "The research literature is dominated by US online samples, which may not represent other settings."
+      ]
+    }
+  },
+  "seconds": 129.5
+}

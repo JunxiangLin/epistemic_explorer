@@ -1,0 +1,1673 @@
+{
+  "claim": "Deepfakes have significantly undermined public trust in video evidence",
+  "queries": [
+    {
+      "query": "Deepfakes have significantly undermined public trust in video evidence",
+      "angle": "claim as written"
+    },
+    {
+      "query": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media"
+    },
+    {
+      "query": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works"
+    },
+    {
+      "query": "deepfakes less harmful than feared misinformation evidence shallow fakes cheapfakes more common than AI-generated",
+      "angle": "Evidence AGAINST: deepfakes' actual prevalence and impact vs. low-tech manipulation; overstated threat"
+    },
+    {
+      "query": "systematic review deepfake detection human ability and effects on belief and trust in media",
+      "angle": "Systematic reviews / meta-analyses: synthesized findings on human detection, belief, and trust effects"
+    },
+    {
+      "query": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern"
+    },
+    {
+      "query": "fact-check explainer do deepfakes erode trust in video evidence debate courts journalism methodological critique of survey and lab studies",
+      "angle": "Critiques and debate mapping: methodological limits (lab artificiality, self-report, priming), plus explainers and legal/journalistic perspectives on the evidentiary question"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Deepfakes in Misinformation and Public Trust",
+      "url": "https://mason.gmu.edu/~hchoi46/Deepfakes.html",
+      "snippet": "Covers how deepfakes feed misinformation and affect public trust. Listed as a general overview.",
+      "domain": "gmu.edu",
+      "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Cites Vaccari & Chadwick 2020 and Maras & Alexandrou 2019 in a short personal/academic webpage",
+      "main_point": "Deepfake exposure reduces trust in legitimate media and threatens the reliability of audiovisual evidence, including in courts.",
+      "concerns": "Student/personal page with brief secondhand citations; overstates (e.g. 'no courts left with reliable mechanisms'); Vaccari & Chadwick findings are about uncertainty and reduced news trust, not broad collapse of trust in video."
+    },
+    {
+      "title": "Bogaard 2025 AI generated media and the erosion",
+      "url": "https://cris.maastrichtuniversity.nl/ws/files/285765401/Bogaard-2025-AI_generated-media-and-the-erosion.pdf",
+      "snippet": "A 2025 Maastricht University paper on AI-generated media and erosion of trust. The search summary says it also addresses trust in legal evidence, but its findings were not seen.",
+      "domain": "maastrichtuniversity.nl",
+      "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_basis": "Snippet only; title and summary suggest a 2025 academic paper on AI media and trust erosion, findings not seen",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "main_point": "A 2025 Maastricht paper apparently examines AI-generated media and erosion of trust, including legal evidence, but its conclusions are unknown.",
+      "concerns": "No content visible; stance cannot be determined; quality rated conservatively."
+    },
+    {
+      "title": "How Deepfakes Fuel Conspiracy Theories",
+      "url": "https://spectrum.ieee.org/deepfake-2666142928",
+      "snippet": "IEEE Spectrum article on deepfakes. The title alone does not show its specific claims.",
+      "domain": "ieee.org",
+      "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports a PLoS ONE study analyzing 1,392 tweets on Russo-Ukrainian war deepfakes, with expert comment",
+      "main_point": "Deepfake presence fuels doubt and conspiracy claims, with genuine videos accused of being fake more than five times as often as real deepfakes were identified, though effects on trust are not fully understood.",
+      "concerns": "Underlying study is limited to one platform, one conflict, and qualitative tweet analysis; it shows skepticism rather than measured trust change; an expert notes trust in verified sources might rise."
+    },
+    {
+      "title": "The biggest threat of deepfakes isn\u2019t the deepfakes themselves",
+      "url": "https://www.technologyreview.com/2019/10/10/132667/the-biggest-threat-of-deepfakes-isnt-the-deepfakes-themselves/",
+      "snippet": "MIT Technology Review piece arguing the bigger danger is the erosion of trust that deepfakes enable, not the fakes alone. It mentions the 2018 Gabon video of President Ali Bongo as a case study.",
+      "domain": "technologyreview.com",
+      "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalism citing the Deeptrace report, the Gabon case, and expert interviews (Ajder, Gregory, Ovadya, Paris)",
+      "main_point": "The idea of deepfakes, more than actual deepfakes, erodes trust by letting real video be dismissed as fake, as in Gabon and in activists' concerns about evidence of police violence.",
+      "concerns": "2019 article; relies on anecdotes and expert opinion; the Gabon video's role in the coup is contested; shows the threat is mostly potential rather than measured public trust decline."
+    },
+    {
+      "title": "Berkeley Talks: The erosion of shared reality in the age of deepfakes",
+      "url": "https://news.berkeley.edu/?p=138816",
+      "snippet": "Berkeley News feature on how deepfakes may erode a shared sense of reality.",
+      "domain": "berkeley.edu",
+      "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "other",
+      "evidence_basis": "University news summary and transcript of a lecture by Hany Farid, referencing his research on human detection ability",
+      "main_point": "Farid argues realistic, easily available deepfakes are undermining trust in what people see online, since humans detect AI content only slightly better than chance.",
+      "concerns": "Lecture and podcast for a general audience; Farid co-founded a deepfake detection company (GetReal Security), a possible conflict; the study data are not shown; detection ability is not the same as measured trust in video."
+    },
+    {
+      "title": "Social Challenges",
+      "url": "https://mason.gmu.edu/~hchoi46/Social.html",
+      "snippet": "Companion page from the same GMU site on the social challenges deepfakes create.",
+      "domain": "gmu.edu",
+      "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Student/academic web page citing Vaccari & Chadwick (2020) and Brundage et al. (2018); no original data",
+      "main_point": "Argues deepfakes erode institutional trust, including in courts and audiovisual evidence, contributing to a post-truth environment.",
+      "concerns": "Secondary page of unclear authorship; speculative extrapolation from media-trust findings to judicial trust; Vaccari & Chadwick found uncertainty and reduced trust in news rather than broad distrust of video evidence; overreach."
+    },
+    {
+      "title": "Undermining Trust in Audiovisual Evidence",
+      "url": "https://mason.gmu.edu/~hchoi46/Undermining.html",
+      "snippet": "Argues that the psychological side of deepfakes, including effects on judges and courts, may be the more serious security challenge. The title is truncated.",
+      "domain": "gmu.edu",
+      "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Argument citing Chesney & Citron (2019) 'liar's dividend'; no empirical data",
+      "main_point": "Deepfakes both persuade fact-finders with fabricated video and let guilty parties dismiss genuine recordings, threatening confidence in audiovisual evidence.",
+      "concerns": "Conceptual and speculative; describes a threat rather than demonstrating actual trust decline; unclear authorship; no empirical evidence."
+    },
+    {
+      "title": "Behind the Deepfake: 8% Create; 90% Concerned. Surveying public exposure to and perceptions of deepfakes in the UK",
+      "url": "https://arxiv.org/pdf/2407.05529",
+      "snippet": "Survey of UK public exposure to and perceptions of deepfakes. Per the title, it reports that 8% of respondents create deepfakes and 90% are concerned about them. Snippet from search was otherwise limited to the title.",
+      "domain": "arxiv.org",
+      "found_by": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title only: UK public survey (8% create, 90% concerned); full text unavailable",
+      "main_point": "A UK survey reportedly finds widespread concern about deepfakes, suggesting public worry but not directly measuring trust in video evidence.",
+      "concerns": "Only title seen; concern is not the same as lost trust in video evidence; preprint status and methodology unknown."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12047760/",
+      "snippet": "Critical scoping review of deepfake persuasion research. Per the search summary, early studies often produced inconclusive findings on whether deepfake exposure has uniquely persuasive effects, and the 'liar's dividend' concern is discussed but not yet well measured.",
+      "domain": "nih.gov",
+      "found_by": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser check interstitial",
+      "main_point": "The page returned only a bot-check message, so nothing is assessable about deepfakes or trust.",
+      "concerns": "No content available."
+    },
+    {
+      "title": "s41598-023-39944-3 (Scientific Reports article)",
+      "url": "https://www.nature.com/articles/s41598-023-39944-3.pdf",
+      "snippet": "Nature Scientific Reports article returned by the search. The search did not return its content, so I can't say what it finds about deepfakes or trust.",
+      "domain": "nature.com",
+      "found_by": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "No content retrieved; only the article ID and journal are known",
+      "main_point": "Content was not available, so the article's findings on deepfakes and trust cannot be determined.",
+      "concerns": "Nothing can be judged beyond venue; relevance is a guess."
+    },
+    {
+      "title": "The Negative Consequences of Informing Voters about Deepfakes: Evidence from Two Survey Experiments",
+      "url": "https://isps.yale.edu/research/publications/isps22-39-0",
+      "snippet": "Yale ISPS publication page, likely the Ternovski, Kalla and Aronow study. Per the search summary, two online survey experiments found that general deepfake warnings did not improve detection but made participants more likely to believe the videos they watched were authentic.",
+      "domain": "yale.edu",
+      "found_by": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Two online survey experiments published in Journal of Online Trust and Safety; abstract only visible",
+      "main_point": "Informing people about deepfakes didn't improve their detection of manipulated videos but made them more likely to call videos fake, even real ones, so deepfake awareness can erode trust in real video, although deepfakes themselves have minimal persuasive effects.",
+      "concerns": "Only the abstract is available. The experiments are online and about political videos. They show that awareness of deepfakes erodes trust, not that deepfakes themselves have eroded it. The authors say prior research found minimal direct effects of deepfakes, so the support for the claim is partial."
+    },
+    {
+      "title": "Is Seeing Believing? Evaluating Human Sensitivity to Synthetic Video",
+      "url": "https://arxiv.org/html/2603.13846v2",
+      "snippet": "arXiv HTML version of paper 2603.13846v2. The search returned only the license line, so the study's content and findings are unknown from this result.",
+      "domain": "arxiv.org",
+      "found_by": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Three preregistered online between-subjects experiments with open data on OSF; arXiv preprint, not peer-reviewed; sample sizes not visible in the excerpt",
+      "main_point": "Video distortions and deepfake artifacts lowered perceived message credibility and source vividness but left learning largely unaffected, which suggests deepfake artifacts can undermine credibility in subtle ways.",
+      "concerns": "It is a preprint. It tests artifact-laden stimuli in the lab, not public trust in video evidence in general. The effects are described as subtle. The intro states the threat to video integrity as a premise."
+    },
+    {
+      "title": "arxiv.org (arXiv 2603.13846v2 PDF)",
+      "url": "https://arxiv.org/pdf/2603.13846v2",
+      "snippet": "PDF of the same arXiv paper, 2603.13846v2. The search did not return its content, so I can't confirm its topic or findings.",
+      "domain": "arxiv.org",
+      "found_by": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; snippet only, apparently the PDF of the same arXiv paper as document 11",
+      "main_point": "This is the PDF version of arXiv 2603.13846v2, but its content could not be confirmed and it adds nothing beyond document 11.",
+      "concerns": "No retrievable content. It duplicates document 11."
+    },
+    {
+      "title": "2025 Natalie Ringdahl (UCI Political Science thesis)",
+      "url": "https://www.polisci.uci.edu/files/docs/theses/2024-25/2025_natalie_ringdahl.pdf",
+      "snippet": "UC Irvine political science thesis from 2024-25. The search did not return its content, so I can't confirm whether it studies deepfake exposure and trust.",
+      "domain": "uci.edu",
+      "found_by": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; snippet only (undergraduate thesis listing)",
+      "main_point": "A UC Irvine political science thesis from 2025 whose topic and findings could not be confirmed.",
+      "concerns": "No visible content. It is probably an undergraduate thesis. Its relevance is unknown."
+    },
+    {
+      "title": "Cognitive Science Society proceedings article 49844",
+      "url": "https://journalpub.escholarship.org/cognitivesciencesociety/article/49844/galley/37806/download",
+      "snippet": "Cognitive Science Society paper returned by the search. Per the search summary, a recent HCI-related study reports that video distortions and deepfake artifacts can reduce credibility, though it is unclear whether this is the exact paper.",
+      "domain": "escholarship.org",
+      "found_by": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "No content available; snippet only. Search summary hints it may be the same study as document 11",
+      "main_point": "A Cognitive Science Society proceedings paper that may report that video distortions and deepfake artifacts reduce credibility, but this is unconfirmed.",
+      "concerns": "Its identity and content are uncertain. It may duplicate document 11."
+    },
+    {
+      "title": "Watch out for false claims of deepfakes, and actual deepfakes, this election year",
+      "url": "https://www.brookings.edu/articles/watch-out-for-false-claims-of-deepfakes-and-actual-deepfakes-this",
+      "snippet": "Brookings reports that, in most cases, it finds no evidence of a liar's dividend for scandals shown via video, in contrast to the effect seen for text-based scandals.",
+      "domain": "brookings.edu",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Authors' summary of their own survey experiments (15,000+ US adults, five studies 2020-2022) plus general commentary",
+      "main_point": "Politicians' false claims of misinformation gain them support for text-reported scandals but mostly not for video, and trust in media was not reduced, which suggests video evidence has held up so far, though deepfake awareness may change that.",
+      "concerns": "Think-tank summary of the authors' own research. Experimental vignettes, not measures of real-world trust. Reports mostly null effects for video. The claim that deepfakes have been used in coups and elections is asserted with little sourcing in the excerpt. Text is truncated."
+    },
+    {
+      "title": "Watch out for false claims of deepfakes, and actual deepfakes, this election year",
+      "url": "https://brookings.edu/articles/watch-out-for-false-claims-of-deepfakes-and-actual-deepfakes-this-election-year",
+      "snippet": "Alternate URL for the same Brookings article (election-year version). The search result gave no separate page content beyond the title.",
+      "domain": "brookings.edu",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Authors' summary of their own survey experiments (15,000+ US adults, five studies 2020-2022) plus general commentary",
+      "main_point": "Politicians' false claims of misinformation gain them support for text-reported scandals but mostly not for video, and trust in media was not reduced, which suggests video evidence has held up so far, though deepfake awareness may change that.",
+      "concerns": "Duplicate of Document 15 (different URL form). Same limits: self-reported research summary, vignette experiments, truncated text."
+    },
+    {
+      "title": "Grohmann Halle Appel 2026 Preprint",
+      "url": "https://www.mcm.uni-wuerzburg.de/fileadmin/06110000/2026/Grohmann__Halle___Appel_2026__Preprint_.pdf",
+      "snippet": "A 2026 preprint reporting that false deepfake claims by politicians pay a liar's dividend for video, via higher perceived leadership ability, with the effect running through higher misidentification of the video as fake. Not yet peer-reviewed.",
+      "domain": "uni-wuerzburg.de",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet describing a 2026 preprint on false deepfake claims and perceived video authenticity; methods not visible",
+      "main_point": "A preprint reports that false deepfake claims by politicians pay a liar's dividend even for video, with the effect driven by viewers misidentifying real videos as fake.",
+      "concerns": "Not peer-reviewed. Only a snippet is available, so sample and methods are unknown. Experimental setting, not real-world trust. Source type is a preprint, so it is not truly peer-reviewed."
+    },
+    {
+      "title": "The Liar\u2019s Dividend: Can Politicians Claim Misinformation to Evade Accountability?",
+      "url": "https://www.cambridge.org/core/product/687FEE54DBD7ED0C96D72B26606AA073/core-reader",
+      "snippet": "Cambridge Core reader view of the American Political Science Review article on the liar's dividend. The search result gave no page content beyond the title.",
+      "domain": "cambridge.org",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Five pre-registered survey experiments, n over 15,000 US adults, text and video treatments of real scandals",
+      "main_point": "False misinformation claims pay a liar's dividend mainly for text-reported scandals, only inconsistently for video, and do not reliably reduce belief in the scandal or trust in the media.",
+      "concerns": "Vignette experiments with real scandals, which limits real-world generalization. The authors report deviations from their pre-analysis plan. Video was tested in only two studies. Only about trust in media, not video evidence in general. Excerpt truncated."
+    },
+    {
+      "title": "ijoc.org (article download)",
+      "url": "https://ijoc.org/index.php/ijoc/article/download/28123/5618/115348",
+      "snippet": "Download link for an article hosted on ijoc.org. The search result gave no page content beyond the URL, so its topic was not confirmed.",
+      "domain": "ijoc.org",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available beyond the URL",
+      "main_point": "Only a download link is available and the topic could not be confirmed.",
+      "concerns": "No content, so it cannot be assessed."
+    },
+    {
+      "title": "The Liar\u2019s Dividend: Can Politicians Claim Misinformation to Evade Accountability?",
+      "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/liars-dividend-can-politicians-claim-misinformation-to-evade-accountability/687FEE54DBD7ED0C96D72B26606AA073",
+      "snippet": "American Political Science Review article with five pre-registered experiments and over 15,000 American adults. False misinformation claims pay a liar's dividend, primarily for text-format scandals, and are largely ineffective against video evidence.",
+      "domain": "cambridge.org",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Five pre-registered survey experiments, over 15,000 US adults, text and video scandal treatments (APSR)",
+      "main_point": "False claims of misinformation yield a liar's dividend mainly against text-based scandals, while video evidence is largely resistant, and these claims generally did not reduce trust in media.",
+      "concerns": "Experimental US-only samples; deviations from pre-registration disclosed; tests politician rebuttals rather than general trust in video; snippet truncated."
+    },
+    {
+      "title": "liars dividend can politicians claim misinformation to evade accountability (PDF)",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/687FEE54DBD7ED0C96D72B26606AA073/S0003055423001454a.pdf/liars_dividend_can_politicians_claim_misinformation_to_evade_accountability.pdf",
+      "snippet": "PDF of the same APSR article. The search result gave no page content beyond the title, so the snippet is drawn from the APSR abstract summary above.",
+      "domain": "cambridge.org",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "PDF of the APSR article, but only the title was available; no content visible",
+      "main_point": "This is the PDF of the Liar's Dividend APSR article, whose findings are covered in Document 20.",
+      "concerns": "No content available; duplicate of Document 20; quality scored conservatively."
+    },
+    {
+      "title": "Deepfakes, Elections, and Shrinking the Liar\u2019s Dividend",
+      "url": "https://www.brennancenter.org/index.php/our-work/research-reports/deepfakes-elections-and-shrinking-liars-dividend",
+      "snippet": "Brennan Center research report on deepfakes, elections, and the liar's dividend. The search result gave no page content beyond the title.",
+      "domain": "brennancenter.org",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_basis": "Policy essay citing a YouGov poll, legal theory (Chesney and Citron), news reports, court anecdotes, and a forthcoming study",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "main_point": "Awareness of deepfakes lets public figures falsely claim real footage is fake, which can erode trust in audiovisual evidence, though norms, provenance technology and public education can reduce this.",
+      "concerns": "Largely theoretical and anecdotal on actual erosion of trust; think-tank policy perspective; snippet truncated."
+    },
+    {
+      "title": "academic.oup.com",
+      "url": "https://academic.oup.com/ijpor/article/36/1/edae004/7617425",
+      "snippet": "No snippet returned by the search; only the domain was given as the title.",
+      "domain": "oup.com",
+      "found_by": "deepfakes less harmful than feared misinformation evidence shallow fakes cheapfakes more common than AI-generated",
+      "angle": "Evidence AGAINST: deepfakes' actual prevalence and impact vs. low-tech manipulation; overstated threat",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "No content available; only the domain and a URL for an International Journal of Public Opinion Research article",
+      "main_point": "No usable content, so the document's position can't be determined.",
+      "concerns": "No snippet; can't assess relevance or stance."
+    },
+    {
+      "title": "Why Fake Video, Audio May Not Be As Powerful In Spreading Disinformation As Feared",
+      "url": "https://www.npr.org/2020/05/07/851689645/why-fake-video-audio-may-not-be-as-powerful-in-spreading-disinformation-as-feare",
+      "snippet": "No snippet returned by the search. Title suggests an NPR report that fake video and audio may spread disinformation less effectively than feared.",
+      "domain": "npr.org",
+      "found_by": "deepfakes less harmful than feared misinformation evidence shallow fakes cheapfakes more common than AI-generated",
+      "angle": "Evidence AGAINST: deepfakes' actual prevalence and impact vs. low-tech manipulation; overstated threat",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Title only; likely NPR news reporting, but no content was visible",
+      "main_point": "The title suggests fake video and audio may be less powerful at spreading disinformation than feared, which would cut against the claim.",
+      "concerns": "No text available; stance inferred from the title alone; the piece dates from 2020."
+    },
+    {
+      "title": "Deepfakes Aren't the Disinformation Threat They're Made Out to Be",
+      "url": "https://www.rand.org/pubs/commentary/2023/12/deepfakes-arent-the-disinformation-threat-theyre-made",
+      "snippet": "No snippet returned by the search. Title suggests a RAND commentary arguing deepfakes are overstated as a disinformation threat.",
+      "domain": "rand.org",
+      "found_by": "deepfakes less harmful than feared misinformation evidence shallow fakes cheapfakes more common than AI-generated",
+      "angle": "Evidence AGAINST: deepfakes' actual prevalence and impact vs. low-tech manipulation; overstated threat",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "RAND commentary citing a MIT Media Lab study, CREST research, and examples (Israel-Hamas, Slovakia, Russia Today)",
+      "main_point": "Deepfakes are less of a disinformation threat than feared because cheaper media works better, humans often spot fakes, and people engage with fakes for narrative reasons.",
+      "concerns": "Commentary, not primary research; focuses on deception/disinformation rather than trust in video evidence; acknowledges Slovakia audio case; snippet truncated."
+    },
+    {
+      "title": "Yes, deepfakes can make people believe in misinformation \u2014 but no more than less-hyped ways of lying",
+      "url": "https://www.niemanlab.org/2021/01/yes-deepfakes-can-make-people-believe-in-misinformation-but-no-more-than-less-hyped-ways-of-lying/",
+      "snippet": "No snippet returned by the search. URL slug suggests a Nieman Lab piece saying deepfakes mislead people no more than less-hyped forms of lying.",
+      "domain": "niemanlab.org",
+      "found_by": "deepfakes less harmful than feared misinformation evidence shallow fakes cheapfakes more common than AI-generated",
+      "angle": "Evidence AGAINST: deepfakes' actual prevalence and impact vs. low-tech manipulation; overstated threat",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports a preprint experiment (n=5,750 nationally representative, two experiments) by Barari, Lucas, Munger",
+      "main_point": "Deepfake videos convinced people of fabricated scandals at high rates but no more than text or audio, so deepfakes are not uniquely powerful.",
+      "concerns": "Secondary reporting of a non-peer-reviewed preprint; measures belief in false content, not general trust in video; the study found nearly 50% were convinced, which partly supports concern; single impersonated target (Warren)."
+    },
+    {
+      "title": "Deepfakes pose a particular threat, but they are not as dangerous as you think",
+      "url": "https://irishtimes.com/business/2024/06/27/deepfakes-pose-a-particular-threat-but-they-are-not-as-dangerous-as-you-think",
+      "snippet": "No snippet returned by the search. Title is the only description available.",
+      "domain": "irishtimes.com",
+      "found_by": "deepfakes less harmful than feared misinformation evidence shallow fakes cheapfakes more common than AI-generated",
+      "angle": "Evidence AGAINST: deepfakes' actual prevalence and impact vs. low-tech manipulation; overstated threat",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Financial Times opinion/analysis citing WEF survey, India election observations, incidents database, Shukla and Schneier",
+      "main_point": "Deepfakes have so far caused less political damage than feared, though the real danger is people distrusting trustworthy content and criminal misuse like fraud and explicit images.",
+      "concerns": "Opinion piece with limited data; notes the 'liar's dividend' risk without evidence; relies on absence of scandals as evidence."
+    },
+    {
+      "title": "edepot.wur.nl",
+      "url": "https://edepot.wur.nl/678983",
+      "snippet": "No snippet returned by the search; only the domain was given as the title.",
+      "domain": "wur.nl",
+      "found_by": "deepfakes less harmful than feared misinformation evidence shallow fakes cheapfakes more common than AI-generated",
+      "angle": "Evidence AGAINST: deepfakes' actual prevalence and impact vs. low-tech manipulation; overstated threat",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a domain name",
+      "main_point": "No content is available to assess.",
+      "concerns": "No snippet or text; cannot evaluate."
+    },
+    {
+      "title": "Human Performance in Deepfake Detection: A Systematic Review (Somoray, Miller & Holmes, 2025, PDF)",
+      "url": "https://researchonline.jcu.edu.au/86542/1/Somoray%2C%20Miller%20%26%20Holmes%2C%202025.%20HB%26ET.pdf",
+      "snippet": "Per the search summary (page not opened): reviews 40 studies; detection accuracy varies widely, with some studies showing humans outperforming AI and others the reverse; interventions to improve detection gave mixed results.",
+      "domain": "jcu.edu.au",
+      "found_by": "systematic review deepfake detection human ability and effects on belief and trust in media",
+      "angle": "Systematic reviews / meta-analyses: synthesized findings on human detection, belief, and trust effects",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Systematic review of 40 studies on human deepfake detection (per search summary only)",
+      "main_point": "Human ability to detect deepfakes varies widely across studies, with mixed results on whether people or AI do better and on whether interventions help.",
+      "concerns": "Only a snippet was seen; it addresses detection accuracy rather than public trust directly; quality rating kept conservative."
+    },
+    {
+      "title": "Human Behavior and Emerging Technologies (Jan 2025)",
+      "url": "https://doaj.org/article/4dac2c82aaf54b88bf3d50ba9520a877",
+      "snippet": "DOAJ index entry for the Jan 2025 Human Behavior and Emerging Technologies article on human performance in deepfake detection (same work as the Somoray, Miller & Holmes review). Page not opened.",
+      "domain": "doaj.org",
+      "found_by": "systematic review deepfake detection human ability and effects on belief and trust in media",
+      "angle": "Systematic reviews / meta-analyses: synthesized findings on human detection, belief, and trust effects",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "DOAJ index entry only; snippet, page not opened",
+      "main_point": "Index listing for the systematic review on human deepfake detection performance, with no content of its own.",
+      "concerns": "Only a catalog stub; no findings; duplicates the review in documents 31-33. Does not address trust directly."
+    },
+    {
+      "title": "Human Performance in Deepfake Detection: A Systematic Review",
+      "url": "https://researchonline.jcu.edu.au/86542/",
+      "snippet": "James Cook University research repository record for the Somoray, Miller & Holmes systematic review of human deepfake detection performance. Page not opened.",
+      "domain": "jcu.edu.au",
+      "found_by": "systematic review deepfake detection human ability and effects on belief and trust in media",
+      "angle": "Systematic reviews / meta-analyses: synthesized findings on human detection, belief, and trust effects",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Systematic review of 40 studies from 30 records across five databases through Dec 2023",
+      "main_point": "Human ability to detect deepfakes varies widely and is influenced by person and stimulus factors, with mixed intervention results, implying humans are fallible detectors but not establishing a loss of public trust.",
+      "concerns": "Measures detection accuracy, not trust in video evidence; narrative synthesis, heterogeneous metrics prevent pooling; abstract only shown here; indirect link to claim."
+    },
+    {
+      "title": "Human Performance in Deepfake Detection: A Systematic Review",
+      "url": "https://portfolio.jcu.edu.au/publications/JCU259652",
+      "snippet": "JCU portfolio publication record for the human performance in deepfake detection systematic review. Page not opened.",
+      "domain": "jcu.edu.au",
+      "found_by": "systematic review deepfake detection human ability and effects on belief and trust in media",
+      "angle": "Systematic reviews / meta-analyses: synthesized findings on human detection, belief, and trust effects",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Institutional repository record of the systematic review (40 studies, 5 databases)",
+      "main_point": "Same review: human deepfake detection accuracy is inconsistent and context-dependent, with potential for human-AI collaboration.",
+      "concerns": "Duplicate of document 31 (abstract/metadata only); does not measure trust; indirect relevance."
+    },
+    {
+      "title": "Human Performance in Deepfake Detection: A Systematic Review",
+      "url": "https://library.kab.ac.ug/Record/doaj-art-4dac2c82aaf54b88bf3d50ba9520a877/Description",
+      "snippet": "Library catalogue description record for the same systematic review, indexed from DOAJ. Page not opened.",
+      "domain": "ac.ug",
+      "found_by": "systematic review deepfake detection human ability and effects on belief and trust in media",
+      "angle": "Systematic reviews / meta-analyses: synthesized findings on human detection, belief, and trust effects",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Library catalog record reproducing the abstract of the systematic review",
+      "main_point": "Same review abstract: detection accuracy varies widely and interventions give mixed results.",
+      "concerns": "Duplicate record of the same work; catalog copy only; does not measure public trust."
+    },
+    {
+      "title": "press.um.si",
+      "url": "https://press.um.si/index.php/ump/catalog/view/1089/1669/6121",
+      "snippet": "Per the search summary (page not opened): a book chapter arguing that individual differences such as political orientation, trust in institutions, and media literacy shape how people interpret the same deepfake.",
+      "domain": "um.si",
+      "found_by": "systematic review deepfake detection human ability and effects on belief and trust in media",
+      "angle": "Systematic reviews / meta-analyses: synthesized findings on human detection, belief, and trust effects",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Search summary of a book chapter; page not opened; argument about individual differences",
+      "main_point": "Interpretation of the same deepfake differs by political orientation, institutional trust and media literacy, suggesting effects on trust are uneven rather than uniform.",
+      "concerns": "Snippet only, with unverified secondhand description; no visible data; book chapter with unclear methods."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12047760/",
+      "snippet": "Per the search summary (page not opened): scoping review of whether viewing deepfakes changes beliefs, memories, and behaviour; notes people overestimate their ability to spot deepfakes and that real media labelled as deepfake was the most frequent related misinformation type.",
+      "domain": "nih.gov",
+      "found_by": "systematic review deepfake detection human ability and effects on belief and trust in media",
+      "angle": "Systematic reviews / meta-analyses: synthesized findings on human detection, belief, and trust effects",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only a browser-check interstitial page; no article content visible",
+      "main_point": "The page is a bot-check placeholder with no content to assess.",
+      "concerns": "No content available; cannot evaluate."
+    },
+    {
+      "title": "Computers in Human Behavior Reports (Dec 2024)",
+      "url": "https://doaj.org/article/a2803c8a1b9441458f000fd0fe82ea47",
+      "snippet": "DOAJ index entry for a December 2024 Computers in Human Behavior Reports article. The search summary did not describe its content; page not opened.",
+      "domain": "doaj.org",
+      "found_by": "systematic review deepfake detection human ability and effects on belief and trust in media",
+      "angle": "Systematic reviews / meta-analyses: synthesized findings on human detection, belief, and trust effects",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "DOAJ index entry only; no content described or opened",
+      "main_point": "Only a bare index entry for a Dec 2024 journal article is available, with no stated content on deepfakes or trust.",
+      "concerns": "No content visible; relevance unknown; cannot judge."
+    },
+    {
+      "title": "Can you trust your social media feed? UK public concerned about AI content and misinformation",
+      "url": "https://yougov.com/en-gb/articles/49550-labelling-ai-generated-digitally-altered-content-misinformation-2024-research",
+      "snippet": "YouGov UK 2024 research on labelling AI-generated and digitally altered content. Per the search summary, 48% would distrust the accuracy of AI-content labelling and 19% would trust it. Search returned no further page text to confirm the figures.",
+      "domain": "yougov.com",
+      "found_by": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "industry",
+      "evidence_basis": "YouGov online survey, n=2,128 UK adults, weighted nationally representative, May 2024",
+      "main_point": "Most UK adults worry about the trustworthiness of online content including AI-generated and altered media, but the survey does not specifically measure trust in video evidence or deepfakes.",
+      "concerns": "Measures general concern, not trust in video evidence; self-reported; deepfake link is a brief editorial remark; labelling-focused."
+    },
+    {
+      "title": "Can you trust your social media feed? UK public concerned about AI content and misinformation",
+      "url": "https://business.yougov.com/content/49550-labelling-ai-generated-digitally-altered-content-misinformation-2024-research",
+      "snippet": "Same YouGov 2024 study, business-site version. Search returned only the title, so no independent description of its content is available here.",
+      "domain": "yougov.com",
+      "found_by": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "industry",
+      "evidence_basis": "YouGov online survey, n=2,128 UK adults, weighted nationally representative, May 2024",
+      "main_point": "Most UK adults worry about the trustworthiness of online content including AI-generated and altered media, but the survey does not specifically measure trust in video evidence or deepfakes.",
+      "concerns": "Duplicate of doc 37; measures general concern, not trust in video evidence; self-reported."
+    },
+    {
+      "title": "Copyleaks Research: 82% Admit They\u2019ve Mistaken AI Images for Real \u2013 and Public Trust Is Crumbling",
+      "url": "https://copyleaks.com/blog/copyleaks-research-ai-images-and-crumbling-public-trust",
+      "snippet": "Vendor survey (Copyleaks, US online panel, October 2025, about 3,800 adults). Per the search summary, 51% suspect they see fake images daily and 61% say AI-generated videos should carry clear labels or watermarks.",
+      "domain": "copyleaks.com",
+      "found_by": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_basis": "Copyleaks online panel survey of 3,829 US adults, Oct 2025",
+      "evidence_quality": 2,
+      "source_type": "industry",
+      "main_point": "A vendor survey reports that most US adults have mistaken AI images for real and say their confidence in media and institutions has dropped due to AI content.",
+      "concerns": "Vendor sells AI detection, so it has a conflict of interest; online panel with limited methods shown; focuses on images, not video; leading or self-reported items (82% figures); marketing tone."
+    },
+    {
+      "title": "UK public views misinformation as more concerning than AI-generated content",
+      "url": "https://marketingweek.com/uk-misinformation-ai",
+      "snippet": "Marketing Week article reporting that UK respondents rank misinformation as a bigger concern than AI-generated content. Search returned only the title and URL; no further text was available to confirm details.",
+      "domain": "marketingweek.com",
+      "found_by": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Snippet only; title reports a UK survey but no details available",
+      "main_point": "UK respondents reportedly rank misinformation as a bigger concern than AI-generated content.",
+      "concerns": "No text available; cannot verify methods. Does not address trust in video evidence specifically; if anything suggests AI content is a lesser concern."
+    },
+    {
+      "title": "U.S. adults worry AI deepfakes 2025",
+      "url": "https://www.statista.com/statistics/1470834/us-adults-fear-of-artificial-intelligence-deepfakes",
+      "snippet": "Statista statistic on how US adults feel about AI deepfakes. Search returned only the title and URL; no figures were included in the results.",
+      "domain": "statista.com",
+      "found_by": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Statista survey listing (Aug 2023 and Mar 2025); only metadata visible, no results shown",
+      "main_point": "Statista tracks US adults' concern about AI video and audio deepfakes spreading, but the snippet gives no figures.",
+      "concerns": "No data visible; concern about deepfakes is not the same as lost trust in video evidence; paywalled."
+    },
+    {
+      "title": "Behind the Deepfake: 8% Create; 90% Concerned Surveying public exposure to and perceptions of deepfakes in the UK",
+      "url": "https://arxiv.org/html/2407.05529v1",
+      "snippet": "Academic study (arXiv 2407.05529) of deepfake attitudes in UK, Australia and NZ, using 2019 data. Per the search summary, most respondents were concerned deepfakes could erode trust in information and manipulate opinion, while most still trusted audiovisual content online.",
+      "domain": "arxiv.org",
+      "found_by": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Nationally representative survey of 1,403 UK adults, methods shown (arXiv preprint)",
+      "main_point": "Most UK adults (90%) are concerned about deepfakes and over 90% fear they increase distrust in information, but exposure to harmful deepfakes is low (about 15%) and most people still trust online audiovisual content.",
+      "concerns": "Preprint, not yet peer reviewed; self-reported exposure and attitudes; the finding that people remain trustful of audiovisual content cuts against the claim of significant undermining of trust."
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2407.05529v1",
+      "snippet": "PDF version of the same arXiv study (2407.05529v1). Search returned only the domain name as title; the content matches the HTML version above.",
+      "domain": "arxiv.org",
+      "found_by": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "PDF of the same arXiv survey study; only the domain name was available, and content is said to match document 42",
+      "main_point": "Same UK deepfake survey as document 42: high concern but low exposure and continued trust in online audiovisual content.",
+      "concerns": "Duplicate of document 42; snippet only, so quality is rated conservatively."
+    },
+    {
+      "title": "The origin of public concerns over AI supercharging misinformation in the 2024 U.S. presidential election",
+      "url": "https://misinforeview.hks.harvard.edu/?p=14073",
+      "snippet": "Harvard Kennedy School Misinformation Review page. Search returned only a generic title, so its topic could not be confirmed from the results.",
+      "domain": "harvard.edu",
+      "found_by": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Peer-reviewed survey of 1,000 US adults (Aug 2023, via Dynata) with regression analysis",
+      "main_point": "83% of US adults worry about AI spreading election misinformation, but the worry is linked to TV news consumption and not to direct AI experience, and it is unclear whether the worry is warranted.",
+      "concerns": "Measures concern about AI misinformation, not trust in video evidence; the opt-in panel is not probability-based; the survey predates the election, and the authors suggest the concern may be driven by media sensationalism."
+    },
+    {
+      "title": "The continued influence of AI-generated deepfake videos despite transparency warnings",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12848074",
+      "snippet": "No snippet returned. The search summary does not say what this page covers.",
+      "domain": "nih.gov",
+      "found_by": "fact-check explainer do deepfakes erode trust in video evidence debate courts journalism methodological critique of survey and lab studies",
+      "angle": "Critiques and debate mapping: methodological limits (lab artificiality, self-report, priming), plus explainers and legal/journalistic perspectives on the evidentiary question",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Three preregistered experiments (N=175, 275, 223) with deepfake confession videos and warnings",
+      "main_point": "People continue to be influenced by deepfake video content even after being warned it is fake, so transparency labels do not fully neutralize deepfakes.",
+      "concerns": "Studies influence of deepfakes on judgments, not general public trust in video evidence; task framing alternative explanations; modest samples; lab setting."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/10.1007/s13347-024-00700-8",
+      "snippet": "No snippet returned. The search summary links this DOI to an epistemology argument that non-deepfake videos vastly outnumber deepfakes, so broad skepticism toward video would likely reduce more true beliefs than false ones. Attribution is inferred.",
+      "domain": "springer.com",
+      "found_by": "fact-check explainer do deepfakes erode trust in video evidence debate courts journalism methodological critique of survey and lab studies",
+      "angle": "Critiques and debate mapping: methodological limits (lab artificiality, self-report, priming), plus explainers and legal/journalistic perspectives on the evidentiary question",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; JavaScript client challenge page",
+      "main_point": "The page is a bot-check error with no article content, so nothing can be assessed.",
+      "concerns": "No usable content."
+    },
+    {
+      "title": "Do deepfake videos undermine our epistemic trust? A thematic analysis of tweets that discuss deepfakes in the Russian invasion of Ukraine",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10599512/",
+      "snippet": "The page title states the study: a thematic analysis of tweets about deepfakes in the Russian invasion of Ukraine. The search summary says it found awareness efforts may undermine trust in legitimate videos and describes the liar's dividend. The summary is the only source for those findings.",
+      "domain": "nih.gov",
+      "found_by": "fact-check explainer do deepfakes erode trust in video evidence debate courts journalism methodological critique of survey and lab studies",
+      "angle": "Critiques and debate mapping: methodological limits (lab artificiality, self-report, priming), plus explainers and legal/journalistic perspectives on the evidentiary question",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Thematic analysis of 4,869 tweets about deepfakes in the Russo-Ukrainian war, Jan-Jul 2022",
+      "main_point": "Tweets show real media being mislabeled as deepfakes and deepfake-driven scepticism and conspiracy, suggesting trust is undermined, partly by awareness efforts rather than by actual deepfakes.",
+      "concerns": "Twitter sample not representative; qualitative thematic analysis can't measure the magnitude of trust loss; a single conflict context."
+    },
+    {
+      "title": "Assessing the Impact of Deepfakes on Trust in Evidence",
+      "url": "https://acss.org.uk/assessing-the-impact-of-deepfakes-on-trust-in-evidence/",
+      "snippet": "The page title names the topic. The search summary links a UK legal-research piece to jurors' main worry about user-generated video being source trustworthiness rather than deepfakes. Attribution to this exact URL is inferred.",
+      "domain": "acss.org.uk",
+      "found_by": "fact-check explainer do deepfakes erode trust in video evidence debate courts journalism methodological critique of survey and lab studies",
+      "angle": "Critiques and debate mapping: methodological limits (lab artificiality, self-report, priming), plus explainers and legal/journalistic perspectives on the evidentiary question",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Summary of the authors' own studies (feedback experiment, mock jury exercise) and legal cases, plus cited literature",
+      "main_point": "Deepfakes' main danger is the liar's dividend, with real footage dismissed as fake. Yet mock jurors were not much concerned about deepfakes, and liar's dividend claims in court have been rare and unsuccessful.",
+      "concerns": "Project-promotional blog post; details and sample sizes are sparse; the mock jury was a single small exercise; the snippet is truncated."
+    }
+  ],
+  "selected": [
+    {
+      "title": "The Liar\u2019s Dividend: Can Politicians Claim Misinformation to Evade Accountability?",
+      "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/liars-dividend-can-politicians-claim-misinformation-to-evade-accountability/687FEE54DBD7ED0C96D72B26606AA073",
+      "snippet": "American Political Science Review article with five pre-registered experiments and over 15,000 American adults. False misinformation claims pay a liar's dividend, primarily for text-format scandals, and are largely ineffective against video evidence.",
+      "domain": "cambridge.org",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Five pre-registered survey experiments, over 15,000 US adults, text and video scandal treatments (APSR)",
+      "main_point": "False claims of misinformation yield a liar's dividend mainly against text-based scandals, while video evidence is largely resistant, and these claims generally did not reduce trust in media.",
+      "concerns": "Experimental US-only samples; deviations from pre-registration disclosed; tests politician rebuttals rather than general trust in video; snippet truncated."
+    },
+    {
+      "title": "The Negative Consequences of Informing Voters about Deepfakes: Evidence from Two Survey Experiments",
+      "url": "https://isps.yale.edu/research/publications/isps22-39-0",
+      "snippet": "Yale ISPS publication page, likely the Ternovski, Kalla and Aronow study. Per the search summary, two online survey experiments found that general deepfake warnings did not improve detection but made participants more likely to believe the videos they watched were authentic.",
+      "domain": "yale.edu",
+      "found_by": "survey experiment deepfake exposure effect on trust in news and video authenticity",
+      "angle": "Evidence FOR: primary experimental research showing exposure to deepfakes or deepfake warnings lowers trust in media",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Two online survey experiments published in Journal of Online Trust and Safety; abstract only visible",
+      "main_point": "Informing people about deepfakes didn't improve their detection of manipulated videos but made them more likely to call videos fake, even real ones, so deepfake awareness can erode trust in real video, although deepfakes themselves have minimal persuasive effects.",
+      "concerns": "Only the abstract is available. The experiments are online and about political videos. They show that awareness of deepfakes erodes trust, not that deepfakes themselves have eroded it. The authors say prior research found minimal direct effects of deepfakes, so the support for the claim is partial."
+    },
+    {
+      "title": "Yes, deepfakes can make people believe in misinformation \u2014 but no more than less-hyped ways of lying",
+      "url": "https://www.niemanlab.org/2021/01/yes-deepfakes-can-make-people-believe-in-misinformation-but-no-more-than-less-hyped-ways-of-lying/",
+      "snippet": "No snippet returned by the search. URL slug suggests a Nieman Lab piece saying deepfakes mislead people no more than less-hyped forms of lying.",
+      "domain": "niemanlab.org",
+      "found_by": "deepfakes less harmful than feared misinformation evidence shallow fakes cheapfakes more common than AI-generated",
+      "angle": "Evidence AGAINST: deepfakes' actual prevalence and impact vs. low-tech manipulation; overstated threat",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports a preprint experiment (n=5,750 nationally representative, two experiments) by Barari, Lucas, Munger",
+      "main_point": "Deepfake videos convinced people of fabricated scandals at high rates but no more than text or audio, so deepfakes are not uniquely powerful.",
+      "concerns": "Secondary reporting of a non-peer-reviewed preprint; measures belief in false content, not general trust in video; the study found nearly 50% were convinced, which partly supports concern; single impersonated target (Warren)."
+    },
+    {
+      "title": "Behind the Deepfake: 8% Create; 90% Concerned Surveying public exposure to and perceptions of deepfakes in the UK",
+      "url": "https://arxiv.org/html/2407.05529v1",
+      "snippet": "Academic study (arXiv 2407.05529) of deepfake attitudes in UK, Australia and NZ, using 2019 data. Per the search summary, most respondents were concerned deepfakes could erode trust in information and manipulate opinion, while most still trusted audiovisual content online.",
+      "domain": "arxiv.org",
+      "found_by": "Reuters Institute Digital News Report OR Pew OR Ofcom survey public concern AI-generated video trust in what they see online",
+      "angle": "Primary data / institutional assessments: large representative cross-national surveys and regulator reports on trust and concern",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Nationally representative survey of 1,403 UK adults, methods shown (arXiv preprint)",
+      "main_point": "Most UK adults (90%) are concerned about deepfakes and over 90% fear they increase distrust in information, but exposure to harmful deepfakes is low (about 15%) and most people still trust online audiovisual content.",
+      "concerns": "Preprint, not yet peer reviewed; self-reported exposure and attitudes; the finding that people remain trustful of audiovisual content cuts against the claim of significant undermining of trust."
+    },
+    {
+      "title": "Do deepfake videos undermine our epistemic trust? A thematic analysis of tweets that discuss deepfakes in the Russian invasion of Ukraine",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10599512/",
+      "snippet": "The page title states the study: a thematic analysis of tweets about deepfakes in the Russian invasion of Ukraine. The search summary says it found awareness efforts may undermine trust in legitimate videos and describes the liar's dividend. The summary is the only source for those findings.",
+      "domain": "nih.gov",
+      "found_by": "fact-check explainer do deepfakes erode trust in video evidence debate courts journalism methodological critique of survey and lab studies",
+      "angle": "Critiques and debate mapping: methodological limits (lab artificiality, self-report, priming), plus explainers and legal/journalistic perspectives on the evidentiary question",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Thematic analysis of 4,869 tweets about deepfakes in the Russo-Ukrainian war, Jan-Jul 2022",
+      "main_point": "Tweets show real media being mislabeled as deepfakes and deepfake-driven scepticism and conspiracy, suggesting trust is undermined, partly by awareness efforts rather than by actual deepfakes.",
+      "concerns": "Twitter sample not representative; qualitative thematic analysis can't measure the magnitude of trust loss; a single conflict context."
+    },
+    {
+      "title": "Assessing the Impact of Deepfakes on Trust in Evidence",
+      "url": "https://acss.org.uk/assessing-the-impact-of-deepfakes-on-trust-in-evidence/",
+      "snippet": "The page title names the topic. The search summary links a UK legal-research piece to jurors' main worry about user-generated video being source trustworthiness rather than deepfakes. Attribution to this exact URL is inferred.",
+      "domain": "acss.org.uk",
+      "found_by": "fact-check explainer do deepfakes erode trust in video evidence debate courts journalism methodological critique of survey and lab studies",
+      "angle": "Critiques and debate mapping: methodological limits (lab artificiality, self-report, priming), plus explainers and legal/journalistic perspectives on the evidentiary question",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Summary of the authors' own studies (feedback experiment, mock jury exercise) and legal cases, plus cited literature",
+      "main_point": "Deepfakes' main danger is the liar's dividend, with real footage dismissed as fake. Yet mock jurors were not much concerned about deepfakes, and liar's dividend claims in court have been rare and unsuccessful.",
+      "concerns": "Project-promotional blog post; details and sample sizes are sparse; the mock jury was a single small exercise; the snippet is truncated."
+    },
+    {
+      "title": "Deepfakes, Elections, and Shrinking the Liar\u2019s Dividend",
+      "url": "https://www.brennancenter.org/index.php/our-work/research-reports/deepfakes-elections-and-shrinking-liars-dividend",
+      "snippet": "Brennan Center research report on deepfakes, elections, and the liar's dividend. The search result gave no page content beyond the title.",
+      "domain": "brennancenter.org",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_basis": "Policy essay citing a YouGov poll, legal theory (Chesney and Citron), news reports, court anecdotes, and a forthcoming study",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "main_point": "Awareness of deepfakes lets public figures falsely claim real footage is fake, which can erode trust in audiovisual evidence, though norms, provenance technology and public education can reduce this.",
+      "concerns": "Largely theoretical and anecdotal on actual erosion of trust; think-tank policy perspective; snippet truncated."
+    },
+    {
+      "title": "Watch out for false claims of deepfakes, and actual deepfakes, this election year",
+      "url": "https://www.brookings.edu/articles/watch-out-for-false-claims-of-deepfakes-and-actual-deepfakes-this",
+      "snippet": "Brookings reports that, in most cases, it finds no evidence of a liar's dividend for scandals shown via video, in contrast to the effect seen for text-based scandals.",
+      "domain": "brookings.edu",
+      "found_by": "\"liar's dividend\" deepfakes empirical evidence politicians claiming real video is fake",
+      "angle": "Evidence FOR (mechanism): the liar's dividend, i.e., real footage dismissed as fake, and tests of whether it works",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Authors' summary of their own survey experiments (15,000+ US adults, five studies 2020-2022) plus general commentary",
+      "main_point": "Politicians' false claims of misinformation gain them support for text-reported scandals but mostly not for video, and trust in media was not reduced, which suggests video evidence has held up so far, though deepfake awareness may change that.",
+      "concerns": "Think-tank summary of the authors' own research. Experimental vignettes, not measures of real-world trust. Reports mostly null effects for video. The claim that deepfakes have been used in coups and elections is asserted with little sourcing in the excerpt. Text is truncated."
+    }
+  ],
+  "excluded": {
+    "off_topic": 14,
+    "below_quality_floor": {},
+    "not_selected": 27
+  },
+  "report": {
+    "overall": {
+      "summary": "The evidence only partly supports the claim. Several sources show that awareness of deepfakes can make people distrust real video (the 'liar's dividend' mechanism). However, none of the sources measures a population-wide decline in trust in video over time. The strongest study [0] finds the liar's dividend works mainly for text scandals and mostly not for video. A UK survey [3] finds most people still trust online audiovisual content. The picture is of real but conditional and mostly experimental or anecdotal erosion, not a demonstrated significant undermining of trust.",
+      "confidence": "low",
+      "leaning": "partly_supported"
+    },
+    "supporting": [
+      {
+        "point": "Experiments show that informing people about deepfakes made them more likely to judge real political videos as fake, without improving their ability to detect manipulated ones. This is a direct mechanism for eroded trust in video, though it comes from the awareness of deepfakes rather than from deepfakes themselves.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Analysis of 4,869 tweets about the Russo-Ukrainian war found that much of the misinformation came from labelling real media as deepfakes. It also found conspiratorial scepticism, such as claims that leaders had been replaced by deepfakes. This is real-world evidence of distrust of authentic video, but it is qualitative and from a non-representative sample.",
+        "source_ids": [
+          4
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Deepfakes can convince people of scandals that never occurred, with nearly 50% of a representative sample of 5,750 convinced. They are not more persuasive than text or audio. This shows video can deceive, which is a precondition for distrust, but it is not evidence of trust erosion.",
+        "source_ids": [
+          2
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Public concern is very high: 90.4% of UK respondents and 85% of YouGov's US respondents are concerned about deepfakes. Over 91.8% of UK respondents worry that deepfakes increase distrust in information. This shows deepfakes are embedded in public consciousness, but it measures worry, not actual trust.",
+        "source_ids": [
+          3,
+          6
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Feedback and warning interventions made participants more sceptical of subsequent videos. Legal scholars warn that real footage may be dismissed as possibly fake. This supports the concern but is mostly theoretical or based on small studies.",
+        "source_ids": [
+          5,
+          6
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "In five pre-registered experiments with over 15,000 US adults, false claims of misinformation paid a liar's dividend primarily or exclusively for text scandals, not for video. This suggests video retains more evidentiary credibility than text.",
+        "source_ids": [
+          0,
+          7
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "A nationally representative UK survey found that most people remained trustful of audiovisual content online. Exposure to harmful deepfakes was relatively low (about 15%, and 5.7% for high-profile political deepfakes). This cuts against a significant loss of trust.",
+        "source_ids": [
+          3
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Deepfakes were no more persuasive than text headlines or audio, and they did not play the major role in the 2020 election that some feared. Prior research is cited as finding minimal direct effects. This suggests video is not uniquely undermined.",
+        "source_ids": [
+          2,
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The Brennan Center essay frames the liar's dividend as a risk that could be reduced through norms, provenance technology and public literacy. It says the outcome 'need not upend democracy's epistemic foundations'.",
+        "source_ids": [
+          6
+        ],
+        "strength": "weak"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Highest-quality source: peer-reviewed in APSR, pre-registered, large samples. It tests politician rebuttals in US vignettes, not general trust in video, and its snippet is truncated."
+      },
+      {
+        "source_id": 1,
+        "note": "Peer-reviewed experiments, but only the abstract is visible. They show that awareness induces distrust, not that deepfakes have eroded trust."
+      },
+      {
+        "source_id": 2,
+        "note": "Journalism about a non-peer-reviewed preprint. The sample is large and representative, but it measures belief in false content, not trust in video."
+      },
+      {
+        "source_id": 3,
+        "note": "Large representative UK survey, but a preprint and self-reported. It is directly relevant because it measures trust in audiovisual content."
+      },
+      {
+        "source_id": 4,
+        "note": "Peer-reviewed qualitative study. Twitter data is not representative and cannot quantify the magnitude of trust loss."
+      },
+      {
+        "source_id": 5,
+        "note": "Project-promotional blog post with sparse methods and small studies. It is useful mainly for framing and legal context."
+      },
+      {
+        "source_id": 6,
+        "note": "Policy essay from an advocacy think tank. It is largely theoretical and anecdotal about the actual erosion of trust."
+      },
+      {
+        "source_id": 7,
+        "note": "Authors' summary of the research in [0], so it is not independent corroboration. It makes thinly sourced assertions about real-world deepfake use."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Whether deepfakes erode trust in video specifically, or just in information generally",
+        "positions": [
+          {
+            "position": "Awareness of deepfakes leads people to dismiss real videos as fake, so trust in video is eroded.",
+            "source_ids": [
+              1,
+              4,
+              5
+            ]
+          },
+          {
+            "position": "The liar's dividend is weak for video and strongest for text. Deepfakes are no worse than other formats, and people still broadly trust audiovisual content.",
+            "source_ids": [
+              0,
+              2,
+              3,
+              7
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "The sources measure different things. Some measure induced scepticism in a lab or online setting, while others measure political support after a rebuttal or general trust in a survey. Experimental vignettes may not match real-world trust."
+      },
+      {
+        "issue": "What counts as 'undermined public trust'",
+        "positions": [
+          {
+            "position": "High concern and fear about deepfakes, including concern about distrust, counts as a sign of undermined trust.",
+            "source_ids": [
+              3,
+              6
+            ]
+          },
+          {
+            "position": "Trust should be measured through behaviour or judgments of real videos, and there concern does not equal distrust.",
+            "source_ids": [
+              0,
+              1,
+              3
+            ]
+          }
+        ],
+        "kind": "definitional",
+        "why": "Concern about deepfakes, scepticism toward specific videos, and a general loss of trust in video are different constructs, and the sources treat them differently."
+      },
+      {
+        "issue": "Whether the harm comes from deepfakes themselves or from discourse about them",
+        "positions": [
+          {
+            "position": "The damage comes mainly from warnings and awareness, which can be weaponized.",
+            "source_ids": [
+              1,
+              4,
+              6
+            ]
+          },
+          {
+            "position": "Deepfakes' direct persuasive effects are real but no larger than those of older methods.",
+            "source_ids": [
+              2
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "If awareness is the driver, the claim that 'deepfakes' undermined trust is partly about the coverage of deepfakes. The sources do not separate technology from discourse."
+      }
+    ],
+    "unresolved_questions": [
+      "Has trust in video evidence declined over time? No source offers longitudinal data.",
+      "Do real-world cases of politicians or defendants claiming 'deepfake' succeed outside survey experiments?",
+      "Is the weaker liar's dividend for video durable as deepfake realism improves and public awareness grows?",
+      "How does trust vary across countries, ages and levels of media literacy?",
+      "Do courts, jurors and journalists, as opposed to the general public, discount authentic video?"
+    ],
+    "what_would_change_the_picture": [
+      "Longitudinal or repeated cross-sectional surveys showing falling trust in video evidence tied to deepfake awareness.",
+      "Field evidence of 'it's a deepfake' defences succeeding in elections, courts or journalism.",
+      "Replication of the warning-induced scepticism effect with representative samples and real-world exposure.",
+      "Experiments showing that the video liar's dividend grows as deepfake quality rises."
+    ],
+    "limits_of_this_evidence_set": [
+      "Most evidence is from US or UK samples and online survey experiments, with one Twitter study of a single conflict.",
+      "Several sources are summaries, blog posts or policy essays; [7] repeats the research in [0] rather than being independent.",
+      "Only abstracts or truncated excerpts are available for several sources, including [0], [1], [2], [5], [6] and [7].",
+      "No source tracks trust in video over time, so 'undermined' cannot be tested against a baseline.",
+      "The sources do not clearly separate the effect of actual deepfakes from the effect of discourse about them."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Deepfakes in Misinformation and Public Trust",
+        "url": "https://mason.gmu.edu/~hchoi46/Deepfakes.html",
+        "snippet": "Covers how deepfakes feed misinformation and affect public trust. Listed as a general overview.",
+        "domain": "gmu.edu",
+        "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "blog_or_opinion",
+        "evidence_basis": "Cites Vaccari & Chadwick 2020 and Maras & Alexandrou 2019 in a short personal/academic webpage",
+        "main_point": "Deepfake exposure reduces trust in legitimate media and threatens the reliability of audiovisual evidence, including in courts.",
+        "concerns": "Student/personal page with brief secondhand citations; overstates (e.g. 'no courts left with reliable mechanisms'); Vaccari & Chadwick findings are about uncertainty and reduced news trust, not broad collapse of trust in video."
+      },
+      {
+        "title": "Bogaard 2025 AI generated media and the erosion",
+        "url": "https://cris.maastrichtuniversity.nl/ws/files/285765401/Bogaard-2025-AI_generated-media-and-the-erosion.pdf",
+        "snippet": "A 2025 Maastricht University paper on AI-generated media and erosion of trust. The search summary says it also addresses trust in legal evidence, but its findings were not seen.",
+        "domain": "maastrichtuniversity.nl",
+        "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": false,
+        "relevance": 2,
+        "stance": "neutral",
+        "evidence_basis": "Snippet only; title and summary suggest a 2025 academic paper on AI media and trust erosion, findings not seen",
+        "evidence_quality": 2,
+        "source_type": "peer_reviewed",
+        "main_point": "A 2025 Maastricht paper apparently examines AI-generated media and erosion of trust, including legal evidence, but its conclusions are unknown.",
+        "concerns": "No content visible; stance cannot be determined; quality rated conservatively."
+      },
+      {
+        "title": "How Deepfakes Fuel Conspiracy Theories",
+        "url": "https://spectrum.ieee.org/deepfake-2666142928",
+        "snippet": "IEEE Spectrum article on deepfakes. The title alone does not show its specific claims.",
+        "domain": "ieee.org",
+        "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Reports a PLoS ONE study analyzing 1,392 tweets on Russo-Ukrainian war deepfakes, with expert comment",
+        "main_point": "Deepfake presence fuels doubt and conspiracy claims, with genuine videos accused of being fake more than five times as often as real deepfakes were identified, though effects on trust are not fully understood.",
+        "concerns": "Underlying study is limited to one platform, one conflict, and qualitative tweet analysis; it shows skepticism rather than measured trust change; an expert notes trust in verified sources might rise."
+      },
+      {
+        "title": "The biggest threat of deepfakes isn\u2019t the deepfakes themselves",
+        "url": "https://www.technologyreview.com/2019/10/10/132667/the-biggest-threat-of-deepfakes-isnt-the-deepfakes-themselves/",
+        "snippet": "MIT Technology Review piece arguing the bigger danger is the erosion of trust that deepfakes enable, not the fakes alone. It mentions the 2018 Gabon video of President Ali Bongo as a case study.",
+        "domain": "technologyreview.com",
+        "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Journalism citing the Deeptrace report, the Gabon case, and expert interviews (Ajder, Gregory, Ovadya, Paris)",
+        "main_point": "The idea of deepfakes, more than actual deepfakes, erodes trust by letting real video be dismissed as fake, as in Gabon and in activists' concerns about evidence of police violence.",
+        "concerns": "2019 article; relies on anecdotes and expert opinion; the Gabon video's role in the coup is contested; shows the threat is mostly potential rather than measured public trust decline."
+      },
+      {
+        "title": "Berkeley Talks: The erosion of shared reality in the age of deepfakes",
+        "url": "https://news.berkeley.edu/?p=138816",
+        "snippet": "Berkeley News feature on how deepfakes may erode a shared sense of reality.",
+        "domain": "berkeley.edu",
+        "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "other",
+        "evidence_basis": "University news summary and transcript of a lecture by Hany Farid, referencing his research on human detection ability",
+        "main_point": "Farid argues realistic, easily available deepfakes are undermining trust in what people see online, since humans detect AI content only slightly better than chance.",
+        "concerns": "Lecture and podcast for a general audience; Farid co-founded a deepfake detection company (GetReal Security), a possible conflict; the study data are not shown; detection ability is not the same as measured trust in video."
+      },
+      {
+        "title": "Social Challenges",
+        "url": "https://mason.gmu.edu/~hchoi46/Social.html",
+        "snippet": "Companion page from the same GMU site on the social challenges deepfakes create.",
+        "domain": "gmu.edu",
+        "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "blog_or_opinion",
+        "evidence_basis": "Student/academic web page citing Vaccari & Chadwick (2020) and Brundage et al. (2018); no original data",
+        "main_point": "Argues deepfakes erode institutional trust, including in courts and audiovisual evidence, contributing to a post-truth environment.",
+        "concerns": "Secondary page of unclear authorship; speculative extrapolation from media-trust findings to judicial trust; Vaccari & Chadwick found uncertainty and reduced trust in news rather than broad distrust of video evidence; overreach."
+      },
+      {
+        "title": "Undermining Trust in Audiovisual Evidence",
+        "url": "https://mason.gmu.edu/~hchoi46/Undermining.html",
+        "snippet": "Argues that the psychological side of deepfakes, including effects on judges and courts, may be the more serious security challenge. The title is truncated.",
+        "domain": "gmu.edu",
+        "found_by": "Deepfakes have significantly undermined public trust in video evidence",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "blog_or_opinion",
+        "evidence_basis": "Argument citing Chesney & Citron (2019) 'liar's dividend'; no empirical data",
+        "main_point": "Deepfakes both persuade fact-finders with fabricated video and let guilty parties dismiss genuine recordings, threatening confidence in audiovisual evidence.",
+        "concerns": "Conceptual and speculative; describes a threat rather than demonstrating actual trust decline; unclear authorship; no empirical evidence."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The sources support a narrower claim than the one stated. They show that the idea of deepfakes is being used to doubt genuine video (the 'liar's dividend'), and that experts worry about it. None of them measures a significant, population-level decline in public trust in video evidence. The strongest item, a tweet analysis, shows doubt and conspiracy talk in one online setting. It does not show that trust fell. The other sources are anecdotes, expert opinion, or secondhand academic web pages that extrapolate from Vaccari & Chadwick's finding of uncertainty and lower news trust. 'Significantly undermined' is plausible as a description of an emerging dynamic, but the evidence here is mostly suggestive and not quantified.",
+        "confidence": "low",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "A study of 1,392 tweets on Russo-Ukrainian war deepfakes found skepticism was largely unhealthy. Tweets wrongly accusing genuine videos of being deepfakes outnumbered tweets correctly identifying real deepfakes by more than fivefold. Some tweets cited deepfakes as grounds to doubt reputable news, and some escalated into conspiracy theories. This is the most direct empirical evidence that deepfakes are eroding trust in real footage, though in one setting.",
+          "source_ids": [
+            2
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The Gabon case shows the mere idea of deepfakes undermining a genuine video. People suspected Bongo's address was fake and a coup attempt followed, yet forensic analysis found no manipulation. Experts such as Ajder and Ovadya say the use of deepfakes to make real media look fake is the more tangible threat. This is a vivid example, but it is a single case, and the video's role in the coup is contested.",
+          "source_ids": [
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Practitioners report that fear of real evidence being dismissed as fake has become a recurring theme. Sam Gregory of Witness cites Brazilian activists worried that footage of police killings will no longer justify investigation. This is a credible field observation, but it measures concern and not actual changes in how evidence is treated.",
+          "source_ids": [
+            3
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Hany Farid says people are only slightly better than chance at identifying AI-generated content, and that powerful tools are now widely available. This implies that visual inspection is unreliable, which gives people a reason to distrust video. It measures detection ability, not trust, and Farid co-founded a detection company.",
+          "source_ids": [
+            4
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "The conceptual 'liar's dividend' argument (Chesney & Citron) holds that deepfakes let people dismiss genuine recordings, which would weaken confidence in audiovisual evidence. Secondhand pages repeat this and cite Vaccari & Chadwick for reduced trust in media. These are theoretical, with no new data.",
+          "source_ids": [
+            0,
+            5,
+            6
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "No source gives representative survey or experimental data on how much public trust in video evidence has fallen. The tweet study captures expressed skepticism, not measured trust change. The Deeptrace-based article says the effect comes mainly from knowing deepfakes could exist, and it frames the harm as a threat or potential, not a quantified decline.",
+          "source_ids": [
+            2,
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The Vaccari & Chadwick findings as relayed are about uncertainty and reduced trust in news, not broad distrust of video. The GMU pages extrapolate them to courts and juries without evidence. One page claims 'no courts' retain reliable mechanisms, which is an overstatement.",
+          "source_ids": [
+            0,
+            5
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The sources include countervailing signals. An expert in the IEEE piece suggests trust in verified sources might rise, and Farid rejects the idea that truth no longer exists and says people can still work together to understand events. This suggests the effect may be uneven and not a general collapse.",
+          "source_ids": [
+            2,
+            4
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Deeptrace found no known instances of deepfakes in actual disinformation campaigns as of 2019. That limits how much real-world damage could have occurred from fabricated videos themselves, although the doubt effect can arise regardless. The finding is dated.",
+          "source_ids": [
+            3
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Student/personal academic page with secondhand citations and overstated claims. Low weight."
+        },
+        {
+          "source_id": 1,
+          "note": "Possibly a peer-reviewed 2025 paper, but only a snippet is visible and no findings can be used. Not relied on."
+        },
+        {
+          "source_id": 2,
+          "note": "IEEE news report on a PLoS ONE study. The best empirical item here, but limited to one platform, one conflict, and qualitative coding. It shows skepticism, not measured trust change."
+        },
+        {
+          "source_id": 3,
+          "note": "2019 journalism with expert interviews and a contested anecdote. Useful for the mechanism, weak for magnitude and now dated."
+        },
+        {
+          "source_id": 4,
+          "note": "Lecture summary by an expert with a commercial stake in detection. Data are not shown, and it concerns detection ability, not trust."
+        },
+        {
+          "source_id": 5,
+          "note": "Secondary page of unclear authorship that extrapolates from media-trust findings to judicial trust. Low weight."
+        },
+        {
+          "source_id": 6,
+          "note": "Conceptual argument without empirical data. It describes a threat, not an observed decline."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Is the main harm that fake videos are believed, or that real videos are disbelieved?",
+          "positions": [
+            {
+              "position": "The more tangible threat is the idea of deepfakes being invoked to make real footage seem fake (the liar's dividend).",
+              "source_ids": [
+                3,
+                2,
+                6
+              ]
+            },
+            {
+              "position": "Convincing fakes themselves threaten trust, with detection ability near chance and tools widely available.",
+              "source_ids": [
+                4,
+                0
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "Sources emphasize different mechanisms, and none measures their relative contribution. Most evidence is anecdotal."
+        },
+        {
+          "issue": "Does exposure to deepfakes reduce trust in video evidence specifically, or only create uncertainty and reduce news trust?",
+          "positions": [
+            {
+              "position": "Deepfake exposure reduces trust in audiovisual evidence, including in courts.",
+              "source_ids": [
+                0,
+                5,
+                6
+              ]
+            },
+            {
+              "position": "The underlying finding concerns uncertainty and reduced news trust, so the court-related claims go beyond the evidence.",
+              "source_ids": [
+                0,
+                5
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "The secondhand pages generalize from news-trust results to judicial and evidentiary settings without direct data."
+        },
+        {
+          "issue": "Is online skepticism evidence of lost trust?",
+          "positions": [
+            {
+              "position": "Tweets doubting real videos and news show deepfakes eroding trust.",
+              "source_ids": [
+                2
+              ]
+            },
+            {
+              "position": "Expressed skepticism in a self-selected platform sample is not a measure of general public trust, and trust in verified sources might even rise.",
+              "source_ids": [
+                2
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "'Trust' can mean attitudes, behavior, or institutional reliance, and tweet analysis captures only expressed doubt among some users."
+        }
+      ],
+      "unresolved_questions": [
+        "How much has general public trust in video evidence changed over time, measured by representative surveys or experiments?",
+        "Do jurors, judges, and investigators treat genuine video evidence differently because of deepfakes?",
+        "Is the doubt in the Twitter study and the Gabon case typical, or limited to polarized, conflict-ridden, or low-trust settings?",
+        "What did the 2025 Maastricht paper find?",
+        "Does labeling or verification raise trust in authentic sources, offsetting the erosion?"
+      ],
+      "what_would_change_the_picture": [
+        "Representative longitudinal polls or experiments showing falling trust in or acceptance of video evidence as deepfakes became prominent.",
+        "Documented cases or court data showing authentic video routinely excluded, discounted, or successfully challenged as a deepfake.",
+        "Evidence that trust in verified or authenticated sources rises while trust in unverified video falls, which would make the claim about a shift in trust and not an overall erosion.",
+        "The findings of the 2025 Maastricht paper, if they include empirical measurement."
+      ],
+      "limits_of_this_evidence_set": [
+        "Only seven sources, with only one reporting original empirical data (the tweet study), and that through a news summary.",
+        "Three sources are low-quality secondary web pages that cite the same Vaccari & Chadwick study secondhand, so they are not independent confirmation.",
+        "Source 1 shows only a snippet, so it provides no usable evidence.",
+        "The sources mostly concern conflict, political, and legal contexts. Everyday trust in video among the general public is not directly addressed.",
+        "The sources span 2019 to 2026 and technology has changed. Older findings may not reflect the current situation.",
+        "The sources mostly describe the liar's dividend and expert concern. None quantifies 'significantly'."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "The claim is partly supported. Deepfakes are real, increasingly convincing, and widely feared. Surveys consistently show people worry about them and say they make it harder to tell what is real. But there is little rigorous evidence that general trust in video has fallen significantly, or that deepfakes caused any such fall. Experimental work suggests the clearer effects are (a) people being fooled by some fakes, (b) exposure to the idea of deepfakes raising doubt about authentic video (the 'liar's dividend'), and (c) uncertainty more than outright rejection. Most deceptive media in practice has been 'cheapfakes' (editing, miscaptioning, out-of-context clips), which predate AI. The answer depends on what 'significantly' and 'public trust' mean, and this assessment comes from memory, without sources checked in this session.",
+        "confidence": "low",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Survey data from multiple countries (e.g., Pew, Reuters Institute, and industry polls) generally show majorities are concerned about AI-generated fakes and say it's harder to know what's real online. This indicates perceived erosion of confidence, though these are self-reports.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Lab experiments find people often cannot reliably distinguish high-quality deepfakes from real video, and that detection confidence is often miscalibrated. Realistic synthetic video, voice cloning, and consumer-grade generators have improved quickly, widening the capability gap between creation and casual verification.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "The 'liar's dividend' (Chesney and Citron) has real-world analogues: public figures and others have claimed authentic recordings were fake or AI-made. Some experiments suggest that merely informing people about deepfakes can reduce belief in genuine videos, an erosion that happens even without any deepfake being deployed.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "High-profile incidents (fraud using deepfaked executives on video calls, fabricated political audio and video in elections, non-consensual synthetic imagery, viral AI-generated clips of news events) have raised the salience of the problem and pushed platforms, newsrooms, and courts to adopt provenance and authentication practices. Courts and evidence rules have begun discussing authenticity challenges.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Direct, longitudinal measurement of 'trust in video evidence' is scarce. Most data measure concern or perceived ability to detect fakes, not changes in how much people actually rely on video. Without a baseline, it is hard to say trust has fallen 'significantly', let alone because of deepfakes.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Studies of political deepfakes often find modest persuasion effects, and in several experiments deepfakes were no more deceptive than text or other forms of misinformation. Many people still treat video as more credible than text, which suggests video retains a trust premium.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Most real-world visual misinformation has been cheap: miscaptioned footage, selective editing, video game footage, and old clips recirculated. Deepfakes in elections through 2024 were reported to have had less measurable impact than feared. Distrust of media has other drivers: polarization, declining trust in institutions, and partisan media.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Trust in video was never unconditional. Editing, staging, and selective framing have long undermined it, so the claim may overstate novelty. Social context (who shares a clip, corroboration, source reputation) usually drives belief more than the pixels.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Concern may produce healthy skepticism rather than damage. If people become more careful about provenance and corroboration, that is arguably a calibration gain rather than a loss of trust.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "Whether 'undermined trust' means worry about fakes, or reduced reliance on real video",
+          "positions": [
+            {
+              "position": "Widespread concern and self-reported difficulty in telling real from fake already amount to undermined trust.",
+              "source_ids": []
+            },
+            {
+              "position": "Trust should be measured by behavior or credibility judgments of actual videos. Concern alone does not show reduced reliance.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "The claim uses 'trust' and 'significantly' without specifying an outcome or threshold, so the same evidence reads differently under different definitions."
+        },
+        {
+          "issue": "How much of the harm is from fakes themselves versus the liar's dividend",
+          "positions": [
+            {
+              "position": "The main damage comes from people doubting authentic footage, which requires only awareness of deepfakes.",
+              "source_ids": []
+            },
+            {
+              "position": "The main harm is still deception by fabricated or misleading content, and doubt of authentic video is anecdotal or small.",
+              "source_ids": []
+            }
+          ],
+          "kind": "empirical",
+          "why": "There is limited systematic evidence on how often authentic video is dismissed as fake, or how persuasive such dismissals are."
+        },
+        {
+          "issue": "Whether lab findings generalize to the real information environment",
+          "positions": [
+            {
+              "position": "Experiments showing people can't detect fakes imply real vulnerability as generators improve.",
+              "source_ids": []
+            },
+            {
+              "position": "Real exposure, social context, and corroboration blunt the impact, so lab results overstate it.",
+              "source_ids": []
+            }
+          ],
+          "kind": "methodological",
+          "why": "Experimental stimuli, attention, and incentives differ from natural settings, and the technology changes faster than studies can keep up."
+        },
+        {
+          "issue": "Is reduced trust a harm?",
+          "positions": [
+            {
+              "position": "Lower trust in video damages accountability, journalism, and legal evidence.",
+              "source_ids": []
+            },
+            {
+              "position": "More skepticism toward unverified video is appropriate and may improve calibration.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "Whether erosion is bad depends on whether trust was previously over-extended and on how one weighs false belief against false doubt."
+        }
+      ],
+      "unresolved_questions": [
+        "Has trust in video, measured over time and against a pre-deepfake baseline, actually fallen, and by how much?",
+        "How often are authentic videos dismissed as fake, and does that dismissal change outcomes in politics, courts, or journalism?",
+        "Does the effect differ across groups (by partisanship, media literacy, age, country)?",
+        "Have the quality jumps in generative video in 2025\u20132026 changed the picture compared with earlier studies?",
+        "Do provenance tools (e.g., C2PA content credentials) and detection restore trust, or do they add to confusion?"
+      ],
+      "what_would_change_the_picture": [
+        "Panel or repeated-survey data showing a measurable decline in credibility ratings for authentic video that tracks deepfake exposure.",
+        "Field evidence from courts, newsrooms, or investigations of genuine footage routinely rejected because of fake claims.",
+        "Large-scale studies showing high deception rates from deepfakes in realistic settings, or conversely, null effects.",
+        "Evidence that the main drivers of declining trust are other factors, such as polarization or institutional distrust, with deepfakes contributing little.",
+        "Widespread adoption of reliable provenance systems that restore confidence in verified video."
+      ],
+      "limits_of_this_evidence_set": [
+        "No sources were consulted or cited. This assessment relies on recalled general knowledge and may be imprecise or outdated, especially on 2025\u20132026 developments.",
+        "No specific studies, figures, or survey results are quoted, since I can't verify them here. Treat the descriptions of the literature as general patterns, not precise findings.",
+        "Research is concentrated in Western, English-speaking contexts. Findings may not transfer to other countries.",
+        "The topic is fast-moving, and generative video capability has changed more quickly than the research base."
+      ]
+    }
+  },
+  "seconds": 156.8
+}

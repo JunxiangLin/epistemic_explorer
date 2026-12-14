@@ -1,0 +1,1680 @@
+{
+  "claim": "Intermittent fasting extends human lifespan",
+  "queries": [
+    {
+      "query": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written"
+    },
+    {
+      "query": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)"
+    },
+    {
+      "query": "intermittent fasting all-cause mortality human cohort randomized trial lifespan outcomes",
+      "angle": "Human evidence on mortality, both for and against: cohort and trial data on actual death/lifespan outcomes"
+    },
+    {
+      "query": "8-hour time-restricted eating cardiovascular death association NHANES 2024 AHA abstract limitations",
+      "angle": "Strongest evidence AGAINST: the 2024 AHA abstract linking 8-hour eating windows to higher cardiovascular mortality, plus critiques of it"
+    },
+    {
+      "query": "systematic review meta-analysis intermittent fasting time-restricted eating randomized controlled trials weight cardiometabolic Cochrane",
+      "angle": "Systematic reviews and meta-analyses: what RCTs show on surrogate outcomes versus lifespan"
+    },
+    {
+      "query": "limitations of caloric restriction and fasting longevity research translation mice to humans confounding lean body mass strain-dependent response",
+      "angle": "Critiques of methods behind popular evidence: species translation, mouse strain and diet effects, surrogate endpoints, observational confounding"
+    },
+    {
+      "query": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8932957/",
+      "snippet": "The search returned no title or page text for this link. Only the URL and domain are known, so I could not confirm what it covers.",
+      "domain": "nih.gov",
+      "found_by": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Browser verification page; no article content visible",
+      "main_point": "The page is only a bot-check interstitial and provides no content on intermittent fasting or lifespan.",
+      "concerns": "No content to assess; cannot determine what the underlying article says."
+    },
+    {
+      "title": "Intermittent and periodic fasting, longevity and disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35310455/",
+      "snippet": "Title only. The search summary describes a 2021 Nature Aging review calling intermittent and periodic fasting emerging, safe strategies to affect longevity and healthspan, but it did not show a human lifespan result. I could not confirm that this is the same paper.",
+      "domain": "nih.gov",
+      "found_by": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title and search snippet only; reportedly a Nature Aging review, unconfirmed",
+      "main_point": "A review reportedly describes intermittent and periodic fasting as emerging strategies to affect longevity and healthspan, but no human lifespan result was shown.",
+      "concerns": "Snippet only; identity of paper unconfirmed; no human lifespan data; 'longevity' and 'healthspan' wording does not equal demonstrated lifespan extension."
+    },
+    {
+      "title": "Intermittent fasting and longevity: From animal models to implication for humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38499159/",
+      "snippet": "Title only. The title suggests a review that moves from animal longevity findings to human implications. The search returned no page text to confirm its conclusions.",
+      "domain": "nih.gov",
+      "found_by": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title only; apparent review from animal models to humans",
+      "main_point": "The title suggests a review extrapolating animal longevity findings on intermittent fasting to humans, but conclusions are unknown.",
+      "concerns": "No text available; conclusions cannot be verified; animal-to-human extrapolation is implied."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8129076/figure/Fig3",
+      "snippet": "Figure page from a PMC article. The search returned no caption or text, so its content is unknown.",
+      "domain": "nih.gov",
+      "found_by": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Browser verification page; no article or figure content visible",
+      "main_point": "The page is only a bot-check interstitial and provides no usable content.",
+      "concerns": "No content to assess."
+    },
+    {
+      "title": "Can fasting help you live longer? Here\u2019s what the science says.",
+      "url": "https://www.nationalgeographic.com/magazine/article/can-fasting-help-you-live-longer-what-the-science-says",
+      "snippet": "Search summary says this piece notes few people will stick to a days-long fast and that extended fasting can cause muscle loss and other problems. The search did not return the full article text.",
+      "domain": "nationalgeographic.com",
+      "found_by": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic feature citing Longo's mouse studies, a 71-adult FMD study, calorie restriction animal research, and researcher interviews",
+      "main_point": "The article says fasting and a fasting-mimicking diet show health benefits and extend lifespan in animals, but human lifespan extension from intermittent fasting remains unproven, with a large trial only being recruited.",
+      "concerns": "Text is truncated; relies heavily on Longo, who sells the FMD kit (a conflict of interest); the lifespan evidence is from animals and yeast; expert testimonials and personal fasting habits are anecdotal; the human data are on biomarkers rather than lifespan; FMD differs from intermittent fasting."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11689337/",
+      "snippet": "Title only. The title asks whether intermittent fasting can slow primary and secondary aging in humans. The search returned no page text to confirm its findings.",
+      "domain": "nih.gov",
+      "found_by": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser verification interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content, so it says nothing about intermittent fasting and lifespan.",
+      "concerns": "Content unavailable; the URL suggests a PMC article but nothing can be assessed."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8749464",
+      "snippet": "The search returned no title or page text for this link. Only the URL and domain are known, so I could not confirm what it covers.",
+      "domain": "nih.gov",
+      "found_by": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser verification interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content, so it says nothing about intermittent fasting and lifespan.",
+      "concerns": "Content unavailable; the URL suggests a PMC article but nothing can be assessed."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8504313",
+      "snippet": "The search returned no title or page text for this link. Only the URL and domain are known, so I could not confirm what it covers.",
+      "domain": "nih.gov",
+      "found_by": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser verification interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content, so it says nothing about intermittent fasting and lifespan.",
+      "concerns": "Content unavailable; the URL suggests a PMC article but nothing can be assessed."
+    },
+    {
+      "title": "News Release",
+      "url": "https://www.nih.gov/node/38136",
+      "snippet": "Listed in results for the mouse meal-timing and calorie-restriction lifespan query. The search returned only the title and URL, so the page content was not verified.",
+      "domain": "nih.gov",
+      "found_by": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Title and URL only; page content not verified",
+      "main_point": "An NIH news release appeared in search results for mouse meal-timing and calorie-restriction lifespan, but its content is unknown.",
+      "concerns": "No text available, so the stance and findings can't be judged. Any mouse findings wouldn't directly show an effect on human lifespan."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/9262309",
+      "snippet": "PMC article listed in results. The search returned only the title and URL, so the page content was not verified.",
+      "domain": "nih.gov",
+      "found_by": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser verification interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content, so it says nothing about intermittent fasting and lifespan.",
+      "concerns": "Content unavailable; the URL suggests a PMC article but nothing can be assessed."
+    },
+    {
+      "title": "Cutting Calories and Eating at the Right Time of Day Leads to Longer Life in Mice",
+      "url": "https://www.hhmi.org/news/cutting-calories-and-eating-right-time-day-leads-longer-life-mice",
+      "snippet": "HHMI news piece on mice that lived longer when calories were cut and food was eaten at the right time of day. Content is from the search listing, not verified on the page.",
+      "domain": "hhmi.org",
+      "found_by": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Press-release-style coverage of a Science 2022 mouse study (hundreds of male mice, 4 years) with outside expert comments",
+      "main_point": "Calorie restriction combined with nighttime-only eating extended mouse lifespan by up to 35%, but this is animal data and calorie-restricted, so it only suggests timing may matter for humans.",
+      "concerns": "Mouse-only, male C57BL/6J; effect depended on 30-40% calorie restriction, not fasting alone; institutional PR with enthusiastic quotes; no human lifespan evidence"
+    },
+    {
+      "title": "Cutting calories and eating at the right time of day leads to longer life in mice",
+      "url": "https://www.sciencedaily.com/releases/2022/05/220505143753.htm",
+      "snippet": "ScienceDaily release dated May 2022, listed in results for the calorie restriction and feeding-window lifespan query. Content not verified on the page.",
+      "domain": "sciencedaily.com",
+      "found_by": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "ScienceDaily repost of HHMI release on Science 2022 mouse study, with citation",
+      "main_point": "Calorie-restricted mice eating only at night lived much longer than those with calorie restriction alone, suggesting timing matters, though not shown in humans.",
+      "concerns": "Duplicate of the HHMI release; mouse-only; confounded by calorie restriction; PR framing; no human lifespan data"
+    },
+    {
+      "title": "Eating at the right time is important for health, UTSW study shows",
+      "url": "https://www.utsouthwestern.edu/newsroom/articles/year-2026/june-health-eat.html",
+      "snippet": "UT Southwestern 2026 newsroom article listed in results. The search summary associated this type of result with a time-restricted feeding follow-up showing mixed lifespan effects in male mice. Not verified on the page.",
+      "domain": "utsouthwestern.edu",
+      "found_by": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "University press release on a Nature Aging mouse study, 528 mice, male and female, 8- or 12-hour windows",
+      "main_point": "Time-restricted feeding without calorie reduction improved healthspan in mice, but only the 8-hour group of males had longer lifespan (~12%), so lifespan extension is limited and not shown in humans.",
+      "concerns": "Press release; mouse model; most groups had no lifespan gain; human trials still needed; the release cites the study but does not show its data"
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10369303",
+      "snippet": "PMC article listed in results. The search returned only the title and URL, so the page content was not verified.",
+      "domain": "nih.gov",
+      "found_by": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser check page",
+      "main_point": "The page shows only a browser verification message, with no article content to assess.",
+      "concerns": "No usable content"
+    },
+    {
+      "title": "Cutting calories and eating at the right time of day leads to longer life in mice",
+      "url": "https://www.eurekalert.org/news-releases/951581",
+      "snippet": "EurekAlert news release listed in results. The search returned only the title and URL, so the page content was not verified.",
+      "domain": "eurekalert.org",
+      "found_by": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "EurekAlert copy of HHMI release on Science 2022 mouse study",
+      "main_point": "Combining calorie restriction with nighttime eating extended mouse lifespan far more than calorie restriction alone, but human lifespan benefit from fasting remains untested.",
+      "concerns": "Duplicate press release; mouse-only; calorie restriction confound; promotional tone"
+    },
+    {
+      "title": "Active phase calorie restriction enhances longevity, UT Southwestern neuroscience study reveals",
+      "url": "https://utsouthwestern.edu/newsroom/articles/year-2022/active-phase-calorie-restriction.html",
+      "snippet": "UT Southwestern 2022 newsroom article. The search summary associated the 2022 Takahashi lab study with calorie restriction plus a daily fasting window extending lifespan in male C57BL/6J mice. Not verified on the page.",
+      "domain": "utsouthwestern.edu",
+      "found_by": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "University press release on a mouse study in Science, four-year lifespan tracking of six groups, automated feeders, NIA/HHMI funded",
+      "main_point": "In mice, calorie restriction limited to the active circadian phase extended median lifespan about 35%, much more than the same restriction at other times.",
+      "concerns": "Mouse study, not human. It tests timed calorie restriction, not intermittent fasting as such. It is a press release with promotional framing. The extrapolation to humans is speculative."
+    },
+    {
+      "title": "The Impact of Intermittent Fasting on Longevity and Health | 10 Fascinating Facts",
+      "url": "https://www.patreon.com/posts/can-intermittent-132271793",
+      "snippet": "Patreon post titled \"Can intermittent...\" and labeled \"Created with AI\" in the search results. The search returned no page text, so this is title-only. Low reliability; I would not rely on it.",
+      "domain": "patreon.com",
+      "found_by": "intermittent fasting all-cause mortality human cohort randomized trial lifespan outcomes",
+      "angle": "Human evidence on mortality, both for and against: cohort and trial data on actual death/lifespan outcomes",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "AI-generated Patreon post summarizing mouse studies, the CALERIE trial and a 2025 meta-analysis of 99 RCTs; no visible links",
+      "main_point": "Intermittent fasting extends lifespan in mice and may improve healthspan markers, but it has not been proven to extend human lifespan.",
+      "concerns": "AI-generated Patreon post with no links to sources. The text is truncated. The figures can't be checked. Its cautious conclusion is reasonable."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10505676/",
+      "snippet": "Secondary analysis of an RCT of intermittent fasting. Per the search summary, it notes that no randomized trial had examined intermittent fasting for delaying mortality or preventing cardiac diagnoses. The page text itself was not returned, so this is unverified.",
+      "domain": "nih.gov",
+      "found_by": "intermittent fasting all-cause mortality human cohort randomized trial lifespan outcomes",
+      "angle": "Human evidence on mortality, both for and against: cohort and trial data on actual death/lifespan outcomes",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check interstitial page",
+      "main_point": "The page returned only a bot-check message, so there is no usable content.",
+      "concerns": "No content to assess."
+    },
+    {
+      "title": "s41467 024 45260 9",
+      "url": "https://www.nature.com/articles/s41467-024-45260-9.pdf",
+      "snippet": "Nature Communications article (file name s41467-024-45260-9). The search returned only the file name, not its content. Per the search summary, it is an umbrella review of meta-analyses on fasting and restriction, but this is unverified.",
+      "domain": "nature.com",
+      "found_by": "intermittent fasting all-cause mortality human cohort randomized trial lifespan outcomes",
+      "angle": "Human evidence on mortality, both for and against: cohort and trial data on actual death/lifespan outcomes",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only a file name was returned. The 'umbrella review' description is unverified.",
+      "main_point": "No content was retrieved. It may be a Nature Communications umbrella review on fasting, but this is unverified.",
+      "concerns": "Snippet only. Its content and stance are unknown, so no weight should be given."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10945168",
+      "snippet": "PubMed Central article with no title returned. Per the search summary, it is a meta-analysis of 99 randomized clinical trials (6,582 adults) comparing fasting and restriction approaches. Not verified against the page.",
+      "domain": "nih.gov",
+      "found_by": "intermittent fasting all-cause mortality human cohort randomized trial lifespan outcomes",
+      "angle": "Human evidence on mortality, both for and against: cohort and trial data on actual death/lifespan outcomes",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check interstitial page",
+      "main_point": "The page returned only a bot-check message, so there is no usable content.",
+      "concerns": "No content to assess."
+    },
+    {
+      "title": "intermittent-fasting",
+      "url": "https://jadams5.github.io/aging_wiki/interventions/lifestyle/intermittent-fasting",
+      "snippet": "Aging-research wiki entry on intermittent fasting. Per the search summary, it says no human trial has measured lifespan or mortality as a primary outcome. It is a secondary summary, so treat it cautiously. Page text not returned.",
+      "domain": "github.io",
+      "found_by": "intermittent fasting all-cause mortality human cohort randomized trial lifespan outcomes",
+      "angle": "Human evidence on mortality, both for and against: cohort and trial data on actual death/lifespan outcomes",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Wiki-style summary citing de Cabo & Mattson 2019 NEJM review (abstract only) and Trepanowski 2017 RCT; mechanistic reasoning",
+      "main_point": "IF has a strong mechanistic rationale for geroprotection and improves metabolic surrogates, but no human trial has shown lifespan or biological-age benefit.",
+      "concerns": "Personal/wiki page with unclear authorship; admits full texts not read; mechanistic extrapolation from animals; truncated; but candid about lack of longevity evidence."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/8932957",
+      "snippet": "PubMed Central article with no title returned. Per the search summary, it is cited for the rodent evidence that calorie restriction and intermittent fasting extend lifespan. Not verified against the page.",
+      "domain": "nih.gov",
+      "found_by": "intermittent fasting all-cause mortality human cohort randomized trial lifespan outcomes",
+      "angle": "Human evidence on mortality, both for and against: cohort and trial data on actual death/lifespan outcomes",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check/interstitial page only",
+      "main_point": "The page shows only a browser verification message, so nothing about the claim is available.",
+      "concerns": "No usable content."
+    },
+    {
+      "title": "8-hour time-restricted eating linked to a 91% higher risk of cardiovascular death",
+      "url": "https://newsroom.heart.org/news/8-hour-time-restricted-eating-linked-to-a-91-higher-risk-of-cardiovascular-death",
+      "snippet": "AHA newsroom release, with an editor's note, on the abstract reporting a 91% higher cardiovascular death risk with eating windows under 8 hours. Snippet based on title and search summary; page not opened.",
+      "domain": "heart.org",
+      "found_by": "8-hour time-restricted eating cardiovascular death association NHANES 2024 AHA abstract limitations",
+      "angle": "Strongest evidence AGAINST: the 2024 AHA abstract linking 8-hour eating windows to higher cardiovascular mortality, plus critiques of it",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "AHA press release of preliminary NHANES 2003-2018 analysis linked to National Death Index, ~20,000 adults, median 8-year follow-up; conference abstract not peer-reviewed",
+      "main_point": "People eating within under 8 hours/day had 91% higher cardiovascular death risk and no reduction in all-cause mortality, so the time-restricted eating pattern was not associated with longer life.",
+      "concerns": "Preliminary, not peer reviewed; observational with confounding and reverse causation; self-reported two 24-hr recalls; TRE not full IF; association not causation (authors say so); press release rather than full methods."
+    },
+    {
+      "title": "8-hour time-restricted eating linked to a 91% higher risk of cardiovascular death",
+      "url": "https://www.eurekalert.org/news-releases/1037544",
+      "snippet": "Research highlights press release. Content not shown in search results; snippet based on title only.",
+      "domain": "eurekalert.org",
+      "found_by": "8-hour time-restricted eating cardiovascular death association NHANES 2024 AHA abstract limitations",
+      "angle": "Strongest evidence AGAINST: the 2024 AHA abstract linking 8-hour eating windows to higher cardiovascular mortality, plus critiques of it",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Same AHA press release of preliminary NHANES/National Death Index analysis, ~20,000 adults, median 8-year follow-up",
+      "main_point": "An 8-hour eating window was associated with higher cardiovascular death and no lower all-cause mortality than 12-16 hour eating.",
+      "concerns": "Preliminary conference abstract; observational; self-reported diet; unmeasured confounders; TRE only, not other IF forms; duplicate of the AHA release."
+    },
+    {
+      "title": "Time-restricted eating may raise cardiovascular death risk in the long term",
+      "url": "https://www.heart.org/en/news/2024/03/18/time-restricted-eating-may-raise-cardiovascular-death-risk",
+      "snippet": "AHA news article from March 18, 2024 on the possible long-term rise in cardiovascular death risk with time-restricted eating. Snippet based on title; page not opened.",
+      "domain": "heart.org",
+      "found_by": "8-hour time-restricted eating cardiovascular death association NHANES 2024 AHA abstract limitations",
+      "angle": "Strongest evidence AGAINST: the 2024 AHA abstract linking 8-hour eating windows to higher cardiovascular mortality, plus critiques of it",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Title/snippet only; page not opened",
+      "main_point": "Per its title, the AHA article reports that time-restricted eating may raise long-term cardiovascular death risk.",
+      "concerns": "Only a snippet is available; no methods visible; likely based on the same preliminary observational abstract."
+    },
+    {
+      "title": "Association of Eating Window With Mortality Among US Adults: Insights From a Nationally Representative Study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40944446/",
+      "snippet": "PubMed entry for a nationally representative study of eating window and mortality among US adults. Snippet based on title; page not opened.",
+      "domain": "nih.gov",
+      "found_by": "8-hour time-restricted eating cardiovascular death association NHANES 2024 AHA abstract limitations",
+      "angle": "Strongest evidence AGAINST: the 2024 AHA abstract linking 8-hour eating windows to higher cardiovascular mortality, plus critiques of it",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title only; snippet not opened, no findings visible",
+      "main_point": "PubMed entry for a nationally representative US study of eating window and mortality; findings are not visible from the snippet.",
+      "concerns": "No content available, so direction and strength of findings cannot be judged. Observational design is likely, so it could not show causation."
+    },
+    {
+      "title": "Association of eating duration less than 8 h with all-cause, cardiovascular, and cancer mortality",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40849219/",
+      "snippet": "PubMed entry on eating duration under 8 hours and all-cause, cardiovascular, and cancer mortality. Snippet based on title; page not opened.",
+      "domain": "nih.gov",
+      "found_by": "8-hour time-restricted eating cardiovascular death association NHANES 2024 AHA abstract limitations",
+      "angle": "Strongest evidence AGAINST: the 2024 AHA abstract linking 8-hour eating windows to higher cardiovascular mortality, plus critiques of it",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title only; snippet not opened, no findings visible",
+      "main_point": "PubMed entry on eating duration under 8 hours and all-cause, cardiovascular and cancer mortality; results are not shown in the snippet.",
+      "concerns": "No abstract or results available. The title suggests an observational association study, and its direction is unknown."
+    },
+    {
+      "title": "AHA 2024: Intermittent fasting linked to a 91% higher risk of cardiovascular death",
+      "url": "https://epocrates.com/online/article/aha-2024-intermittent-fasting-linked-to-a-91-higher-risk-of-cardiovascular",
+      "snippet": "Epocrates article summarizing the AHA 2024 finding on intermittent fasting and cardiovascular risk. Snippet based on title; page not opened.",
+      "domain": "epocrates.com",
+      "found_by": "8-hour time-restricted eating cardiovascular death association NHANES 2024 AHA abstract limitations",
+      "angle": "Strongest evidence AGAINST: the 2024 AHA abstract linking 8-hour eating windows to higher cardiovascular mortality, plus critiques of it",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Preliminary NHANES 2003-2018 analysis, about 20,000 adults, linked to the National Death Index; reported from an AHA conference abstract",
+      "main_point": "Eating within less than 8 hours a day was associated with 91% higher cardiovascular death risk and no reduction in all-cause mortality, so it gave no evidence of longer life.",
+      "concerns": "Secondary report of a preliminary, non-peer-reviewed abstract. Dietary intake was self-reported from two 24-hour recalls. It is observational and open to confounding. Eating windows may be mismeasured. Outside commentary is cautious."
+    },
+    {
+      "title": "8-hour time-restricted eating linked to a 91% higher risk of cardiovascular death",
+      "url": "https://www.sciencedaily.com/releases/2024/03/240320115727.htm",
+      "snippet": "News release on the 2024 AHA abstract, dated March 2024. Snippet based on URL and search summary; page not opened.",
+      "domain": "sciencedaily.com",
+      "found_by": "8-hour time-restricted eating cardiovascular death association NHANES 2024 AHA abstract limitations",
+      "angle": "Strongest evidence AGAINST: the 2024 AHA abstract linking 8-hour eating windows to higher cardiovascular mortality, plus critiques of it",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "AHA press release on a preliminary NHANES 2003-2018 analysis linked to National Death Index, about 20,000 adults, median 8-year follow-up",
+      "main_point": "An 8-hour eating window was linked to higher cardiovascular death and did not reduce all-cause mortality, so a shorter eating window was not tied to living longer.",
+      "concerns": "Press release for an unpublished abstract that has not been peer reviewed. Dietary data were self-reported and many confounders were not included. The authors say it shows association, not causation. It studies time-restricted eating, not all intermittent fasting."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10630127/",
+      "snippet": "Title as returned by the search. The search summary attributes an 8-RCT analysis (579 participants) pooling weight and cardiometabolic outcomes as weighted mean differences to this topic area, but it did not say which URL that figure came from.",
+      "domain": "nih.gov",
+      "found_by": "systematic review meta-analysis intermittent fasting time-restricted eating randomized controlled trials weight cardiometabolic Cochrane",
+      "angle": "Systematic reviews and meta-analyses: what RCTs show on surrogate outcomes versus lifespan",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check page only",
+      "main_point": "The page is a browser verification screen with no article content.",
+      "concerns": "No usable content."
+    },
+    {
+      "title": "The Effect of Time-Restricted Eating on Cardiometabolic Risk Factors: A Systematic Review and Meta-Analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39519533/",
+      "snippet": "Title as returned by the search. No page-specific snippet was returned for this URL.",
+      "domain": "nih.gov",
+      "found_by": "systematic review meta-analysis intermittent fasting time-restricted eating randomized controlled trials weight cardiometabolic Cochrane",
+      "angle": "Systematic reviews and meta-analyses: what RCTs show on surrogate outcomes versus lifespan",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title only: systematic review and meta-analysis of time-restricted eating on cardiometabolic risk factors; no content visible",
+      "main_point": "A meta-analysis of time-restricted eating's effects on cardiometabolic risk factors, which are surrogate outcomes and not lifespan.",
+      "concerns": "Only the title is available, so results are unknown. It covers risk factors, not mortality or lifespan, so it bears on the claim only indirectly."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12175170/?",
+      "snippet": "Only the domain was returned as the title. No page-specific snippet was returned for this URL.",
+      "domain": "nih.gov",
+      "found_by": "systematic review meta-analysis intermittent fasting time-restricted eating randomized controlled trials weight cardiometabolic Cochrane",
+      "angle": "Systematic reviews and meta-analyses: what RCTs show on surrogate outcomes versus lifespan",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content.",
+      "concerns": "No usable content, so it can't be assessed."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10415860",
+      "snippet": "Only the domain was returned as the title. No page-specific snippet was returned for this URL.",
+      "domain": "nih.gov",
+      "found_by": "systematic review meta-analysis intermittent fasting time-restricted eating randomized controlled trials weight cardiometabolic Cochrane",
+      "angle": "Systematic reviews and meta-analyses: what RCTs show on surrogate outcomes versus lifespan",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content.",
+      "concerns": "No usable content, so it can't be assessed."
+    },
+    {
+      "title": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37576544/",
+      "snippet": "Only the domain was returned as the title. No page-specific snippet was returned for this URL.",
+      "domain": "nih.gov",
+      "found_by": "systematic review meta-analysis intermittent fasting time-restricted eating randomized controlled trials weight cardiometabolic Cochrane",
+      "angle": "Systematic reviews and meta-analyses: what RCTs show on surrogate outcomes versus lifespan",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No title or snippet; only a PubMed URL",
+      "main_point": "No content was retrieved, so the document's position on the claim can't be determined.",
+      "concerns": "Nothing is visible beyond the domain name and a PubMed ID."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/article/10.1186/s12937-025-01178-6",
+      "snippet": "Title as returned by the search (appears to be a mangled form of the article identifier). No page-specific snippet was returned for this URL.",
+      "domain": "springer.com",
+      "found_by": "systematic review meta-analysis intermittent fasting time-restricted eating randomized controlled trials weight cardiometabolic Cochrane",
+      "angle": "Systematic reviews and meta-analyses: what RCTs show on surrogate outcomes versus lifespan",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; JavaScript/client challenge page",
+      "main_point": "The page is a client challenge placeholder with no article content.",
+      "concerns": "No usable content, so it can't be assessed. The URL suggests a Nutrition Journal article, but its content is unknown."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289860/",
+      "snippet": "Only the domain was returned as the title. No page-specific snippet was returned for this URL.",
+      "domain": "nih.gov",
+      "found_by": "systematic review meta-analysis intermittent fasting time-restricted eating randomized controlled trials weight cardiometabolic Cochrane",
+      "angle": "Systematic reviews and meta-analyses: what RCTs show on surrogate outcomes versus lifespan",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser check interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content to assess.",
+      "concerns": "No content available; the URL alone gives no basis for judging the claim."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7284632/",
+      "snippet": "Title as returned by the search. No page-specific snippet was returned for this URL.",
+      "domain": "nih.gov",
+      "found_by": "systematic review meta-analysis intermittent fasting time-restricted eating randomized controlled trials weight cardiometabolic Cochrane",
+      "angle": "Systematic reviews and meta-analyses: what RCTs show on surrogate outcomes versus lifespan",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser check interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content to assess.",
+      "concerns": "No content available; the URL alone gives no basis for judging the claim."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5861872",
+      "snippet": "Listed as a PMC review article. The search summary attributes the rodent CR strain-dependence point (no lifespan effect in DBA/2 mice) to a review of this kind, but the link was not opened, so the snippet is not verified against the page.",
+      "domain": "nih.gov",
+      "found_by": "limitations of caloric restriction and fasting longevity research translation mice to humans confounding lean body mass strain-dependent response",
+      "angle": "Critiques of methods behind popular evidence: species translation, mouse strain and diet effects, surrogate endpoints, observational confounding",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser check interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content to assess.",
+      "concerns": "No content available; the URL alone gives no basis for judging the claim."
+    },
+    {
+      "title": "Caloric restriction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21840335/",
+      "snippet": "PubMed entry. The search summary links a 2011 review to the point that lifelong CR may extend rodent life by up to 50%, and that CR has less effect the later it starts. Not opened; unverified against page text.",
+      "domain": "nih.gov",
+      "found_by": "limitations of caloric restriction and fasting longevity research translation mice to humans confounding lean body mass strain-dependent response",
+      "angle": "Critiques of methods behind popular evidence: species translation, mouse strain and diet effects, surrogate endpoints, observational confounding",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Search snippet of a 2011 PubMed review entry on caloric restriction; mentions rodent lifespan extension of up to 50%, with less effect when started later",
+      "main_point": "A 2011 review snippet says lifelong caloric restriction can extend rodent lifespan, with diminishing effect when started later. This is about caloric restriction, not intermittent fasting, and not about humans.",
+      "concerns": "Snippet only and unverified against the page. It covers rodents and caloric restriction rather than intermittent fasting in humans. It gives no direct evidence on human lifespan."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8190218/",
+      "snippet": "Listed as a PMC article. Not opened. The search summary does not clearly tie a specific claim to this link.",
+      "domain": "nih.gov",
+      "found_by": "limitations of caloric restriction and fasting longevity research translation mice to humans confounding lean body mass strain-dependent response",
+      "angle": "Critiques of methods behind popular evidence: species translation, mouse strain and diet effects, surrogate endpoints, observational confounding",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser check interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content to assess.",
+      "concerns": "No content available; the URL alone gives no basis for judging the claim."
+    },
+    {
+      "title": "Can extreme calorie restriction enhance human lifespan?",
+      "url": "https://peterattiamd.com/calorie-restriction-and-lifespan/",
+      "snippet": "Blog post on calorie restriction and lifespan. Not opened; the search summary does not clearly tie a specific claim to this link.",
+      "domain": "peterattiamd.com",
+      "found_by": "limitations of caloric restriction and fasting longevity research translation mice to humans confounding lean body mass strain-dependent response",
+      "angle": "Critiques of methods behind popular evidence: species translation, mouse strain and diet effects, surrogate endpoints, observational confounding",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Summary of Di Francesco et al. Nature mouse study (~1,000 genetically diverse female mice), plus CALERIE reference",
+      "main_point": "In mice, IF extended median lifespan ~10-12% but less than calorie restriction, and the IF benefit may stem from unplanned calorie reduction; extreme CR is unlikely to translate to human longevity.",
+      "concerns": "Mouse data only, no human evidence of lifespan extension; secondary commentary from a longevity brand with a premium membership pitch; snippet truncated."
+    },
+    {
+      "title": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16226298/",
+      "snippet": "PubMed entry. Not opened; the search summary does not clearly tie a specific claim to this link.",
+      "domain": "nih.gov",
+      "found_by": "limitations of caloric restriction and fasting longevity research translation mice to humans confounding lean body mass strain-dependent response",
+      "angle": "Critiques of methods behind popular evidence: species translation, mouse strain and diet effects, surrogate endpoints, observational confounding",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "No content available; only a PubMed link with no visible summary",
+      "main_point": "No usable content; cannot tell what the entry says about intermittent fasting and lifespan.",
+      "concerns": "Snippet only, with no content tied to the claim."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5565679",
+      "snippet": "Listed as a PMC article. Not opened. The search summary does not clearly tie a specific claim to this link.",
+      "domain": "nih.gov",
+      "found_by": "limitations of caloric restriction and fasting longevity research translation mice to humans confounding lean body mass strain-dependent response",
+      "angle": "Critiques of methods behind popular evidence: species translation, mouse strain and diet effects, surrogate endpoints, observational confounding",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None; browser check page with no article content",
+      "main_point": "The page is a browser verification screen and contains no information relevant to the claim.",
+      "concerns": "No content retrieved."
+    },
+    {
+      "title": "Calorie-Restricted Diets May Not Live Up to the Hype",
+      "url": "https://www.discovermagazine.com/calorie-restricted-diets-may-not-live-up-to-the-hype-43204",
+      "snippet": "Discover Magazine article whose headline suggests skepticism about calorie-restricted diets and lifespan benefits. Not opened; body text not checked.",
+      "domain": "discovermagazine.com",
+      "found_by": "limitations of caloric restriction and fasting longevity research translation mice to humans confounding lean body mass strain-dependent response",
+      "angle": "Critiques of methods behind popular evidence: species translation, mouse strain and diet effects, surrogate endpoints, observational confounding",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic article quoting experts (Kaeberlein, Churchill, Hunnes) and referencing rodent studies and a 2003 paper",
+      "main_point": "Calorie restriction and fasting benefits shown in animals are overhyped for humans, with no long-term human data, practical and psychological drawbacks, and genetic variability in response.",
+      "concerns": "Focuses mainly on CR rather than IF specifically; no human lifespan data; republished article; snippet truncated."
+    },
+    {
+      "title": "What Is Intermittent Fasting? How It Works & Fasting Schedules",
+      "url": "https://blog.myfitnesspal.com/could-intermittent-fasting-actually-help-you-live-longer/",
+      "snippet": "No snippet returned by the search; title only.",
+      "domain": "myfitnesspal.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "industry",
+      "evidence_basis": "General explainer with numbered citations and a dietitian quote; the visible text does not address lifespan",
+      "main_point": "Explains common intermittent fasting schedules and says IF is a tool for weight management, not a guaranteed fix; the visible portion makes no lifespan claims.",
+      "concerns": "Commercial blog promoting the MyFitnessPal fasting tracker; the snippet is truncated before any lifespan discussion; the article is mostly schedule descriptions."
+    },
+    {
+      "title": "You Live Longer If You Intermittent Fast? Yes! But Not How You Think",
+      "url": "https://barbend.com/news/live-longer-intermittent-fast/",
+      "snippet": "No snippet returned by the search; title is a navigation label, so the page title is unclear.",
+      "domain": "barbend.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Relays Dr. Layne Norton's commentary, citing a scoping review of RCTs (James et al. 2024) and a PCOS RCT; mentions rhesus monkey CR data",
+      "main_point": "IF does not extend lifespan beyond what calorie restriction or maintaining a healthy weight provides; benefits come from avoiding excess body fat, and longevity benefit for IF is not conclusively shown.",
+      "concerns": "Fitness-media secondary reporting of an influencer's video; surrogate markers not mortality; some muddled text (e.g., smoking passage); PCOS study is not about lifespan; monkey claim simplified."
+    },
+    {
+      "title": "What intermittent fasting really does for your body and brain",
+      "url": "https://www.nationalgeographic.com/health/article/intermittent-fasting-health-benefits",
+      "snippet": "No snippet returned by the search; title only.",
+      "domain": "nationalgeographic.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Expert quotes (Mattson, Varady, Fontana, Mellor), a Sydney trial, a systematic review of 27 trials, small 2025 studies",
+      "main_point": "IF reliably produces weight loss and some cardiometabolic improvements, with caveats, but the excerpt provides no direct evidence of extended human lifespan.",
+      "concerns": "Snippet truncated; quotes from researchers who have published IF work (possible bias); headline overstates benefits like 'reverse chronic disease'; lifespan not directly shown."
+    },
+    {
+      "title": "How Intermittent Fasting Might Help You Live a Longer and Healthier Life",
+      "url": "https://scientificamerican.com/article/how-intermittent-fasting-might-help-you-live-longer-healthier-life/",
+      "snippet": "Per the search summary: reports intermittent fasting might improve health but clinical data are thin; also notes a 25-year rhesus monkey study concluding calorie restriction does not extend average lifespan.",
+      "domain": "scientificamerican.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic review of rodent studies (Mattson, 1945 Chicago study, 2003 mouse study) and primate CR study; no human lifespan data",
+      "main_point": "Intermittent fasting extends lifespan and protects health in rodents, but lifespan benefit from CR in primates and humans is unproven.",
+      "concerns": "Dated article (circa 2013); evidence is mostly animal; relies heavily on Mattson, an IF advocate; snippet truncated; title suggests more than evidence supports."
+    },
+    {
+      "title": "Intermittent fasting: Eating less may lead to living longer",
+      "url": "https://www.foodnavigator-usa.com/Article/2020/01/03/Intermittent-fasting-Eating-less-may-lead-to-living-longer",
+      "snippet": "No snippet returned by the search; title only (dated 2020-01-03 per URL).",
+      "domain": "foodnavigator-usa.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports on a NEJM review by Mattson and colleagues, citing animal lifespan data and short-term human trials",
+      "main_point": "A NEJM review reports broad health benefits of IF and animal lifespan extension, but human data are short-term and lifespan in humans is not shown.",
+      "concerns": "Title implies longevity but human lifespan evidence is absent; relies on one author who is an IF advocate; rat/mouse data extrapolated; trade-press secondary reporting; truncated."
+    },
+    {
+      "title": "Intermittent fasting can help you lose weight. But can it make you live longer?",
+      "url": "https://www.popsci.com/intermittent-fasting-science/",
+      "snippet": "No snippet returned by the search; title only.",
+      "domain": "popsci.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic summary of mouse studies, small human trials and a 2017 review of nine trials",
+      "main_point": "IF yields modest weight loss comparable to continuous calorie restriction, and evidence for disease prevention or longer life in humans is lacking.",
+      "concerns": "Dated; sparse explicit source citations; snippet truncated and ends before lifespan discussion; mostly weight-loss focused."
+    },
+    {
+      "title": "Is Fasting The Fountain Of Youth?",
+      "url": "https://www.cbsnews.com/sacramento/news/is-fasting-the-fountain-of-youth",
+      "snippet": "Per the search summary: says that if you age at a healthy body weight, are free of disease, eat well and exercise regularly, periodic fasting may not add a lifespan benefit. (Search result title was 'Watch CBS News'; the article title is taken from the URL slug.)",
+      "domain": "cbsnews.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic summary citing NIA researchers (Mattson, deCabo), animal lifespan studies, a ~100-person FMD trial (Longo), 5:2 diet trials, and an anecdote; no human lifespan data",
+      "main_point": "Animal studies show fasting extends lifespan and human trials show improved disease risk markers, but human longevity benefit is unproven and inferred from risk factors.",
+      "concerns": "No human lifespan evidence; Longo's 'hard to see how they would not live longer' is speculation and he has commercial interests in fasting-mimicking diets; the anecdotal Taylor story is weak; time-restricted eating human data are small (n=8); article is dated and the snippet is truncated; the FMD trial is not strictly intermittent fasting."
+    }
+  ],
+  "selected": [
+    {
+      "title": "Can fasting help you live longer? Here\u2019s what the science says.",
+      "url": "https://www.nationalgeographic.com/magazine/article/can-fasting-help-you-live-longer-what-the-science-says",
+      "snippet": "Search summary says this piece notes few people will stick to a days-long fast and that extended fasting can cause muscle loss and other problems. The search did not return the full article text.",
+      "domain": "nationalgeographic.com",
+      "found_by": "Intermittent fasting extends human lifespan",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic feature citing Longo's mouse studies, a 71-adult FMD study, calorie restriction animal research, and researcher interviews",
+      "main_point": "The article says fasting and a fasting-mimicking diet show health benefits and extend lifespan in animals, but human lifespan extension from intermittent fasting remains unproven, with a large trial only being recruited.",
+      "concerns": "Text is truncated; relies heavily on Longo, who sells the FMD kit (a conflict of interest); the lifespan evidence is from animals and yeast; expert testimonials and personal fasting habits are anecdotal; the human data are on biomarkers rather than lifespan; FMD differs from intermittent fasting."
+    },
+    {
+      "title": "8-hour time-restricted eating linked to a 91% higher risk of cardiovascular death",
+      "url": "https://newsroom.heart.org/news/8-hour-time-restricted-eating-linked-to-a-91-higher-risk-of-cardiovascular-death",
+      "snippet": "AHA newsroom release, with an editor's note, on the abstract reporting a 91% higher cardiovascular death risk with eating windows under 8 hours. Snippet based on title and search summary; page not opened.",
+      "domain": "heart.org",
+      "found_by": "8-hour time-restricted eating cardiovascular death association NHANES 2024 AHA abstract limitations",
+      "angle": "Strongest evidence AGAINST: the 2024 AHA abstract linking 8-hour eating windows to higher cardiovascular mortality, plus critiques of it",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "AHA press release of preliminary NHANES 2003-2018 analysis linked to National Death Index, ~20,000 adults, median 8-year follow-up; conference abstract not peer-reviewed",
+      "main_point": "People eating within under 8 hours/day had 91% higher cardiovascular death risk and no reduction in all-cause mortality, so the time-restricted eating pattern was not associated with longer life.",
+      "concerns": "Preliminary, not peer reviewed; observational with confounding and reverse causation; self-reported two 24-hr recalls; TRE not full IF; association not causation (authors say so); press release rather than full methods."
+    },
+    {
+      "title": "Active phase calorie restriction enhances longevity, UT Southwestern neuroscience study reveals",
+      "url": "https://utsouthwestern.edu/newsroom/articles/year-2022/active-phase-calorie-restriction.html",
+      "snippet": "UT Southwestern 2022 newsroom article. The search summary associated the 2022 Takahashi lab study with calorie restriction plus a daily fasting window extending lifespan in male C57BL/6J mice. Not verified on the page.",
+      "domain": "utsouthwestern.edu",
+      "found_by": "time-restricted eating OR intermittent fasting caloric restriction lifespan extension mice Mitchell Longo Panda longevity study",
+      "angle": "Strongest evidence FOR: animal/primary research showing lifespan extension (rodent studies, circadian-aligned feeding)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "University press release on a mouse study in Science, four-year lifespan tracking of six groups, automated feeders, NIA/HHMI funded",
+      "main_point": "In mice, calorie restriction limited to the active circadian phase extended median lifespan about 35%, much more than the same restriction at other times.",
+      "concerns": "Mouse study, not human. It tests timed calorie restriction, not intermittent fasting as such. It is a press release with promotional framing. The extrapolation to humans is speculative."
+    },
+    {
+      "title": "Can extreme calorie restriction enhance human lifespan?",
+      "url": "https://peterattiamd.com/calorie-restriction-and-lifespan/",
+      "snippet": "Blog post on calorie restriction and lifespan. Not opened; the search summary does not clearly tie a specific claim to this link.",
+      "domain": "peterattiamd.com",
+      "found_by": "limitations of caloric restriction and fasting longevity research translation mice to humans confounding lean body mass strain-dependent response",
+      "angle": "Critiques of methods behind popular evidence: species translation, mouse strain and diet effects, surrogate endpoints, observational confounding",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Summary of Di Francesco et al. Nature mouse study (~1,000 genetically diverse female mice), plus CALERIE reference",
+      "main_point": "In mice, IF extended median lifespan ~10-12% but less than calorie restriction, and the IF benefit may stem from unplanned calorie reduction; extreme CR is unlikely to translate to human longevity.",
+      "concerns": "Mouse data only, no human evidence of lifespan extension; secondary commentary from a longevity brand with a premium membership pitch; snippet truncated."
+    },
+    {
+      "title": "Intermittent fasting can help you lose weight. But can it make you live longer?",
+      "url": "https://www.popsci.com/intermittent-fasting-science/",
+      "snippet": "No snippet returned by the search; title only.",
+      "domain": "popsci.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic summary of mouse studies, small human trials and a 2017 review of nine trials",
+      "main_point": "IF yields modest weight loss comparable to continuous calorie restriction, and evidence for disease prevention or longer life in humans is lacking.",
+      "concerns": "Dated; sparse explicit source citations; snippet truncated and ends before lifespan discussion; mostly weight-loss focused."
+    },
+    {
+      "title": "Is Fasting The Fountain Of Youth?",
+      "url": "https://www.cbsnews.com/sacramento/news/is-fasting-the-fountain-of-youth",
+      "snippet": "Per the search summary: says that if you age at a healthy body weight, are free of disease, eat well and exercise regularly, periodic fasting may not add a lifespan benefit. (Search result title was 'Watch CBS News'; the article title is taken from the URL slug.)",
+      "domain": "cbsnews.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic summary citing NIA researchers (Mattson, deCabo), animal lifespan studies, a ~100-person FMD trial (Longo), 5:2 diet trials, and an anecdote; no human lifespan data",
+      "main_point": "Animal studies show fasting extends lifespan and human trials show improved disease risk markers, but human longevity benefit is unproven and inferred from risk factors.",
+      "concerns": "No human lifespan evidence; Longo's 'hard to see how they would not live longer' is speculation and he has commercial interests in fasting-mimicking diets; the anecdotal Taylor story is weak; time-restricted eating human data are small (n=8); article is dated and the snippet is truncated; the FMD trial is not strictly intermittent fasting."
+    },
+    {
+      "title": "You Live Longer If You Intermittent Fast? Yes! But Not How You Think",
+      "url": "https://barbend.com/news/live-longer-intermittent-fast/",
+      "snippet": "No snippet returned by the search; title is a navigation label, so the page title is unclear.",
+      "domain": "barbend.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Relays Dr. Layne Norton's commentary, citing a scoping review of RCTs (James et al. 2024) and a PCOS RCT; mentions rhesus monkey CR data",
+      "main_point": "IF does not extend lifespan beyond what calorie restriction or maintaining a healthy weight provides; benefits come from avoiding excess body fat, and longevity benefit for IF is not conclusively shown.",
+      "concerns": "Fitness-media secondary reporting of an influencer's video; surrogate markers not mortality; some muddled text (e.g., smoking passage); PCOS study is not about lifespan; monkey claim simplified."
+    },
+    {
+      "title": "How Intermittent Fasting Might Help You Live a Longer and Healthier Life",
+      "url": "https://scientificamerican.com/article/how-intermittent-fasting-might-help-you-live-longer-healthier-life/",
+      "snippet": "Per the search summary: reports intermittent fasting might improve health but clinical data are thin; also notes a 25-year rhesus monkey study concluding calorie restriction does not extend average lifespan.",
+      "domain": "scientificamerican.com",
+      "found_by": "does intermittent fasting help you live longer fact check expert review NIH NEJM de Cabo Mattson",
+      "angle": "Fact-checks, explainers, and expert/institutional assessments mapping the debate",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic review of rodent studies (Mattson, 1945 Chicago study, 2003 mouse study) and primate CR study; no human lifespan data",
+      "main_point": "Intermittent fasting extends lifespan and protects health in rodents, but lifespan benefit from CR in primates and humans is unproven.",
+      "concerns": "Dated article (circa 2013); evidence is mostly animal; relies heavily on Mattson, an IF advocate; snippet truncated; title suggests more than evidence supports."
+    }
+  ],
+  "excluded": {
+    "off_topic": 25,
+    "below_quality_floor": {
+      "opposes": 1,
+      "neutral": 2
+    },
+    "not_selected": 15
+  },
+  "report": {
+    "overall": {
+      "summary": "The claim that intermittent fasting extends human lifespan is not supported by direct evidence in these sources. Lifespan extension is shown only in animals (rodents, yeast), and mostly for calorie restriction or timed feeding rather than intermittent fasting. Where intermittent fasting did extend mouse lifespan, the benefit was smaller and may come from the unplanned calorie reduction. Human data are surrogate biomarkers from short trials. The one human mortality signal, a preliminary observational study, points the other way for 8-hour time-restricted eating, though it is weak evidence. A cautious reading is that the claim is plausible but unproven, and no source tests it in humans.",
+      "confidence": "moderate",
+      "leaning": "weakly_supported"
+    },
+    "supporting": [
+      {
+        "point": "In a large mouse study (~1,000 genetically diverse females), fasting 1 or 2 days a week raised median lifespan by about 10.6\u201311.8% over controls. Maximum lifespan rose by 6.2\u201314.9%. This shows that intermittent fasting can extend lifespan in a mammal.",
+        "source_ids": [
+          3
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Mice fed only during their active circadian phase under calorie restriction lived about 35% longer than ad lib mice. This was more than calorie restriction applied at any time of day. It suggests that meal timing matters, and the mice also had better metabolic health. This is a timed-feeding result in mice, not intermittent fasting as such.",
+        "source_ids": [
+          2
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Older rodent work, such as 1945 alternate-day feeding in rats and 1980s rat studies, reports lifespan extension. A recent NIA mouse study reported that fasting mice did better than non-fasting mice independent of calorie restriction. Together these give a consistent but animal-only and partly dated or secondhand signal.",
+        "source_ids": [
+          5,
+          7
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "A small human trial of a fasting-mimicking diet (5 days a month) improved body fat, blood pressure, glucose and C-reactive protein, with the largest improvements in the highest-risk participants. This suggests plausible pathways toward longer life, but the trial measured biomarkers, not survival. The fasting-mimicking diet is also not the same as intermittent fasting.",
+        "source_ids": [
+          0,
+          5
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "A preliminary NHANES analysis of about 20,000 adults found that eating within less than 8 hours a day was associated with a 91% higher risk of cardiovascular death. It found no association with living longer compared with a 12\u201316 hour eating window. It is unreviewed, observational, based on self-reported recalls, and open to confounding and reverse causation, so it is weak evidence of harm. It still shows there is no human mortality benefit signal.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "In the large mouse study, intermittent fasting groups ate less overall (the two-day group about 12% fewer calories). Their gains were smaller than those of sustained calorie restriction and may be partly due to the unplanned calorie reduction rather than fasting itself.",
+        "source_ids": [
+          3
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "When calories are matched, intermittent fasting and continuous calorie restriction show no notable difference in metabolic or other markers. Longevity benefits seen with calorie restriction have not been conclusively shown for intermittent fasting. Any human benefit may come mainly from weight control, which would restore expected longevity rather than extend it. This is an expert's interpretation relayed through fitness media.",
+        "source_ids": [
+          6,
+          4
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Calorie restriction itself is unproven for human lifespan. A 25-year rhesus monkey study found no average lifespan extension, and the best intermittent fasting studies are in mice, not humans. The inference from animals to people is therefore weak.",
+        "source_ids": [
+          7,
+          4
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Even the strongest advocate says a human lifespan trial is nearly impossible, and that it would cost $100 million or more. He can only say it would be 'hard to see how they would not live longer.' That is speculation, offered by someone with commercial interests in fasting-mimicking diets.",
+        "source_ids": [
+          5,
+          0
+        ],
+        "strength": "moderate"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Journalistic feature leaning on Valter Longo, who sells the fasting-mimicking diet kit (conflict of interest). Lifespan data are from yeast and mice. Human data are biomarkers only. The diet is not intermittent fasting. Text truncated."
+      },
+      {
+        "source_id": 1,
+        "note": "AHA press release of a conference abstract. The sample is large and linked to death records, but it is not peer reviewed, observational and self-reported. It covers time-restricted eating, not all intermittent fasting. The authors caution against causal reading."
+      },
+      {
+        "source_id": 2,
+        "note": "University press release on a Science mouse study with lifespan tracking and automated feeders. It is the strongest primary design here, but it tests timed calorie restriction in nocturnal mice and the human extrapolation is speculative."
+      },
+      {
+        "source_id": 3,
+        "note": "Blog from a longevity brand summarizing a Nature mouse study. The underlying study is high quality and directly compares intermittent fasting with calorie restriction, but this is secondary commentary with a commercial angle. Mouse only. Truncated."
+      },
+      {
+        "source_id": 4,
+        "note": "Popular science article, dated and mostly about weight loss. Its cautions about mouse-heavy evidence and the lack of human data are reasonable, but it is thin on citations and truncated before any lifespan discussion."
+      },
+      {
+        "source_id": 5,
+        "note": "Older news piece with NIA researcher quotes and an anecdote. There is no human lifespan data. Longo's speculation is conflicted. The anecdote is uninformative."
+      },
+      {
+        "source_id": 6,
+        "note": "Fitness-media report of one influencer scientist's commentary, citing a scoping review of trials. It covers surrogate markers rather than mortality, and the text is muddled in places. It is useful mainly for the calorie-matching argument."
+      },
+      {
+        "source_id": 7,
+        "note": "Dated science journalism (about 2013) reviewing mostly rodent studies, with reliance on Mattson, an intermittent fasting advocate. Its caution about the monkey calorie restriction result is useful. Truncated."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Does intermittent fasting extend lifespan independent of calorie reduction?",
+        "positions": [
+          {
+            "position": "Fasting itself confers benefits beyond calories. Fasting mice did better 'in the absence of calorie restriction', and timed feeding added lifespan beyond calorie restriction alone.",
+            "source_ids": [
+              5,
+              2
+            ]
+          },
+          {
+            "position": "Intermittent fasting mice ate less, so gains may reflect lower intake. With matched calories, outcomes are equivalent.",
+            "source_ids": [
+              3,
+              6
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "Separating timing from intake is hard in animal experiments because fasted animals often under-compensate. Different studies use different designs (fasting days, daily timing windows, restriction levels). The sources' studies are not directly comparable."
+      },
+      {
+        "issue": "Is the human evidence pointing to benefit or harm?",
+        "positions": [
+          {
+            "position": "Biomarker improvements from fasting-mimicking diets imply longer life.",
+            "source_ids": [
+              0,
+              5
+            ]
+          },
+          {
+            "position": "An observational study links 8-hour eating windows to higher cardiovascular death and no longevity gain.",
+            "source_ids": [
+              1
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "Biomarker trials are short and randomized but measure surrogates. The mortality analysis measures real deaths but is observational, preliminary, and confounded. Neither type can answer the lifespan question, and neither studies the same fasting regimen."
+      },
+      {
+        "issue": "What counts as 'intermittent fasting'?",
+        "positions": [
+          {
+            "position": "Fasting-mimicking diets, time-restricted eating, alternate-day fasting and timed calorie restriction are treated as evidence for intermittent fasting.",
+            "source_ids": [
+              0,
+              2,
+              5
+            ]
+          },
+          {
+            "position": "These are distinct regimens, and the evidence for one does not transfer to another.",
+            "source_ids": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "kind": "definitional",
+        "why": "The term covers very different protocols. The mouse, human and observational evidence uses different ones, so lumping them can overstate or understate support."
+      }
+    ],
+    "unresolved_questions": [
+      "Does intermittent fasting extend lifespan in humans at all? None of the sources has direct human lifespan data.",
+      "Is the animal benefit due to fasting, reduced calories, or timing relative to circadian rhythm?",
+      "Does the 91% higher cardiovascular death association hold up after peer review and adjustment for confounding?",
+      "Do the benefits in mice, which are short lived and fed ad lib, translate to long lived humans, given that calorie restriction did not clearly extend life in rhesus monkeys?",
+      "Would healthy, normal-weight people benefit at all, or does any benefit come mainly from preventing obesity?"
+    ],
+    "what_would_change_the_picture": [
+      "A long-term randomized trial or well-controlled cohort of intermittent fasting with all-cause mortality as the endpoint, in humans.",
+      "Peer-reviewed publication and replication of the time-restricted eating mortality finding, with adjustment for confounders.",
+      "Animal studies that rigorously match calories between fasting and non-fasting groups and still show a lifespan gain.",
+      "Primate data showing lifespan or healthspan benefits from intermittent fasting or timed eating.",
+      "Results from the 500-person fasting-mimicking diet study, if they include hard clinical outcomes."
+    ],
+    "limits_of_this_evidence_set": [
+      "Several sources are truncated, so some claims and caveats are missing, for example the later parts of the Scientific American and PopSci pieces and the second half of the AHA findings.",
+      "No source is a primary peer-reviewed paper. All are press releases, journalism or blogs, and two of the strongest studies (Science, Nature mouse) are seen only through secondary summaries.",
+      "Some sources are dated (about 2013 and 2017), and several rely on the same researchers (Longo, Mattson), so they are not independent.",
+      "The evidence set contains no human lifespan data and no randomized trial on mortality.",
+      "One opposing source and two neutral ones were excluded for low evidence quality. This could slightly skew the set, though the excluded material is unlikely to change the main conclusion."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Checking your browser",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8932957/",
+        "snippet": "The search returned no title or page text for this link. Only the URL and domain are known, so I could not confirm what it covers.",
+        "domain": "nih.gov",
+        "found_by": "Intermittent fasting extends human lifespan",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "Browser verification page; no article content visible",
+        "main_point": "The page is only a bot-check interstitial and provides no content on intermittent fasting or lifespan.",
+        "concerns": "No content to assess; cannot determine what the underlying article says."
+      },
+      {
+        "title": "Intermittent and periodic fasting, longevity and disease",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35310455/",
+        "snippet": "Title only. The search summary describes a 2021 Nature Aging review calling intermittent and periodic fasting emerging, safe strategies to affect longevity and healthspan, but it did not show a human lifespan result. I could not confirm that this is the same paper.",
+        "domain": "nih.gov",
+        "found_by": "Intermittent fasting extends human lifespan",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": false,
+        "relevance": 2,
+        "stance": "neutral",
+        "evidence_quality": 2,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Title and search snippet only; reportedly a Nature Aging review, unconfirmed",
+        "main_point": "A review reportedly describes intermittent and periodic fasting as emerging strategies to affect longevity and healthspan, but no human lifespan result was shown.",
+        "concerns": "Snippet only; identity of paper unconfirmed; no human lifespan data; 'longevity' and 'healthspan' wording does not equal demonstrated lifespan extension."
+      },
+      {
+        "title": "Intermittent fasting and longevity: From animal models to implication for humans",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38499159/",
+        "snippet": "Title only. The title suggests a review that moves from animal longevity findings to human implications. The search returned no page text to confirm its conclusions.",
+        "domain": "nih.gov",
+        "found_by": "Intermittent fasting extends human lifespan",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": false,
+        "relevance": 2,
+        "stance": "neutral",
+        "evidence_quality": 2,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Title only; apparent review from animal models to humans",
+        "main_point": "The title suggests a review extrapolating animal longevity findings on intermittent fasting to humans, but conclusions are unknown.",
+        "concerns": "No text available; conclusions cannot be verified; animal-to-human extrapolation is implied."
+      },
+      {
+        "title": "Checking your browser",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8129076/figure/Fig3",
+        "snippet": "Figure page from a PMC article. The search returned no caption or text, so its content is unknown.",
+        "domain": "nih.gov",
+        "found_by": "Intermittent fasting extends human lifespan",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "Browser verification page; no article or figure content visible",
+        "main_point": "The page is only a bot-check interstitial and provides no usable content.",
+        "concerns": "No content to assess."
+      },
+      {
+        "title": "Can fasting help you live longer? Here\u2019s what the science says.",
+        "url": "https://www.nationalgeographic.com/magazine/article/can-fasting-help-you-live-longer-what-the-science-says",
+        "snippet": "Search summary says this piece notes few people will stick to a days-long fast and that extended fasting can cause muscle loss and other problems. The search did not return the full article text.",
+        "domain": "nationalgeographic.com",
+        "found_by": "Intermittent fasting extends human lifespan",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Journalistic feature citing Longo's mouse studies, a 71-adult FMD study, calorie restriction animal research, and researcher interviews",
+        "main_point": "The article says fasting and a fasting-mimicking diet show health benefits and extend lifespan in animals, but human lifespan extension from intermittent fasting remains unproven, with a large trial only being recruited.",
+        "concerns": "Text is truncated; relies heavily on Longo, who sells the FMD kit (a conflict of interest); the lifespan evidence is from animals and yeast; expert testimonials and personal fasting habits are anecdotal; the human data are on biomarkers rather than lifespan; FMD differs from intermittent fasting."
+      },
+      {
+        "title": "Checking your browser",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11689337/",
+        "snippet": "Title only. The title asks whether intermittent fasting can slow primary and secondary aging in humans. The search returned no page text to confirm its findings.",
+        "domain": "nih.gov",
+        "found_by": "Intermittent fasting extends human lifespan",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content; only a browser verification interstitial page",
+        "main_point": "The page is a bot-check placeholder with no article content, so it says nothing about intermittent fasting and lifespan.",
+        "concerns": "Content unavailable; the URL suggests a PMC article but nothing can be assessed."
+      },
+      {
+        "title": "Checking your browser",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8749464",
+        "snippet": "The search returned no title or page text for this link. Only the URL and domain are known, so I could not confirm what it covers.",
+        "domain": "nih.gov",
+        "found_by": "Intermittent fasting extends human lifespan",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content; only a browser verification interstitial page",
+        "main_point": "The page is a bot-check placeholder with no article content, so it says nothing about intermittent fasting and lifespan.",
+        "concerns": "Content unavailable; the URL suggests a PMC article but nothing can be assessed."
+      },
+      {
+        "title": "Checking your browser",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8504313",
+        "snippet": "The search returned no title or page text for this link. Only the URL and domain are known, so I could not confirm what it covers.",
+        "domain": "nih.gov",
+        "found_by": "Intermittent fasting extends human lifespan",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content; only a browser verification interstitial page",
+        "main_point": "The page is a bot-check placeholder with no article content, so it says nothing about intermittent fasting and lifespan.",
+        "concerns": "Content unavailable; the URL suggests a PMC article but nothing can be assessed."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The supplied sources do not demonstrate that intermittent fasting extends human lifespan. The only source with readable content [4] reports lifespan extension in mice and yeast-based mechanistic work, using a fasting-mimicking diet (FMD) that differs from intermittent fasting. Its human data are short-term biomarker changes in 71 adults. Two other sources [1][2] are titles or snippets only. They suggest reviews that frame the topic as longevity or healthspan, or as extrapolation from animals to humans. Five sources [0][3][5][6][7] are empty browser-check pages. The claim is plausible as a hypothesis, but these sources give no direct human evidence for it.",
+        "confidence": "moderate",
+        "leaning": "weakly_supported"
+      },
+      "supporting": [
+        {
+          "point": "In middle-aged mice, a fasting-mimicking diet reportedly extended lifespan, improved immune function and lowered cancer incidence. Yeast starvation work also linked nutrient deprivation to gene-expression changes tied to longer life. This is a biological rationale, but it comes from animals and from a different intervention.",
+          "source_ids": [
+            4
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "In a 71-adult study, three monthly 5-day FMD cycles reduced body fat, weight, blood pressure, glucose and C-reactive protein. The people at highest risk improved most. These are risk-factor changes, which are plausible intermediates for longevity but are not lifespan outcomes.",
+          "source_ids": [
+            4
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "A snippet describes a reported 2021 Nature Aging review calling intermittent and periodic fasting emerging, safe strategies to affect longevity and healthspan. The paper's identity is unconfirmed and no human lifespan result is shown. It suggests the field takes the idea seriously, but it is not evidence of lifespan extension.",
+          "source_ids": [
+            1
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "A title indicates a review that moves from animal models of fasting and longevity to implications for humans. This suggests the animal evidence is the main basis. Its conclusions cannot be verified.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "No source reports a human trial or cohort showing longer lifespan from intermittent fasting. The human evidence in [4] concerns biomarkers over a few months. The snippets [1][2] show no human lifespan data.",
+          "source_ids": [
+            1,
+            2,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The lifespan evidence is from mice and yeast and used FMD, not intermittent fasting. Extending these results to humans, and from FMD to intermittent fasting, is an inferential leap. The title of [2] itself signals this extrapolation.",
+          "source_ids": [
+            2,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The main readable source relies heavily on Valter Longo, who developed and sells the FMD kit, so it carries a conflict of interest. His large Calabria trial, with 500 participants, is only being recruited and has no results. The article is also journalism, not primary research.",
+          "source_ids": [
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The article notes that extended fasting can cause muscle loss and other problems. This is a possible tradeoff, though it concerns days-long fasts and not necessarily intermittent fasting.",
+          "source_ids": [
+            4
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Browser-verification page with no content. It cannot be used as evidence."
+        },
+        {
+          "source_id": 1,
+          "note": "Title and snippet only. The paper's identity is unconfirmed, and the wording is about longevity and healthspan, not demonstrated lifespan. Low weight."
+        },
+        {
+          "source_id": 2,
+          "note": "Title only. This is probably a peer-reviewed review, but no conclusions are visible. Low weight."
+        },
+        {
+          "source_id": 3,
+          "note": "Browser-verification page with no content. It cannot be used as evidence."
+        },
+        {
+          "source_id": 4,
+          "note": "The only readable source. It is a National Geographic feature with a truncated text and a conflict-of-interest risk from reliance on Longo. It is also anecdotal in places and mostly about FMD. Moderate-to-low weight."
+        },
+        {
+          "source_id": 5,
+          "note": "Browser-verification page with no content. It cannot be used as evidence."
+        },
+        {
+          "source_id": 6,
+          "note": "Browser-verification page with no content. It cannot be used as evidence."
+        },
+        {
+          "source_id": 7,
+          "note": "Browser-verification page with no content. It cannot be used as evidence."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Do animal lifespan findings and human biomarker improvements justify saying fasting extends human lifespan?",
+          "positions": [
+            {
+              "position": "Yes, or probably. Mouse lifespan extension, yeast mechanisms and improved human risk markers form a coherent case, and the field treats fasting as an emerging longevity strategy.",
+              "source_ids": [
+                1,
+                4
+              ]
+            },
+            {
+              "position": "Not yet. The evidence is animal-based or about surrogate markers, and the cited literature itself frames the step to humans as extrapolation.",
+              "source_ids": [
+                2,
+                4
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "The two sides weigh different kinds of evidence. One accepts animal data plus surrogate markers as sufficient. The other requires human outcome data on lifespan or mortality, which these sources lack."
+        },
+        {
+          "issue": "Does FMD evidence apply to intermittent fasting?",
+          "positions": [
+            {
+              "position": "The article treats fasting, intermittent fasting and FMD as related approaches with similar benefits.",
+              "source_ids": [
+                4
+              ]
+            },
+            {
+              "position": "They are different regimens. FMD is a low-calorie, low-protein 5-day monthly diet, while intermittent fasting covers varied eating-window or alternate-day patterns. FMD results need not carry over.",
+              "source_ids": [
+                4
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "'Fasting' is used loosely. Whether results from one regimen count for another depends on how the intervention is defined, and the source blurs the categories."
+        }
+      ],
+      "unresolved_questions": [
+        "Is there any randomized trial or long-term cohort showing intermittent fasting changes human mortality or lifespan?",
+        "Do effects of time-restricted eating, alternate-day fasting and periodic FMD differ in humans?",
+        "Do mouse lifespan results, which depend on diet and strain, translate to humans?",
+        "What do the five unreadable PMC pages [0][3][5][6][7] say?",
+        "What will the Calabria trial of 500 people find, and will it measure lifespan or only biomarkers?"
+      ],
+      "what_would_change_the_picture": [
+        "A long-term human trial or large prospective study reporting mortality or lifespan outcomes for intermittent fasting, with confounders handled.",
+        "The full text of the PMC articles, especially if they include human mortality data or meta-analyses.",
+        "Independent replication of the FMD results by groups without financial ties to the product.",
+        "Results from the Calabria trial showing durable changes in aging biomarkers or clinical outcomes.",
+        "Evidence that intermittent fasting patterns, and not just calorie reduction or weight loss, drive the benefits."
+      ],
+      "limits_of_this_evidence_set": [
+        "Five of the eight sources are empty browser-check pages, and two more are titles or snippets only. Only one source has readable text, and it is truncated.",
+        "The evidence is unbalanced. It is one journalistic feature that leans on a single researcher with a commercial interest. No systematic review, meta-analysis, human cohort or trial is actually available.",
+        "No source reports human lifespan or mortality data, so the claim cannot be tested directly with these sources.",
+        "The sources blur intermittent fasting, periodic fasting and FMD, and so make it hard to say which regimen any finding applies to.",
+        "Absence of evidence here reflects the limited sources provided. It does not show that no evidence exists."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "There is no direct evidence that intermittent fasting (IF) extends human lifespan. Lifespan extension is well shown for caloric restriction in some animals (yeast, worms, flies, rodents), and results in primates are mixed. In humans, trials of IF and time-restricted eating are short, usually weeks to a year, and measure surrogates such as weight, insulin sensitivity and blood pressure. Observational data are inconsistent, and one widely reported 2024 conference abstract linked very short eating windows (<8 h) to higher cardiovascular mortality. That finding is preliminary and confounded. The claim is plausible as a hypothesis but unproven. Stating it as fact overreaches.",
+        "confidence": "moderate",
+        "leaning": "weakly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Caloric restriction extends lifespan in many model organisms, and some fasting regimens, such as every-other-day feeding, extend lifespan in rodents, even when calorie intake is not clearly reduced.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "In humans, IF and time-restricted eating improve some intermediate risk markers: modest weight loss, insulin sensitivity, blood pressure and lipids in some trials. These are plausible pathways to lower disease risk.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Proposed mechanisms (reduced mTOR and IGF-1 signaling, autophagy, ketone metabolism, circadian alignment) are biologically coherent, though mostly demonstrated in animals or cells.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Rhesus monkey caloric restriction studies gave one positive result (Wisconsin) and one largely null result for survival (NIA), though health markers improved. This suggests dietary restriction effects may extend to primates under some conditions.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "No randomized trial has followed humans long enough to test mortality or lifespan under IF. Existing trials are too short and too small to detect effects on death.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Animal lifespan effects often depend on strain, sex, diet composition and housing conditions, and do not reliably translate to humans. Some mouse studies show benefits only in certain genotypes. Humans live long enough and have such varied environments that extrapolation is very uncertain.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Where IF is compared with ordinary daily calorie restriction, trials generally find similar weight loss and metabolic results. The benefit may come from reduced calories, not from fasting timing. Some time-restricted eating trials show little advantage over a control.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "A 2024 conference abstract using NHANES data reported higher cardiovascular mortality in people eating within <8 hours. It was observational, relied on two days of dietary recall, and was not peer reviewed at the time. It is weak evidence of harm, but it shows that benefit cannot be assumed.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Possible harms in some groups include muscle loss, eating-disorder risk, hypoglycemia in people on diabetes medication, and unsuitability in pregnancy or frailty in older adults.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "Do improvements in surrogate markers justify the inference of longer lifespan?",
+          "positions": [
+            {
+              "position": "Better weight, glucose and blood pressure plausibly lower chronic disease and mortality, so extended lifespan is a reasonable expectation.",
+              "source_ids": []
+            },
+            {
+              "position": "Surrogate markers have often failed to predict mortality outcomes, so only hard-outcome trials can support a lifespan claim.",
+              "source_ids": []
+            }
+          ],
+          "kind": "methodological",
+          "why": "The disagreement is about what counts as adequate evidence of an effect, not about the measured marker changes."
+        },
+        {
+          "issue": "Is the benefit from fasting itself or from eating less?",
+          "positions": [
+            {
+              "position": "Fasting windows engage distinct metabolic and circadian mechanisms beyond calorie reduction.",
+              "source_ids": []
+            },
+            {
+              "position": "Most human effects can be explained by reduced energy intake and weight loss.",
+              "source_ids": []
+            }
+          ],
+          "kind": "empirical",
+          "why": "Trials rarely match calories across groups for long enough to separate timing from quantity."
+        },
+        {
+          "issue": "What counts as 'intermittent fasting'?",
+          "positions": [
+            {
+              "position": "Includes daily time-restricted eating (e.g., 16:8).",
+              "source_ids": []
+            },
+            {
+              "position": "Includes only periodic multi-day or alternate-day fasting, such as 5:2 or fasting-mimicking diets.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "Regimens differ greatly in intensity and duration, so a conclusion about one may not hold for another."
+        }
+      ],
+      "unresolved_questions": [
+        "Does IF change mortality or healthy lifespan in humans, independent of weight loss?",
+        "Which regimens, if any, are beneficial, and for whom (age, sex, metabolic status)?",
+        "Is very short daily eating windows associated with harm, or is that finding explained by confounding?",
+        "Do effects seen in rodents depend on the large relative lifespan changes available in short-lived, laboratory-fed animals?"
+      ],
+      "what_would_change_the_picture": [
+        "A long-term randomized trial, or a large well-controlled cohort with repeated dietary assessment, showing lower all-cause mortality under IF versus calorie-matched controls.",
+        "Trials showing validated biomarkers of biological aging slow under IF independent of weight loss, together with evidence these markers predict mortality.",
+        "Replicated, peer-reviewed evidence that very short eating windows raise mortality, which would point against the claim.",
+        "Evidence that IF effects differ from continuous calorie restriction at matched energy intake."
+      ],
+      "limits_of_this_evidence_set": [
+        "This exploration is written from general background knowledge without any cited sources, so specific details (study results, dates) may be imperfectly remembered and should be checked.",
+        "Knowledge may not include the newest trials or meta-analyses.",
+        "The claim is vague about regimen, population and what 'extends' means, which limits how precisely it can be assessed."
+      ]
+    }
+  },
+  "seconds": 163.9
+}

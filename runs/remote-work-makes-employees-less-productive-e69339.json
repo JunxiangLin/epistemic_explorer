@@ -1,0 +1,1552 @@
+{
+  "claim": "Remote work makes employees less productive",
+  "queries": [
+    {
+      "query": "Remote work makes employees less productive",
+      "angle": "claim as written"
+    },
+    {
+      "angle": "Strongest evidence AGAINST (causal, randomized field experiment)",
+      "query": "Bloom randomized controlled trial working from home productivity Trip.com hybrid Nature 2024"
+    },
+    {
+      "angle": "Strongest evidence FOR (productivity losses, fully remote)",
+      "query": "working from home productivity decline evidence Atkinson Walmsley OR \"Emanuel Harrington\" OR \"Gibbs Mengel Siemroth\" remote work output decrease"
+    },
+    {
+      "angle": "Systematic reviews / meta-analyses",
+      "query": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators"
+    },
+    {
+      "angle": "Primary data / macro-level measurement",
+      "query": "BLS labor productivity growth remote work share industry-level analysis post-pandemic Federal Reserve working paper"
+    },
+    {
+      "angle": "Critiques of methods behind popular evidence",
+      "query": "remote work productivity studies methodological limitations self-reported productivity selection bias measurement problems critique"
+    },
+    {
+      "angle": "Fact-checks / explainers mapping the debate",
+      "query": "does remote work hurt productivity what the research actually says explainer fact check hybrid vs fully remote vs in-office"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "WFH\u2019s staunchest proponents just dropped a bomb: Fully remote workers are less productive",
+      "url": "https://fortune.com/2023/07/06/remote-workers-less-productive-wfh-research/",
+      "snippet": "No snippet returned by the search tool. Title only: a Fortune article (July 6, 2023) on research finding fully remote workers less productive.",
+      "domain": "fortune.com",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports on Barrero/Bloom/Davis Stanford working paper synthesizing studies (call center -8% volume, India tech firm 8-19% implied drop); also cites Future Forum, Pew, Gallup",
+      "main_point": "Fully remote work is associated with 10-20% lower productivity than fully in-person work, driven by communication and motivation problems, though hybrid fares well and workers self-report higher productivity.",
+      "concerns": "Secondary reporting; the 10-20% figure is an association from a few studies; applies to fully remote, not hybrid; some rhetorical framing (\"bomb\"); article truncated; self-reported surveys conflict."
+    },
+    {
+      "title": "WFH\u2019s staunchest proponents just dropped a bomb: Fully remote workers are less productive",
+      "url": "https://dc.fortune.com/2023/07/06/remote-workers-less-productive-wfh-research",
+      "snippet": "No snippet returned by the search tool. Title only: a Fortune article (July 6, 2023) on the same remote-productivity research.",
+      "domain": "fortune.com",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports on Barrero/Bloom/Davis Stanford working paper synthesizing studies (call center -8% volume, India tech firm 8-19% implied drop); also cites Future Forum, Pew, Gallup",
+      "main_point": "Fully remote work is associated with 10-20% lower productivity than fully in-person work, driven by communication and motivation problems, though hybrid fares well and workers self-report higher productivity.",
+      "concerns": "Duplicate of Document 0 on a mirror URL; secondary reporting; association not causal for all settings; applies to fully remote only; truncated text."
+    },
+    {
+      "title": "Remote workers are less productive, more and more research finds",
+      "url": "https://fortune.com/2023/08/03/remote-workers-less-productive-research/",
+      "snippet": "No snippet returned by the search tool. Title only: a Fortune article (August 3, 2023) reporting new research on remote worker productivity.",
+      "domain": "fortune.com",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports on NBER working paper by Atkin, Schoar, Shinde: randomized experiment of data entry workers in Chennai (18% lower productivity at home); mentions other US studies",
+      "main_point": "A randomized field experiment found home-based data entry workers 18% less productive than office workers, with caveats about context and who is affected.",
+      "concerns": "Sample from India, low-skill, individual tasks, new hires; authors note limited generalizability; article adds editorial policy commentary; headline overstates (\"more and more research\")."
+    },
+    {
+      "title": "www.npr.org",
+      "url": "https://www.npr.org/transcripts/1191379033",
+      "snippet": "No snippet returned by the search tool. Title is only the domain name; the page is an NPR transcript.",
+      "domain": "npr.org",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only an NPR transcript URL",
+      "main_point": "No usable content was available to assess.",
+      "concerns": "No snippet or text; cannot judge relevance or stance."
+    },
+    {
+      "title": "Catherwood LibraryILR School",
+      "url": "https://catherwood.library.cornell.edu/wit/more-time-spent-working-but-less-productivity-found-in-the-remote-environment/",
+      "snippet": "No snippet returned by the search tool. Title only: a Cornell Catherwood library summary on more working time but lower productivity when remote.",
+      "domain": "cornell.edu",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "Library blurb summarizing a New York Post article (2021) citing unnamed \"recent studies\"",
+      "main_point": "Remote workers log about 30% more hours but are less productive (one study found a 20% output drop), suggesting remote suits less-skilled work.",
+      "concerns": "Thin third-hand summary; studies unnamed; no methods; tabloid source; the claims are vague and unverifiable."
+    },
+    {
+      "title": "Is Work-from-Home Working?",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2023/06/is-work-from-home-working/?mod=djemRTE_h",
+      "snippet": "No snippet returned by the search tool. Title is only the site name; the page is a New York Fed post titled 'Is Work From Home Working?' (per URL slug).",
+      "domain": "newyorkfed.org",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Working paper on call-center workers at a Fortune 500 retailer; compares remote vs on-site before and after COVID closures, with a control group, summarised in a NY Fed blog post",
+      "main_point": "Remote work reduced call-center productivity (about 40% of the 12% per-hour call gap) and call quality, and less productive workers also tended to select into remote jobs.",
+      "concerns": "Single firm and a routine call-center job, so it may not generalise. Full-remote rather than hybrid. Blog summary of a working paper that was not peer-reviewed at the time. The pandemic setting adds confounds. The text is truncated."
+    },
+    {
+      "title": "Work from Home & Productivity: Evidence from Personnel & Analytics Data on IT Professionals",
+      "url": "https://bfi.uchicago.edu/?p=26417",
+      "snippet": "No snippet returned by the search tool. Title is only the domain name; a University of Chicago Becker Friedman Institute page.",
+      "domain": "uchicago.edu",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "other",
+      "evidence_basis": "Personnel and workforce-analytics data for over 10,000 employees at an Asian IT firm, 17 months before and during WFH, with a within-employee comparison",
+      "main_point": "After the abrupt switch to WFH, hours rose about 30% while output was flat, so measured productivity fell about 20%, with more meetings and less focused time.",
+      "concerns": "Single firm, and the shift happened during the pandemic, so disruption is a confound. Productivity is inferred as output divided by hours, and goals were not reset. It is a summary page for the paper, not the paper itself. Fully remote, not hybrid."
+    },
+    {
+      "title": "journals.uchicago.edu",
+      "url": "https://journals.uchicago.edu/doi/full/10.1086/721803",
+      "snippet": "No snippet returned by the search tool. Title is only the domain name; a University of Chicago Press journal article (DOI 10.1086/721803).",
+      "domain": "uchicago.edu",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "No content available; only a domain-name title and a DOI",
+      "main_point": "No content was retrieved, so the article's position on the claim cannot be determined.",
+      "concerns": "No snippet or text, so nothing can be assessed. Not inferring content from the DOI."
+    },
+    {
+      "title": "hybrid work is a win win win for companies workers",
+      "url": "https://news.stanford.edu/stories/2024/06/hybrid-work-is-a-win-win-win-for-companies-workers",
+      "snippet": "Stanford News story (June 2024) on hybrid work research. Snippet is from the search summary, not from the page: the Bloom, Han and Liang trial at Trip.com randomized employees by birthday parity to work from home two days a week, and found no productivity loss and lower resignations. I did not open the page to confirm this.",
+      "domain": "stanford.edu",
+      "found_by": "Bloom randomized controlled trial working from home productivity Trip.com hybrid Nature 2024",
+      "angle": "Strongest evidence AGAINST (causal, randomized field experiment)",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Snippet only, and it is not from the page itself. It describes the Trip.com randomized trial (birthday-parity assignment) as showing no productivity loss and lower resignations",
+      "main_point": "Reportedly, a Stanford news story says a hybrid-work randomized trial at Trip.com found no productivity loss and fewer resignations.",
+      "concerns": "Content is unverified and the page was not opened. It covers hybrid, not fully remote work. Same study as Document 9, so it is not independent."
+    },
+    {
+      "title": "Hybrid work is a \u201cwin-win-win\u201d for companies, workers, study finds",
+      "url": "https://siepr.stanford.edu/news/hybrid-work-win-win-win-companies-workers-study-finds",
+      "snippet": "Stanford SIEPR news item on the same hybrid work study. No page text was returned by the search; title and URL only.",
+      "domain": "stanford.edu",
+      "found_by": "Bloom randomized controlled trial working from home productivity Trip.com hybrid Nature 2024",
+      "angle": "Strongest evidence AGAINST (causal, randomized field experiment)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "news",
+      "evidence_basis": "University press release on a Nature-published RCT with 1,612 Trip.com employees over 6 months, using performance reviews, promotions and code-quality data",
+      "main_point": "Allowing two work-from-home days a week had no effect on productivity or promotions and cut resignations by 33%, so hybrid work did not reduce productivity.",
+      "concerns": "Institutional press release, with quotes from the lead author. Covers hybrid, not fully remote work, and one Chinese firm with college-educated staff. Bloom notes that earlier fully remote studies tend to skew negative. The text is truncated. One co-author co-founded Trip.com."
+    },
+    {
+      "title": "Hybrid work is a \u201cwin-win-win\u201d for companies, workers",
+      "url": "https://www.eurekalert.org/news-releases/1047766",
+      "snippet": "EurekAlert news release. No page text was returned by the search; title and URL only.",
+      "domain": "eurekalert.org",
+      "found_by": "Bloom randomized controlled trial working from home productivity Trip.com hybrid Nature 2024",
+      "angle": "Strongest evidence AGAINST (causal, randomized field experiment)",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "University press release describing Nature RCT of 1,612 Trip.com workers (hybrid 2 days WFH vs. office), using performance reviews, promotions, code quality",
+      "main_point": "Hybrid work (2 days at home) had no effect on productivity or promotions and cut resignations by a third, contradicting the claim for hybrid arrangements.",
+      "concerns": "Press release rather than the paper; promotional framing ('win-win-win'); single Chinese firm; hybrid not fully remote; co-author is Trip.com co-founder; acknowledges fully remote studies skew negative."
+    },
+    {
+      "title": "Hybrid working from home (NBER conference paper PDF)",
+      "url": "https://conference.nber.org/conf_papers/f175145/f175145.pdf",
+      "snippet": "NBER conference paper PDF. No page text was returned by the search; title given only as 'conference.nber.org'. Not confirmed to be the Trip.com trial paper.",
+      "domain": "nber.org",
+      "found_by": "Bloom randomized controlled trial working from home productivity Trip.com hybrid Nature 2024",
+      "angle": "Strongest evidence AGAINST (causal, randomized field experiment)",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No text available; title and URL only",
+      "main_point": "Possibly an NBER conference paper on hybrid working from home, but content and identity are unconfirmed.",
+      "concerns": "No content available; cannot verify it is the Trip.com paper or what it finds."
+    },
+    {
+      "title": "NBER Working Paper w30292 (PDF)",
+      "url": "https://nber.org/system/files/working_papers/w30292/w30292.pdf",
+      "snippet": "NBER working paper No. 30292 PDF. No page text was returned by the search; title and URL only. Not confirmed to be the Trip.com trial paper.",
+      "domain": "nber.org",
+      "found_by": "Bloom randomized controlled trial working from home productivity Trip.com hybrid Nature 2024",
+      "angle": "Strongest evidence AGAINST (causal, randomized field experiment)",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No text available; only title and URL",
+      "main_point": "NBER working paper w30292 with unknown content in this snippet; stance cannot be determined.",
+      "concerns": "No content available; not confirmed to be relevant to the Trip.com trial or remote work productivity."
+    },
+    {
+      "title": "Hybrid workers are more satisfied, quit less than onsite workers",
+      "url": "https://bps.org.uk/research-digest/hybrid-workers-are-more-satisfied-quit-less-onsite-workers",
+      "snippet": "British Psychological Society Research Digest article. No page text was returned by the search; title and URL only.",
+      "domain": "bps.org.uk",
+      "found_by": "Bloom randomized controlled trial working from home productivity Trip.com hybrid Nature 2024",
+      "angle": "Strongest evidence AGAINST (causal, randomized field experiment)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "other",
+      "evidence_basis": "Summary of Bloom, Han & Liang (2024) Nature RCT, n=1,612 Trip.com graduate employees, 6-month trial, performance reviews over 2 years",
+      "main_point": "In a randomized trial, hybrid workers were as productive as onsite workers, more satisfied, and quit 33% less, challenging the idea that remote work reduces productivity.",
+      "concerns": "Secondary summary of a single study; it notes generalizability limits (one digitally-focused company); hybrid only, not fully remote; productivity measured via performance reviews."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208135/",
+      "snippet": "PubMed Central article. No page text was returned by the search; title and URL only.",
+      "domain": "nih.gov",
+      "found_by": "Bloom randomized controlled trial working from home productivity Trip.com hybrid Nature 2024",
+      "angle": "Strongest evidence AGAINST (causal, randomized field experiment)",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only a browser-check interstitial; no article content retrieved",
+      "main_point": "The page returned only a bot-check message, so no content is available, though the PMC ID might be a published paper.",
+      "concerns": "No substantive content; cannot assess stance or methods."
+    },
+    {
+      "title": "Work from Home & Productivity: Evidence from Personnel & Analytics Data on IT Professionals",
+      "url": "https://bfi.uchicago.edu/insight/research-summary/work-from-home-productivity-evidence-from-personnel-analytics-data-on-it-professionals/",
+      "snippet": "Research summary of the Gibbs, Mengel and Siemroth study. Per the search summary, the firm moved all employees to remote work in March 2020, and output per hour fell an estimated 8-19%, with more meetings and coordination costs a major factor. Snippet is from the search summary, not verified page text.",
+      "domain": "uchicago.edu",
+      "found_by": "working from home productivity decline evidence Atkinson Walmsley OR \"Emanuel Harrington\" OR \"Gibbs Mengel Siemroth\" remote work output decrease",
+      "angle": "Strongest evidence FOR (productivity losses, fully remote)",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Summary of working paper using personnel/analytics data on 10,000+ employees at an Asian IT firm, before/during WFH within-employee comparison",
+      "main_point": "Employees working from home logged ~30% more hours with no change in output, implying about 20% lower productivity, attributed to higher coordination costs and less uninterrupted time.",
+      "concerns": "Secondary summary of a working paper; single firm, pandemic-forced WFH (not voluntary), productivity derived as output/hours, output metric may be coarse; generalizability limited to skilled IT workers in one country."
+    },
+    {
+      "title": "Work from home productivity study (University of Essex repository, WFH.pdf)",
+      "url": "https://repository.essex.ac.uk/32705/1/WFH.pdf",
+      "snippet": "PDF from the University of Essex repository returned for the query. The search result gave only the URL, so no page content was confirmed.",
+      "domain": "essex.ac.uk",
+      "found_by": "working from home productivity decline evidence Atkinson Walmsley OR \"Emanuel Harrington\" OR \"Gibbs Mengel Siemroth\" remote work output decrease",
+      "angle": "Strongest evidence FOR (productivity losses, fully remote)",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a URL",
+      "main_point": "Only a URL for a PDF titled WFH in the Essex repository was returned, so no position or content can be confirmed.",
+      "concerns": "No content retrieved; cannot assess stance or methods."
+    },
+    {
+      "title": "IZA Discussion Paper 14336 (docs.iza.org/dp14336.pdf)",
+      "url": "https://docs.iza.org/dp14336.pdf",
+      "snippet": "IZA discussion paper PDF returned for the query. The search result gave only the URL, so no page content was confirmed.",
+      "domain": "iza.org",
+      "found_by": "working from home productivity decline evidence Atkinson Walmsley OR \"Emanuel Harrington\" OR \"Gibbs Mengel Siemroth\" remote work output decrease",
+      "angle": "Strongest evidence FOR (productivity losses, fully remote)",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a URL",
+      "main_point": "Only a URL to an IZA discussion paper was returned, so its content cannot be verified.",
+      "concerns": "No content retrieved; relevance and stance are unconfirmed."
+    },
+    {
+      "title": "Working from home may hurt productivity (IZA Newsroom)",
+      "url": "https://newsroom.iza.org/en/archive/research/working-from-home-may-hurt-productivity",
+      "snippet": "IZA newsroom article with the headline 'Working from home may hurt productivity'. Per the search summary, it covers remote-work productivity research; the exact text was not retrieved.",
+      "domain": "iza.org",
+      "found_by": "working from home productivity decline evidence Atkinson Walmsley OR \"Emanuel Harrington\" OR \"Gibbs Mengel Siemroth\" remote work output decrease",
+      "angle": "Strongest evidence FOR (productivity losses, fully remote)",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Headline only; text not retrieved",
+      "main_point": "The headline suggests research finding that working from home may hurt productivity, but the content was not seen.",
+      "concerns": "Snippet only; stance is inferred from headline and evidence basis unknown. Hedged 'may'."
+    },
+    {
+      "title": "Work from Home & Productivity: Evidence from Personnel & Analytics Data on IT Professionals",
+      "url": "https://bfi.uchicago.edu/working-paper/2021-56",
+      "snippet": "Chicago Booth BFI working paper page returned for the query. The search result gave only the URL, so no page content was confirmed.",
+      "domain": "uchicago.edu",
+      "found_by": "working from home productivity decline evidence Atkinson Walmsley OR \"Emanuel Harrington\" OR \"Gibbs Mengel Siemroth\" remote work output decrease",
+      "angle": "Strongest evidence FOR (productivity losses, fully remote)",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Working paper abstract (BFI 2021-56) using personnel and analytics data from 10,000+ professionals at a large Asian IT firm",
+      "main_point": "During pandemic WFH, hours rose, output fell slightly, and productivity fell 8-19%, driven by higher communication and coordination costs, with larger declines for women and those with children at home.",
+      "concerns": "Abstract only on a page cluttered with unrelated BFI content; working paper, not necessarily peer reviewed; single firm in a forced pandemic WFH setting; the range 8-19% shows sensitivity to assumptions."
+    },
+    {
+      "title": "Making sure you're not a bot!",
+      "url": "https://macau.uni-kiel.de/servlets/MCRFileNodeServlet/macau_derivate_00002451/Working Paper 2021_16.pdf",
+      "snippet": "Search summary attributes to this paper a personality-by-telework meta-analysis, noting recent results showing a negative effect of telework on job performance and that its mechanisms and moderators remain unclear. The page itself was not opened, so this attribution is unverified.",
+      "domain": "uni-kiel.de",
+      "found_by": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Anti-bot interstitial page (Anubis); no document content available",
+      "main_point": "The page is a bot-check challenge and contains no information about remote work or productivity.",
+      "concerns": "No content retrieved; the URL suggests a 2021 working paper but nothing can be assessed."
+    },
+    {
+      "title": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18020794/",
+      "snippet": "The search returned only the domain name as the title and no description, so the content of this record is unknown.",
+      "domain": "nih.gov",
+      "found_by": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only the domain name appeared in the snippet",
+      "main_point": "Nothing is known about this PubMed record, so it cannot be tied to the claim.",
+      "concerns": "No title, abstract or description available; any judgement would be speculation."
+    },
+    {
+      "title": "Gajendran & Harrison (2007)",
+      "url": "https://goal-lab.psych.umn.edu/orgpsych/readings/10. Work-Life Balance/Gajendran & Harrison (2007).pdf",
+      "snippet": "Search summary describes this as the widely cited meta-analysis of 46 studies in natural settings with 12,883 employees. It reports small, mainly beneficial effects on outcomes including performance, partly mediated by perceived autonomy.",
+      "domain": "umn.edu",
+      "found_by": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Meta-analysis of 46 studies, 12,883 employees, per search summary only (full text unavailable)",
+      "main_point": "Telecommuting has small, mostly beneficial effects on outcomes including performance, partly via perceived autonomy, which does not support the claim that remote work lowers productivity.",
+      "concerns": "Only a snippet was seen; quality rating is held conservative. Studies are from before 2007 and mostly of partial telecommuting, and many are observational, so it may not generalize to full-time remote work today."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/article/10.1007/s10869-018-9530-4",
+      "snippet": "Search summary describes a single study (Journal of Business and Psychology, N=273, matched supervisor data) finding telecommuting's association with job performance ranged from benign to positive across the moderators tested, including social support and job nature. Not verified against the page.",
+      "domain": "springer.com",
+      "found_by": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "JavaScript/client challenge page; no article content",
+      "main_point": "The page is a browser-check blocker with no accessible content, so nothing can be said about remote work.",
+      "concerns": "Content unavailable; the URL (Springer, J Business and Psychology 2018) can't be relied on to infer a stance."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/article/10.1007/s41542-023-00158-8",
+      "snippet": "Search summary attributes a 2023 work-family conflict meta-analysis to this link, covering bi-directional work-family conflict with keywords on gender and extent of telework. The title alone does not confirm this, so the attribution is unverified.",
+      "domain": "springer.com",
+      "found_by": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "JavaScript/client challenge page; no article content",
+      "main_point": "The page is a browser-check blocker with no accessible content, so nothing can be said about remote work.",
+      "concerns": "Content unavailable; stance and relevance cannot be inferred from the URL alone."
+    },
+    {
+      "title": "1576 5962 jwop 41 2 0039",
+      "url": "https://journals.copmadrid.org/jwop/files/1576-5962-jwop-41-2-0039.pdf",
+      "snippet": "The search returned only a file name with no description, so the content of this document is unknown.",
+      "domain": "copmadrid.org",
+      "found_by": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a file name from a journal PDF URL",
+      "main_point": "Nothing can be determined about this document's content from the file name alone.",
+      "concerns": "Content unknown; cannot assess. Scored conservatively."
+    },
+    {
+      "title": "Is telework effective for organizations?",
+      "url": "https://econpapers.repec.org/RePEc:eme:mrrpps:v:35:y:2012:i:7:p:602-616",
+      "snippet": "Search summary describes a 2012 meta-analysis in Management Research Review with 22 studies and 32 correlations, reporting a small positive telework\u2013organizational outcome relationship with productivity r=0.23 (k=5, n=620). Moderators tested include level of analysis, response rate, proportion of females, country, and sample age.",
+      "domain": "repec.org",
+      "found_by": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Meta-analysis of 22 studies (32 correlations); productivity r=0.23 (k=5, n=620, 95% CI 0.13-0.33)",
+      "main_point": "A meta-analysis finds telework is positively related to organizational outcomes including productivity, retention, commitment and performance, so it is beneficial for organizations.",
+      "concerns": "Small number of studies for productivity (k=5); productivity is largely perceived or self-reported; correlational; 2012 data predates mass remote work; telework measured as dichotomous; only the abstract is visible."
+    },
+    {
+      "title": "An Integrative Multidimensional Conceptualization of Telework Behavior: A Systematic Review and Grounded Theory Approach",
+      "url": "https://arxiv.org/pdf/2609.17409",
+      "snippet": "Search summary describes a systematic review with grounded theory that identifies three contextual moderators: telework modality, telework preference, and cultural and national context. This is a conceptual framework, not a pooled effect-size meta-analysis.",
+      "domain": "arxiv.org",
+      "found_by": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Systematic review with grounded theory; only a search summary available",
+      "main_point": "Proposes a multidimensional conceptual framework of telework behavior with contextual moderators (modality, preference, culture), not a test of productivity effects.",
+      "concerns": "Snippet only; conceptual framework rather than pooled effect sizes; does not address productivity directly; unusual arXiv identifier is unverified."
+    },
+    {
+      "title": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/decoding-the-productivity-puzzle-a-new-perspective-on-the-relationship-between-remote-work-and-prod-20250825.html",
+      "snippet": "Shifts focus from remote work adoption to the inherent ability to work remotely, relating sector-level productivity to remote-ready employment shares. Reports the contemporaneous relationship between remote work ability and productivity measures is statistically insignificant, while subsequent estimates show a consistent positive association. (Snippet text is from the search summary; the page was not opened and the search text cut off at the magnitude estimate.)",
+      "domain": "federalreserve.gov",
+      "found_by": "BLS labor productivity growth remote work share industry-level analysis post-pandemic Federal Reserve working paper",
+      "angle": "Primary data / macro-level measurement",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Sector-level panel regressions with fixed effects using O*NET task-based remote ability and CPS data since 2003; effect sizes reported",
+      "main_point": "A Federal Reserve note finds that higher sector-level remote work ability is associated with higher labor and multifactor productivity after lags of about 3 to 6 years.",
+      "concerns": "Measures remote ability rather than actual remote work; sector-level data; possible endogeneity and confounding with technology trends; a short FEDS note, not peer reviewed; the snippet is truncated."
+    },
+    {
+      "title": "Remote work and productivity (BLS Beyond the Numbers, Volume 13)",
+      "url": "https://www.bls.gov/opub/btn/volume-13/remote-work-productivity.htm",
+      "snippet": "Summarizes the Fernald et al. work at the aggregate level, finding little relationship between labor productivity and an industry's ability to work entirely remotely. Reports that remote work rose sharply by industry from 2019 to 2021, and that remote work participation was still above its 2019 level in all industries except agriculture, forestry, fishing, and hunting. (Snippet text is from the search summary, not the page itself.)",
+      "domain": "bls.gov",
+      "found_by": "BLS labor productivity growth remote work share industry-level analysis post-pandemic Federal Reserve working paper",
+      "angle": "Primary data / macro-level measurement",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "BLS summary of Fernald et al. aggregate industry-level analysis; snippet only",
+      "main_point": "BLS reports little relationship between industry labor productivity and the ability to work entirely remotely, which suggests no clear productivity penalty or gain.",
+      "concerns": "Snippet only, from a search summary; aggregate industry data; a secondary summary of other work; null findings are not strong evidence either way."
+    },
+    {
+      "title": "el2024-02 (FRBSF Economic Letter 2024-02, Fernald, Goode, Li, Meisenbacher)",
+      "url": "https://www.frbsf.org/wp-content/uploads/el2024-02.pdf",
+      "snippet": "Builds industry productivity from BEA output and BLS hours and tests it against teleworkability. After controlling for pre-pandemic trends in industry productivity growth rates, finds little statistical relationship between telework and pandemic productivity performance. (Snippet text is from the search summary, not the PDF itself.)",
+      "domain": "frbsf.org",
+      "found_by": "BLS labor productivity growth remote work share industry-level analysis post-pandemic Federal Reserve working paper",
+      "angle": "Primary data / macro-level measurement",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Snippet of Fed Reserve letter using BEA/BLS industry productivity vs. teleworkability; only snippet seen",
+      "main_point": "Industry-level data show little relationship between telework potential and pandemic productivity performance, so no evidence telework lowers productivity.",
+      "concerns": "Snippet only; industry-level correlation, not causal; limited to aggregate US industries and few years."
+    },
+    {
+      "title": "Does Working from Home Boost Productivity Growth?",
+      "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2024/01/does-working-from-home-boost-productivity-growth/",
+      "snippet": "Concludes that teleworking most likely has neither substantially held back nor boosted productivity growth. No page content was returned by the search; this description reflects the search summary.",
+      "domain": "frbsf.org",
+      "found_by": "BLS labor productivity growth remote work share industry-level analysis post-pandemic Federal Reserve working paper",
+      "angle": "Primary data / macro-level measurement",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_basis": "Industry-level analysis of 43 industries using BEA output, BLS hours, Dingel-Neiman teleworkability scores, 2006-2023; cites call-center studies",
+      "evidence_quality": 4,
+      "main_point": "Industries more amenable to telework did not see larger productivity declines or gains post-2020, so telework likely neither held back nor boosted productivity growth.",
+      "concerns": "Cross-industry correlation, not causal; confounded by pandemic disruptions; teleworkability measure is occupational proxy not actual adoption; text truncated.",
+      "source_type": "government_or_ngo"
+    },
+    {
+      "title": "A Tale of Two Cities: Software Developers Working from Home During the COVID-19 Pandemic",
+      "url": "https://arxiv.org/pdf/2008.11147",
+      "snippet": "Notes that measuring perceived productivity with a single question has limitations, though it also cites work finding that self-rated, single-item productivity responses correlate with objective measures for software engineers. Acknowledges its survey sample could reflect self-selection bias. (Snippet drawn from the search summary; the page was not opened.)",
+      "domain": "arxiv.org",
+      "found_by": "remote work productivity studies methodological limitations self-reported productivity selection bias measurement problems critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Survey of software developers; snippet discusses limitations only",
+      "main_point": "Snippet only notes limitations of self-rated productivity measures and self-selection in a developer WFH survey.",
+      "concerns": "Snippet only; self-reported productivity, self-selection bias; says nothing on the claim's direction."
+    },
+    {
+      "title": "Productivity and stress recollection inaccuracy: Anchoring effects in work-from-home evaluation",
+      "url": "https://papers.ssrn.com/abstract=4561171",
+      "snippet": "Tests whether retrospective self-reports of productivity and stress during work-from-home are systematically biased by recollection inaccuracy, arguing that these biases help explain the gap between optimistic self-reports and more pessimistic objective measures. (Snippet drawn from the search summary; the page was not opened.)",
+      "domain": "ssrn.com",
+      "found_by": "remote work productivity studies methodological limitations self-reported productivity selection bias measurement problems critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet of SSRN abstract on recollection bias in self-reports",
+      "main_point": "Self-reported WFH productivity is biased by recollection errors, which may explain why self-reports are rosier than objective measures.",
+      "concerns": "Snippet only; duplicate of document 34; doesn't directly measure productivity effect of WFH."
+    },
+    {
+      "title": "Productivity and stress recollection inaccuracy: Anchoring effects in work-from-home evaluation",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11967955/",
+      "snippet": "Same study as the SSRN entry, hosted on PubMed Central: examines anchoring effects and recall bias in retrospective work-from-home productivity evaluations. (Snippet drawn from the search summary; the page was not opened.)",
+      "domain": "nih.gov",
+      "found_by": "remote work productivity studies methodological limitations self-reported productivity selection bias measurement problems critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Two-wave survey of 772 home-workers in 2020, within-subject signed rank tests, OLS; literature review citing Gibbs et al., Emanuel & Harrington",
+      "main_point": "Retrospective self-reports of WFH productivity are biased by anchoring, undermining optimistic self-reports, while cited objective studies often show WFH productivity declines.",
+      "concerns": "Study tests measurement bias, not WFH productivity itself; claim of negative objective results comes from selectively cited literature; self-reported data; 2020 sample only."
+    },
+    {
+      "title": "Woman laughing with daughter while working from home",
+      "url": "https://cepr.org/index%2Ephp/voxeu/columns/remote-work-premium-reconsidered",
+      "snippet": "VoxEU column arguing that raw comparisons mask substantial selection effects in who works remotely, that the empirical record remains unsettled, and that studies of software engineers or analysts may find positive productivity effects while coordination-heavy teams may see declines. (Snippet drawn from the search summary; the page was not opened.)",
+      "domain": "cepr.org",
+      "found_by": "remote work productivity studies methodological limitations self-reported productivity selection bias measurement problems critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Search snippet of a VoxEU column; no visible data or methods",
+      "main_point": "Raw remote-vs-office comparisons are confounded by selection, the evidence is unsettled, and productivity effects likely differ by job type (positive for solo technical work, negative for coordination-heavy teams).",
+      "concerns": "Snippet only; the page was not opened; the title/image caption is unrelated; the snippet gives no evidence of its own."
+    },
+    {
+      "title": "Hybrid Work is Having More Success than Fully Remote",
+      "url": "https://crr.bc.edu/hybrid-work-is-having-more-success-than-fully-remote/",
+      "snippet": "Boston College Center for Retirement Research page. Per the search summary, it says two or three home days a week has no apparent impact on productivity. I did not open the page to confirm this.",
+      "domain": "bc.edu",
+      "found_by": "does remote work hurt productivity what the research actually says explainer fact check hybrid vs fully remote vs in-office",
+      "angle": "Fact-checks / explainers mapping the debate",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Secondary summary of an Indian data-entry study (18% lower productivity at home) and a review of studies across several countries; hybrid has no apparent productivity impact",
+      "main_point": "Fully remote work appears 10-20% less productive than office work, while hybrid work shows no productivity loss and is more successful.",
+      "concerns": "Blog summary with sources not linked; the main study covers narrow data-entry work; 'evidence piles up' is overstated given mixed research; the study design had a Monday office requirement that confounds results."
+    },
+    {
+      "title": "RTO debate over new research (Fast Company)",
+      "url": "https://www.fastcompany.com/90921695/rto-debate-over-new-research",
+      "snippet": "Search result title was only a logo label, so the headline is unconfirmed. The search summary says this kind of coverage describes the fully remote productivity finding more strongly than the underlying research. Not verified by opening the page.",
+      "domain": "fastcompany.com",
+      "found_by": "does remote work hurt productivity what the research actually says explainer fact check hybrid vs fully remote vs in-office",
+      "angle": "Fact-checks / explainers mapping the debate",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Search snippet only; the headline is unconfirmed and the summary is secondhand",
+      "main_point": "Media coverage of return-to-office research may describe the fully remote productivity finding more strongly than the underlying research supports.",
+      "concerns": "Snippet only; not opened; the headline is unverified; no data visible; the stance is not clear."
+    },
+    {
+      "title": "Hybrid Work and Productivity: What the Data Show",
+      "url": "https://www.gallup.com/workplace/713093/hybrid-work-productivity.aspx",
+      "snippet": "Gallup Workplace page on hybrid work productivity. The search summary says it stresses that management quality and team coordination matter for hybrid productivity. The page title came back as a navigation label, and I did not open the page.",
+      "domain": "gallup.com",
+      "found_by": "does remote work hurt productivity what the research actually says explainer fact check hybrid vs fully remote vs in-office",
+      "angle": "Fact-checks / explainers mapping the debate",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "industry",
+      "evidence_basis": "Gallup survey data (e.g., 8,090 remote-capable employees in 2022; 4,439 employees in 2024) and manager/employee trust surveys",
+      "main_point": "Hybrid work can sustain strong productivity when managed well, but unstructured autonomy, low trust and unclear expectations create productivity risks.",
+      "concerns": "Largely self-reported perceptions and engagement rather than measured output; Gallup sells management consulting; the text is truncated; it focuses on hybrid, not fully remote."
+    },
+    {
+      "title": "WFH or RTO?",
+      "url": "https://www.chicagobooth.edu/review/wfh-or-rto",
+      "snippet": "The title returned by search does not match the URL's topic (WFH vs. RTO), so it may be a metadata error. No snippet is available from the search results, and I did not open the page.",
+      "domain": "chicagobooth.edu",
+      "found_by": "does remote work hurt productivity what the research actually says explainer fact check hybrid vs fully remote vs in-office",
+      "angle": "Fact-checks / explainers mapping the debate",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Magazine review of research by Bloom, Davis, Barrero and Gibbs et al.; the WFH Research survey (30,000 US workers)",
+      "main_point": "Research on remote work and productivity is nuanced: workers reported being more productive at home, competing studies found declines, and hybrid is emerging as the likely optimal arrangement.",
+      "concerns": "Text truncated before the competing findings are given; much of the supporting evidence is self-reported productivity; partly focused on real estate and corporate RTO news."
+    },
+    {
+      "title": "The remote work revolution is crashing into a cold reality: Research is finding workers are less productive at home",
+      "url": "https://ca.news.yahoo.com/remote-revolution-crashing-cold-reality-090001313.html",
+      "snippet": "Yahoo News article. Its headline says research finds workers are less productive at home. This is popular coverage, and the search summary suggests it may overstate the findings. Not verified by opening the page.",
+      "domain": "yahoo.com",
+      "found_by": "does remote work hurt productivity what the research actually says explainer fact check hybrid vs fully remote vs in-office",
+      "angle": "Fact-checks / explainers mapping the debate",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Secondary reporting citing an NBER working paper (data-entry workers in India, randomized, 18% lower productivity), Nick Bloom's review of studies (10-20% lower for fully remote), CEO statements, and two anecdotes",
+      "main_point": "Fully remote workers appear 10-20% less productive than office workers according to cited research, though hybrid work may match or exceed in-office productivity.",
+      "concerns": "Relies on a single narrow-population study (data-entry workers in India) and a summary of Bloom's analysis without detailed methods. Includes anecdotes and CEO opinions that carry return-to-office bias. The headline overgeneralizes to all workers, though the article does note hybrid work and that many people may be more productive at home. Studies are not directly linked."
+    }
+  ],
+  "selected": [
+    {
+      "title": "Is Work-from-Home Working?",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2023/06/is-work-from-home-working/?mod=djemRTE_h",
+      "snippet": "No snippet returned by the search tool. Title is only the site name; the page is a New York Fed post titled 'Is Work From Home Working?' (per URL slug).",
+      "domain": "newyorkfed.org",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Working paper on call-center workers at a Fortune 500 retailer; compares remote vs on-site before and after COVID closures, with a control group, summarised in a NY Fed blog post",
+      "main_point": "Remote work reduced call-center productivity (about 40% of the 12% per-hour call gap) and call quality, and less productive workers also tended to select into remote jobs.",
+      "concerns": "Single firm and a routine call-center job, so it may not generalise. Full-remote rather than hybrid. Blog summary of a working paper that was not peer-reviewed at the time. The pandemic setting adds confounds. The text is truncated."
+    },
+    {
+      "title": "Is telework effective for organizations?",
+      "url": "https://econpapers.repec.org/RePEc:eme:mrrpps:v:35:y:2012:i:7:p:602-616",
+      "snippet": "Search summary describes a 2012 meta-analysis in Management Research Review with 22 studies and 32 correlations, reporting a small positive telework\u2013organizational outcome relationship with productivity r=0.23 (k=5, n=620). Moderators tested include level of analysis, response rate, proportion of females, country, and sample age.",
+      "domain": "repec.org",
+      "found_by": "systematic review meta-analysis telework remote work effect on job performance productivity heterogeneity moderators",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Meta-analysis of 22 studies (32 correlations); productivity r=0.23 (k=5, n=620, 95% CI 0.13-0.33)",
+      "main_point": "A meta-analysis finds telework is positively related to organizational outcomes including productivity, retention, commitment and performance, so it is beneficial for organizations.",
+      "concerns": "Small number of studies for productivity (k=5); productivity is largely perceived or self-reported; correlational; 2012 data predates mass remote work; telework measured as dichotomous; only the abstract is visible."
+    },
+    {
+      "title": "Hybrid Work and Productivity: What the Data Show",
+      "url": "https://www.gallup.com/workplace/713093/hybrid-work-productivity.aspx",
+      "snippet": "Gallup Workplace page on hybrid work productivity. The search summary says it stresses that management quality and team coordination matter for hybrid productivity. The page title came back as a navigation label, and I did not open the page.",
+      "domain": "gallup.com",
+      "found_by": "does remote work hurt productivity what the research actually says explainer fact check hybrid vs fully remote vs in-office",
+      "angle": "Fact-checks / explainers mapping the debate",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "industry",
+      "evidence_basis": "Gallup survey data (e.g., 8,090 remote-capable employees in 2022; 4,439 employees in 2024) and manager/employee trust surveys",
+      "main_point": "Hybrid work can sustain strong productivity when managed well, but unstructured autonomy, low trust and unclear expectations create productivity risks.",
+      "concerns": "Largely self-reported perceptions and engagement rather than measured output; Gallup sells management consulting; the text is truncated; it focuses on hybrid, not fully remote."
+    },
+    {
+      "title": "Work from Home & Productivity: Evidence from Personnel & Analytics Data on IT Professionals",
+      "url": "https://bfi.uchicago.edu/?p=26417",
+      "snippet": "No snippet returned by the search tool. Title is only the domain name; a University of Chicago Becker Friedman Institute page.",
+      "domain": "uchicago.edu",
+      "found_by": "Remote work makes employees less productive",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "other",
+      "evidence_basis": "Personnel and workforce-analytics data for over 10,000 employees at an Asian IT firm, 17 months before and during WFH, with a within-employee comparison",
+      "main_point": "After the abrupt switch to WFH, hours rose about 30% while output was flat, so measured productivity fell about 20%, with more meetings and less focused time.",
+      "concerns": "Single firm, and the shift happened during the pandemic, so disruption is a confound. Productivity is inferred as output divided by hours, and goals were not reset. It is a summary page for the paper, not the paper itself. Fully remote, not hybrid."
+    },
+    {
+      "title": "Hybrid work is a \u201cwin-win-win\u201d for companies, workers, study finds",
+      "url": "https://siepr.stanford.edu/news/hybrid-work-win-win-win-companies-workers-study-finds",
+      "snippet": "Stanford SIEPR news item on the same hybrid work study. No page text was returned by the search; title and URL only.",
+      "domain": "stanford.edu",
+      "found_by": "Bloom randomized controlled trial working from home productivity Trip.com hybrid Nature 2024",
+      "angle": "Strongest evidence AGAINST (causal, randomized field experiment)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "news",
+      "evidence_basis": "University press release on a Nature-published RCT with 1,612 Trip.com employees over 6 months, using performance reviews, promotions and code-quality data",
+      "main_point": "Allowing two work-from-home days a week had no effect on productivity or promotions and cut resignations by 33%, so hybrid work did not reduce productivity.",
+      "concerns": "Institutional press release, with quotes from the lead author. Covers hybrid, not fully remote work, and one Chinese firm with college-educated staff. Bloom notes that earlier fully remote studies tend to skew negative. The text is truncated. One co-author co-founded Trip.com."
+    },
+    {
+      "title": "Does Working from Home Boost Productivity Growth?",
+      "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2024/01/does-working-from-home-boost-productivity-growth/",
+      "snippet": "Concludes that teleworking most likely has neither substantially held back nor boosted productivity growth. No page content was returned by the search; this description reflects the search summary.",
+      "domain": "frbsf.org",
+      "found_by": "BLS labor productivity growth remote work share industry-level analysis post-pandemic Federal Reserve working paper",
+      "angle": "Primary data / macro-level measurement",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_basis": "Industry-level analysis of 43 industries using BEA output, BLS hours, Dingel-Neiman teleworkability scores, 2006-2023; cites call-center studies",
+      "evidence_quality": 4,
+      "main_point": "Industries more amenable to telework did not see larger productivity declines or gains post-2020, so telework likely neither held back nor boosted productivity growth.",
+      "concerns": "Cross-industry correlation, not causal; confounded by pandemic disruptions; teleworkability measure is occupational proxy not actual adoption; text truncated.",
+      "source_type": "government_or_ngo"
+    },
+    {
+      "title": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/decoding-the-productivity-puzzle-a-new-perspective-on-the-relationship-between-remote-work-and-prod-20250825.html",
+      "snippet": "Shifts focus from remote work adoption to the inherent ability to work remotely, relating sector-level productivity to remote-ready employment shares. Reports the contemporaneous relationship between remote work ability and productivity measures is statistically insignificant, while subsequent estimates show a consistent positive association. (Snippet text is from the search summary; the page was not opened and the search text cut off at the magnitude estimate.)",
+      "domain": "federalreserve.gov",
+      "found_by": "BLS labor productivity growth remote work share industry-level analysis post-pandemic Federal Reserve working paper",
+      "angle": "Primary data / macro-level measurement",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Sector-level panel regressions with fixed effects using O*NET task-based remote ability and CPS data since 2003; effect sizes reported",
+      "main_point": "A Federal Reserve note finds that higher sector-level remote work ability is associated with higher labor and multifactor productivity after lags of about 3 to 6 years.",
+      "concerns": "Measures remote ability rather than actual remote work; sector-level data; possible endogeneity and confounding with technology trends; a short FEDS note, not peer reviewed; the snippet is truncated."
+    },
+    {
+      "title": "Hybrid Work is Having More Success than Fully Remote",
+      "url": "https://crr.bc.edu/hybrid-work-is-having-more-success-than-fully-remote/",
+      "snippet": "Boston College Center for Retirement Research page. Per the search summary, it says two or three home days a week has no apparent impact on productivity. I did not open the page to confirm this.",
+      "domain": "bc.edu",
+      "found_by": "does remote work hurt productivity what the research actually says explainer fact check hybrid vs fully remote vs in-office",
+      "angle": "Fact-checks / explainers mapping the debate",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Secondary summary of an Indian data-entry study (18% lower productivity at home) and a review of studies across several countries; hybrid has no apparent productivity impact",
+      "main_point": "Fully remote work appears 10-20% less productive than office work, while hybrid work shows no productivity loss and is more successful.",
+      "concerns": "Blog summary with sources not linked; the main study covers narrow data-entry work; 'evidence piles up' is overstated given mixed research; the study design had a Monday office requirement that confounds results."
+    }
+  ],
+  "excluded": {
+    "off_topic": 14,
+    "below_quality_floor": {
+      "supports": 2,
+      "mixed": 1,
+      "neutral": 1
+    },
+    "not_selected": 15
+  },
+  "report": {
+    "overall": {
+      "summary": "The claim is partly supported, and only for fully remote work in particular jobs. The strongest causal evidence (call-center and data-entry studies) finds fully remote workers less productive, by roughly 10-20% in the review summarised in [7]. Evidence on hybrid work, which is the most common arrangement, finds no productivity loss in the best available trial [4]. Aggregate and industry-level analyses find no clear drag on productivity [5], and one Fed note finds a lagged positive effect [6]. A 2012 meta-analysis [1] and Gallup's survey data [2] lean positive but rest on perceived productivity. A blanket claim that remote work makes employees less productive is therefore not well supported. The finding depends on the degree of remoteness, the type of job and how well the work is managed.",
+      "confidence": "moderate",
+      "leaning": "contested"
+    },
+    "supporting": [
+      {
+        "point": "Call-center evidence from a Fortune 500 retailer, using a control group of already-remote workers, finds that remote work reduced productivity. About 40% of the 12% gap in calls per hour is attributed to remote work itself rather than to worker selection. Call quality also appeared to worsen. This is the cleanest causal design in the set.",
+        "source_ids": [
+          0
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "A secondary summary reports that Indian data-entry workers were 18% less productive at home. It also cites a review putting fully remote workers 10-20% below office workers, with richer in-person communication as a suggested mechanism. This is a blog relaying studies that are not linked, and the data-entry study had a Monday office requirement that may confound it.",
+        "source_ids": [
+          7
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Bloom, in the Trip.com press release, concedes that studies of fully remote work, which tend to cover customer support and data entry, are mixed but skew negative. This is a concession from a pro-hybrid researcher, so it carries some weight, but it is a characterisation and not data.",
+        "source_ids": [
+          4
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "A randomized controlled trial of 1,612 Trip.com employees found that two days a week at home produced no difference in productivity or promotion, and resignations fell by a third. This is the strongest design in the set. It covers hybrid work only, at one firm with college-educated staff, and is reported in a press release that includes quotes from the lead author.",
+        "source_ids": [
+          4
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "At an Asian IT firm with over 10,000 employees, within-employee data showed no significant change in measured output after a forced move to full WFH, even though hours rose about 30%. Output per hour therefore likely fell, which is a partial point for the claim. Even so, the headline finding of unchanged output cuts against a straightforward loss of output. The pandemic and fixed goals are confounds.",
+        "source_ids": [
+          3
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Industry-level data show that industries better suited to telework did not see lower or higher productivity growth after 2020. The authors conclude that telework has neither substantially held back nor boosted productivity growth. This is correlational and uses a proxy for teleworkability, so it is only weak evidence about individual workers.",
+        "source_ids": [
+          5
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "A Fed panel analysis finds that sector-level remote ability is linked to productivity gains that arrive with lags. It argues this may explain why crisis-period studies found inconsistent results. It measures ability, not actual remote work, and is a non-peer-reviewed note.",
+        "source_ids": [
+          6
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "A 2012 meta-analysis found a small positive link between telework and productivity (r=0.23, k=5, n=620). It is based mostly on perceived productivity, and the data predate mass remote work, so it is weak evidence on actual output.",
+        "source_ids": [
+          1
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Gallup survey data show hybrid workers citing higher productivity as an advantage, and say management quality matters more than location. This is self-reported and from a firm that sells consulting.",
+        "source_ids": [
+          2
+        ],
+        "strength": "weak"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Blog summary of a good working-paper design, but one firm, a routine job, and pandemic confounds. Not peer-reviewed at the time."
+      },
+      {
+        "source_id": 1,
+        "note": "Peer-reviewed meta-analysis, but only 5 productivity studies, mostly perceived measures, and dated 2012."
+      },
+      {
+        "source_id": 2,
+        "note": "Self-reported perceptions from a consultancy, and hybrid only. Useful context, not evidence of measured output."
+      },
+      {
+        "source_id": 3,
+        "note": "Objective firm data with a within-employee comparison. Summary page, single firm, pandemic disruption."
+      },
+      {
+        "source_id": 4,
+        "note": "Strong RCT design, but this is a press release with author quotes, one firm, hybrid only, and a co-author who co-founded the firm."
+      },
+      {
+        "source_id": 5,
+        "note": "Central-bank analysis with reasonable data, but cross-industry and correlational, so it can't separate telework from other pandemic effects."
+      },
+      {
+        "source_id": 6,
+        "note": "Methodologically thoughtful but a short staff note. Measures remote ability, not remote work, and may be endogenous."
+      },
+      {
+        "source_id": 7,
+        "note": "Blog relaying studies without links. 'Evidence piles up' overstates a mixed literature."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Does remote work lower productivity?",
+        "kind": "definitional",
+        "positions": [
+          {
+            "position": "Yes: fully remote call-center and data-entry workers are measurably less productive.",
+            "source_ids": [
+              0,
+              7
+            ]
+          },
+          {
+            "position": "No: hybrid work shows no loss, and aggregate or industry data show no drag.",
+            "source_ids": [
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "why": "The sources mean different things by 'remote'. Full-remote studies cover routine, individual tasks, while the hybrid RCT covers college-educated professionals working at home part of the week. Their results may not conflict."
+      },
+      {
+        "issue": "How should productivity be measured?",
+        "kind": "methodological",
+        "positions": [
+          {
+            "position": "Objective output per hour, which can show losses when hours expand.",
+            "source_ids": [
+              0,
+              3
+            ]
+          },
+          {
+            "position": "Perceived or self-reported productivity, which tends to show gains.",
+            "source_ids": [
+              1,
+              2
+            ]
+          }
+        ],
+        "why": "Workers may feel more productive while measured output per hour is flat or lower. Surveys and meta-analytic perceptions are subject to reporting bias."
+      },
+      {
+        "issue": "Is the call-center gap caused by remote work or by worker selection?",
+        "kind": "empirical",
+        "positions": [
+          {
+            "position": "About 40% of the gap is a causal effect of remote work, and the rest reflects selection.",
+            "source_ids": [
+              0
+            ]
+          },
+          {
+            "position": "Using task-based remote ability sidesteps selection bias, and the result is a positive effect with lags.",
+            "source_ids": [
+              6
+            ]
+          }
+        ],
+        "why": "The two use different identification strategies, one worker-level and one sector-level, and different timeframes. Neither can be compared directly with the other."
+      }
+    ],
+    "unresolved_questions": [
+      "Do the negative effects in call-center and data-entry work extend to knowledge work that is fully remote?",
+      "Do the Trip.com hybrid results hold outside a single Chinese firm with college-educated staff?",
+      "Is lower output per hour at the IT firm a real productivity loss or an artefact of unreset goals and longer hours?",
+      "Do long-term effects on mentoring, innovation and training appear beyond a 6-month window?",
+      "How much of the pandemic-era evidence reflects remote work, and how much reflects the disruption itself?"
+    ],
+    "what_would_change_the_picture": [
+      "Randomized trials of fully remote work in professional jobs, with objective output measures",
+      "Multi-year follow-ups on promotion, innovation and skill development",
+      "Replications of the hybrid RCT in other countries and industries",
+      "Peer-reviewed versions of the call-center and sector-level papers with more detail on mechanisms"
+    ],
+    "limits_of_this_evidence_set": [
+      "Several sources are truncated, summaries or press releases, not full papers.",
+      "Only 8 sources are included. Another 4 low-quality documents (2 supporting, 1 mixed, 1 neutral) were excluded. If the excluded supporting items were more positive than the included ones, the picture would tilt slightly toward the claim, but the exclusion was for low quality.",
+      "The evidence is concentrated on call-center, data-entry and IT work, plus one Chinese firm. There is little on other occupations.",
+      "Most direct evidence comes from the pandemic period, which confounds the results.",
+      "The sources do not give long-run effects on innovation, mentoring or career growth."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "WFH\u2019s staunchest proponents just dropped a bomb: Fully remote workers are less productive",
+        "url": "https://fortune.com/2023/07/06/remote-workers-less-productive-wfh-research/",
+        "snippet": "No snippet returned by the search tool. Title only: a Fortune article (July 6, 2023) on research finding fully remote workers less productive.",
+        "domain": "fortune.com",
+        "found_by": "Remote work makes employees less productive",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Reports on Barrero/Bloom/Davis Stanford working paper synthesizing studies (call center -8% volume, India tech firm 8-19% implied drop); also cites Future Forum, Pew, Gallup",
+        "main_point": "Fully remote work is associated with 10-20% lower productivity than fully in-person work, driven by communication and motivation problems, though hybrid fares well and workers self-report higher productivity.",
+        "concerns": "Secondary reporting; the 10-20% figure is an association from a few studies; applies to fully remote, not hybrid; some rhetorical framing (\"bomb\"); article truncated; self-reported surveys conflict."
+      },
+      {
+        "title": "WFH\u2019s staunchest proponents just dropped a bomb: Fully remote workers are less productive",
+        "url": "https://dc.fortune.com/2023/07/06/remote-workers-less-productive-wfh-research",
+        "snippet": "No snippet returned by the search tool. Title only: a Fortune article (July 6, 2023) on the same remote-productivity research.",
+        "domain": "fortune.com",
+        "found_by": "Remote work makes employees less productive",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Reports on Barrero/Bloom/Davis Stanford working paper synthesizing studies (call center -8% volume, India tech firm 8-19% implied drop); also cites Future Forum, Pew, Gallup",
+        "main_point": "Fully remote work is associated with 10-20% lower productivity than fully in-person work, driven by communication and motivation problems, though hybrid fares well and workers self-report higher productivity.",
+        "concerns": "Duplicate of Document 0 on a mirror URL; secondary reporting; association not causal for all settings; applies to fully remote only; truncated text."
+      },
+      {
+        "title": "Remote workers are less productive, more and more research finds",
+        "url": "https://fortune.com/2023/08/03/remote-workers-less-productive-research/",
+        "snippet": "No snippet returned by the search tool. Title only: a Fortune article (August 3, 2023) reporting new research on remote worker productivity.",
+        "domain": "fortune.com",
+        "found_by": "Remote work makes employees less productive",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Reports on NBER working paper by Atkin, Schoar, Shinde: randomized experiment of data entry workers in Chennai (18% lower productivity at home); mentions other US studies",
+        "main_point": "A randomized field experiment found home-based data entry workers 18% less productive than office workers, with caveats about context and who is affected.",
+        "concerns": "Sample from India, low-skill, individual tasks, new hires; authors note limited generalizability; article adds editorial policy commentary; headline overstates (\"more and more research\")."
+      },
+      {
+        "title": "www.npr.org",
+        "url": "https://www.npr.org/transcripts/1191379033",
+        "snippet": "No snippet returned by the search tool. Title is only the domain name; the page is an NPR transcript.",
+        "domain": "npr.org",
+        "found_by": "Remote work makes employees less productive",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": false,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content available; only an NPR transcript URL",
+        "main_point": "No usable content was available to assess.",
+        "concerns": "No snippet or text; cannot judge relevance or stance."
+      },
+      {
+        "title": "Catherwood LibraryILR School",
+        "url": "https://catherwood.library.cornell.edu/wit/more-time-spent-working-but-less-productivity-found-in-the-remote-environment/",
+        "snippet": "No snippet returned by the search tool. Title only: a Cornell Catherwood library summary on more working time but lower productivity when remote.",
+        "domain": "cornell.edu",
+        "found_by": "Remote work makes employees less productive",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 2,
+        "stance": "supports",
+        "evidence_quality": 1,
+        "source_type": "reference",
+        "evidence_basis": "Library blurb summarizing a New York Post article (2021) citing unnamed \"recent studies\"",
+        "main_point": "Remote workers log about 30% more hours but are less productive (one study found a 20% output drop), suggesting remote suits less-skilled work.",
+        "concerns": "Thin third-hand summary; studies unnamed; no methods; tabloid source; the claims are vague and unverifiable."
+      },
+      {
+        "title": "Is Work-from-Home Working?",
+        "url": "https://libertystreeteconomics.newyorkfed.org/2023/06/is-work-from-home-working/?mod=djemRTE_h",
+        "snippet": "No snippet returned by the search tool. Title is only the site name; the page is a New York Fed post titled 'Is Work From Home Working?' (per URL slug).",
+        "domain": "newyorkfed.org",
+        "found_by": "Remote work makes employees less productive",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 4,
+        "source_type": "government_or_ngo",
+        "evidence_basis": "Working paper on call-center workers at a Fortune 500 retailer; compares remote vs on-site before and after COVID closures, with a control group, summarised in a NY Fed blog post",
+        "main_point": "Remote work reduced call-center productivity (about 40% of the 12% per-hour call gap) and call quality, and less productive workers also tended to select into remote jobs.",
+        "concerns": "Single firm and a routine call-center job, so it may not generalise. Full-remote rather than hybrid. Blog summary of a working paper that was not peer-reviewed at the time. The pandemic setting adds confounds. The text is truncated."
+      },
+      {
+        "title": "Work from Home & Productivity: Evidence from Personnel & Analytics Data on IT Professionals",
+        "url": "https://bfi.uchicago.edu/?p=26417",
+        "snippet": "No snippet returned by the search tool. Title is only the domain name; a University of Chicago Becker Friedman Institute page.",
+        "domain": "uchicago.edu",
+        "found_by": "Remote work makes employees less productive",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 4,
+        "source_type": "other",
+        "evidence_basis": "Personnel and workforce-analytics data for over 10,000 employees at an Asian IT firm, 17 months before and during WFH, with a within-employee comparison",
+        "main_point": "After the abrupt switch to WFH, hours rose about 30% while output was flat, so measured productivity fell about 20%, with more meetings and less focused time.",
+        "concerns": "Single firm, and the shift happened during the pandemic, so disruption is a confound. Productivity is inferred as output divided by hours, and goals were not reset. It is a summary page for the paper, not the paper itself. Fully remote, not hybrid."
+      },
+      {
+        "title": "journals.uchicago.edu",
+        "url": "https://journals.uchicago.edu/doi/full/10.1086/721803",
+        "snippet": "No snippet returned by the search tool. Title is only the domain name; a University of Chicago Press journal article (DOI 10.1086/721803).",
+        "domain": "uchicago.edu",
+        "found_by": "Remote work makes employees less productive",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": false,
+        "relevance": 1,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "No content available; only a domain-name title and a DOI",
+        "main_point": "No content was retrieved, so the article's position on the claim cannot be determined.",
+        "concerns": "No snippet or text, so nothing can be assessed. Not inferring content from the DOI."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The evidence leans toward partial support: for fully remote work, several studies find lower per-hour productivity (roughly 8\u201320%) in routine, individual-task jobs. The claim as stated is too broad. The sources don't cover hybrid work, and output per day or per worker can be flat or higher because remote staff work longer hours. Most evidence comes from a few firms in a pandemic setting, and the one cognitively demanding job study shows no change in total output.",
+        "confidence": "moderate",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "A call-center study of a Fortune 500 retailer, with pre-pandemic remote and on-site workers plus a control group, found remote work reduced productivity. Remote workers handled 12% fewer calls per hour, and about 40% of that gap was a causal effect of remote work. Call quality also fell. This is the most credible causal design in the set.",
+          "source_ids": [
+            5
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "A randomized experiment on data-entry workers in Chennai found those assigned to work from home were 18% less productive. Most of the gap appeared on day one, and the rest came from slower learning. Random assignment is strong evidence on causality, but the setting is narrow.",
+          "source_ids": [
+            2
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The Barrero/Bloom/Davis synthesis associates fully remote work with 10\u201320% lower productivity than fully in-person work. It cites an 8% fall in call volume and an implied 8\u201319% drop at an Indian IT firm once hours are accounted for. The synthesis rests on a few studies, and I only see it through news coverage.",
+          "source_ids": [
+            0,
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A within-employee analysis of more than 10,000 IT professionals found hours rose about 30% during work from home with no significant change in measured output. Because productivity is output divided by hours, that implies lower per-hour productivity. The page itself reports only the unchanged output, and the productivity drop is an inference from the hours increase.",
+          "source_ids": [
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The mechanisms offered are plausible and consistent across sources. They include harder communication, supervision, training and mentoring, slower learning, and distraction from home demands. Workers who prefer home are the least productive there.",
+          "source_ids": [
+            0,
+            2
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "A library blurb summarizing a tabloid article says unnamed studies found more hours but less output when remote. It is third-hand and unverifiable, so it adds almost nothing.",
+          "source_ids": [
+            4
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "The IT-firm study found no significant change in total measured output despite the pandemic disruption. Employees delivered the same output, though they put in about 30% more hours. By output, remote work did not make people less productive. The 'less productive' reading holds only if extra hours are counted as a cost.",
+          "source_ids": [
+            6,
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The main evidence concerns fully remote work, not hybrid. Even the proponents cited say hybrid is the likely best model. Sources [0] and [1] say fully remote work is associated with lower productivity, so the claim doesn't extend to hybrid arrangements.",
+          "source_ids": [
+            0,
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Remote workers often get more done per day, because they save commute time and avoid office distractions. Per-day output can therefore look higher even when per-hour productivity is lower. Whether the claim holds depends on which measure is used.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Remote work appears to reduce productivity partly for reasons other than slacking, and the effect varies by worker and setting. Distraction at home did not explain the call-center result, and remote workers are not simply lazy. This undercuts a blanket claim that remote workers are less productive.",
+          "source_ids": [
+            0,
+            5
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Secondary news report of a Stanford working paper. Decent for relaying numbers, but it is truncated and carries 'bomb' framing. The 10\u201320% figure is an association drawn from a few studies."
+        },
+        {
+          "source_id": 1,
+          "note": "Duplicate of [0] on a mirror URL. It adds no independent evidence and shouldn't be double-counted."
+        },
+        {
+          "source_id": 2,
+          "note": "News coverage of an NBER randomized experiment. The design is strong, but the sample is low-skill, India-based, new-hire and individual-task, and the authors flag limited generalizability. The headline 'more and more research' overstates."
+        },
+        {
+          "source_id": 3,
+          "note": "No content, so it can't be used."
+        },
+        {
+          "source_id": 4,
+          "note": "Library blurb summarizing a tabloid article, with unnamed studies. Very weak."
+        },
+        {
+          "source_id": 5,
+          "note": "NY Fed blog summarizing a working paper with a good quasi-experimental design and a control group. It covers a single firm and a routine job, and it was not peer-reviewed when written."
+        },
+        {
+          "source_id": 6,
+          "note": "Summary page for a study with objective firm data and within-employee comparison, covering skilled cognitive work. It is a single firm in a pandemic setting. Productivity is inferred, and the summary is truncated."
+        },
+        {
+          "source_id": 7,
+          "note": "Only a DOI and no content, so it can't be used. I make no inferences from it."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Does remote work lower productivity, or just change hours?",
+          "positions": [
+            {
+              "position": "Per-hour productivity is lower: the same output takes about 30% more hours, implying a drop.",
+              "source_ids": [
+                0,
+                6
+              ]
+            },
+            {
+              "position": "Output is unchanged, so productivity hasn't fallen in the sense that matters to many employers.",
+              "source_ids": [
+                6
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "The studies define productivity differently, as per hour, per day or total output, and the answer flips depending on the choice."
+        },
+        {
+          "issue": "Why are remote workers less productive where they are?",
+          "positions": [
+            {
+              "position": "Home distractions and caring duties, especially for workers who prefer home.",
+              "source_ids": [
+                2
+              ]
+            },
+            {
+              "position": "Distractions don't explain it, since parents and non-parents are affected similarly and room type didn't matter. Communication and monitoring may matter more.",
+              "source_ids": [
+                5,
+                0
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "Settings differ, with India versus the US and new hires versus established workers. Home environments and populations differ, which could change the mechanism."
+        },
+        {
+          "issue": "How far do the findings generalize?",
+          "positions": [
+            {
+              "position": "Results from several settings point the same way, which suggests they are not unique to India.",
+              "source_ids": [
+                2,
+                5
+              ]
+            },
+            {
+              "position": "Evidence comes from routine, quantifiable jobs and a few firms. Creative or team-based work is poorly measured.",
+              "source_ids": [
+                2,
+                5,
+                6
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "Studies chose jobs with measurable output, and that selection limits what they can say about other jobs."
+        }
+      ],
+      "unresolved_questions": [
+        "Does hybrid work, the most common arrangement, raise or lower productivity? The sources don't cover it.",
+        "Do the pandemic-era results hold once remote work is voluntary and organizations have adapted?",
+        "How do the findings apply to complex, team-based or creative work, where output is hard to measure?",
+        "Is the learning deficit for new remote hires permanent or temporary?",
+        "What do the two sources with no content ([3], [7]) say?"
+      ],
+      "what_would_change_the_picture": [
+        "Randomized or quasi-experimental studies of hybrid work in knowledge jobs with objective output measures.",
+        "Evidence on whether remote productivity gaps shrink with experience, better tools or deliberate management practices.",
+        "Studies measuring outcomes such as quality, innovation and retention, which would show whether lower per-hour output is offset elsewhere.",
+        "Retrieval of the two empty sources, if they contain strong evidence."
+      ],
+      "limits_of_this_evidence_set": [
+        "Sources [0] and [1] are the same article, so independent evidence is thinner than the count suggests.",
+        "Sources [3] and [7] contain no usable content, and [4] is a third-hand blurb. Only about four sources carry real evidence.",
+        "Nearly all studies are of fully remote work during or near the pandemic, in routine or single-firm settings. Several concern India.",
+        "Much of the evidence reaches me through news summaries or truncated pages, not the papers themselves.",
+        "No source covers hybrid work, or evidence that remote work raises productivity, so the set is somewhat one-sided."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "As a blanket statement, the claim is not well supported. From memory, the research suggests the effect depends heavily on the arrangement, the type of work and the way productivity is measured. Fully remote work shows mixed or somewhat negative effects in several studies, especially for collaboration-heavy, innovative or junior-employee work. Hybrid work (a few days at home) often shows roughly neutral effects on output and better retention. Self-reported productivity tends to be positive, while some objective or firm-level measures are less favorable. I am working from recall and have not checked any of this against sources, so specific findings should be verified.",
+        "confidence": "low",
+        "leaning": "contested"
+      },
+      "supporting": [
+        {
+          "point": "Fully remote arrangements appear to reduce productivity in some settings. Examples I recall include a study of software engineers finding less cross-team collaboration and more siloed networks, and studies of call-center or data-entry work where distractions at home, weaker monitoring or lack of mentoring mattered. Evidence is mixed, and I may be misremembering details.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Mentoring, onboarding and spontaneous knowledge transfer seem harder remotely. This could lower the productivity of junior staff and long-run innovation even if short-run task output holds up.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Some experiments on fully remote work found lower output on creative or brainstorming tasks, with fewer or lower-quality ideas in video meetings than in person. Generalizability to real jobs is uncertain.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Work-from-home during the pandemic was confounded by childcare, school closures and poor home setups. Productivity measured then may understate or misstate what a well-designed arrangement would give.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Several well-known randomized or quasi-experimental studies, including a Chinese travel-agency call-center trial and a later hybrid-work trial at a large tech firm, found neutral or positive effects on performance, with lower attrition. This is among the stronger evidence I know of, though the settings are narrow.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Surveys of workers and managers often report equal or higher productivity at home, citing saved commuting time and fewer interruptions. These are self-reports, which are prone to bias, but they are broad in coverage.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Aggregate national productivity statistics did not collapse after the shift to remote and hybrid work. Many firms sustained output, although macro data are confounded by many other factors.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Remote work can widen the talent pool, cut turnover and boost satisfaction. These may offset any per-hour output losses at the organisational level.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "What counts as productivity",
+          "positions": [
+            {
+              "position": "Output per hour or per task, which often looks flat or better remotely",
+              "source_ids": []
+            },
+            {
+              "position": "Long-run innovation, mentoring and team cohesion, which may suffer remotely",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "The answer flips depending on whether one measures short-term individual output or longer-term organisational capacity, and on whether commuting time saved counts."
+        },
+        {
+          "issue": "Fully remote versus hybrid",
+          "positions": [
+            {
+              "position": "Hybrid is roughly neutral or positive",
+              "source_ids": []
+            },
+            {
+              "position": "Fully remote is more likely to cause losses",
+              "source_ids": []
+            }
+          ],
+          "kind": "empirical",
+          "why": "The 'remote work' label bundles different arrangements, and the evidence differs for each."
+        },
+        {
+          "issue": "Self-reports versus objective measures",
+          "positions": [
+            {
+              "position": "Self-reports and manager surveys show gains",
+              "source_ids": []
+            },
+            {
+              "position": "Objective, task-level or firm-level data are more mixed",
+              "source_ids": []
+            }
+          ],
+          "kind": "methodological",
+          "why": "Self-reports are subject to bias, while objective metrics exist only for easily measured jobs such as call centers."
+        },
+        {
+          "issue": "How much weight to give worker preferences and flexibility",
+          "positions": [
+            {
+              "position": "Employee wellbeing and retention are legitimate parts of the productivity trade-off",
+              "source_ids": []
+            },
+            {
+              "position": "Productivity should be judged by output alone",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "This is partly a question of what organisations should optimise, not a purely empirical one."
+        }
+      ],
+      "unresolved_questions": [
+        "Do the collaboration and innovation losses seen in some remote settings persist over many years, or do teams adapt?",
+        "How do effects differ by job type, seniority and tenure?",
+        "Are results from call-center and tech-firm trials transferable to other sectors?",
+        "How much of the pandemic-era evidence reflects remote work itself, as opposed to crisis conditions?",
+        "How much does management quality moderate the effect?"
+      ],
+      "what_would_change_the_picture": [
+        "Large randomized trials across varied occupations that show consistent output losses or gains",
+        "Long-run data on innovation, promotion and skill development for remote versus in-person workers",
+        "Objective measures for knowledge work, rather than self-reports",
+        "Evidence separating remote work effects from management practices and team design"
+      ],
+      "limits_of_this_evidence_set": [
+        "This analysis relies on my recall only, with no sources consulted. Details of specific studies may be wrong.",
+        "Findings are cited loosely, without exact effect sizes, samples or dates.",
+        "My knowledge may miss recent research published up to the present date.",
+        "The research base is skewed toward a few jobs (call centers, tech, office work) and Western or Chinese firms, and says little about other kinds of work."
+      ]
+    }
+  },
+  "seconds": 168.3
+}

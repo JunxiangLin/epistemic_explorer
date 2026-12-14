@@ -1,0 +1,1649 @@
+{
+  "claim": "AI detectors can reliably tell whether a student essay was written by AI",
+  "queries": [
+    {
+      "query": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written"
+    },
+    {
+      "angle": "Strongest evidence FOR (vendor/primary accuracy claims)",
+      "query": "AI text detector accuracy false positive rate benchmark Turnitin GPTZero Originality.ai independent evaluation"
+    },
+    {
+      "angle": "Strongest evidence AGAINST (primary research on failure modes and bias)",
+      "query": "GPT detectors biased against non-native English writers Liang 2023 false positive TOEFL essays"
+    },
+    {
+      "angle": "Systematic reviews / meta-analyses",
+      "query": "systematic review AI-generated text detection tools accuracy higher education academic integrity"
+    },
+    {
+      "angle": "Primary research on robustness and evasion",
+      "query": "paraphrasing attack evasion AI-generated text detectors reliability empirical study Sadasivan \"Can AI-generated text be reliably detected\""
+    },
+    {
+      "angle": "Critiques of methods behind popular evidence",
+      "query": "AI detection studies methodological limitations base rate false positives dataset selection bias vendor-reported accuracy critique"
+    },
+    {
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "query": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/article/10.1007/s40979-026-00213-1",
+      "snippet": "Search returned only the URL and garbled title, no page text. Appeared in results for the query about AI detectors and student essays.",
+      "domain": "springer.com",
+      "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a JavaScript/browser challenge page was captured",
+      "main_point": "The page shows a bot-check error and contains no article text, so it says nothing about AI detector reliability.",
+      "concerns": "No usable content; the URL suggests a Springer journal article, but its content and position cannot be judged."
+    },
+    {
+      "title": "Detecting AI-Generated Essays in Writing Assessment: Responsible Use and Generalizability Across LLMs",
+      "url": "https://arxiv.org/pdf/2603.02353",
+      "snippet": "arXiv paper on detecting AI-generated essays in writing assessment, covering responsible use and whether detection generalizes across LLMs. Search returned no further page text.",
+      "domain": "arxiv.org",
+      "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "neutral",
+      "evidence_basis": "Snippet only: title and a one-line description of an arXiv paper; no methods or results visible",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "main_point": "The paper appears to examine detecting AI-generated essays in writing assessment, including responsible use and generalization across LLMs, but its findings are not visible.",
+      "concerns": "Only a snippet is available, so the stance and findings are unknown. It is an arXiv preprint and may not be peer reviewed. The title hints at generalization limits but that is speculation."
+    },
+    {
+      "title": "Teachers are using software to see if students used AI. What happens when it's wrong?",
+      "url": "https://npr.org/2025/12/16/nx-s1-5492397/ai-schools-teachers-students",
+      "snippet": "NPR piece on teachers using AI-detection software and the consequences when the software is wrong. Search returned no further page text.",
+      "domain": "npr.org",
+      "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "NPR reporting: student anecdote, district statements, a CDT national teacher poll, researcher Mike Perkins' testing of Turnitin, GPTZero and Copyleaks, and company statements",
+      "main_point": "AI detectors are widely used in schools despite research showing they are unreliable. They produce false accusations, and even vendors and districts concede they are not accurate enough to be the sole basis for action.",
+      "concerns": "Text is truncated. The detector evidence is mostly summarized, not shown in detail. The anecdotes are selective. Some reporting is balanced by users who find the tools useful for starting conversations."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/10.1007/s40979-026-00226-w",
+      "snippet": "Search returned only the URL and garbled title, no page text. Appeared in results for the query about AI detectors and student essays.",
+      "domain": "springer.com",
+      "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a JavaScript/browser challenge page was captured",
+      "main_point": "The page shows a bot-check error and contains no article text, so it says nothing about AI detector reliability.",
+      "concerns": "No usable content; the URL suggests a Springer journal article, but its content and position cannot be judged."
+    },
+    {
+      "title": "MARY LOUISE KELLY, HOST: (NPR transcript)",
+      "url": "https://www.npr.org/transcripts/nx-s1-5492397",
+      "snippet": "Transcript of the NPR segment on teachers using software to check for AI use in student work. Search returned no further page text.",
+      "domain": "npr.org",
+      "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Snippet only: a transcript header for an NPR radio segment on the same story as Document 2",
+      "main_point": "This is the audio transcript of the NPR segment on teachers using AI-detection software, which likely mirrors the written story that casts doubt on detector reliability.",
+      "concerns": "Only a snippet is available, so its content is inferred from the title and description. It is likely duplicative of Document 2."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/article/10.1007/s10758-025-09884-0",
+      "snippet": "Search returned only the URL and garbled title, no page text. Appeared in results for the query about AI detectors and student essays.",
+      "domain": "springer.com",
+      "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; bot-challenge/JavaScript error page only",
+      "main_point": "The page is a Springer client challenge error and contains no article content to assess.",
+      "concerns": "No usable content; the URL suggests a Springer journal article but its content and findings are unknown."
+    },
+    {
+      "title": "week13 Do AI Detectors Work Students Face False Cheating Accusations Bloomberg (PDF)",
+      "url": "https://www.cs.utexas.edu/~pstone/Courses/309fall24/preclass/readings/week13__Do_AI_Detectors_Work__Students_Face_False_Cheating_Accusations___Bloomberg.pdf",
+      "snippet": "Hosted Bloomberg article on whether AI detectors work and students facing false cheating accusations. Search returned no further page text.",
+      "domain": "utexas.edu",
+      "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Title and one-line snippet only; no article text seen",
+      "main_point": "By its title, a hosted Bloomberg article asks whether AI detectors work and discusses students falsely accused of cheating, which suggests doubt about reliability.",
+      "concerns": "Full text unavailable, so stance is inferred from the title alone; no data or methods can be assessed."
+    },
+    {
+      "title": "Using AI Detectors Grade Student Work",
+      "url": "https://www.ets.org/research/behindthebreakthroughs/using-ai-detectors-grade-student-work.html",
+      "snippet": "ETS research page on using AI detectors to grade student work. Search returned no further page text.",
+      "domain": "ets.org",
+      "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "industry",
+      "evidence_basis": "Author is an ETS research director who has studied AI essay detectors, drawing on the team's own study; cites OpenAI's reported 26% detection and 9% false-positive rates; study details not shown",
+      "main_point": "AI detectors are useful but imperfect, with misclassifications, bias, and weakness on short or human-AI co-written text, so they should not be relied on alone for high-stakes decisions.",
+      "concerns": "Short advice piece; the underlying study is referenced but not detailed or linked. ETS is an assessment organization with possible interests. Bias claims are vague."
+    },
+    {
+      "title": "www.nber.org (working paper w34223)",
+      "url": "https://www.nber.org/system/files/working_papers/w34223/w34223.pdf",
+      "snippet": "Returned by the search for the query, but the search summary did not describe its content and I did not open the PDF, so I can't say what it reports.",
+      "domain": "nber.org",
+      "found_by": "AI text detector accuracy false positive rate benchmark Turnitin GPTZero Originality.ai independent evaluation",
+      "angle": "Strongest evidence FOR (vendor/primary accuracy claims)",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content seen; only a URL for an NBER working paper",
+      "main_point": "The content is unknown. It is an NBER working paper (w34223) whose topic cannot be determined from what was provided.",
+      "concerns": "Nothing was read or summarized, so relevance and stance are unverifiable."
+    },
+    {
+      "title": "BFI WP 2025 116",
+      "url": "https://bfi.uchicago.edu/wp-content/uploads/2025/09/BFI_WP_2025-116.pdf",
+      "snippet": "Per a secondhand summary, a 2025 University of Chicago BFI working paper tests Pangram, OriginalityAI, GPTZero and RoBERTa using policy caps (e.g., a false-positive limit) rather than one accuracy number. The summary says only Pangram met a strict false-positive limit. I did not open the paper to verify this.",
+      "domain": "uchicago.edu",
+      "found_by": "AI text detector accuracy false positive rate benchmark Turnitin GPTZero Originality.ai independent evaluation",
+      "angle": "Strongest evidence FOR (vendor/primary accuracy claims)",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Unverified secondhand summary of a UChicago BFI working paper comparing Pangram, OriginalityAI, GPTZero and RoBERTa under false-positive caps; paper not opened",
+      "main_point": "Per the summary, detector performance varies widely, and only Pangram met a strict false-positive limit, so reliability may hold for some tools but not others.",
+      "concerns": "Claim is secondhand and unverified; full text unavailable. A working paper, not peer reviewed. It may not cover student essays specifically. Quality is capped conservatively."
+    },
+    {
+      "title": "GPTZero vs Copyleaks vs Originality: AI Detector Accuracy Comparison",
+      "url": "https://gptzero.me/news/gptzero-vs-copyleaks-vs-originality/",
+      "snippet": "A GPTZero-published comparison, so treat it as vendor-run. The search summary associated a comparison of 150 real-world samples with GPTZero at 76%, Copyleaks at 77% and Originality.ai at 79% accuracy, but I did not confirm this page is the source of those numbers.",
+      "domain": "gptzero.me",
+      "found_by": "AI text detector accuracy false positive rate benchmark Turnitin GPTZero Originality.ai independent evaluation",
+      "angle": "Strongest evidence FOR (vendor/primary accuracy claims)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "industry",
+      "evidence_basis": "Vendor's internal benchmark of 3,000 human/AI samples comparing GPTZero, Copyleaks, Originality; claims 99.3% accuracy, 0.24% FPR",
+      "main_point": "GPTZero claims its detector is highly accurate (99.3%) with very low false positives, outperforming competitors on a self-run benchmark.",
+      "concerns": "Strong conflict of interest (GPTZero marketing its own product); self-designed test; competitors' results shown as weaker; limited methods visible; not independent; accuracy on paraphrased/humanized text not addressed."
+    },
+    {
+      "title": "How AI Detection Benchmarking Works at GPTZero (2026)",
+      "url": "https://gptzero.me/news/ai-accuracy-benchmarking",
+      "snippet": "A GPTZero page on accuracy benchmarking. The search summary attributed 99.3% overall accuracy and a 0.24% false positive rate to GPTZero's own benchmark, and a 4.79% false positive rate to Originality. Not opened; vendor-run.",
+      "domain": "gptzero.me",
+      "found_by": "AI text detector accuracy false positive rate benchmark Turnitin GPTZero Originality.ai independent evaluation",
+      "angle": "Strongest evidence FOR (vendor/primary accuracy claims)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "industry",
+      "evidence_basis": "Vendor explainer citing own internal tests, journalist tests, and quoted third-party academic studies",
+      "main_point": "GPTZero says its detector reaches ~99.9% accuracy and under 0.03% false positives, citing benchmarks and selected independent studies.",
+      "concerns": "Vendor self-promotion; cherry-picked quotes; acknowledges journalist tests are small samples; the false positive rate claims are unverified; does admit no detector can guarantee 100%."
+    },
+    {
+      "title": "GPTZero AI Detection Benchmarking: The Industry Standard in Accuracy, Transparency and Fairness",
+      "url": "https://gptzero.me/news/gptzero-ai-detection-benchmarking-the-industry-standard-in-accuracy-transparency-and-fairness/",
+      "snippet": "A GPTZero page describing its AI detection benchmarking and accuracy/fairness claims. Vendor-run, and not opened to verify its contents.",
+      "domain": "gptzero.me",
+      "found_by": "AI text detector accuracy false positive rate benchmark Turnitin GPTZero Originality.ai independent evaluation",
+      "angle": "Strongest evidence FOR (vendor/primary accuracy claims)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "industry",
+      "evidence_basis": "Vendor benchmark methodology and results across domains; raw predictions available; cites third-party benchmarks (DetectRL, Sem-Detect)",
+      "main_point": "GPTZero presents a benchmarking framework and claims it is the most accurate commercial detector, arguing for versioned, transparent evaluation.",
+      "concerns": "Vendor-run and promotional; benchmark texts and AI prompts chosen by vendor; attacks competitors and academic papers; some data restricted; though transparency (public data) is a modest plus."
+    },
+    {
+      "title": "gptzero vs turnitin vs originality ai 2026",
+      "url": "https://tech-insider.org/ie/gptzero-vs-turnitin-vs-originality-ai-2026/",
+      "snippet": "Third-party comparison listed in the search results, reportedly placing Turnitin at 96% raw AI detection, ahead of Originality.ai (94%), GPTZero (92%) and Copyleaks (91%). Not opened; the methodology is unverified.",
+      "domain": "tech-insider.org",
+      "found_by": "AI text detector accuracy false positive rate benchmark Turnitin GPTZero Originality.ai independent evaluation",
+      "angle": "Strongest evidence FOR (vendor/primary accuracy claims)",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Search snippet only; reported detection rates of 91-96% across tools, methodology unverified",
+      "main_point": "A comparison site reportedly shows several detectors catching 91-96% of raw AI text, implying fairly high detection on unedited AI output.",
+      "concerns": "Snippet only, unopened; unknown methodology; measures only raw detection rate, not false positives; possible affiliate/SEO content."
+    },
+    {
+      "title": "AI Content Detectors Are Wrong More Often Than You Think \u2014 Here's the Data",
+      "url": "https://programminginsider.com/ai-content-detectors-are-wrong-more-often-than-you-think-heres-the-data/",
+      "snippet": "Listed in the search results with a headline claiming AI content detectors are wrong more often than expected. Not opened; I can't confirm which data it presents.",
+      "domain": "programminginsider.com",
+      "found_by": "AI text detector accuracy false positive rate benchmark Turnitin GPTZero Originality.ai independent evaluation",
+      "angle": "Strongest evidence FOR (vendor/primary accuracy claims)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Secondary summary of Weber-Wulff et al., Washington Post test, a 2024 behavioral health study, a Chicago Booth working paper, and bias studies",
+      "main_point": "AI detectors are not reliable enough for accusing students, with accuracy under 80% in a major study, bias against non-native writers, and poor handling of paraphrased text.",
+      "concerns": "Secondary blog with limited citations/links; some claims loosely stated (e.g. 'nearly 50%' Washington Post figure, which was a small anecdotal test, and the OpenAI claim); doesn't fully name sources; Weber-Wulff is real but dated tools."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/",
+      "snippet": "No description returned. The title is just the domain. This is likely the PMC copy of the published Liang et al. paper, but this was not confirmed.",
+      "domain": "nih.gov",
+      "found_by": "GPT detectors biased against non-native English writers Liang 2023 false positive TOEFL essays",
+      "angle": "Strongest evidence AGAINST (primary research on failure modes and bias)",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check interstitial page",
+      "main_point": "The page is a bot-check placeholder with no article content, so it says nothing about AI detector reliability.",
+      "concerns": "No usable content; cannot be assessed."
+    },
+    {
+      "title": "GPT detectors are biased against non-native English writers",
+      "url": "https://arxiv.org/html/2304.02819v3",
+      "snippet": "Seven GPT detectors were tested on 91 TOEFL essays by Chinese students and 88 US eighth-grade essays. The TOEFL essays were flagged as AI-generated at an average false positive rate of 61.22%, while the US essays were classified almost perfectly. (From the search summary.)",
+      "domain": "arxiv.org",
+      "found_by": "GPT detectors biased against non-native English writers Liang 2023 false positive TOEFL essays",
+      "angle": "Strongest evidence AGAINST (primary research on failure modes and bias)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Empirical evaluation of 7 GPT detectors on 91 TOEFL essays and 88 US 8th-grade essays, with perplexity analysis and prompt-based intervention (arXiv preprint; published in Patterns)",
+      "main_point": "Detectors were near-perfect on US 8th-grade essays but misclassified about 61% of non-native TOEFL essays as AI-generated, and simple prompting can bypass them, so they are unreliable.",
+      "concerns": "Small samples; the TOEFL essays came from a Chinese forum and may not be fully verified as human-written; the study tested older detectors and a limited set of tasks; this version is a preprint."
+    },
+    {
+      "title": "AI-Detectors Biased Against Non-Native English Writers",
+      "url": "https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers?sf184834105=1",
+      "snippet": "Stanford HAI's news write-up of the study. The page was not opened, so its content beyond the title is not described.",
+      "domain": "stanford.edu",
+      "found_by": "GPT detectors biased against non-native English writers Liang 2023 false positive TOEFL essays",
+      "angle": "Strongest evidence AGAINST (primary research on failure modes and bias)",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Institutional news summary of the Stanford study (Zou et al.) with quotes from the senior author",
+      "main_point": "Stanford HAI reports that AI detectors are unreliable and easily gamed, and especially misflag non-native English writers' essays, so schools should not rely on them.",
+      "concerns": "Secondary summary of a single study; it is written by the authors' own institution and quotes the author's strong conclusions; no new data."
+    },
+    {
+      "title": "GPT detectors are biased against non-native English writers",
+      "url": "https://ar5iv.labs.arxiv.org/html/2304.02819",
+      "snippet": "An HTML rendering of the same arXiv paper. (From the search summary.)",
+      "domain": "arxiv.org",
+      "found_by": "GPT detectors biased against non-native English writers Liang 2023 false positive TOEFL essays",
+      "angle": "Strongest evidence AGAINST (primary research on failure modes and bias)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Same study as the arXiv version: 7 detectors, 91 TOEFL and 88 US 8th-grade essays, perplexity analysis, prompt interventions (ar5iv mirror)",
+      "main_point": "Detectors flag non-native writing as AI at high rates and are easily bypassed, undermining claims of reliable detection.",
+      "concerns": "Duplicate of the arXiv paper, not independent evidence; small samples; older detectors; preprint version."
+    },
+    {
+      "title": "GPT detectors are biased against non-native English writers (PDF)",
+      "url": "https://arxiv.org/pdf/2304.02819",
+      "snippet": "PDF of the arXiv paper. The search summary says 18 of 91 TOEFL essays (19.78%) were flagged by all seven detectors, and 89 of 91 (97.80%) were flagged by at least one. The authors suggest perplexity-based detection penalizes limited vocabulary and syntax.",
+      "domain": "arxiv.org",
+      "found_by": "GPT detectors biased against non-native English writers Liang 2023 false positive TOEFL essays",
+      "angle": "Strongest evidence AGAINST (primary research on failure modes and bias)",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Only a search snippet of the arXiv PDF, reporting the 18/91 and 89/91 flag rates",
+      "main_point": "The paper's figures show many human-written TOEFL essays flagged as AI, and the authors suggest perplexity-based detection penalizes limited vocabulary and syntax.",
+      "concerns": "Snippet only, so methods are not visible; duplicate of the other versions of the same study."
+    },
+    {
+      "title": "Towards Possibilities & Impossibilities of AI-generated Text Detection: A Survey",
+      "url": "https://arxiv.org/pdf/2310.15264",
+      "snippet": "A survey of AI-generated text detection. The page was not opened, so it is not known whether it covers this bias.",
+      "domain": "arxiv.org",
+      "found_by": "GPT detectors biased against non-native English writers Liang 2023 false positive TOEFL essays",
+      "angle": "Strongest evidence AGAINST (primary research on failure modes and bias)",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title and snippet only; survey of AI-generated text detection, content not seen",
+      "main_point": "A survey on the possibilities and impossibilities of detecting AI-generated text; the title suggests it weighs both the feasibility and limits of detection.",
+      "concerns": "Only a snippet was available; the stance and the findings are unknown. It may not address student essays or bias. The preprint may not be peer reviewed."
+    },
+    {
+      "title": "Different Time, Different Language: Revisiting the Bias Against Non-Native Speakers in GPT Detectors",
+      "url": "https://arxiv.org/pdf/2602.05769",
+      "snippet": "A 2026 preprint that revisits the bias with non-native speakers of Czech. It tests whether a classifier that does not rely on perplexity can avoid the bias. Its results were not checked.",
+      "domain": "arxiv.org",
+      "found_by": "GPT detectors biased against non-native English writers Liang 2023 false positive TOEFL essays",
+      "angle": "Strongest evidence AGAINST (primary research on failure modes and bias)",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "2026 preprint revisiting bias against non-native speakers (Czech); snippet only, results not checked",
+      "main_point": "The preprint revisits whether GPT detectors are biased against non-native speakers and tests a non-perplexity classifier, which implies that detector bias is a real problem that undermines reliability.",
+      "concerns": "Snippet only; the results are unverified. It is a preprint, and it concerns Czech non-native writing. It is not directly about student essays overall."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/article/10.1007/s40979-026-00226-w",
+      "snippet": "No per-result snippet was returned. The title is a mangled DOI-style slug. The same DOI also appeared in a second URL form, https://link.springer.com/10.1007/s40979-026-00226-w.",
+      "domain": "springer.com",
+      "found_by": "systematic review AI-generated text detection tools accuracy higher education academic integrity",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; a JavaScript/browser challenge page",
+      "main_point": "The page is a client-challenge error with no article content, so it offers nothing about the claim.",
+      "concerns": "The content failed to load. The Springer URL may be a relevant article, but that cannot be judged."
+    },
+    {
+      "title": "Evaluating the Effectiveness and Ethical Implications of AI Detection Tools in Higher Education",
+      "url": "https://mdpi.com/2078-2489/16/10/905",
+      "snippet": "No per-result snippet was returned. The title is just the domain name, so the page's content is unknown from the search output.",
+      "domain": "mdpi.com",
+      "found_by": "systematic review AI-generated text detection tools accuracy higher education academic integrity",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Qualitative evidence synthesis of peer-reviewed articles from 2021-2024 on AI detectors in higher education",
+      "main_point": "The review finds that AI detectors often produce false positives, are opaque, are unreliable on edited or paraphrased text, and disadvantage non-native English writers, so institutions should not rely on them punitively.",
+      "concerns": "It is a qualitative synthesis with no new data or meta-analysis. It covers only 2021-2024, so newer detectors are missed. The excerpt is truncated and its inclusion methods are not seen. It still says detectors have a role in preserving standards."
+    },
+    {
+      "title": "download pub",
+      "url": "https://www.preprints.org/frontend/manuscript/2c697a70c3b217ad4c750aa6f35e4a34/download_pub",
+      "snippet": "No per-result snippet was returned. The title is generic and the link is a preprint PDF download. The search summary described a 2026 comparison of GPTZero, Pangram, Copyleaks and Turnitin, but it is not confirmed that this is the same document.",
+      "domain": "preprints.org",
+      "found_by": "systematic review AI-generated text detection tools accuracy higher education academic integrity",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; generic title, and a search summary mentions a possible 2026 comparison of GPTZero, Pangram, Copyleaks and Turnitin",
+      "main_point": "The document is unidentified. It may be a 2026 detector comparison, but this is unconfirmed, so it cannot support or oppose the claim.",
+      "concerns": "No content was available and the identity is unverified. Any findings are unknown."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/article/10.1007/s40979-023-00146-z",
+      "snippet": "No per-result snippet was returned. The title is a mangled DOI-style slug. This is a 2023 paper, so it may be the older work the search summary mentioned, but this is not confirmed.",
+      "domain": "springer.com",
+      "found_by": "systematic review AI-generated text detection tools accuracy higher education academic integrity",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a JavaScript/browser error page was returned",
+      "main_point": "The page shows only a client challenge error, so nothing about AI detection can be read from it.",
+      "concerns": "No content available. The URL suggests a Springer article (International Journal for Educational Integrity, 2023), but that cannot be verified from this text, so it is not scored on content."
+    },
+    {
+      "title": "ai detection tools",
+      "url": "https://www.trincoll.edu/tdi/ai-resource-center/ai-detection-tools/",
+      "snippet": "No per-result snippet was returned. The search summary said a university guide cites vendor accuracy claims (Turnitin 98%, Originality 99%, GPTZero 99%) and notes Vanderbilt stopped using Turnitin's AI detection, but it is not confirmed that this guide is the source of those claims.",
+      "domain": "trincoll.edu",
+      "found_by": "systematic review AI-generated text detection tools accuracy higher education academic integrity",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No snippet; only an unconfirmed search summary mentioning vendor accuracy claims and Vanderbilt's decision to stop using Turnitin's AI detection",
+      "main_point": "A university resource page reportedly lists vendor accuracy claims (about 98-99%) and notes that Vanderbilt dropped Turnitin's AI detector, but this is unconfirmed.",
+      "concerns": "Full text unavailable and the attribution of the claims to this page is unconfirmed. Vendor accuracy figures are self-reported marketing. Conservative score."
+    },
+    {
+      "title": "Testing of Detection Tools for AI-Generated Text",
+      "url": "https://arxiv.org/pdf/2306.15666",
+      "snippet": "No per-result snippet was returned. The title looks like the 2023 study of 12 free detection tools plus Turnitin and PlagiarismCheck that the search summary described, which concluded the tools were neither accurate nor reliable and leaned toward labeling text as human-written. The title match is not confirmed.",
+      "domain": "arxiv.org",
+      "found_by": "systematic review AI-generated text detection tools accuracy higher education academic integrity",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Unconfirmed summary of a 2023 test of 12 free tools plus Turnitin and PlagiarismCheck, reportedly finding them inaccurate and unreliable and biased toward labeling text as human-written",
+      "main_point": "The paper reportedly found that the tested AI-text detectors were neither accurate nor reliable.",
+      "concerns": "Only the title is available and the match to the described study is unconfirmed. The methods cannot be checked. The score is conservative, and the study is likely a preprint."
+    },
+    {
+      "title": "Can AI-Generated Text be Reliably Detected?",
+      "url": "https://arxiv.org/abs/2303.11156",
+      "snippet": "arXiv abstract page for \"Can AI-Generated Text be Reliably Detected?\" (Sadasivan et al.). Search summary: the paper tests watermarking, neural-network, zero-shot and retrieval-based detectors against recursive paraphrasing, and argues that as models better imitate human text, even the best detector's performance decreases.",
+      "domain": "arxiv.org",
+      "found_by": "paraphrasing attack evasion AI-generated text detectors reliability empirical study Sadasivan \"Can AI-generated text be reliably detected\"",
+      "angle": "Primary research on robustness and evasion",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Adversarial experiments on watermark, neural, zero-shot and retrieval detectors using about 300-token passages, plus a theoretical AUROC/total-variation bound; code is public",
+      "main_point": "Recursive paraphrasing greatly reduces detector accuracy, watermarks can be spoofed, and theory suggests reliable detection gets harder as models improve.",
+      "concerns": "The tests are adversarial and use short passages, not real student essays. It is a preprint on arXiv, and it does not measure real-world classroom false positive rates."
+    },
+    {
+      "title": "Can AI-Generated Text be Reliably Detected? (PDF, v2)",
+      "url": "https://arxiv.org/pdf/2303.11156v2.pdf",
+      "snippet": "Full-text PDF of the paper. Search summary: recursive paraphrasing cut the true positive rate at 1% false positives on watermarked 300-token texts from 99.3% to 9.7%, with a perplexity cost of only 2.2.",
+      "domain": "arxiv.org",
+      "found_by": "paraphrasing attack evasion AI-generated text detectors reliability empirical study Sadasivan \"Can AI-generated text be reliably detected\"",
+      "angle": "Primary research on robustness and evasion",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Summary of the paper's results: at 1% false positives, the true positive rate on watermarked 300-token texts fell from 99.3% to 9.7% after recursive paraphrasing",
+      "main_point": "A specific result from the paper shows that paraphrasing nearly defeats watermark-based detection, with little loss of text quality.",
+      "concerns": "Only a search summary of an earlier version (v2) is available. The result is for watermarked text under attack, not for typical student essays or commercial detectors."
+    },
+    {
+      "title": "Can AI-Generated Text be Reliably Detected?",
+      "url": "https://arxiv.org/abs/2303.11156v4",
+      "snippet": "Latest listed version of the paper (search summary says v4 is dated January 2025). Same preprint, so the findings are the same as the original 2023 arXiv posting.",
+      "domain": "arxiv.org",
+      "found_by": "paraphrasing attack evasion AI-generated text detectors reliability empirical study Sadasivan \"Can AI-generated text be reliably detected\"",
+      "angle": "Primary research on robustness and evasion",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Empirical stress tests of watermark, neural, zero-shot and retrieval detectors on ~300-token passages with recursive paraphrasing and spoofing attacks, plus a theoretical AUROC/total-variation bound; code public (arXiv abstract page, full methods not shown here)",
+      "main_point": "Detectors of AI text, including watermarking and neural classifiers, can be substantially evaded by recursive paraphrasing and spoofed, and theory suggests fundamental limits to reliable detection as models improve.",
+      "concerns": "Abstract only on this page; adversarial setting (attacker present) rather than naive student use; passages are not student essays; arXiv preprint, peer-review status unclear."
+    },
+    {
+      "title": "arXiv 2303.11156 (PDF)",
+      "url": "https://arxiv.org/pdf/2303.11156.pdf",
+      "snippet": "PDF link for the unversioned arXiv entry. Search summary: OpenAI's RoBERTa-Large-Detector dropped from 100% to 60% under the attack, and the authors argue that spoofing is possible against watermarked models.",
+      "domain": "arxiv.org",
+      "found_by": "paraphrasing attack evasion AI-generated text detectors reliability empirical study Sadasivan \"Can AI-generated text be reliably detected\"",
+      "angle": "Primary research on robustness and evasion",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Search snippet only of the arXiv PDF; reports RoBERTa-Large-Detector dropping from 100% to 60% under attack and spoofing against watermarks",
+      "main_point": "Under a paraphrasing attack a leading detector's detection rate fell from 100% to 60%, and watermarked models can be spoofed.",
+      "concerns": "Snippet only, so methods can't be verified; the figure is a secondary summary; attack scenario is adversarial and not specific to student essays."
+    },
+    {
+      "title": "Can AI-Generated Text be Reliably Detected?",
+      "url": "https://arxiv.org/abs/2303.11156v1",
+      "snippet": "First arXiv version of the paper (2023). Listed in search results; I did not open the page, so no details from it are confirmed beyond the title and URL.",
+      "domain": "arxiv.org",
+      "found_by": "paraphrasing attack evasion AI-generated text detectors reliability empirical study Sadasivan \"Can AI-generated text be reliably detected\"",
+      "angle": "Primary research on robustness and evasion",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "First version of arXiv paper: empirical paraphrasing attacks on several detector types, spoofing attacks, and a theoretical impossibility result (abstract only)",
+      "main_point": "Paraphrasing attacks break a range of AI text detectors, and in theory the best detector for a good enough language model is only marginally better than random.",
+      "concerns": "Earlier version superseded by v4, which softens some claims; abstract only; the impossibility result is stated strongly and rests on assumptions; not about student essays specifically."
+    },
+    {
+      "title": "Challenges and Applications of Large Language Models",
+      "url": "https://arxiv.org/pdf/2307.10169",
+      "snippet": "Survey paper that appeared in the search results. Search summary: it describes the Sadasivan et al. finding that detection of generated text, even with watermarking, is not reliable.",
+      "domain": "arxiv.org",
+      "found_by": "paraphrasing attack evasion AI-generated text detectors reliability empirical study Sadasivan \"Can AI-generated text be reliably detected\"",
+      "angle": "Primary research on robustness and evasion",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Search snippet of a survey paper summarizing Sadasivan et al.'s finding that detection is unreliable",
+      "main_point": "A broad LLM survey notes, citing prior work, that detecting generated text even with watermarking is not reliable.",
+      "concerns": "Snippet only; detection is a minor topic in a general survey; secondhand citation of one study that is itself discussed above, so not independent evidence."
+    },
+    {
+      "title": "The Science of Detecting LLM-Generated Texts",
+      "url": "https://arxiv.org/pdf/2303.07205",
+      "snippet": "Survey of LLM-generated text detection methods that appeared in the search results. I did not read the page, so I cannot confirm what it says about paraphrasing attacks.",
+      "domain": "arxiv.org",
+      "found_by": "paraphrasing attack evasion AI-generated text detectors reliability empirical study Sadasivan \"Can AI-generated text be reliably detected\"",
+      "angle": "Primary research on robustness and evasion",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "No content read; only the title and a note that it is a survey of detection methods",
+      "main_point": "This is a survey of LLM-generated text detection methods, but its conclusions about reliability are unknown from the available snippet.",
+      "concerns": "No content available; cannot assess stance or methods; evidence quality score reflects the lack of visible basis."
+    },
+    {
+      "title": "Can AI-Generated Text be Reliably Detected?",
+      "url": "https://arxiv.org/abs/2303.11156v3",
+      "snippet": "Intermediate arXiv version of the same paper, listed in search results. I did not open the page, so no version-specific content is confirmed.",
+      "domain": "arxiv.org",
+      "found_by": "paraphrasing attack evasion AI-generated text detectors reliability empirical study Sadasivan \"Can AI-generated text be reliably detected\"",
+      "angle": "Primary research on robustness and evasion",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Experiments with recursive paraphrasing attacks on watermark, neural, zero-shot and retrieval detectors, plus a theoretical AUROC/total variation bound; code public",
+      "main_point": "Paraphrasing attacks defeat a wide range of AI text detectors and spoofing can make human text look AI-generated, so reliable detection is not achievable in practical settings.",
+      "concerns": "arXiv preprint (peer review status unclear); tests adversarial scenarios and 2023-era detectors, not specifically student essays; abstract only seen."
+    },
+    {
+      "title": "Why AI Detectors Produce False Positives: A Technical Analysis",
+      "url": "https://dev.to/laakash/why-ai-detectors-produce-false-positives-a-technical-analysis-2gpc",
+      "snippet": "Works through a base-rate example: with sensitivity and false positive rate held fixed, at a 1% base rate about 84% of flags are false positives. The page is a blog-style worked example, not a peer-reviewed study.",
+      "domain": "dev.to",
+      "found_by": "AI detection studies methodological limitations base rate false positives dataset selection bias vendor-reported accuracy critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Bayes' theorem/base-rate illustrations with hypothetical numbers; cites a 2023 Stanford study on non-native writers",
+      "main_point": "Even a detector advertised as 95% accurate yields many false accusations when few students use AI, and detectors misclassify non-native and formal writers, so flags are unreliable.",
+      "concerns": "Developer blog post with illustrative rather than empirical numbers; assumed rates; the 98% to 72% adjustment is loose; text truncated; secondary citation of the Stanford study."
+    },
+    {
+      "title": "Research shows educational institutes must not put too much faith in AI text detectors",
+      "url": "https://www.digitaltrends.com/computing/research-shows-you-must-not-put-too-much-faith-in-ai-text-detectors/",
+      "snippet": "No snippet returned by the search. Not verified against the page's content.",
+      "domain": "digitaltrends.com",
+      "found_by": "AI detection studies methodological limitations base rate false positives dataset selection bias vendor-reported accuracy critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports a University of Florida IEEE S&P paper testing 5 commercial detectors on ~6,000 research papers with LLM clones; FPR 0.05-68.6%, FNR 0.3-99.6%",
+      "main_point": "Commercial AI detectors vary hugely in error rates and can be defeated by a lexical complexity attack, so they are unfit for high-stakes academic decisions.",
+      "concerns": "Secondary reporting; the data are research papers, not student essays; the paper's link isn't shown in the excerpt; the best detectors performed well before the attack."
+    },
+    {
+      "title": "Artificial Writing and Automated Detection",
+      "url": "https://bfi.uchicago.edu/insights/artificial-writing-and-automated-detection/",
+      "snippet": "No snippet returned by the search. Not verified against the page's content. Companion to the BFI working paper above.",
+      "domain": "uchicago.edu",
+      "found_by": "AI detection studies methodological limitations base rate false positives dataset selection bias vendor-reported accuracy critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Audit of 4 detectors on a 1,992-passage corpus across 6 genres, with human text matched to output from 4 frontier LLMs, plus humanizer tests and threshold analysis",
+      "main_point": "Detector performance varies widely: Pangram reaches near-zero error rates and resists humanizers, while the open-source RoBERTa and, to some extent, GPTZero and OriginalityAI fall short.",
+      "concerns": "Working paper summary on a university institute site; genres don't include student essays; the favorable finding covers one vendor, and the vendor comparison and cost analysis may favor it; summary only; possible conflicts with detector vendors not disclosed."
+    },
+    {
+      "title": "AI detection tools might not be the answer just yet (American Bar Association Journal)",
+      "url": "https://www.americanbar.org/groups/journal/articles/2025/ai-detection-tools-might-not-be-the-answer-just-yet/",
+      "snippet": "No snippet returned by the search. Not verified against the page's content.",
+      "domain": "americanbar.org",
+      "found_by": "AI detection studies methodological limitations base rate false positives dataset selection bias vendor-reported accuracy critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "No content available; only the title suggests that AI detection tools are not yet reliable",
+      "main_point": "The title suggests that AI detection tools are not yet a dependable solution, but the content could not be verified.",
+      "concerns": "No snippet or full text available; the assessment rests on the title alone."
+    },
+    {
+      "title": "Who Wrote That? Evaluating Tools to Detect AI-Generated Text",
+      "url": "https://www.mozillafoundation.org/en/blog/who-wrote-that-evaluating-tools-to-detect-ai-generated-text/",
+      "snippet": "Search summary says Mozilla's evaluation of Binoculars found a false positive rate of about 0.7%, which the search attributes to a vendor-vs-independent comparison. Not verified against the page's content.",
+      "domain": "mozillafoundation.org",
+      "found_by": "AI detection studies methodological limitations base rate false positives dataset selection bias vendor-reported accuracy critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "advocacy",
+      "evidence_basis": "Independent re-evaluation of Binoculars detector on AI Text Detection Pile (990k human, 340k AI texts); code on GitHub; author correspondence",
+      "main_point": "Mozilla's test of the Binoculars detector found a 43% true positive rate and a 0.7% false positive rate, far worse than the authors' claims, showing detectors lack robustness.",
+      "concerns": "Dataset uses older models like GPT-2; tested only one detector; Mozilla is an advocacy org; snippet truncated; length-controlled test still showed poor results."
+    },
+    {
+      "title": "Guidance on AI Detection and Why We\u2019re Disabling Turnitin\u2019s AI Detector",
+      "url": "https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/",
+      "snippet": "Vanderbilt disabled Turnitin's AI detector in August 2023. The explainer argues that Turnitin's claimed 1% false positive rate, applied to roughly 75,000 papers submitted in 2022, could mean hundreds of mislabeled papers.",
+      "domain": "vanderbilt.edu",
+      "found_by": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy",
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "University decision after months of testing and meetings with Turnitin; cites Turnitin's claimed 1% FPR and news reports of false accusations",
+      "main_point": "Vanderbilt disabled Turnitin's AI detector because of false positive risk (about 750 papers per year by its math), bias against non-native speakers, opacity, and doubts that detection is feasible.",
+      "concerns": "Institutional opinion; internal testing not shown; relies largely on news reports and a hypothetical extrapolation from the vendor's claimed rate."
+    },
+    {
+      "title": "Discontinuing use of AI detection functionality in Turnitin - September 2025",
+      "url": "https://uwaterloo.ca/associate-vice-president-academic/discontinuing-use-ai-detection-functionality-turnitin",
+      "snippet": "The University of Waterloo turned off Turnitin's AI detection function in September 2025. The function is no longer available to Waterloo users.",
+      "domain": "uwaterloo.ca",
+      "found_by": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy",
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Cites several studies (Perkins 2024, Weber-Wulff 2023, Sadasivan 2023) plus internal ITMS testing and committee consultation",
+      "main_point": "The University of Waterloo discontinued Turnitin's AI detection because research and internal tests show it is unreliable and biased, and says no product can effectively identify GenAI.",
+      "concerns": "Institutional policy page; internal testing details not given; cost was also a factor."
+    },
+    {
+      "title": "Automatic Detection of AI Writing",
+      "url": "https://www.montclair.edu/faculty-excellence/ofe-teaching-principles/clear-course-design/practical-responses-to-chat-gpt/ai-writing-detection/",
+      "snippet": "Montclair's advisory board recommended in November 2023 that the university stop using Turnitin AI detection. The recommendation cites false-positive concerns and the inability to guarantee validity.",
+      "domain": "montclair.edu",
+      "found_by": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy",
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "University guidance; references unspecified research on bias; provost memo",
+      "main_point": "Montclair says AI detectors both miss AI text and falsely flag human writing, so it has approved none and results shouldn't be used as evidence of misconduct.",
+      "concerns": "No specific studies or data cited; policy and guidance page; claims about neurodivergent bias are speculative."
+    },
+    {
+      "title": "Encouraging Academic Integrity",
+      "url": "https://teaching.pitt.edu/resources/encouraging-academic-integrity/",
+      "snippet": "Pitt's Teaching Center concluded that current AI detectors are not reliable enough to use without a substantial risk of false accusations.",
+      "domain": "pitt.edu",
+      "found_by": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy",
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "University teaching center's own testing (unreported), discussions with other institutions, and Turnitin's acknowledgment of a higher false positive rate",
+      "main_point": "Pitt's Teaching Center recommends against AI detectors because third-party evaluations show high false positive rates, bias against non-native speakers, and vendors withholding error rates.",
+      "concerns": "Institutional judgment with few cited data; testing details not shown; no named studies."
+    },
+    {
+      "title": "Academic Technologies",
+      "url": "https://uit-at.oregonstate.edu/turnitin-ai-detection-disabled",
+      "snippet": "Oregon State disabled Turnitin AI detection. The page says false positives fell disproportionately on students whose first language is not English, creating an unfair burden on that group.",
+      "domain": "oregonstate.edu",
+      "found_by": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy",
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Generic university IT department mission page; the visible text has no content on AI detection (URL hints that Turnitin AI detection was disabled).",
+      "main_point": "This is a general overview of Oregon State's Academic Technologies unit, and the visible text never discusses AI detector reliability.",
+      "concerns": "The text is only a generic page. The URL suggests a disablement notice, but no reasoning or data is shown. It offers no evidence on the claim."
+    },
+    {
+      "title": "Catching the wrong students: AI detection, international students and the fairness crisis in UK universities",
+      "url": "https://www.hepi.ac.uk/2026/07/20/catching-the-wrong-students-ai-detection-international-students-and-the-fairness-crisis-in-uk-universities/",
+      "snippet": "A HEPI blog post (July 2026) on AI detection, international students and fairness in UK universities. Per search-result summary, it cites concerns about unreliability and wrongful accusations.",
+      "domain": "hepi.ac.uk",
+      "found_by": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy",
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Cites the Stanford Patterns study (61% false positives on non-native writers), Weber-Wulff et al., an 805-sample evaluation, OIA case summaries, and university discontinuations.",
+      "main_point": "AI detectors are unreliable and biased against non-native English writers, so they have wrongly flagged international students, and universities should stop using detection scores as primary evidence.",
+      "concerns": "This is an advocacy blog by a PhD candidate on a policy site. Sources are cited but not always linked, and the claims are partly selective. The 39.5% accuracy figure is not attributed to a named study. It uses strong language such as 'overwhelming'."
+    },
+    {
+      "title": "OpenAI scuttles AI-written text detector over 'low rate of accuracy'",
+      "url": "https://techcrunch.com/2023/07/25/openai-scuttles-ai-written-text-detector-over-low-rate-of-accuracy/",
+      "snippet": "Reports that OpenAI pulled its AI classifier over its low accuracy. The classifier caught 26% of AI-written text and wrongly flagged 9% of human-written text.",
+      "domain": "techcrunch.com",
+      "found_by": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy",
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Reports OpenAI retiring its classifier for low accuracy, plus TechCrunch's own informal test on seven text snippets.",
+      "main_point": "OpenAI withdrew its AI text classifier over low accuracy, and reliable detection has not been shown to work in practice.",
+      "concerns": "The informal test is tiny (seven snippets) and the tools are old. The article is from 2023, and it concerns OpenAI's own tool, not detectors in general."
+    },
+    {
+      "title": "OpenAI shelves chatbot text detector over accuracy concerns",
+      "url": "https://www.timeshighereducation.com/node/727380",
+      "snippet": "Times Higher Education coverage of OpenAI shelving its chatbot text detector over accuracy concerns in July 2023.",
+      "domain": "timeshighereducation.com",
+      "found_by": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy",
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Reports OpenAI's retirement notice, its admitted 26% detection rate, Turnitin adoption figures, and a quote from an AI professor.",
+      "main_point": "OpenAI shelved its detector because of low accuracy, which raises doubts about whether Turnitin and similar tools can reliably identify AI writing, and about false-accusation risks for students.",
+      "concerns": "The article is from 2023 and partly paywalled. It relies on one company's retired tool and an expert's tweet, with no independent testing of Turnitin. The 'no hope' inference is speculative."
+    }
+  ],
+  "selected": [
+    {
+      "title": "GPT detectors are biased against non-native English writers",
+      "url": "https://arxiv.org/html/2304.02819v3",
+      "snippet": "Seven GPT detectors were tested on 91 TOEFL essays by Chinese students and 88 US eighth-grade essays. The TOEFL essays were flagged as AI-generated at an average false positive rate of 61.22%, while the US essays were classified almost perfectly. (From the search summary.)",
+      "domain": "arxiv.org",
+      "found_by": "GPT detectors biased against non-native English writers Liang 2023 false positive TOEFL essays",
+      "angle": "Strongest evidence AGAINST (primary research on failure modes and bias)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Empirical evaluation of 7 GPT detectors on 91 TOEFL essays and 88 US 8th-grade essays, with perplexity analysis and prompt-based intervention (arXiv preprint; published in Patterns)",
+      "main_point": "Detectors were near-perfect on US 8th-grade essays but misclassified about 61% of non-native TOEFL essays as AI-generated, and simple prompting can bypass them, so they are unreliable.",
+      "concerns": "Small samples; the TOEFL essays came from a Chinese forum and may not be fully verified as human-written; the study tested older detectors and a limited set of tasks; this version is a preprint."
+    },
+    {
+      "title": "Artificial Writing and Automated Detection",
+      "url": "https://bfi.uchicago.edu/insights/artificial-writing-and-automated-detection/",
+      "snippet": "No snippet returned by the search. Not verified against the page's content. Companion to the BFI working paper above.",
+      "domain": "uchicago.edu",
+      "found_by": "AI detection studies methodological limitations base rate false positives dataset selection bias vendor-reported accuracy critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Audit of 4 detectors on a 1,992-passage corpus across 6 genres, with human text matched to output from 4 frontier LLMs, plus humanizer tests and threshold analysis",
+      "main_point": "Detector performance varies widely: Pangram reaches near-zero error rates and resists humanizers, while the open-source RoBERTa and, to some extent, GPTZero and OriginalityAI fall short.",
+      "concerns": "Working paper summary on a university institute site; genres don't include student essays; the favorable finding covers one vendor, and the vendor comparison and cost analysis may favor it; summary only; possible conflicts with detector vendors not disclosed."
+    },
+    {
+      "title": "Who Wrote That? Evaluating Tools to Detect AI-Generated Text",
+      "url": "https://www.mozillafoundation.org/en/blog/who-wrote-that-evaluating-tools-to-detect-ai-generated-text/",
+      "snippet": "Search summary says Mozilla's evaluation of Binoculars found a false positive rate of about 0.7%, which the search attributes to a vendor-vs-independent comparison. Not verified against the page's content.",
+      "domain": "mozillafoundation.org",
+      "found_by": "AI detection studies methodological limitations base rate false positives dataset selection bias vendor-reported accuracy critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "advocacy",
+      "evidence_basis": "Independent re-evaluation of Binoculars detector on AI Text Detection Pile (990k human, 340k AI texts); code on GitHub; author correspondence",
+      "main_point": "Mozilla's test of the Binoculars detector found a 43% true positive rate and a 0.7% false positive rate, far worse than the authors' claims, showing detectors lack robustness.",
+      "concerns": "Dataset uses older models like GPT-2; tested only one detector; Mozilla is an advocacy org; snippet truncated; length-controlled test still showed poor results."
+    },
+    {
+      "title": "GPTZero AI Detection Benchmarking: The Industry Standard in Accuracy, Transparency and Fairness",
+      "url": "https://gptzero.me/news/gptzero-ai-detection-benchmarking-the-industry-standard-in-accuracy-transparency-and-fairness/",
+      "snippet": "A GPTZero page describing its AI detection benchmarking and accuracy/fairness claims. Vendor-run, and not opened to verify its contents.",
+      "domain": "gptzero.me",
+      "found_by": "AI text detector accuracy false positive rate benchmark Turnitin GPTZero Originality.ai independent evaluation",
+      "angle": "Strongest evidence FOR (vendor/primary accuracy claims)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "industry",
+      "evidence_basis": "Vendor benchmark methodology and results across domains; raw predictions available; cites third-party benchmarks (DetectRL, Sem-Detect)",
+      "main_point": "GPTZero presents a benchmarking framework and claims it is the most accurate commercial detector, arguing for versioned, transparent evaluation.",
+      "concerns": "Vendor-run and promotional; benchmark texts and AI prompts chosen by vendor; attacks competitors and academic papers; some data restricted; though transparency (public data) is a modest plus."
+    },
+    {
+      "title": "Research shows educational institutes must not put too much faith in AI text detectors",
+      "url": "https://www.digitaltrends.com/computing/research-shows-you-must-not-put-too-much-faith-in-ai-text-detectors/",
+      "snippet": "No snippet returned by the search. Not verified against the page's content.",
+      "domain": "digitaltrends.com",
+      "found_by": "AI detection studies methodological limitations base rate false positives dataset selection bias vendor-reported accuracy critique",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports a University of Florida IEEE S&P paper testing 5 commercial detectors on ~6,000 research papers with LLM clones; FPR 0.05-68.6%, FNR 0.3-99.6%",
+      "main_point": "Commercial AI detectors vary hugely in error rates and can be defeated by a lexical complexity attack, so they are unfit for high-stakes academic decisions.",
+      "concerns": "Secondary reporting; the data are research papers, not student essays; the paper's link isn't shown in the excerpt; the best detectors performed well before the attack."
+    },
+    {
+      "title": "Catching the wrong students: AI detection, international students and the fairness crisis in UK universities",
+      "url": "https://www.hepi.ac.uk/2026/07/20/catching-the-wrong-students-ai-detection-international-students-and-the-fairness-crisis-in-uk-universities/",
+      "snippet": "A HEPI blog post (July 2026) on AI detection, international students and fairness in UK universities. Per search-result summary, it cites concerns about unreliability and wrongful accusations.",
+      "domain": "hepi.ac.uk",
+      "found_by": "university guidance disabling Turnitin AI detector false accusations students explainer OpenAI classifier withdrawn low accuracy",
+      "angle": "Institutional assessments and explainers mapping the debate",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Cites the Stanford Patterns study (61% false positives on non-native writers), Weber-Wulff et al., an 805-sample evaluation, OIA case summaries, and university discontinuations.",
+      "main_point": "AI detectors are unreliable and biased against non-native English writers, so they have wrongly flagged international students, and universities should stop using detection scores as primary evidence.",
+      "concerns": "This is an advocacy blog by a PhD candidate on a policy site. Sources are cited but not always linked, and the claims are partly selective. The 39.5% accuracy figure is not attributed to a named study. It uses strong language such as 'overwhelming'."
+    },
+    {
+      "title": "Teachers are using software to see if students used AI. What happens when it's wrong?",
+      "url": "https://npr.org/2025/12/16/nx-s1-5492397/ai-schools-teachers-students",
+      "snippet": "NPR piece on teachers using AI-detection software and the consequences when the software is wrong. Search returned no further page text.",
+      "domain": "npr.org",
+      "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "NPR reporting: student anecdote, district statements, a CDT national teacher poll, researcher Mike Perkins' testing of Turnitin, GPTZero and Copyleaks, and company statements",
+      "main_point": "AI detectors are widely used in schools despite research showing they are unreliable. They produce false accusations, and even vendors and districts concede they are not accurate enough to be the sole basis for action.",
+      "concerns": "Text is truncated. The detector evidence is mostly summarized, not shown in detail. The anecdotes are selective. Some reporting is balanced by users who find the tools useful for starting conversations."
+    },
+    {
+      "title": "Evaluating the Effectiveness and Ethical Implications of AI Detection Tools in Higher Education",
+      "url": "https://mdpi.com/2078-2489/16/10/905",
+      "snippet": "No per-result snippet was returned. The title is just the domain name, so the page's content is unknown from the search output.",
+      "domain": "mdpi.com",
+      "found_by": "systematic review AI-generated text detection tools accuracy higher education academic integrity",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Qualitative evidence synthesis of peer-reviewed articles from 2021-2024 on AI detectors in higher education",
+      "main_point": "The review finds that AI detectors often produce false positives, are opaque, are unreliable on edited or paraphrased text, and disadvantage non-native English writers, so institutions should not rely on them punitively.",
+      "concerns": "It is a qualitative synthesis with no new data or meta-analysis. It covers only 2021-2024, so newer detectors are missed. The excerpt is truncated and its inclusion methods are not seen. It still says detectors have a role in preserving standards."
+    }
+  ],
+  "excluded": {
+    "off_topic": 8,
+    "below_quality_floor": {
+      "opposes": 2,
+      "mixed": 2,
+      "neutral": 2
+    },
+    "not_selected": 27
+  },
+  "report": {
+    "overall": {
+      "summary": "The claim, as stated, is poorly supported for student essays. The evidence shows detector performance varies widely by tool, text type, text length, thresholds and adversarial editing. One audit [1] found a top commercial detector (Pangram) with near-zero error on non-essay genres, so reliability is not impossible in principle. But that result doesn't cover student essays, and it comes from a summary of one working paper. Independent and peer-reviewed work finds high false-positive rates, bias against non-native English writers [0], and collapse under simple evasion [2][4][6]. 'Reliably' in a classroom setting implies low false accusations across all student populations, and that standard is not met by the evidence here. Much of the strongest negative evidence is older (older detectors, older generator models), and the best-performing tools may have improved, so the picture is time-sensitive.",
+      "confidence": "moderate",
+      "leaning": "weakly_supported"
+    },
+    "supporting": [
+      {
+        "point": "A 1,992-passage audit found the commercial detector Pangram had essentially zero false-positive and false-negative rates on medium-to-long passages. It stayed robust to a current 'humanizer' and was tested against four frontier LLMs. This shows that some detectors can separate AI from human text well under some conditions.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The same audit found a clear performance gap between commercial and open-source detectors. It also found that errors can be tuned through thresholds, so the best tools may be far better than the average tool that critics test.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The vendor benchmark reports very high accuracy for GPTZero (e.g., 97% average F1 on a third-party benchmark, 0% false positives on a peer-review benchmark). However, it is vendor-run and promotional, with texts and prompts chosen by the vendor, so it counts for little on its own.",
+        "source_ids": [
+          3
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "The evidence synthesis concludes that detectors still play some role in preserving academic standards and can offer scalable screening. This is a hedged endorsement, not evidence of reliability.",
+        "source_ids": [
+          7
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "In the University of Florida study, two of five commercial detectors performed well before the lexical-complexity attack, and the false-positive rate was as low as 0.05% for the best tool. So accuracy in the non-adversarial case can be high for some tools.",
+        "source_ids": [
+          4
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "Seven GPT detectors consistently misclassified non-native English writing as AI-generated, while native writing was classified accurately. Simple prompting both removed the bias and bypassed the detectors. This is a direct finding on essay-like text and shows that detectors can fail systematically for particular student groups. Caveats are the small samples, unverified provenance of some TOEFL essays, and older detectors.",
+        "source_ids": [
+          0
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "An independent re-evaluation of the Binoculars detector on a large dataset (990k human, 340k AI texts) found it did not reproduce the claimed ~0.01% false-positive rate. Only one detector and older generators were tested.",
+        "source_ids": [
+          2
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "A University of Florida study of five commercial detectors reported false-positive rates of 0.05\u201368.6% and false-negative rates of 0.3\u201399.6%. The two detectors that did well were largely defeated by an LLM rewrite using more complex vocabulary. The data were research papers, not student essays, and this is secondary reporting.",
+        "source_ids": [
+          4
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The open-source RoBERTa baseline misclassified roughly 30\u201378% of human text as AI. The two secondary commercial tools showed only partial strengths, with a trade-off between false positives and detection power. Even in the favorable audit, only the top tier was strong.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Reports describe real-world false accusations: a student flagged at 30.76% AI probability, and UK ombudsman cases involving international and neurodivergent students. A researcher on academic integrity calls the tools 'not fit for purpose'. These are anecdotes and reported opinion, but they show the consequences of errors in practice. The district also advises staff not to rely on the tools.",
+        "source_ids": [
+          5,
+          6
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "OpenAI withdrew its own detector because of its low accuracy (it flagged 26% of AI text and wrongly flagged 9% of human text). Turnitin's product chief reportedly says scores are probabilistic and should not be the sole basis for misconduct findings.",
+        "source_ids": [
+          2,
+          5
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "A qualitative synthesis of 2021\u20132024 peer-reviewed work finds that detectors frequently produce false positives and lack transparency, especially for multilingual writers.",
+        "source_ids": [
+          7
+        ],
+        "strength": "moderate"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Peer-reviewed (Patterns) study with clear methods and a replicable design. Samples are small, some essay provenance is uncertain, and the detectors are older. It is the best direct evidence on student-like essays, but it may overstate error for current tools."
+      },
+      {
+        "source_id": 1,
+        "note": "Strongest evidence on the favorable side, with a large corpus, multiple LLMs and a threshold analysis. But it is seen only as a summary, has no student essays, and the favorable result is for one vendor. The summary notes undisclosed possible vendor conflicts. Generalizing to essays is an extrapolation."
+      },
+      {
+        "source_id": 2,
+        "note": "Independent re-evaluation with public code, so it is checkable. It is narrow (one detector) and uses older generators. Mozilla is an advocacy organization."
+      },
+      {
+        "source_id": 3,
+        "note": "Vendor self-benchmark that attacks competitors and academic papers. Public raw predictions are a modest plus, but it should be treated as marketing, not independent evidence."
+      },
+      {
+        "source_id": 4,
+        "note": "News report of an IEEE S&P paper. The underlying data are credible and large, but it covers research papers rather than essays, and we see only secondary reporting."
+      },
+      {
+        "source_id": 5,
+        "note": "Advocacy blog by a PhD candidate. It cites real studies but selectively, and the 39.5% figure is unattributed. Useful for the policy context but weak as evidence. It leans on [0] for the 61% figure."
+      },
+      {
+        "source_id": 6,
+        "note": "Solid journalism that mixes anecdotes, survey data and an expert's testing. The detector evidence is summarized, not shown, and the excerpt is truncated."
+      },
+      {
+        "source_id": 7,
+        "note": "Peer-reviewed qualitative synthesis with no new data. It reflects the state of the literature through 2024 only, so it misses newer detectors."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Whether current top detectors are accurate enough to be called reliable",
+        "positions": [
+          {
+            "position": "Leading modern commercial detectors reach near-zero error on medium-to-long text and resist humanizers.",
+            "source_ids": [
+              1,
+              3
+            ]
+          },
+          {
+            "position": "Commercial detectors vary greatly, and even those that start well fail under simple adversarial rewrites.",
+            "source_ids": [
+              4,
+              6,
+              2
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "The studies test different detectors, model versions, text genres and attacks. Detectors are updated often, and results on older versions may not carry over. The favorable results come from a vendor-linked or vendor-run source with no student essays."
+      },
+      {
+        "issue": "What counts as 'reliable' for student essays",
+        "positions": [
+          {
+            "position": "Low aggregate false-positive and false-negative rates under tuned thresholds are enough.",
+            "source_ids": [
+              1
+            ]
+          },
+          {
+            "position": "Any systematic false-positive risk for particular groups (non-native speakers, neurodivergent students) makes the tools unfit for high-stakes use.",
+            "source_ids": [
+              0,
+              5,
+              7
+            ]
+          }
+        ],
+        "kind": "definitional",
+        "why": "Aggregate accuracy and subgroup fairness are different standards. The stakes of a false accusation lead critics to demand a much lower error rate than the one used in benchmarks."
+      },
+      {
+        "issue": "Whether test data represent real student essays",
+        "positions": [
+          {
+            "position": "Benchmarks on news, reviews, r\u00e9sum\u00e9s, research papers or vendor-selected texts are informative about essay detection.",
+            "source_ids": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "position": "Only essay-like data from real students, including second-language writers, reveal the practical failure modes.",
+            "source_ids": [
+              0,
+              5
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "Genre, length, writer proficiency and the share of AI-assisted (mixed) writing all affect detector behavior. None of the stronger studies here directly tests current detectors on verified student essays."
+      }
+    ],
+    "unresolved_questions": [
+      "How do current-generation detectors (such as the 2025\u20132026 versions of Pangram, GPTZero and Turnitin) perform on verified student essays, including those by non-native writers?",
+      "Does the bias against non-native writers persist in newer detectors?",
+      "How do detectors handle mixed human-AI writing, such as AI-polished or Grammarly-edited work, which is common in real student submissions?",
+      "What base rate of AI use makes a given false-positive rate acceptable in practice?",
+      "Do detectors trained on one generation of LLMs hold up as new models and evasion tools appear?"
+    ],
+    "what_would_change_the_picture": [
+      "An independent, preregistered evaluation of current detectors on verified student essays (including second-language writers) showing very low false-positive rates across subgroups.",
+      "Replication of the favorable audit's results by researchers with no ties to detector vendors, and including essay genres and adversarial edits.",
+      "Evidence that the non-native-speaker bias in [0] has been fixed in current detectors.",
+      "Conversely, a finding that top detectors fail under adaptive paraphrasing or humanizer attacks would reinforce the opposing view."
+    ],
+    "limits_of_this_evidence_set": [
+      "Eight low-quality documents (2 opposing, 2 mixed, 2 neutral, as noted in the prompt) were excluded. Because they were excluded on quality grounds, they probably would not shift the picture much, but the set's balance of stance cannot be fully checked.",
+      "No source directly tests current detectors on verified student essays. [0] tests essays but with older detectors, [1] tests current detectors but not essays, and [4] tests research papers.",
+      "Several sources are truncated or are summaries ([1], [2], [5], [6], [7]), so methods and numbers could not be fully checked.",
+      "The favorable evidence rests on one working-paper summary [1] plus vendor marketing [3]. The unfavorable evidence includes one strong study [0], but it is aging, and much of the rest is news or advocacy.",
+      "The sources span 2023\u20132026, and detector versions change quickly, so older results may not describe today's tools."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Client Challenge",
+        "url": "https://link.springer.com/article/10.1007/s40979-026-00213-1",
+        "snippet": "Search returned only the URL and garbled title, no page text. Appeared in results for the query about AI detectors and student essays.",
+        "domain": "springer.com",
+        "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content; only a JavaScript/browser challenge page was captured",
+        "main_point": "The page shows a bot-check error and contains no article text, so it says nothing about AI detector reliability.",
+        "concerns": "No usable content; the URL suggests a Springer journal article, but its content and position cannot be judged."
+      },
+      {
+        "title": "Detecting AI-Generated Essays in Writing Assessment: Responsible Use and Generalizability Across LLMs",
+        "url": "https://arxiv.org/pdf/2603.02353",
+        "snippet": "arXiv paper on detecting AI-generated essays in writing assessment, covering responsible use and whether detection generalizes across LLMs. Search returned no further page text.",
+        "domain": "arxiv.org",
+        "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "neutral",
+        "evidence_basis": "Snippet only: title and a one-line description of an arXiv paper; no methods or results visible",
+        "evidence_quality": 2,
+        "source_type": "peer_reviewed",
+        "main_point": "The paper appears to examine detecting AI-generated essays in writing assessment, including responsible use and generalization across LLMs, but its findings are not visible.",
+        "concerns": "Only a snippet is available, so the stance and findings are unknown. It is an arXiv preprint and may not be peer reviewed. The title hints at generalization limits but that is speculation."
+      },
+      {
+        "title": "Teachers are using software to see if students used AI. What happens when it's wrong?",
+        "url": "https://npr.org/2025/12/16/nx-s1-5492397/ai-schools-teachers-students",
+        "snippet": "NPR piece on teachers using AI-detection software and the consequences when the software is wrong. Search returned no further page text.",
+        "domain": "npr.org",
+        "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "NPR reporting: student anecdote, district statements, a CDT national teacher poll, researcher Mike Perkins' testing of Turnitin, GPTZero and Copyleaks, and company statements",
+        "main_point": "AI detectors are widely used in schools despite research showing they are unreliable. They produce false accusations, and even vendors and districts concede they are not accurate enough to be the sole basis for action.",
+        "concerns": "Text is truncated. The detector evidence is mostly summarized, not shown in detail. The anecdotes are selective. Some reporting is balanced by users who find the tools useful for starting conversations."
+      },
+      {
+        "title": "Client Challenge",
+        "url": "https://link.springer.com/10.1007/s40979-026-00226-w",
+        "snippet": "Search returned only the URL and garbled title, no page text. Appeared in results for the query about AI detectors and student essays.",
+        "domain": "springer.com",
+        "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content; only a JavaScript/browser challenge page was captured",
+        "main_point": "The page shows a bot-check error and contains no article text, so it says nothing about AI detector reliability.",
+        "concerns": "No usable content; the URL suggests a Springer journal article, but its content and position cannot be judged."
+      },
+      {
+        "title": "MARY LOUISE KELLY, HOST: (NPR transcript)",
+        "url": "https://www.npr.org/transcripts/nx-s1-5492397",
+        "snippet": "Transcript of the NPR segment on teachers using software to check for AI use in student work. Search returned no further page text.",
+        "domain": "npr.org",
+        "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": false,
+        "relevance": 2,
+        "stance": "opposes",
+        "evidence_quality": 2,
+        "source_type": "news",
+        "evidence_basis": "Snippet only: a transcript header for an NPR radio segment on the same story as Document 2",
+        "main_point": "This is the audio transcript of the NPR segment on teachers using AI-detection software, which likely mirrors the written story that casts doubt on detector reliability.",
+        "concerns": "Only a snippet is available, so its content is inferred from the title and description. It is likely duplicative of Document 2."
+      },
+      {
+        "title": "Client Challenge",
+        "url": "https://link.springer.com/article/10.1007/s10758-025-09884-0",
+        "snippet": "Search returned only the URL and garbled title, no page text. Appeared in results for the query about AI detectors and student essays.",
+        "domain": "springer.com",
+        "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content; bot-challenge/JavaScript error page only",
+        "main_point": "The page is a Springer client challenge error and contains no article content to assess.",
+        "concerns": "No usable content; the URL suggests a Springer journal article but its content and findings are unknown."
+      },
+      {
+        "title": "week13 Do AI Detectors Work Students Face False Cheating Accusations Bloomberg (PDF)",
+        "url": "https://www.cs.utexas.edu/~pstone/Courses/309fall24/preclass/readings/week13__Do_AI_Detectors_Work__Students_Face_False_Cheating_Accusations___Bloomberg.pdf",
+        "snippet": "Hosted Bloomberg article on whether AI detectors work and students facing false cheating accusations. Search returned no further page text.",
+        "domain": "utexas.edu",
+        "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": false,
+        "relevance": 2,
+        "stance": "opposes",
+        "evidence_quality": 1,
+        "source_type": "news",
+        "evidence_basis": "Title and one-line snippet only; no article text seen",
+        "main_point": "By its title, a hosted Bloomberg article asks whether AI detectors work and discusses students falsely accused of cheating, which suggests doubt about reliability.",
+        "concerns": "Full text unavailable, so stance is inferred from the title alone; no data or methods can be assessed."
+      },
+      {
+        "title": "Using AI Detectors Grade Student Work",
+        "url": "https://www.ets.org/research/behindthebreakthroughs/using-ai-detectors-grade-student-work.html",
+        "snippet": "ETS research page on using AI detectors to grade student work. Search returned no further page text.",
+        "domain": "ets.org",
+        "found_by": "AI detectors can reliably tell whether a student essay was written by AI",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "industry",
+        "evidence_basis": "Author is an ETS research director who has studied AI essay detectors, drawing on the team's own study; cites OpenAI's reported 26% detection and 9% false-positive rates; study details not shown",
+        "main_point": "AI detectors are useful but imperfect, with misclassifications, bias, and weakness on short or human-AI co-written text, so they should not be relied on alone for high-stakes decisions.",
+        "concerns": "Short advice piece; the underlying study is referenced but not detailed or linked. ETS is an assessment organization with possible interests. Bias claims are vague."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The usable evidence in this set leans against the claim. Two substantive sources (an NPR report and an ETS researcher's advice piece) say AI detectors are fallible, produce false positives and false negatives, and should not be the sole basis for judgments. Neither is a full primary study with visible methods, so the case against 'reliably' rests on summarized findings. Five of the seven sources are empty or snippet-only and add almost nothing. No source argues that detectors are reliable, but the set is thin, so the conclusion is 'not reliable as a standalone judge' rather than a precise accuracy estimate.",
+        "confidence": "moderate",
+        "leaning": "contradicted"
+      },
+      "supporting": [
+        {
+          "point": "Detectors have some usable signal. The ETS researcher says these tools 'can be useful', and that longer texts (a minimum of about 50 words in their study) give more reliable results. This supports a limited claim of usefulness as one input, not reliability.",
+          "source_ids": [
+            7
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Some teachers and districts find the tools useful for starting conversations, and districts are spending substantial money on them (e.g., Broward's $550,000+ Turnitin contract). This shows adoption, not accuracy.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Perkins' testing of Turnitin, GPTZero and Copyleaks found both false positives (human work flagged as AI) and false negatives. Accuracy dropped further when AI text was manipulated to look more human. He says the tools are 'not fit for purpose'. This is summarized in a news report rather than shown in detail.",
+          "source_ids": [
+            2
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "OpenAI's own detector reportedly caught only 26% of AI text while falsely flagging 9% of human text, and was shut down after six months. This is a developer's own admission of poor performance, though it concerns a single tool and is relayed second-hand.",
+          "source_ids": [
+            7
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "An ETS research director who has studied essay detectors since their early days says no detector is perfectly accurate, that different detectors give different results on the same text, that they fail on mixed human-AI writing, and that they may be biased against some demographic groups. The underlying study is not detailed.",
+          "source_ids": [
+            7
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Real-world harm: a student was flagged at a 30.76% 'probability' and was penalized, and the teacher later reportedly accepted she hadn't used AI. The district itself tells staff not to rely on such tools. This is a single, selective anecdote, but it shows how weak the scores are in practice.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Only a bot-challenge page. No content. Ignore."
+        },
+        {
+          "source_id": 1,
+          "note": "Snippet only; the title suggests a study on generalization across LLMs, but no findings are visible. It cannot be used as evidence either way."
+        },
+        {
+          "source_id": 2,
+          "note": "The most informative source. It is journalism, so the research is summarized and the anecdotes are selective, and the text is truncated. It does cite a nationally representative CDT poll and an academic-integrity researcher's testing."
+        },
+        {
+          "source_id": 3,
+          "note": "Only a bot-challenge page. No content. Ignore."
+        },
+        {
+          "source_id": 4,
+          "note": "Transcript header only, likely duplicating source 2. It adds no independent evidence."
+        },
+        {
+          "source_id": 5,
+          "note": "Only a bot-challenge page. No content. Ignore."
+        },
+        {
+          "source_id": 6,
+          "note": "Title only. Its stance is inferred, with no data. Ignore as evidence."
+        },
+        {
+          "source_id": 7,
+          "note": "An expert practitioner piece from an assessment organization. It is credible on the researcher's own field, but it is short, doesn't give its study's data, and ETS may have its own interests. The 26% and 9% OpenAI figures are secondhand."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Are detectors useful despite being unreliable?",
+          "positions": [
+            {
+              "position": "Useful as one signal, e.g., to start a conversation, when used carefully with multiple tools and other evidence.",
+              "source_ids": [
+                2,
+                7
+              ]
+            },
+            {
+              "position": "Not fit for purpose, and accusations based on them are harmful. Districts advise staff not to rely on them.",
+              "source_ids": [
+                2
+              ]
+            }
+          ],
+          "kind": "values",
+          "why": "The disagreement is mostly about acceptable error rates and the cost of a false accusation against a student, not about the facts. Both sides accept that errors occur."
+        },
+        {
+          "issue": "What 'reliably' means",
+          "positions": [
+            {
+              "position": "Reliability could mean good average accuracy on benchmark texts of sufficient length.",
+              "source_ids": [
+                7
+              ]
+            },
+            {
+              "position": "Reliability must hold under adversarial or edited text, mixed authorship, and different demographic groups, where tests show it degrades.",
+              "source_ids": [
+                2,
+                7
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "The sources do not set a threshold or test conditions, so 'reliable' can be read narrowly or broadly."
+        }
+      ],
+      "unresolved_questions": [
+        "What are the actual false-positive and false-negative rates of current commercial detectors on real student essays?",
+        "Do detectors generalize across newer LLMs? Source 1's title raises this, but no findings are available.",
+        "How large are the biases against particular student groups, such as non-native English writers?",
+        "Do vendors' claimed accuracy figures hold up in independent testing?",
+        "What did the three inaccessible Springer pages and the Bloomberg piece conclude?"
+      ],
+      "what_would_change_the_picture": [
+        "Independent, peer-reviewed benchmarks showing very low false-positive rates on real student writing, including edited, paraphrased and mixed-authorship text.",
+        "Evidence that detector performance holds across newer LLMs and across demographic groups.",
+        "Readable full texts of sources 0, 1, 3, 5 and 6 showing contrary or stronger data.",
+        "Details of the ETS and Perkins studies showing their methods and error rates."
+      ],
+      "limits_of_this_evidence_set": [
+        "Five of seven sources are empty or snippet-only, leaving effectively two substantive sources.",
+        "No full primary empirical study with visible methods and data is included.",
+        "Source 4 duplicates source 2, so the apparent number of sources overstates the independent evidence.",
+        "The NPR article is truncated, and the ETS piece summarizes its own study without data.",
+        "All substantive sources lean skeptical. No vendor evidence or pro-detector research is represented.",
+        "The set contains no dates for the studies, so currency against the latest detectors and LLMs is unknown."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "As stated, the claim is poorly supported. AI-text detectors perform better than chance and can flag some unedited, raw model output. But in published evaluations and vendor disclosures, they are not reliable enough to settle whether a particular student essay was AI-written. Error rates rise sharply after paraphrasing, light human editing or adversarial prompting. False positives fall disproportionately on some groups, notably non-native English writers and possibly neurodivergent writers. Even a low false-positive rate means many wrongly accused students at institutional scale. OpenAI withdrew its own classifier over low accuracy. This summary rests on my background knowledge, not on retrieved sources, and detector products change quickly.",
+        "confidence": "moderate",
+        "leaning": "contradicted"
+      },
+      "supporting": [
+        {
+          "point": "Detectors often do well on benchmarks of unedited, raw output from a known model, especially long passages. Vendors report high accuracy and low false-positive rates (often claimed at around 1% or less) under those conditions.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Detectors pick up real statistical regularities in LLM text, such as low perplexity, uniform style and characteristic phrasing. They can serve as a weak screening signal, for example to prompt a conversation with a student.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Newer commercial detectors trained on diverse data and updated for recent models may outperform the early tools (2023) that drove much of the skepticism. Some independent tests have found a few tools more robust than others.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "OpenAI shut down its AI Text Classifier in 2023 because of its low accuracy. It had caught only about 26% of AI text while falsely flagging about 9% of human text in the company's own tests. This shows that even the model developer struggled to build a reliable detector.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Studies report bias against non-native English writers. One widely cited study found that detectors misclassified a large share of TOEFL essays as AI-generated. Simple, low-perplexity writing is flagged more often, and this likely extends to some neurodivergent writers and to formulaic genres.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Detectors are easy to evade. Paraphrasing tools, 'humanizer' tools, prompting for a particular style, and light manual editing sharply reduce detection rates. Detection is therefore unreliable in the direction of false negatives as well, and it is an arms race.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Base rates and scale make false positives costly. A 1% false-positive rate across thousands of essays still wrongly flags many honest students, and detector output is a probability or score, not proof. Several universities disabled or advised against relying on detectors, citing these risks.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Human writing that was heavily edited by tools such as Grammarly, and AI text that was heavily edited by a human, are both inherently ambiguous. 'Written by AI' is not a clean binary label.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Some famous texts, such as the US Constitution and parts of the Bible, have been flagged as AI-generated. These anecdotes are not systematic evidence, but they illustrate the failure mode.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "What counts as 'reliable'",
+          "positions": [
+            {
+              "position": "Reliable means good aggregate accuracy on benchmarks. Detectors can meet that standard under favorable conditions.",
+              "source_ids": []
+            },
+            {
+              "position": "Reliable means trustworthy enough for an individual high-stakes judgment, such as a misconduct finding. Detectors fail that standard.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "Aggregate metrics and individual-case evidentiary standards are different bars, and the same data can pass one and fail the other."
+        },
+        {
+          "issue": "Real-world accuracy of vendor-reported false-positive rates",
+          "positions": [
+            {
+              "position": "Vendors report very low false-positive rates on their own test sets.",
+              "source_ids": []
+            },
+            {
+              "position": "Independent and academic tests find higher error rates, especially on non-native writers and edited text.",
+              "source_ids": []
+            }
+          ],
+          "kind": "empirical",
+          "why": "Test sets, thresholds, text lengths and the mix of edited versus raw text differ, and vendor evaluations are often not independently reproducible."
+        },
+        {
+          "issue": "Whether detectors should be used at all, even as a screening aid",
+          "positions": [
+            {
+              "position": "Use as a prompt for follow-up conversation, with no automatic penalty.",
+              "source_ids": []
+            },
+            {
+              "position": "Do not use them, because the harm to falsely accused students outweighs the benefit and because they push assessment toward policing.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "This turns on how to weigh the cost of missed cheating against the cost of false accusation, and on what the proper role of assessment is."
+        }
+      ],
+      "unresolved_questions": [
+        "How well do the newest commercial detectors perform on current frontier models and on lightly edited text, as measured independently?",
+        "How large are the false-positive disparities for non-native and neurodivergent writers in today's tools, as opposed to those of 2023?",
+        "Can watermarking by model providers, if widely adopted, make detection reliable? Open-weight models and paraphrasing would still undercut it.",
+        "How should institutions treat detector output in procedures, for instance as one input alongside drafts, version history and oral follow-up?"
+      ],
+      "what_would_change_the_picture": [
+        "Large independent studies showing low false-positive and false-negative rates on edited, paraphrased and non-native student text, across current models.",
+        "Robust, widely deployed watermarking or provenance standards that cover the major models, including open-weight ones.",
+        "Transparent, reproducible evaluations of commercial detectors with published error rates broken down by subgroup.",
+        "Evidence that detector-flagged cases, when followed up, were confirmed at very high rates by independent means."
+      ],
+      "limits_of_this_evidence_set": [
+        "No sources were retrieved. This analysis rests on my background knowledge, which may be incomplete or out of date, and the detector landscape changes quickly.",
+        "I recall some figures, such as OpenAI's classifier rates and the TOEFL misclassification study, only approximately. They should be checked against the primary sources.",
+        "Vendor claims and academic evaluations are not directly comparable, and I cannot give current numbers for specific products.",
+        "The evidence is mostly from English-language essays and may not generalize to other languages or genres."
+      ]
+    }
+  },
+  "seconds": 155.1
+}

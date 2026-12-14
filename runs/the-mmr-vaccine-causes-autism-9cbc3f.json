@@ -1,0 +1,1630 @@
+{
+  "claim": "The MMR vaccine causes autism",
+  "queries": [
+    {
+      "query": "The MMR vaccine causes autism",
+      "angle": "claim as written"
+    },
+    {
+      "query": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted"
+    },
+    {
+      "query": "Hviid 2019 Annals of Internal Medicine MMR vaccination autism Danish cohort 657,461 children",
+      "angle": "Primary research / data AGAINST: large population cohort with subgroup analyses (siblings with autism, risk factors)"
+    },
+    {
+      "query": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association"
+    },
+    {
+      "query": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions"
+    },
+    {
+      "query": "critique of vaccine-autism studies methodology limitations healthy vaccinee bias ecological fallacy susceptible subgroup power; criticisms of Wakefield-era studies and of negative studies",
+      "angle": "Methodological critiques of both sides: what the popular evidence can and cannot show, including the best arguments from skeptics about study design"
+    },
+    {
+      "query": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Can MMR vaccines cause autism?",
+      "url": "https://www.gavi.org/vaccineswork/can-mmr-vaccines-cause-autism",
+      "snippet": "Gavi's summary states that the MMR vaccine is safe and does not cause autism. The search returned no further page text.",
+      "domain": "gavi.org",
+      "found_by": "The MMR vaccine causes autism",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Summarizes large Danish cohort studies, 2021 Cochrane review, 2014 meta-analysis, and Wakefield retraction/GMC findings",
+      "main_point": "Explainer concluding that extensive high-quality studies show MMR does not cause autism and that Wakefield's original paper was flawed and fraudulent.",
+      "concerns": "Secondary explainer from vaccine alliance (Gavi), which advocates for vaccination; wording like 'definitive' is strong, though it is backed by named studies."
+    },
+    {
+      "title": "MMR vaccine and autism: an update of the scientific evidence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14761240/",
+      "snippet": "PubMed entry. Title only; the search returned no abstract text. The search summary separately describes a 2004 review concluding MMR does not cause autism, but it did not say this entry is that review.",
+      "domain": "nih.gov",
+      "found_by": "The MMR vaccine causes autism",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title only; PubMed entry with no abstract; search summary mentions a 2004 review concluding no link but not confirmed as this entry",
+      "main_point": "Title suggests a 2004 review updating evidence on MMR and autism, likely finding no causal link, but content is not available.",
+      "concerns": "Snippet only with no abstract; stance inferred from title and unconfirmed summary; older review."
+    },
+    {
+      "title": "Vaccines and autism",
+      "url": "https://www.chop.edu/vaccine-education-center/vaccine-safety/vaccines-and-other-conditions/autism",
+      "snippet": "Children's Hospital of Philadelphia vaccine education page on autism. Title only; no page text returned.",
+      "domain": "chop.edu",
+      "found_by": "The MMR vaccine causes autism",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Institutional educational summary citing twin studies, prenatal exposures, and home-movie studies showing early autism signs before MMR",
+      "main_point": "Explains that autism has genetic and prenatal causes and that signs appear before MMR vaccination, so vaccines are not supported as a cause.",
+      "concerns": "Text truncated; hospital-based vaccine education center that promotes vaccination; limited inline citations visible."
+    },
+    {
+      "title": "Autism and measles, mumps, and rubella vaccine: no epidemiological evidence for a causal association",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10376617/",
+      "snippet": "PubMed entry whose title states there is no epidemiological evidence for a causal association between MMR and autism. No abstract text returned.",
+      "domain": "nih.gov",
+      "found_by": "The MMR vaccine causes autism",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title only (1999 epidemiological study per PubMed entry); no abstract text available",
+      "main_point": "Title states there is no epidemiological evidence for a causal link between MMR vaccine and autism.",
+      "concerns": "Snippet only; methods and data unseen; being conservative on quality; older study."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8607336/table/CD004407-tbl-0037",
+      "snippet": "A table from PubMed Central. Title only; the search returned no content, so it is unclear what the table shows.",
+      "domain": "nih.gov",
+      "found_by": "The MMR vaccine causes autism",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check page. URL suggests a table from a Cochrane review (CD004407) on MMR vaccines",
+      "main_point": "No usable content was returned; the URL hints at a Cochrane review table but nothing can be assessed.",
+      "concerns": "Page has no substantive content; stance and relevance inferred only from URL."
+    },
+    {
+      "title": "Vaccines and Autism: A Clinical Perspective",
+      "url": "https://childmind.org/article/vaccines-and-autism-a-clinical-perspective/?form=maindonate",
+      "snippet": "Child Mind Institute article offering a clinical perspective on vaccines and autism. Title only; no page text returned.",
+      "domain": "childmind.org",
+      "found_by": "The MMR vaccine causes autism",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "evidence_basis": "Clinical expert commentary citing 20+ studies, Wakefield retraction/GMC findings, Danish cohort studies; few explicit links in the excerpt",
+      "main_point": "Vaccines, including MMR, do not cause autism; the claim originated from Wakefield's flawed, fraudulent 12-child report and has been refuted by many studies.",
+      "concerns": "Nonprofit mental health organization with donation link; explainer rather than primary research; studies are referenced generally rather than cited in detail; text truncated."
+    },
+    {
+      "title": "The Autism-Vaccine Myth",
+      "url": "https://www.pbs.org/wgbh/nova/article/autism-vaccine-myth",
+      "snippet": "PBS NOVA article titled 'The Autism-Vaccine Myth'. Title only; no page text returned.",
+      "domain": "pbs.org",
+      "found_by": "The MMR vaccine causes autism",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Timeline of named studies with sample sizes (Madsen n=537,303, Makela n=535,544, Hviid, Taylor, etc.), Lancet retraction, IOM report",
+      "main_point": "The MMR-autism link stemmed from a retracted, apparently falsified Wakefield paper, and numerous large population studies found no association.",
+      "concerns": "Dated (circa 2015); secondary reporting; several studies listed concern thimerosal rather than MMR; text truncated."
+    },
+    {
+      "title": "www.immunize.org",
+      "url": "https://www.immunize.org/wp-content/uploads/catg.d/p4026.pdf",
+      "snippet": "Immunize.org PDF. The search returned only the domain name, not a title or page text, so its content is unverified.",
+      "domain": "immunize.org",
+      "found_by": "The MMR vaccine causes autism",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "advocacy",
+      "evidence_basis": "No content available; only a domain name returned",
+      "main_point": "Content unknown; only an Immunize.org PDF link with no visible text, so no position can be assessed.",
+      "concerns": "Snippet only; content unverified."
+    },
+    {
+      "title": "Andrew Wakefield",
+      "url": "https://en.wikipedia.com/wiki/1986:_The_Act",
+      "snippet": "Title and URL do not match. The search returned no page text. The domain is en.wikipedia.com, not en.wikipedia.org, so treat with caution.",
+      "domain": "wikipedia.com",
+      "found_by": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Wikipedia article with citations to GMC findings, Lancet retraction, Brian Deer investigation, court ruling",
+      "main_point": "Wakefield, whose fraudulent 1998 paper claimed an MMR-autism link, was struck off the medical register and became an anti-vaccine activist.",
+      "concerns": "Biography rather than a direct evaluation of the claim; Wikipedia is user-edited; odd mirror URL; truncated."
+    },
+    {
+      "title": "Wakefield MMR-autism fraud",
+      "url": "https://en.wikipedia.com/wiki/Autistic_enterocolitis",
+      "snippet": "Title and URL do not match. The search returned no page text. The domain is en.wikipedia.com, not en.wikipedia.org, so treat with caution.",
+      "domain": "wikipedia.com",
+      "found_by": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Wikipedia article citing Sunday Times/Brian Deer investigation, GMC, Lancet retraction, MRC panel and later studies",
+      "main_point": "The 1998 Wakefield paper was fraudulent, retracted, and scientific consensus finds no link between MMR and autism.",
+      "concerns": "Wikipedia is user-edited with some failed-verification tags; focuses on the fraud history rather than epidemiological data; mirror URL; truncated."
+    },
+    {
+      "title": "Journal: Study That Linked Vaccine and Autism Was 'Fraudulent'",
+      "url": "https://www.pbs.org/newshour/nation/jou",
+      "snippet": "URL appears truncated and may not resolve. The search returned no page text.",
+      "domain": "pbs.org",
+      "found_by": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "News report on BMJ investigation by Brian Deer comparing medical records with the published Wakefield study; cites Lancet retraction and GMC findings",
+      "main_point": "The 1998 study linking MMR to autism was found by a BMJ investigation to be fraudulent, with manipulated data and records, undermining the basis of the claimed link.",
+      "concerns": "Secondary reporting of a journalist's investigation; Wakefield's rebuttal is included; it doesn't itself review epidemiological evidence on MMR and autism."
+    },
+    {
+      "title": "Medical Journal Retracts Report Linking Autism, Vaccine",
+      "url": "https://doi.org/10.1176/pn.45.5.psychnews_45_5_004",
+      "snippet": "Psychiatric News (APA) item on the Lancet retraction of the 1998 Wakefield et al. paper. No page text was returned by the search.",
+      "domain": "doi.org",
+      "found_by": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Snippet only; title indicates report on Lancet retraction of Wakefield paper",
+      "main_point": "Psychiatric News reports the Lancet retracted the 1998 paper that linked autism and the vaccine.",
+      "concerns": "No text available; content can't be verified beyond the title; retraction alone doesn't show absence of a link."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/2831678/",
+      "snippet": "PubMed Central article. The search returned no page text, so its content is unverified.",
+      "domain": "nih.gov",
+      "found_by": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check page only",
+      "main_point": "The page returned only a browser verification screen, with no substantive content.",
+      "concerns": "No usable content to assess."
+    },
+    {
+      "title": "Journal retracts flawed study linking MMR vaccine and autism",
+      "url": "https://www.sciencenews.org/?p=41492",
+      "snippet": "Science News article on the retraction of the Wakefield et al. paper. No page text was returned by the search.",
+      "domain": "sciencenews.org",
+      "found_by": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Snippet only; title says journal retracted flawed MMR-autism study",
+      "main_point": "Science News reports the retraction of the flawed Wakefield study linking MMR vaccine to autism.",
+      "concerns": "No text available; judged only from the title; conservative rating."
+    },
+    {
+      "title": "www.cmaj.ca (no page title returned)",
+      "url": "https://www.cmaj.ca/custom-print/136355",
+      "snippet": "CMAJ print item covering the MMR-autism paper and its retraction. The search returned no page text.",
+      "domain": "cmaj.ca",
+      "found_by": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet only; described as CMAJ item covering the MMR-autism paper and its retraction",
+      "main_point": "A CMAJ item covers the MMR-autism paper and its retraction, probably as a critical account.",
+      "concerns": "No page text returned; stance and content are inferred from the description; the item type (editorial/news) is unknown."
+    },
+    {
+      "title": "Intended for healthcare professionals",
+      "url": "https://www.bmj.com/content/340/bmj.c706.abstract",
+      "snippet": "BMJ abstract page (bmj.c706) on the Wakefield case. The search returned no page text, so its content is unverified.",
+      "domain": "bmj.com",
+      "found_by": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "No page text available; only the URL/title, which suggests a BMJ piece on the Wakefield case (content unverified)",
+      "main_point": "Likely a BMJ item on the Wakefield case, but its content can't be verified from what was retrieved.",
+      "concerns": "No content available. Any stance is inferred from the URL and title only, so quality is rated conservatively."
+    },
+    {
+      "title": "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30831578/",
+      "snippet": "PubMed record for the Hviid et al. study. Per the search summary, it covers 657,461 Danish children born 1999-2010, followed to August 2013, and finds no association between MMR vaccination and autism.",
+      "domain": "nih.gov",
+      "found_by": "Hviid 2019 Annals of Internal Medicine MMR vaccination autism Danish cohort 657,461 children",
+      "angle": "Primary research / data AGAINST: large population cohort with subgroup analyses (siblings with autism, risk factors)",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Nationwide Danish register-based cohort of 657,461 children born 1999-2010, followed to August 2013; per the snippet, no association found. Only the PubMed record was seen, not the full methods.",
+      "main_point": "A very large Danish cohort study found no association between MMR vaccination and autism.",
+      "concerns": "Only a snippet/abstract record was available, so the methods weren't checked directly. Observational design, though large and register-based. Quality is capped at 4 for that reason."
+    },
+    {
+      "title": "Verifying your request...",
+      "url": "https://www.jci.org/references/scholar/39277/B9",
+      "snippet": "JCI scholar reference entry with the same title as the Hviid et al. study. Listed as a reference; the page content was not reviewed.",
+      "domain": "jci.org",
+      "found_by": "Hviid 2019 Annals of Internal Medicine MMR vaccination autism Danish cohort 657,461 children",
+      "angle": "Primary research / data AGAINST: large population cohort with subgroup analyses (siblings with autism, risk factors)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None; the page is only a bot-verification interstitial",
+      "main_point": "The page is a session-verification placeholder with no substantive content.",
+      "concerns": "No content to assess."
+    },
+    {
+      "title": "A large study provides more evidence that MMR vaccines don't cause autism",
+      "url": "https://www.npr.org/sections/health-shots/2019/03/04/699997613/a-large-study-provides-more-evidence-that-mmr-vaccines-dont-cause-autism",
+      "snippet": "NPR news story (March 4, 2019) on the study. Per the search summary, it reports 6,517 autism diagnoses and places the study as a follow-up to the group's 2002 NEJM work.",
+      "domain": "npr.org",
+      "found_by": "Hviid 2019 Annals of Internal Medicine MMR vaccination autism Danish cohort 657,461 children",
+      "angle": "Primary research / data AGAINST: large population cohort with subgroup analyses (siblings with autism, risk factors)",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "News coverage of the 2019 Danish cohort study; the snippet cites 6,517 autism diagnoses and links it to the group's 2002 NEJM study",
+      "main_point": "NPR reports that a large Danish study adds evidence that MMR vaccines don't cause autism.",
+      "concerns": "Only a snippet was available, and it is secondary reporting. It relies on the underlying study rather than offering new evidence."
+    },
+    {
+      "title": "No Association between MMR Vaccine and Autism",
+      "url": "https://en.ssi.dk/news/news/2019/no-association-between-mmr-vaccine-and-autism",
+      "snippet": "Statens Serum Institut press release on the study, from the Danish institute involved in the research. Title states no association between MMR vaccine and autism.",
+      "domain": "ssi.dk",
+      "found_by": "Hviid 2019 Annals of Internal Medicine MMR vaccination autism Danish cohort 657,461 children",
+      "angle": "Primary research / data AGAINST: large population cohort with subgroup analyses (siblings with autism, risk factors)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Institutional press release on the Hviid et al. 2019 cohort (657,461 children, 6,517 autism cases, 31,619 unvaccinated), using Danish registry data. It also covers subgroup analyses of siblings with autism, older parents, and low birth weight.",
+      "main_point": "SSI reports that its larger follow-up study found no link between MMR vaccine and autism, including in higher-risk subgroups.",
+      "concerns": "This is a press release from the institution that ran the study, not the paper itself, and it gives no effect sizes or confidence intervals. The text includes an unrelated stray sentence. Its framing is promotional, and it ties the finding to the measles outbreak. The underlying study is strong."
+    },
+    {
+      "title": "Yet Another Study Finds No Link Between Measles Vaccine and Autism",
+      "url": "https://www.smithsonianmag.com/smart-news/yet-another-study-finds-no-link-between-measles-vaccine-and-autism-180971624/",
+      "snippet": "Smithsonian Magazine news piece on the study. Title states it found no link between the measles vaccine and autism.",
+      "domain": "smithsonianmag.com",
+      "found_by": "Hviid 2019 Annals of Internal Medicine MMR vaccination autism Danish cohort 657,461 children",
+      "angle": "Primary research / data AGAINST: large population cohort with subgroup analyses (siblings with autism, risk factors)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports Danish registry cohort (n=657,461) in Annals of Internal Medicine, plus Wakefield retraction history; cites NPR, Reuters, CNN",
+      "main_point": "A large Danish cohort found no increased autism risk from MMR, including in susceptible subgroups, adding to evidence refuting a link.",
+      "concerns": "Secondary reporting; some editorializing about vaccine hesitancy; relies on the study as reported rather than showing methods."
+    },
+    {
+      "title": "A large study provides more evidence that MMR vaccines don't cause autism",
+      "url": "https://mprnews.org/story/2019/03/04/npr-a-large-study-provides-more-evidence-that-mmr-vaccines-dont-cause-autism",
+      "snippet": "MPR News republication of the NPR story (March 4, 2019) on the Danish MMR and autism study.",
+      "domain": "mprnews.org",
+      "found_by": "Hviid 2019 Annals of Internal Medicine MMR vaccination autism Danish cohort 657,461 children",
+      "angle": "Primary research / data AGAINST: large population cohort with subgroup analyses (siblings with autism, risk factors)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "NPR report on Danish cohort study (n=657,461, 6,517 autism cases) in Annals of Internal Medicine, author quotes, accompanying editorial",
+      "main_point": "A large Danish study found no increased autism risk after MMR vaccination, including among susceptible subgroups.",
+      "concerns": "Secondary news reporting; quotes from authors; no detailed methods or effect sizes shown."
+    },
+    {
+      "title": "A large study provides more evidence that MMR vaccines don\u2019t cause autism",
+      "url": "https://whyy.org/npr-story/a-large-study-provides-more-evidence-that-mmr-vaccines-dont-cause-autism/",
+      "snippet": "WHYY republication of the NPR story (March 4, 2019) on the Danish MMR and autism study.",
+      "domain": "whyy.org",
+      "found_by": "Hviid 2019 Annals of Internal Medicine MMR vaccination autism Danish cohort 657,461 children",
+      "angle": "Primary research / data AGAINST: large population cohort with subgroup analyses (siblings with autism, risk factors)",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "NPR report on Danish cohort study (n=657,461) in Annals of Internal Medicine, author quotes, editorial",
+      "main_point": "A large Danish registry study found MMR vaccination does not raise autism risk, even in children with higher susceptibility.",
+      "concerns": "Duplicate of the NPR story; secondary reporting without detailed methods or effect sizes."
+    },
+    {
+      "title": "Cochrane Review confirms effectiveness of MMR vaccines",
+      "url": "https://www.cochrane.org/news/cochrane-review-confirms-effectiveness-mmr-vaccines",
+      "snippet": "Cochrane news item on the MMR review. The search summary says the 2019 update found MMR, MMRV and MMR+V did not cause autism (2 studies, 1,194,764 children). The page itself was not opened.",
+      "domain": "cochrane.org",
+      "found_by": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Cochrane systematic review summary: 138 studies, with autism evidence from two studies (~1.19 million children)",
+      "main_point": "The updated Cochrane review found MMR vaccines effective and not associated with increased autism risk.",
+      "concerns": "This is a news summary of the review, not the full review. The autism finding rests on only two studies, which are mostly non-randomized. Evidence certainty for effectiveness was rated moderate."
+    },
+    {
+      "title": "Vaccines for measles, mumps and rubella in children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16235361/",
+      "snippet": "No snippet returned for this link. The search summary says the 2005 version of the review could not identify studies on MMR effectiveness meeting its criteria, but found autism unlikely to be associated with MMR.",
+      "domain": "nih.gov",
+      "found_by": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet of 2005 Cochrane review abstract; no full text",
+      "main_point": "The 2005 Cochrane review found autism unlikely to be associated with MMR, though it could not identify studies meeting its criteria for effectiveness.",
+      "concerns": "Only a snippet is available. The review is an older version, and the snippet is hedged. Its quality is rated conservatively."
+    },
+    {
+      "title": "Does the measles, mumps, rubella and varicella (MMRV) vaccine protect children, and does it cause harmful effects?",
+      "url": "https://www.cochrane.org/CD004407",
+      "snippet": "Cochrane page for review CD004407. The search summary describes it as the MMR review covering children up to 15 years old. The page itself was not opened.",
+      "domain": "cochrane.org",
+      "found_by": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Cochrane systematic review/meta-analysis, 138 studies, >23 million children; autism finding from 2 studies (1,194,764 children); moderate certainty",
+      "main_point": "The Cochrane review finds MMR, MMRV and MMR+V vaccines effective and finds no evidence they increase autism risk.",
+      "concerns": "Autism conclusion rests on only 2 studies, mostly non-randomised designs; certainty moderate; this is the plain-language summary plus a truncated abstract."
+    },
+    {
+      "title": "Cochrane Review confirms effectiveness of MMR vaccines",
+      "url": "https://www.cochrane.org/about-us/news/cochrane-review-confirms-effectiveness-mmr-vaccines",
+      "snippet": "Cochrane news item, same headline as the news page. No page-level snippet was returned; the search summary's findings describe the 2019 update.",
+      "domain": "cochrane.org",
+      "found_by": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "other",
+      "evidence_basis": "Press release summarizing the 2019/2020 Cochrane review (138 studies; autism from 2 studies, 1.19M children), with author quotes",
+      "main_point": "Cochrane's news release reports that the updated review found no increased autism risk from MMR vaccines, and calls the link a false claim.",
+      "concerns": "Secondary summary issued by the review's own publisher. It is promotional in tone, and the autism evidence comes from only 2 non-randomised studies."
+    },
+    {
+      "title": "Vaccines for measles, mumps and rubella in children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22336803/",
+      "snippet": "No snippet returned for this link. Listed as a second PubMed record for the same review title.",
+      "domain": "nih.gov",
+      "found_by": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "No content available; PubMed record for the Cochrane MMR review (2012 version)",
+      "main_point": "This is a PubMed record for the Cochrane review of MMR vaccines, but no text was available to judge.",
+      "concerns": "Snippet absent, so stance cannot be assessed. Quality rating is conservative."
+    },
+    {
+      "title": "Does the measles, mumps, rubella and varicella (MMRV) vaccine protect children, and does it cause harmful effects?",
+      "url": "https://www.cochrane.org/CD004407/ARI_vaccines-for-preventing-chickenpox",
+      "snippet": "Cochrane page under review CD004407, titled for chickenpox. No snippet returned; the page itself was not opened.",
+      "domain": "cochrane.org",
+      "found_by": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Cochrane systematic review/meta-analysis, 138 studies, >23 million children; autism finding from 2 studies (1,194,764 children); moderate certainty",
+      "main_point": "The Cochrane review finds MMR, MMRV and MMR+V vaccines effective and finds no evidence they increase autism risk.",
+      "concerns": "Duplicate of Document 25, so it adds no independent evidence. The autism conclusion rests on 2 mostly non-randomised studies."
+    },
+    {
+      "title": "Cochrane Review confirms effectiveness of MMR vaccines",
+      "url": "https://iran.cochrane.org/news/cochrane-review-confirms-effectiveness-mmr-vaccines",
+      "snippet": "Regional Cochrane news item with the same headline. No page-level snippet was returned; the search summary's findings describe the 2019 update.",
+      "domain": "cochrane.org",
+      "found_by": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "other",
+      "evidence_basis": "Mirror of the Cochrane press release summarizing the 2019/2020 review (138 studies; autism from 2 studies, 1.19M children)",
+      "main_point": "This mirrored Cochrane news item reports that the review found no increased autism risk from MMR vaccines.",
+      "concerns": "Duplicate of Document 26 on a regional Cochrane site, so it adds no independent evidence. It is a secondary summary and the autism evidence base is limited to 2 studies."
+    },
+    {
+      "title": "Does the measles, mumps, rubella and varicella (MMRV) vaccine protect children, and does it cause harmful effects?",
+      "url": "https://www.cochrane.org/CD004407/ARI_vaccines-measles-mumps-rubella-and-chickenpox-children",
+      "snippet": "Cochrane page under review CD004407, titled for measles, mumps, rubella and chickenpox in children. No snippet returned; the page itself was not opened.",
+      "domain": "cochrane.org",
+      "found_by": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Cochrane systematic review of 138 studies, >23 million children; autism analysis from 2 studies (1,194,764 children); moderate certainty",
+      "main_point": "MMR, MMRV and MMR+V vaccines are effective and showed no increased risk of autism or encephalitis, with only small risks of febrile seizures and ITP.",
+      "concerns": "Autism finding rests on only 2 studies, mostly observational designs; moderate certainty. Plain-language summary text used, not full methods."
+    },
+    {
+      "title": "Immunization Safety Review: Measles-Mumps-Rubella Vaccine and Autism (National Academies Press catalog)",
+      "url": "https://www.nap.edu/catalog/10101/immunization-safety-review-measles-mumps-rubella-vaccine-and-autism",
+      "snippet": "Search summary: the 2004 Institute of Medicine (now National Academies) review concluded that the epidemiological evidence favors rejecting a causal relationship between the MMR vaccine and autism.",
+      "domain": "nap.edu",
+      "found_by": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "2004 Institute of Medicine committee review of epidemiological evidence (snippet only)",
+      "main_point": "The IOM concluded the epidemiological evidence favors rejecting a causal relationship between MMR vaccine and autism.",
+      "concerns": "Only a catalog snippet is available; the review is from 2004 and predates later studies. Quality kept conservative."
+    },
+    {
+      "title": "Immunization Safety Review: Vaccines and Autism (2004), chapter 2",
+      "url": "https://www.nationalacademies.org/read/10997/chapter/2",
+      "snippet": "Search summary: the committee used a neutral starting point and did not conclude a vaccine does not cause an event merely because evidence is inadequate; recommended no change to MMR or thimerosal-containing vaccine schedules.",
+      "domain": "nationalacademies.org",
+      "found_by": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "2004 IOM committee report chapter; methodology described (snippet only)",
+      "main_point": "The committee began from a neutral starting point on causality, did not treat inadequate evidence as proof of no effect, and recommended no change to MMR or thimerosal vaccine schedules.",
+      "concerns": "Snippet only; the stance is inferred from the recommendation. Dated 2004."
+    },
+    {
+      "title": "Adverse Effects of Vaccines: Evidence and Causality",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24624471/",
+      "snippet": "Search summary: the 2011 National Academies report found MMR is not associated with autism or childhood diabetes, while confirming MMR can cause fever-related seizures.",
+      "domain": "nih.gov",
+      "found_by": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "2011 National Academies/IOM systematic evidence review, via PubMed listing (snippet only)",
+      "main_point": "The 2011 report found MMR is not associated with autism or childhood diabetes, but can cause fever-related seizures.",
+      "concerns": "Only a summary is visible; the full methods are not shown. Conservative rating."
+    },
+    {
+      "title": "Report: vaccines are safe; hazards few and far between (NPR)",
+      "url": "https://www.npr.org/sections/health-shots/2011/08/25/139947193/report-vaccines-are-safe-hazards-few-and-far-between",
+      "snippet": "Search summary: news coverage of the 2011 National Academies report, quoting the panel saying MMR studies consistently show no risk for autism; notes the committee did not pin down the level of risk for some events.",
+      "domain": "npr.org",
+      "found_by": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "NPR reporting on the 2011 National Academies report, quoting the panel (snippet only)",
+      "main_point": "News coverage of the 2011 report says MMR studies consistently show no autism risk, while noting that some risk levels were not pinned down.",
+      "concerns": "Secondary reporting; snippet only. It adds nothing beyond the underlying report."
+    },
+    {
+      "title": "Childhood Vaccines Cleared of Autism, Diabetes Link in New Report",
+      "url": "https://www.scientificamerican.com/article/childhood-vaccines-cleared-of-autism-diabetes-link-new-report/",
+      "snippet": "Search summary: news coverage reporting the National Academies review found no autism or diabetes link for childhood vaccines.",
+      "domain": "scientificamerican.com",
+      "found_by": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports the 2011 IOM review of over 1,000 studies, with quotes from the committee chair and Paul Offit",
+      "main_point": "The IOM review found evidence favors rejecting a causal link between MMR and autism, citing five solid epidemiological studies.",
+      "concerns": "Secondary reporting from 2011. Offit questions the committee's case-report methodology for non-MMR vaccines, but MMR has large population studies. The article is reasonably balanced."
+    },
+    {
+      "title": "Autism and Vaccines (CDC)",
+      "url": "https://www.cdc.gov/vaccinesafety/concerns/autism.html",
+      "snippet": "Search summary: CDC page; an older version says studies found no link between MMR and autism and cites IOM/AHRQ reviews. A newer version says 'vaccines do not cause autism' is not an evidence-based claim for infant vaccines broadly, though it still reports no MMR association.",
+      "domain": "cdc.gov",
+      "found_by": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Search snippet only; says the CDC page cites IOM/AHRQ reviews and still reports no MMR association",
+      "main_point": "The CDC page reports no MMR-autism association, though a newer version weakens its wording on vaccines and autism in general.",
+      "concerns": "Only a snippet is available, and the page versions differ. The newer wording reflects a possible policy shift and not new MMR evidence. Quality is rated conservatively."
+    },
+    {
+      "title": "Fact Checked: Vaccines: Safe and Effective, No Link to Autism",
+      "url": "https://aap.org/en/news-room/fact-checked/fact-checked-vaccines-safe-and-effect-no-link-to-autism",
+      "snippet": "Search summary: AAP says the original report linking MMR to autism was retracted for fraudulent data and that studies repeatedly find no credible link between childhood vaccines and autism.",
+      "domain": "aap.org",
+      "found_by": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "advocacy",
+      "evidence_basis": "AAP position statement; asserts multiple decades of research and the retraction of Wakefield's paper, with no specific studies cited in the text",
+      "main_point": "The AAP says vaccines do not cause autism, that the Wakefield MMR paper was fraudulent and retracted, and that autism's apparent timing with vaccines is coincidental.",
+      "concerns": "Professional-society fact sheet with no citations in the text. It overstates certainty ('with certainty'), and the AAP has an institutional stake in vaccination."
+    },
+    {
+      "title": "MMR Vaccine: Resources & Information",
+      "url": "https://immunize.org/talking-about-vaccines/mmr.asp",
+      "snippet": "Search summary: summarizes expert reviews, including the National Academies, concluding there is no causal link between the MMR vaccine and autism.",
+      "domain": "immunize.org",
+      "found_by": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "evidence_basis": "Curated links to the NASEM/IOM reviews, JAMA 2015, Annals of Internal Medicine 2019 and Cochrane 2021 studies",
+      "main_point": "Immunize.org collects expert reviews and large studies showing the MMR vaccine does not cause autism.",
+      "concerns": "Pro-vaccine advocacy organization. It is an aggregator page, but it links to strong primary and systematic sources, including a Cochrane review."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8607336/table/CD004407-tblf-0091",
+      "snippet": "Per search-result summary, a 2021 Cochrane review table rates the Hviid 2019 Danish study as low risk for selection and comparability, with adjustment for age, sex, other childhood vaccines, sibling history of autism, and an autism risk score. Summary only; page not opened.",
+      "domain": "nih.gov",
+      "found_by": "critique of vaccine-autism studies methodology limitations healthy vaccinee bias ecological fallacy susceptible subgroup power; criticisms of Wakefield-era studies and of negative studies",
+      "angle": "Methodological critiques of both sides: what the popular evidence can and cannot show, including the best arguments from skeptics about study design",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only a browser-check interstitial; no content. The URL suggests a table from a Cochrane review (CD004407) in PMC.",
+      "main_point": "The page shows only a browser verification message, with no usable content.",
+      "concerns": "No substantive content is available to assess."
+    },
+    {
+      "title": "RFK Jr. claims major vaccine safety study is fatally flawed \u2014 is he right?",
+      "url": "https://www.psypost.org/rfk-jr-claims-major-vaccine-safety-study-is-fatally-flawed-is-he-right/",
+      "snippet": "Per search-result summary, a PsyPost article assessing a critique that a major vaccine safety study is fatally flawed. Summary only; page not opened, so its specific arguments are not confirmed here.",
+      "domain": "psypost.org",
+      "found_by": "critique of vaccine-autism studies methodology limitations healthy vaccinee bias ecological fallacy susceptible subgroup power; criticisms of Wakefield-era studies and of negative studies",
+      "angle": "Methodological critiques of both sides: what the popular evidence can and cannot show, including the best arguments from skeptics about study design",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Explains Danish registry cohort (n=1,224,176) on aluminum in vaccines, with hazard ratios, and rebuts RFK Jr.'s criticisms",
+      "main_point": "A large Danish study found no link between aluminum in vaccines and autism or other conditions, and most of Kennedy's critiques of it misread registry methods.",
+      "concerns": "Concerns aluminum adjuvants, not MMR (MMR has no aluminum). It is secondary reporting, and the snippet cuts off. It concedes some limitations, such as a small-number Asperger subgroup finding."
+    },
+    {
+      "title": "Anti-vax blogger retracts critique of study that debunked vaccination-autism link",
+      "url": "https://www.thetransmitter.org/spectrum/anti-vax-blogger-retracts-critique-of-study-that-debunked-vaccination-autism-link/",
+      "snippet": "Per the headline, a blogger retracted a critique of a study that found no vaccination-autism link. This is the Crosby retraction referenced in the Hviid-critique results. Summary only; page not opened.",
+      "domain": "thetransmitter.org",
+      "found_by": "critique of vaccine-autism studies methodology limitations healthy vaccinee bias ecological fallacy susceptible subgroup power; criticisms of Wakefield-era studies and of negative studies",
+      "angle": "Methodological critiques of both sides: what the popular evidence can and cannot show, including the best arguments from skeptics about study design",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports on a retracted critique of the 2019 Danish MMR cohort (~660,000 children) and explains age adjustment, citing the lead investigator",
+      "main_point": "A critic of the Danish MMR-autism study retracted his commentary, and the lead author explains why adjusting for age is appropriate and the vaccine-autism association is absent.",
+      "concerns": "Relies heavily on the study author Hviid, who has a stake in the result. It is news reporting and doesn't present new data."
+    },
+    {
+      "title": "Henry Ford study used to promote misinformation about vaccine safety",
+      "url": "https://science.feedback.org/review/significant-flaws-henry-ford-study-childhood-vaccines-harm/",
+      "snippet": "Per search-result summary, a Science Feedback review says vaccinated and unvaccinated groups differed in healthcare use, creating ascertainment bias, and that a biostatistician flagged this as a key concern. Summary only; page not opened.",
+      "domain": "feedback.org",
+      "found_by": "critique of vaccine-autism studies methodology limitations healthy vaccinee bias ecological fallacy susceptible subgroup power; criticisms of Wakefield-era studies and of negative studies",
+      "angle": "Methodological critiques of both sides: what the popular evidence can and cannot show, including the best arguments from skeptics about study design",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "fact_check",
+      "evidence_basis": "Fact-check of the unpublished Henry Ford vaxxed vs unvaxxed study, citing biostatistician Jeffrey Morris and differences in clinic visits (7 vs 2 per year)",
+      "main_point": "The Henry Ford study is flawed by ascertainment bias and confounding, so it doesn't credibly show vaccine harm. It also found no vaccination-autism association.",
+      "concerns": "Not about MMR specifically. The snippet is truncated. The source's own position is clear, but the critique rests largely on expert commentary."
+    },
+    {
+      "title": "An Epistemic Audit of WHO\u2019s December 2025 Statement on Vaccines and Autism",
+      "url": "https://popularrationalism.substack.com/p/an-epistemic-audit-of-whos-december",
+      "snippet": "Critic-authored Substack post. Per search-result summary, it argues that untested interaction and co-factor adjustment can mask subgroup signals, warns of collider bias, notes WHO's description of mostly underpowered observational studies, and says most studies model a single exposure event. Advocacy-adjacent source; summary only.",
+      "domain": "substack.com",
+      "found_by": "critique of vaccine-autism studies methodology limitations healthy vaccinee bias ecological fallacy susceptible subgroup power; criticisms of Wakefield-era studies and of negative studies",
+      "angle": "Methodological critiques of both sides: what the popular evidence can and cannot show, including the best arguments from skeptics about study design",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Substack critique of WHO's GACVS statement, citing methodological literature (Gelman, Pearl, Goodman) but no new data",
+      "main_point": "The author argues that WHO's 'no causal link' conclusion is overreaching and biased because observational studies are underpowered and don't test susceptible subgroups.",
+      "concerns": "Anonymous Substack with a motivated framing. It rests on assertions, such as that WHO suppressed dissent, and no new data. It admits vaccines don't cause autism 'in everyone', and it is a generic critique that never shows that MMR causes autism."
+    },
+    {
+      "title": "Report says 1998 vaccine-autism study was fraud",
+      "url": "https://www.cidrap.umn.edu/public-health/report-says-1998-vaccine-autism-study-was-fraud",
+      "snippet": "Per the headline and search-result summary, a report concluded the 1998 Wakefield Lancet vaccine-autism study was fraud. Summary only; page not opened.",
+      "domain": "umn.edu",
+      "found_by": "critique of vaccine-autism studies methodology limitations healthy vaccinee bias ecological fallacy susceptible subgroup power; criticisms of Wakefield-era studies and of negative studies",
+      "angle": "Methodological critiques of both sides: what the popular evidence can and cannot show, including the best arguments from skeptics about study design",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Summarizes the BMJ investigation by Brian Deer and the BMJ editorial showing that Wakefield's 1998 Lancet MMR-autism paper was fraudulent",
+      "main_point": "The original study linking MMR to autism was found to be an elaborate fraud, with the case histories misrepresented, and later studies found no link.",
+      "concerns": "Secondary summary of the BMJ allegations. It includes a statement from an advocacy group (NAA) that disputes it. It doesn't itself review the epidemiological evidence."
+    },
+    {
+      "title": "What research reveals about the rise in autism diagnoses and why vaccines aren't the cause",
+      "url": "https://www.pbs.org/newshour/show/what-research-reveals-about-the-rise-in-autism-diagnoses-and-why-vaccines-arent-the-cause",
+      "snippet": "Explainer on why autism diagnoses rose. Research points to changes in diagnostic criteria and greater awareness, and finds that vaccines are not the cause.",
+      "domain": "pbs.org",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Broadcast reporting citing researchers, a systematic review, Wakefield retraction, CDC prevalence data, and expert interviews",
+      "main_point": "Dozens of large studies and a systematic review found no MMR-autism link; Wakefield's study was fraudulent, and rising autism rates are largely explained by diagnosis changes and other factors.",
+      "concerns": "Transcript is truncated; secondary reporting without direct links to studies; some political framing."
+    },
+    {
+      "title": "Autism prevalence is up but scientists have consistently found that vaccines don\u2019t cause it",
+      "url": "https://fullfact.org/online/vaccines-dont-cause-autism/",
+      "snippet": "Full Fact says rises in diagnosis reflect a gradually widening definition of autism and better identification. It cites studies finding no MMR-autism link, including a Danish cohort and a Japanese study where autism rates kept rising after MMR was withdrawn.",
+      "domain": "fullfact.org",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "fact_check",
+      "evidence_basis": "Fact-check citing CDC data, a study of over one million children, and published prevalence papers",
+      "main_point": "A viral claim linking more vaccines to rising autism rates is wrong in its numbers, and many studies, including MMR studies, show no link between vaccines and autism.",
+      "concerns": "Snippet truncated; mostly addresses a vaccine-count meme rather than MMR specifically; 2019 content."
+    },
+    {
+      "title": "Vaccines aren\u2019t responsible for rise in autism cases; change in diagnostic criteria is the most plausible explanation",
+      "url": "https://science.feedback.org/review/vaccines-dont-cause-increase-autism-prevalence-changes-diagnostic-criteria-most-plausible-explanation/",
+      "snippet": "Science Feedback review. Some studies attribute part of the increase in autism prevalence to changes in diagnostic guidelines. It also notes that two trends rising at the same time does not mean one caused the other.",
+      "domain": "feedback.org",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "fact_check",
+      "evidence_basis": "Fact-check with cited references on prevalence, CDC data, and scientific consensus, noting the Wakefield retraction",
+      "main_point": "The correlation between rising vaccine schedules and autism diagnoses doesn't show causation. Scientific consensus from many studies finds vaccines don't cause autism, and broader diagnostic criteria explain much of the rise.",
+      "concerns": "Snippet truncated; addresses vaccines generally, with MMR mentioned mainly via Wakefield."
+    },
+    {
+      "title": "Do vaccines cause autism?",
+      "url": "https://royalsociety.org/current-topics/health/vaccines-q-a/do-vaccines-cause-autism/",
+      "snippet": "Royal Society Q&A. Explains that parent reports of autism after vaccination are likely because first signs of autism usually appear around 12\u201318 months, the same age as the first MMR dose. Home-video studies show early symptoms predating vaccination.",
+      "domain": "royalsociety.org",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Royal Society summary of expert evidence reviews (2002, 2004, 2012 and a December 2025 analysis of 15 years of studies), including the Wakefield retraction",
+      "main_point": "Decades of research, including repeated expert reviews, find no evidence that childhood vaccines including MMR cause autism. The apparent timing link is coincidental, and diagnosis rises reflect awareness and broader definitions.",
+      "concerns": "Q&A format with limited inline citations; the December 2025 review isn't detailed in the snippet."
+    },
+    {
+      "title": "Vaccines and autism",
+      "url": "https://www.chop.edu/centers-programs/vaccine-education-center/vaccines-and-other-conditions/vaccines-autism",
+      "snippet": "CHOP Vaccine Education Center page. Covers the Wakefield study, which involved only 12 children and had no control group, and summarizes large-scale studies finding no link between vaccines and autism.",
+      "domain": "chop.edu",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Institutional education resource from Children's Hospital of Philadelphia citing twin studies, home-movie studies, and prevalence and screening changes",
+      "main_point": "Many studies show vaccines don't cause autism. Autism has genetic and prenatal causes, early signs appear before MMR (home-movie studies), and rising rates are largely explained by screening and diagnostic changes.",
+      "concerns": "Snippet truncated; the vaccine program is institutionally pro-vaccine; citations not visible in the excerpt."
+    },
+    {
+      "title": "Safety of measles and pertussis-containing vaccines in children with autism spectrum disorders",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35315325/",
+      "snippet": "2022 study using six healthcare delivery systems within the Vaccine Safety Datalink (a CDC collaboration). Its authors conclude the results may provide further reassurance that measles- and pertussis-containing vaccines are safe for all children, including those with autism spectrum disorder. Only partial snippets were reviewed.",
+      "domain": "nih.gov",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Vaccine Safety Datalink study across six healthcare systems; only the search snippet was reviewed",
+      "main_point": "A 2022 VSD study found measles- and pertussis-containing vaccines to be safe in children with autism, which reassures that these vaccines are safe for all children.",
+      "concerns": "Only a snippet was available. The study looks at vaccine safety in children who already have autism, not whether MMR causes autism, so it bears on the claim only indirectly. The study is CDC-collaborative."
+    },
+    {
+      "title": "Revised CDC Website About Autism and Vaccines Is Not Evidence-Based",
+      "url": "https://www.factcheck.org/2025/11/revised-cdc-website-about-autism-and-vaccines-is-not-evidence-based/",
+      "snippet": "FactCheck.org on the November 2025 CDC revision. The revised page says 'Vaccines do not cause autism' is not evidence-based. It focuses on seven infant vaccines and cites a 2014 study by a researcher with ties to anti-vaccine groups.",
+      "domain": "factcheck.org",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "fact_check",
+      "evidence_basis": "Expert interviews (Mandell, Offit, Hviid), the CDC webpage text, and reference to prior rigorous studies; the text is truncated",
+      "main_point": "The fact-check says the CDC's revised page wrongly casts doubt on the vaccine-autism evidence, noting that many studies, including those on MMR, find no link and that science can't prove a negative.",
+      "concerns": "It is secondary reporting about a webpage change, not primary research. The excerpt is truncated, and the studies are described more than cited in the visible text."
+    },
+    {
+      "title": "CDC 'vaccine safety' webpage changed to contradict scientific conclusion that vaccines don't cause autism",
+      "url": "https://www.pbs.org/newshour/health/cdc-vaccine-safety-webpage-changed-to-contradict-scientific-conclusion-that-vaccines-dont-cause-autism",
+      "snippet": "PBS NewsHour report on the CDC's 2025 change to its vaccine safety page. Previously it said studies showed no link between vaccines and autism spectrum disorder. HHS defended the update as bringing the site in line with 'gold standard science'; the Autism Science Foundation criticized it.",
+      "domain": "pbs.org",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "AP reporting with statements from AAP, the Autism Science Foundation, former CDC officials, and HHS",
+      "main_point": "AP reports that the CDC changed its page to say 'vaccines do not cause autism' is not evidence-based, and that scientists object because decades of studies show no link.",
+      "concerns": "It is mostly reaction and quotes, with no studies cited. It is about a political and institutional dispute rather than the evidence on MMR itself."
+    }
+  ],
+  "selected": [
+    {
+      "title": "Does the measles, mumps, rubella and varicella (MMRV) vaccine protect children, and does it cause harmful effects?",
+      "url": "https://www.cochrane.org/CD004407",
+      "snippet": "Cochrane page for review CD004407. The search summary describes it as the MMR review covering children up to 15 years old. The page itself was not opened.",
+      "domain": "cochrane.org",
+      "found_by": "Cochrane review MMR vaccine effectiveness safety children systematic review autism",
+      "angle": "Systematic reviews / meta-analyses: Cochrane and pooled estimates of MMR-autism association",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Cochrane systematic review/meta-analysis, 138 studies, >23 million children; autism finding from 2 studies (1,194,764 children); moderate certainty",
+      "main_point": "The Cochrane review finds MMR, MMRV and MMR+V vaccines effective and finds no evidence they increase autism risk.",
+      "concerns": "Autism conclusion rests on only 2 studies, mostly non-randomised designs; certainty moderate; this is the plain-language summary plus a truncated abstract."
+    },
+    {
+      "title": "Vaccines and autism",
+      "url": "https://www.chop.edu/centers-programs/vaccine-education-center/vaccines-and-other-conditions/vaccines-autism",
+      "snippet": "CHOP Vaccine Education Center page. Covers the Wakefield study, which involved only 12 children and had no control group, and summarizes large-scale studies finding no link between vaccines and autism.",
+      "domain": "chop.edu",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Institutional education resource from Children's Hospital of Philadelphia citing twin studies, home-movie studies, and prevalence and screening changes",
+      "main_point": "Many studies show vaccines don't cause autism. Autism has genetic and prenatal causes, early signs appear before MMR (home-movie studies), and rising rates are largely explained by screening and diagnostic changes.",
+      "concerns": "Snippet truncated; the vaccine program is institutionally pro-vaccine; citations not visible in the excerpt."
+    },
+    {
+      "title": "An Epistemic Audit of WHO\u2019s December 2025 Statement on Vaccines and Autism",
+      "url": "https://popularrationalism.substack.com/p/an-epistemic-audit-of-whos-december",
+      "snippet": "Critic-authored Substack post. Per search-result summary, it argues that untested interaction and co-factor adjustment can mask subgroup signals, warns of collider bias, notes WHO's description of mostly underpowered observational studies, and says most studies model a single exposure event. Advocacy-adjacent source; summary only.",
+      "domain": "substack.com",
+      "found_by": "critique of vaccine-autism studies methodology limitations healthy vaccinee bias ecological fallacy susceptible subgroup power; criticisms of Wakefield-era studies and of negative studies",
+      "angle": "Methodological critiques of both sides: what the popular evidence can and cannot show, including the best arguments from skeptics about study design",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Substack critique of WHO's GACVS statement, citing methodological literature (Gelman, Pearl, Goodman) but no new data",
+      "main_point": "The author argues that WHO's 'no causal link' conclusion is overreaching and biased because observational studies are underpowered and don't test susceptible subgroups.",
+      "concerns": "Anonymous Substack with a motivated framing. It rests on assertions, such as that WHO suppressed dissent, and no new data. It admits vaccines don't cause autism 'in everyone', and it is a generic critique that never shows that MMR causes autism."
+    },
+    {
+      "title": "Do vaccines cause autism?",
+      "url": "https://royalsociety.org/current-topics/health/vaccines-q-a/do-vaccines-cause-autism/",
+      "snippet": "Royal Society Q&A. Explains that parent reports of autism after vaccination are likely because first signs of autism usually appear around 12\u201318 months, the same age as the first MMR dose. Home-video studies show early symptoms predating vaccination.",
+      "domain": "royalsociety.org",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Royal Society summary of expert evidence reviews (2002, 2004, 2012 and a December 2025 analysis of 15 years of studies), including the Wakefield retraction",
+      "main_point": "Decades of research, including repeated expert reviews, find no evidence that childhood vaccines including MMR cause autism. The apparent timing link is coincidental, and diagnosis rises reflect awareness and broader definitions.",
+      "concerns": "Q&A format with limited inline citations; the December 2025 review isn't detailed in the snippet."
+    },
+    {
+      "title": "Anti-vax blogger retracts critique of study that debunked vaccination-autism link",
+      "url": "https://www.thetransmitter.org/spectrum/anti-vax-blogger-retracts-critique-of-study-that-debunked-vaccination-autism-link/",
+      "snippet": "Per the headline, a blogger retracted a critique of a study that found no vaccination-autism link. This is the Crosby retraction referenced in the Hviid-critique results. Summary only; page not opened.",
+      "domain": "thetransmitter.org",
+      "found_by": "critique of vaccine-autism studies methodology limitations healthy vaccinee bias ecological fallacy susceptible subgroup power; criticisms of Wakefield-era studies and of negative studies",
+      "angle": "Methodological critiques of both sides: what the popular evidence can and cannot show, including the best arguments from skeptics about study design",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports on a retracted critique of the 2019 Danish MMR cohort (~660,000 children) and explains age adjustment, citing the lead investigator",
+      "main_point": "A critic of the Danish MMR-autism study retracted his commentary, and the lead author explains why adjusting for age is appropriate and the vaccine-autism association is absent.",
+      "concerns": "Relies heavily on the study author Hviid, who has a stake in the result. It is news reporting and doesn't present new data."
+    },
+    {
+      "title": "Wakefield MMR-autism fraud",
+      "url": "https://en.wikipedia.com/wiki/Autistic_enterocolitis",
+      "snippet": "Title and URL do not match. The search returned no page text. The domain is en.wikipedia.com, not en.wikipedia.org, so treat with caution.",
+      "domain": "wikipedia.com",
+      "found_by": "Wakefield 1998 Lancet case series MMR autism retraction GMC findings Deer investigation",
+      "angle": "Origin of the claim / strongest historical case FOR: the original paper, its claims, and why it was retracted",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Wikipedia article citing Sunday Times/Brian Deer investigation, GMC, Lancet retraction, MRC panel and later studies",
+      "main_point": "The 1998 Wakefield paper was fraudulent, retracted, and scientific consensus finds no link between MMR and autism.",
+      "concerns": "Wikipedia is user-edited with some failed-verification tags; focuses on the fraud history rather than epidemiological data; mirror URL; truncated."
+    },
+    {
+      "title": "MMR Vaccine: Resources & Information",
+      "url": "https://immunize.org/talking-about-vaccines/mmr.asp",
+      "snippet": "Search summary: summarizes expert reviews, including the National Academies, concluding there is no causal link between the MMR vaccine and autism.",
+      "domain": "immunize.org",
+      "found_by": "Institute of Medicine OR National Academies vaccine adverse events review MMR autism causality evidence; CDC and AAP position on MMR autism",
+      "angle": "Expert/institutional assessments: formal causality reviews and public-health body positions",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "evidence_basis": "Curated links to the NASEM/IOM reviews, JAMA 2015, Annals of Internal Medicine 2019 and Cochrane 2021 studies",
+      "main_point": "Immunize.org collects expert reviews and large studies showing the MMR vaccine does not cause autism.",
+      "concerns": "Pro-vaccine advocacy organization. It is an aggregator page, but it links to strong primary and systematic sources, including a Cochrane review."
+    },
+    {
+      "title": "Revised CDC Website About Autism and Vaccines Is Not Evidence-Based",
+      "url": "https://www.factcheck.org/2025/11/revised-cdc-website-about-autism-and-vaccines-is-not-evidence-based/",
+      "snippet": "FactCheck.org on the November 2025 CDC revision. The revised page says 'Vaccines do not cause autism' is not evidence-based. It focuses on seven infant vaccines and cites a 2014 study by a researcher with ties to anti-vaccine groups.",
+      "domain": "factcheck.org",
+      "found_by": "MMR autism fact check explainer why autism diagnoses rose, timing of 12-15 month vaccination and first signs, Vaccine Safety Datalink, 2025 HHS CDC vaccine-autism claims",
+      "angle": "Fact-checks and explainers mapping the debate: timing coincidence, diagnostic expansion, and recent political/institutional controversies",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "fact_check",
+      "evidence_basis": "Expert interviews (Mandell, Offit, Hviid), the CDC webpage text, and reference to prior rigorous studies; the text is truncated",
+      "main_point": "The fact-check says the CDC's revised page wrongly casts doubt on the vaccine-autism evidence, noting that many studies, including those on MMR, find no link and that science can't prove a negative.",
+      "concerns": "It is secondary reporting about a webpage change, not primary research. The excerpt is truncated, and the studies are described more than cited in the visible text."
+    }
+  ],
+  "excluded": {
+    "off_topic": 4,
+    "below_quality_floor": {
+      "opposes": 5
+    },
+    "not_selected": 36
+  },
+  "report": {
+    "overall": {
+      "summary": "The evidence in this set strongly contradicts the claim. The strongest source is a Cochrane review. It found no autism increase after MMR/MMRV in 2 studies of about 1.19 million children, with moderate certainty. Expert-body summaries, a large Danish cohort (as described by news coverage), and the documented fraud behind the original Wakefield paper all point the same way. The only 'supporting' source is a low-quality Substack that critiques WHO's methods and never shows MMR causes autism. The revised CDC page, as described by a fact-check, argues only that causation hasn't been ruled out. Proving a negative is impossible in principle, so some residual uncertainty about small subgroup effects is conceptually possible. But this set contains no positive evidence for the causal claim.",
+      "confidence": "high",
+      "leaning": "contradicted"
+    },
+    "supporting": [
+      {
+        "point": "The only pro-claim material is a critique that WHO's 'no causal link' statement overreaches. It says population-average nulls can't rule out effects in susceptible subgroups, and that gene-environment interactions and dose-response were not tested. This is a limits-of-inference argument, not evidence of harm. The source itself concedes vaccines don't cause autism 'in everyone' and presents no data on MMR.",
+        "source_ids": [
+          2
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "The revised CDC webpage, as reported, argues that the studies are retrospective observational ones that 'cannot prove causation' and that 'studies have not ruled out' a vaccine-autism link. That is a claim of residual uncertainty, not evidence of causation. The fact-check disputes it, calling it a misleading 'moving of the goalposts'.",
+        "source_ids": [
+          7
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Wakefield's 1998 Lancet paper is the historical origin of the claim. It reported 12 children, with parents linking symptoms to MMR in 8. It is now retracted as fraudulent, and even the paper admitted it did not 'prove' an association. So it provides no valid support.",
+        "source_ids": [
+          5,
+          3
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "A Cochrane systematic review (138 studies, over 23 million children) found MMR, MMRV and MMR+V did not cause autism (2 studies, 1,194,764 children) or encephalitis. It rated the certainty as moderate. This is the highest-quality evidence in the set, though the autism finding rests on only 2 mostly non-randomised studies.",
+        "source_ids": [
+          0
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "A 2019 Danish cohort of about 660,000 children found no higher autism risk in vaccinated children after age adjustment. The lead investigator explains that the raw excess among vaccinated children is an artifact. The unvaccinated group includes many children too young to be diagnosed. A critic's attack on this adjustment was retracted. The account comes from news coverage quoting an interested investigator, but the design logic is sound.",
+        "source_ids": [
+          4
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Multiple expert reviews (2002, 2004, 2012, and a December 2025 WHO/GACVS analysis of 15 years of studies) found no link. National Academies reviews reached the same conclusion. These are summaries by institutions that are pro-vaccine, but they rest on large bodies of primary research.",
+        "source_ids": [
+          3,
+          6
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Timing and trend arguments explain why parents see a link. First autism signs appear at 12-18 months, when the first MMR dose is given. Autism diagnoses also kept rising while vaccination rates fell. Much of the rise is attributed to screening and broader diagnostic criteria. Twin studies point to substantial genetic causes.",
+        "source_ids": [
+          3,
+          1
+        ],
+        "strength": "moderate"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Highest quality: Cochrane systematic review. Caveats: the autism finding comes from only 2 mostly observational studies, and the excerpt is truncated."
+      },
+      {
+        "source_id": 1,
+        "note": "Reputable hospital education resource. It adds genetics, twin studies, and screening/diagnostic changes as explanations for rising rates. It is institutionally pro-vaccine, and its excerpt is truncated."
+      },
+      {
+        "source_id": 2,
+        "note": "Anonymous Substack with a motivated framing. It has no new data and does not address MMR specifically. Low weight."
+      },
+      {
+        "source_id": 3,
+        "note": "Royal Society Q&A summarising expert reviews. It is credible but thinly cited. It also gives the timing-coincidence explanation and notes that autism rose while vaccination fell."
+      },
+      {
+        "source_id": 4,
+        "note": "News report relying on the study author, who has a stake in the result. Useful for explaining age adjustment, but it contains no new data."
+      },
+      {
+        "source_id": 5,
+        "note": "Wikipedia, so user-edited, but it is well sourced on the fraud history. It is informative about origins, not epidemiology."
+      },
+      {
+        "source_id": 6,
+        "note": "Pro-vaccine advocacy aggregator. Its value is mainly in pointing to NASEM, JAMA and Annals studies and a Cochrane review."
+      },
+      {
+        "source_id": 7,
+        "note": "Fact-check with expert interviews. It is secondary reporting, but it clearly explains why 'not proven' is not the same as 'evidence of harm'."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Does the absence of detected association amount to evidence of no causation?",
+        "positions": [
+          {
+            "position": "Observational studies can't prove a negative, and subgroup, interaction and dose-response effects remain untested. The 'no causal link' language therefore overreaches.",
+            "source_ids": [
+              2,
+              7
+            ]
+          },
+          {
+            "position": "Repeated large studies across countries and designs finding no association is how science establishes a lack of effect. Demanding proof of a negative is an unreachable standard.",
+            "source_ids": [
+              7,
+              3,
+              0
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "The dispute is about the standard of proof, namely what pattern of null findings suffices, and not about any observed positive finding."
+      },
+      {
+        "issue": "Is age adjustment in the Danish cohort appropriate or does it conceal an association?",
+        "positions": [
+          {
+            "position": "Adjusting for age is a valid method because the crude excess is a follow-up artifact.",
+            "source_ids": [
+              4
+            ]
+          },
+          {
+            "position": "Age adjustment was used to conceal an association. This is the Wakefield/Crosby critique, which was later retracted.",
+            "source_ids": [
+              4
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "Both sides accept the crude data. They disagree on how to handle the confounding of age with diagnosis eligibility."
+      },
+      {
+        "issue": "Rising autism rates: evidence of an environmental cause or of changes in diagnosis?",
+        "positions": [
+          {
+            "position": "The rise is largely explained by screening and broadened criteria, with some genetic and environmental contribution.",
+            "source_ids": [
+              1,
+              3
+            ]
+          },
+          {
+            "position": "The CDC page treats the rise in autism as correlating with the growing infant vaccine schedule, while conceding that correlation is not causation.",
+            "source_ids": [
+              7
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "Ecological trends can't separate vaccine exposure from diagnostic practice. The cited fact-check argues that stronger designs resolve the question."
+      }
+    ],
+    "unresolved_questions": [
+      "Are there rare susceptible subgroups with a vaccine-related effect? The sources raise this only as a hypothetical, with no data.",
+      "Because the Cochrane autism conclusion rests on 2 studies, how much does it add beyond the larger cohort literature? Moderate certainty reflects that.",
+      "What did the December 2025 WHO/GACVS review include in detail? Its study list is not shown in these sources."
+    ],
+    "what_would_change_the_picture": [
+      "A well-designed, adequately powered study showing a reproducible MMR-autism association after proper confounding control, including age.",
+      "A replicated, identifiable susceptible subgroup with a plausible mechanism and an elevated autism risk after MMR.",
+      "Evidence that the large null cohorts had systematic exposure misclassification or selective censoring large enough to mask a true effect."
+    ],
+    "limits_of_this_evidence_set": [
+      "Only 8 sources are used, and several are secondary or advocacy summaries. Primary studies (Danish cohorts, NASEM reports, the full WHO statement) are described but not directly reviewed.",
+      "5 opposing documents were excluded for low evidence quality. Leaving them out probably doesn't change the conclusion, but it does mean some weaker anti-claim material is not represented.",
+      "The pro-claim side here is very thin. This reflects the source set, and it may not reflect every argument made for the claim. The only supporting source is a low-quality blog, and the other support comes from a CDC page reported by a fact-check.",
+      "Several excerpts are truncated, including the Cochrane abstract and the CDC page analysis. Some of the detail comes from summaries."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Can MMR vaccines cause autism?",
+        "url": "https://www.gavi.org/vaccineswork/can-mmr-vaccines-cause-autism",
+        "snippet": "Gavi's summary states that the MMR vaccine is safe and does not cause autism. The search returned no further page text.",
+        "domain": "gavi.org",
+        "found_by": "The MMR vaccine causes autism",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Summarizes large Danish cohort studies, 2021 Cochrane review, 2014 meta-analysis, and Wakefield retraction/GMC findings",
+        "main_point": "Explainer concluding that extensive high-quality studies show MMR does not cause autism and that Wakefield's original paper was flawed and fraudulent.",
+        "concerns": "Secondary explainer from vaccine alliance (Gavi), which advocates for vaccination; wording like 'definitive' is strong, though it is backed by named studies."
+      },
+      {
+        "title": "MMR vaccine and autism: an update of the scientific evidence",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14761240/",
+        "snippet": "PubMed entry. Title only; the search returned no abstract text. The search summary separately describes a 2004 review concluding MMR does not cause autism, but it did not say this entry is that review.",
+        "domain": "nih.gov",
+        "found_by": "The MMR vaccine causes autism",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 2,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Title only; PubMed entry with no abstract; search summary mentions a 2004 review concluding no link but not confirmed as this entry",
+        "main_point": "Title suggests a 2004 review updating evidence on MMR and autism, likely finding no causal link, but content is not available.",
+        "concerns": "Snippet only with no abstract; stance inferred from title and unconfirmed summary; older review."
+      },
+      {
+        "title": "Vaccines and autism",
+        "url": "https://www.chop.edu/vaccine-education-center/vaccine-safety/vaccines-and-other-conditions/autism",
+        "snippet": "Children's Hospital of Philadelphia vaccine education page on autism. Title only; no page text returned.",
+        "domain": "chop.edu",
+        "found_by": "The MMR vaccine causes autism",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "government_or_ngo",
+        "evidence_basis": "Institutional educational summary citing twin studies, prenatal exposures, and home-movie studies showing early autism signs before MMR",
+        "main_point": "Explains that autism has genetic and prenatal causes and that signs appear before MMR vaccination, so vaccines are not supported as a cause.",
+        "concerns": "Text truncated; hospital-based vaccine education center that promotes vaccination; limited inline citations visible."
+      },
+      {
+        "title": "Autism and measles, mumps, and rubella vaccine: no epidemiological evidence for a causal association",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10376617/",
+        "snippet": "PubMed entry whose title states there is no epidemiological evidence for a causal association between MMR and autism. No abstract text returned.",
+        "domain": "nih.gov",
+        "found_by": "The MMR vaccine causes autism",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 2,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Title only (1999 epidemiological study per PubMed entry); no abstract text available",
+        "main_point": "Title states there is no epidemiological evidence for a causal link between MMR vaccine and autism.",
+        "concerns": "Snippet only; methods and data unseen; being conservative on quality; older study."
+      },
+      {
+        "title": "Checking your browser",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8607336/table/CD004407-tbl-0037",
+        "snippet": "A table from PubMed Central. Title only; the search returned no content, so it is unclear what the table shows.",
+        "domain": "nih.gov",
+        "found_by": "The MMR vaccine causes autism",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 2,
+        "stance": "opposes",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content; browser check page. URL suggests a table from a Cochrane review (CD004407) on MMR vaccines",
+        "main_point": "No usable content was returned; the URL hints at a Cochrane review table but nothing can be assessed.",
+        "concerns": "Page has no substantive content; stance and relevance inferred only from URL."
+      },
+      {
+        "title": "Vaccines and Autism: A Clinical Perspective",
+        "url": "https://childmind.org/article/vaccines-and-autism-a-clinical-perspective/?form=maindonate",
+        "snippet": "Child Mind Institute article offering a clinical perspective on vaccines and autism. Title only; no page text returned.",
+        "domain": "childmind.org",
+        "found_by": "The MMR vaccine causes autism",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "advocacy",
+        "evidence_basis": "Clinical expert commentary citing 20+ studies, Wakefield retraction/GMC findings, Danish cohort studies; few explicit links in the excerpt",
+        "main_point": "Vaccines, including MMR, do not cause autism; the claim originated from Wakefield's flawed, fraudulent 12-child report and has been refuted by many studies.",
+        "concerns": "Nonprofit mental health organization with donation link; explainer rather than primary research; studies are referenced generally rather than cited in detail; text truncated."
+      },
+      {
+        "title": "The Autism-Vaccine Myth",
+        "url": "https://www.pbs.org/wgbh/nova/article/autism-vaccine-myth",
+        "snippet": "PBS NOVA article titled 'The Autism-Vaccine Myth'. Title only; no page text returned.",
+        "domain": "pbs.org",
+        "found_by": "The MMR vaccine causes autism",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Timeline of named studies with sample sizes (Madsen n=537,303, Makela n=535,544, Hviid, Taylor, etc.), Lancet retraction, IOM report",
+        "main_point": "The MMR-autism link stemmed from a retracted, apparently falsified Wakefield paper, and numerous large population studies found no association.",
+        "concerns": "Dated (circa 2015); secondary reporting; several studies listed concern thimerosal rather than MMR; text truncated."
+      },
+      {
+        "title": "www.immunize.org",
+        "url": "https://www.immunize.org/wp-content/uploads/catg.d/p4026.pdf",
+        "snippet": "Immunize.org PDF. The search returned only the domain name, not a title or page text, so its content is unverified.",
+        "domain": "immunize.org",
+        "found_by": "The MMR vaccine causes autism",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": false,
+        "relevance": 1,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "advocacy",
+        "evidence_basis": "No content available; only a domain name returned",
+        "main_point": "Content unknown; only an Immunize.org PDF link with no visible text, so no position can be assessed.",
+        "concerns": "Snippet only; content unverified."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The claim is contradicted by the evidence in this set. Every usable source says large studies find no link between MMR and autism. The strongest material is the large Danish cohorts and the 2021 Cochrane review, but these are described only through secondary explainers [0], [5], [6]. The original Wakefield claim came from a 12-child, uncontrolled study that was later retracted [0], [6]. No source here argues for causation. The set is therefore one-sided, mostly secondary, and some entries are empty. Even so, the named studies and their consistent results make a causal link very unlikely.",
+        "confidence": "high",
+        "leaning": "contradicted"
+      },
+      "supporting": [],
+      "opposing": [
+        {
+          "point": "A 2019 Danish nationwide cohort of more than 650,000 children found no increased autism risk after MMR. This included children with a family history of autism or other risk factors. An earlier Danish cohort (2002, n>500,000) found the same regardless of age at vaccination, sex, birth weight or income. These are large population designs, but they are described here only secondhand.",
+          "source_ids": [
+            0,
+            6
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "A 2021 Cochrane review of 138 studies covering more than 23 million children found no link between MMR/MMRV and autism. A 2014 meta-analysis of more than 1.25 million children found no link between vaccines and autism. Systematic syntheses are the highest evidence tier, though here they are reported only via an explainer.",
+          "source_ids": [
+            0
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "The origin of the claim is weak. The 1998 Wakefield paper had 12 children, relied on parental recall and had no control group. It was partially retracted by 10 of its authors in 2004 and fully retracted in 2010. It also reportedly contained apparently falsified data. The paper itself did not claim to prove causation.",
+          "source_ids": [
+            0,
+            6
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "Multiple independent studies from the early 2000s, including California time-trend data, a 96-child case series and a UK study of 473 children, found no association or no new syndrome tied to MMR. They are individually smaller and more dated.",
+          "source_ids": [
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A clinical-expert summary reports more than 20 rigorous studies with no scientifically acceptable evidence of a vaccine-autism link. It is a general summary with few detailed citations.",
+          "source_ids": [
+            5
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Autism has identified causes unrelated to MMR, such as genetics (twin concordance of about 60% for identical twins), parental age and certain viral infections. Much of the rise in diagnoses is attributed to more screening and broader diagnostic criteria. One source also says autism may be present before birth. This suggests alternative explanations for the timing coincidence.",
+          "source_ids": [
+            2,
+            5
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The titles of a 1999 epidemiological study and a review update state there is no epidemiological evidence for a causal association. Only the titles are available, with no abstracts or methods, so they add little beyond direction.",
+          "source_ids": [
+            3,
+            1
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Secondary explainer from Gavi, a pro-vaccination body, with some strong wording ('definitive'). It names specific studies and sample sizes that can be checked, so it is moderately reliable. It is the main route to the Danish and Cochrane evidence."
+        },
+        {
+          "source_id": 1,
+          "note": "Title-only PubMed entry with no abstract. It cannot be confirmed as the 2004 review. Minimal evidentiary weight."
+        },
+        {
+          "source_id": 2,
+          "note": "Hospital vaccine education center. It is a pro-vaccine institution and the text is truncated. It is useful for context on genetics and diagnostic trends rather than direct MMR evidence."
+        },
+        {
+          "source_id": 3,
+          "note": "Title-only PubMed entry for a 1999 study. Its direction is clear but its methods are unseen, and it is old."
+        },
+        {
+          "source_id": 4,
+          "note": "Browser-check page with no content. It should be disregarded."
+        },
+        {
+          "source_id": 5,
+          "note": "Nonprofit clinical explainer by named experts. It cites studies only generally. Reasonable as a summary but not primary evidence."
+        },
+        {
+          "source_id": 6,
+          "note": "PBS news timeline, circa 2015 and dated. It names studies and sample sizes. Several entries concern thimerosal rather than MMR. Secondary reporting."
+        },
+        {
+          "source_id": 7,
+          "note": "No content, only a domain name. Disregard."
+        }
+      ],
+      "disagreements": [],
+      "unresolved_questions": [
+        "Could MMR trigger autism in a very small susceptible subgroup that population-level studies would not detect? The sources do not address this directly, though the 2019 cohort reported no increase in high-risk subgroups such as those with a family history [0].",
+        "What are the actual methods, confounder adjustments and confidence intervals of the cited studies? The sources give only summaries.",
+        "What explains the continued rise in diagnosed autism? The sources point to screening, diagnostic changes and some genetic and environmental factors, but they do not quantify these [2]."
+      ],
+      "what_would_change_the_picture": [
+        "A large, well-controlled, replicated cohort or sibling-comparison study showing elevated autism risk after MMR.",
+        "Evidence that the Danish and Cochrane analyses have a methodological flaw, such as systematic outcome misclassification or selection bias.",
+        "Identification of a specific biological mechanism with evidence in a defined susceptible subgroup."
+      ],
+      "limits_of_this_evidence_set": [
+        "All substantive sources oppose the claim. There is no proponent source, so the set cannot show how the strongest case for the claim would be argued.",
+        "Most evidence arrives through secondary explainers from pro-vaccine organizations (Gavi, CHOP, Child Mind Institute, PBS). The primary studies themselves are not available.",
+        "Sources [1] and [3] are title-only, [4] and [7] have no usable content, and several texts are truncated.",
+        "Source [6] is dated (about 2015) and mixes thimerosal studies with MMR studies, and [0]'s four key studies include some that address vaccines generally.",
+        "The 2002 Danish study is described in [0] as a 'key' MMR study, but its details are secondhand."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "The claim that the MMR vaccine causes autism is contradicted by a large body of epidemiological evidence. Many large cohort, sibling-comparison, and meta-analytic studies across several countries find no increased autism risk after MMR, including in children at higher baseline risk. The claim originated with a 1998 case series that was later retracted over serious methodological and ethical problems. Nothing can be proven absolutely impossible, but the evidence is strong enough that a causal link is very unlikely. Remaining debate is mostly about how autism is defined and diagnosed, how much trust to place in institutions, and whether rare subgroup effects could be detected at all. It is not about whether the population-level association exists.",
+        "confidence": "high",
+        "leaning": "contradicted"
+      },
+      "supporting": [
+        {
+          "point": "The claim began with a 1998 Lancet case series of 12 children (Wakefield et al.) that suggested a link. It was uncontrolled and relied on parental recall and selected referrals. It was later retracted, and the lead author was found to have committed ethical violations and undisclosed conflicts of interest. This is the origin of the claim, not independent confirmation of it.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Temporal coincidence is a plausible source of the belief. MMR is given around 12-15 months, when early autism signs often first become noticeable to parents. Parents can therefore sincerely observe a sequence of vaccination followed by recognized symptoms, even without causation.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Some small studies reported measles virus RNA in the gut or other tissue of autistic children. These were generally not reproduced, and labs had contamination and assay-validity concerns. They are at best weak support.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Large population cohort studies find no increased autism risk in vaccinated children. Examples include Danish registry studies of hundreds of thousands of children, with a later study of about 650,000 children, along with studies from Japan, the UK, and the US.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Systematic reviews and meta-analyses, including Cochrane and others covering millions of children, find no association between MMR and autism. Sibling analyses and studies of children with autistic siblings (higher-risk) also find no elevated risk after MMR.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Natural experiments point the same way. Autism diagnoses continued to rise in places where MMR uptake fell after the scare, and Japan discontinued MMR in 1993 without a decline in autism diagnoses. Ecological trends do not track vaccination.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Biological evidence suggests autism-related differences begin prenatally. Brain structure and gene-expression studies, high heritability from twin studies, and early signs before 12 months all make post-vaccination causation implausible as a general mechanism. The proposed mechanisms (gut-brain, immune overload) have not been demonstrated.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "The original paper was retracted, and subsequent investigation found data manipulation and ethical breaches. Co-authors withdrew the interpretation.",
+          "source_ids": [],
+          "strength": "strong"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "Whether population-level studies can rule out rare susceptible subgroups",
+          "positions": [
+            {
+              "position": "Studies are large enough and include high-risk subgroups, so any meaningful effect would likely have been seen. A rare effect is not supported by any evidence.",
+              "source_ids": []
+            },
+            {
+              "position": "Averaging could hide a very rare vulnerable subgroup, so absence of evidence is not proof of absence for everyone.",
+              "source_ids": []
+            }
+          ],
+          "kind": "methodological",
+          "why": "It is statistically hard to exclude extremely small effects in tiny subgroups. The disagreement is about burden of proof and detection limits, not about any positive finding."
+        },
+        {
+          "issue": "What counts as autism and why diagnoses have risen",
+          "positions": [
+            {
+              "position": "Rising prevalence mostly reflects broadened diagnostic criteria, awareness, and screening.",
+              "source_ids": []
+            },
+            {
+              "position": "Some argue a real increase in incidence remains unexplained and environmental triggers like vaccines should be examined.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "Changing definitions make trends hard to interpret. Even if true incidence rose, that does not link it to MMR, and the direct studies do not support the link."
+        },
+        {
+          "issue": "Trust in public health and research institutions",
+          "positions": [
+            {
+              "position": "Findings across independent groups and countries, including some with no vaccine-industry funding, are robust and replicated.",
+              "source_ids": []
+            },
+            {
+              "position": "Some distrust institutions, citing perceived conflicts of interest or past medical failures, and discount the studies.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "This disagreement concerns whose evidence to trust. It is not resolved by new data, because it rests on prior trust."
+        }
+      ],
+      "unresolved_questions": [
+        "What are the actual causes of autism? Genetics are strong contributors, but environmental and prenatal factors remain incompletely mapped.",
+        "Could any rare biological subgroup respond adversely to vaccination in ways that affect neurodevelopment, and how would that be tested ethically?",
+        "How much of the rise in diagnoses is due to changing diagnostic practice versus real incidence?"
+      ],
+      "what_would_change_the_picture": [
+        "Replicated, well-controlled studies showing elevated autism risk after MMR in a defined subgroup, with a validated biological mechanism.",
+        "Evidence of systematic bias or data fraud across the many independent large studies, which is not currently suggested.",
+        "Biomarkers that identify susceptible children and show a causal pathway from vaccination to neurodevelopmental change."
+      ],
+      "limits_of_this_evidence_set": [
+        "This analysis comes from my own background knowledge with no sources retrieved, so I cannot cite or verify specific studies, numbers, or dates. Details are described generally.",
+        "Recent literature, including anything published in 2025-2026 or changing policy debates, may not be reflected.",
+        "The analysis addresses MMR specifically, not other vaccines, ingredients, or schedules, which have their own bodies of evidence."
+      ]
+    }
+  },
+  "seconds": 160.9
+}

@@ -11,6 +11,7 @@ import csv
 import json
 import math
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from statistics import mean
 
@@ -83,6 +84,11 @@ def main():
     print(f"{len(runs)} completed runs")
 
     rows, judgments = [], {}
+    if not args.no_judge:
+        print("judging...")
+        with ThreadPoolExecutor(4) as pool:
+            judged = dict(zip((r["claim"] for r in runs), pool.map(judge_run, runs)))
+
     for r in runs:
         row = {"claim": r["claim"], "kind": r["kind"], "candidates": len(r["candidates"])}
         for name, docs in [("explorer", r["selected"]), ("relevance", r["baseline_relevance"]["selected"])]:
@@ -93,8 +99,7 @@ def main():
             for m, v in report_metrics(rep).items():
                 row[f"{name}.{m}"] = v
         if not args.no_judge:
-            print(f"judging: {r['claim']}")
-            j = judge_run(r)
+            j = judged[r["claim"]]
             judgments[r["claim"]] = j
             for name in ("explorer", "relevance", "unaided"):
                 for c in CRITERIA:

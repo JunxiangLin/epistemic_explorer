@@ -1,0 +1,1577 @@
+{
+  "claim": "Nuclear power is one of the safest sources of electricity",
+  "queries": [
+    {
+      "query": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written"
+    },
+    {
+      "query": "deaths per terawatt-hour by energy source nuclear coal oil gas hydro wind solar Markandya Wilkinson Lancet 2007 Sovacool 2016 comparison",
+      "angle": "Primary data / strongest evidence FOR: comparative mortality rates per TWh"
+    },
+    {
+      "query": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates"
+    },
+    {
+      "query": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses"
+    },
+    {
+      "query": "UNSCEAR OR IAEA OR OECD NEA OR IPCC assessment nuclear power safety severe accident risk compared with other electricity sources",
+      "angle": "Expert and institutional assessments"
+    },
+    {
+      "query": "critique of deaths per TWh nuclear safety statistics methodology: linear no-threshold, severe accident tail risk, Sovacool 2008 energy accidents economic cost, uncertainty",
+      "angle": "Critiques of the methods behind the popular evidence"
+    },
+    {
+      "query": "is nuclear power safe fact check explainer Our World in Data vs critics: waste storage, tail risk, proliferation, Fukushima evacuation deaths, cost of accidents",
+      "angle": "Fact-checks and explainers mapping the debate, including non-mortality safety concerns"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Nuclear Energy",
+      "url": "https://ourworldindata.org/nuclear-energy",
+      "snippet": "No snippet returned by the search for this page.",
+      "domain": "ourworldindata.org",
+      "found_by": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Our World in Data synthesis of global energy data and death-rate-per-TWh comparisons (truncated before the chart)",
+      "main_point": "Nuclear and renewables are far safer than fossil fuels per unit of energy, so nuclear ranks among the safest electricity sources.",
+      "concerns": "Text is truncated before the death-rate data. Part of the page is generation statistics rather than safety. OWID is generally credible but not primary research."
+    },
+    {
+      "title": "What are the safest and cleanest sources of energy?",
+      "url": "https://ourworldindata.org/safest-sources-of-energy",
+      "snippet": "Says fossil fuels and biomass kill many more people than nuclear and modern renewables per unit of electricity, measured as deaths per terawatt-hour (TWh). Low-carbon sources are also the safest.",
+      "domain": "ourworldindata.org",
+      "found_by": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Deaths per TWh estimates covering air pollution and supply-chain accidents, with assumed Chernobyl (433) and Fukushima (2,314) death tolls, and comparisons across sources",
+      "main_point": "Nuclear has a death rate comparable to solar and wind and 97\u201399.9% lower than fossil fuels, making it among the safest electricity sources.",
+      "concerns": "Rests on assumed accident death tolls that are disputed (the low Chernobyl figure especially). Fossil fuel rates use European plants. Excludes long-term waste and proliferation risks. Single-author synthesis."
+    },
+    {
+      "title": "The deadliest form of energy: debunking misconceptions",
+      "url": "https://www.power-technology.com/features/nuclear-mortality-rate-safe-energy",
+      "snippet": "Summarizes a Forbes analysis finding nuclear had the lowest global mortality rate, with about 90 deaths per trillion kWh produced (as reported in the search summary).",
+      "domain": "power-technology.com",
+      "found_by": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Cites a Forbes deathprint analysis (nuclear 90 deaths per trillion kWh), IAEA standards and WHO figures",
+      "main_point": "Nuclear has the lowest mortality rate per kWh of the energy sources analyzed, helped by strict regulation, though its rare accidents are dramatic.",
+      "concerns": "Relies on a secondary Forbes figure rather than primary data. Trade-publication feature with sponsored-content elements. Regulatory claims are somewhat promotional. Text is truncated."
+    },
+    {
+      "title": "New Data Proves Nuclear Energy Is Safer Than You Think",
+      "url": "https://sg.finance.yahoo.com/news/data-proves-nuclear-energy-safer-150000063.html",
+      "snippet": "No snippet returned; only the title is available.",
+      "domain": "yahoo.com",
+      "found_by": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Title only; no content available",
+      "main_point": "The title suggests data show nuclear is safer than people think, but no content is available.",
+      "concerns": "No snippet, so the claims and sources can't be assessed."
+    },
+    {
+      "title": "What\u2019s the Death Toll of Nuclear vs Other Energy Sources?",
+      "url": "https://www.engineering.com/?p=42294",
+      "snippet": "No snippet returned. The search summary cited death-per-TWh figures (coal 24.6, oil 18.4, natural gas 2.8, nuclear 0.07) from an unnamed analysis, which is not confirmed to come from this page.",
+      "domain": "engineering.com",
+      "found_by": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Engineering explainer comparing deaths per 1000 TWh across sources, with accident histories (truncated before the nuclear figures)",
+      "main_point": "Compares death tolls across energy sources to test whether fear of nuclear is justified, implying it is safer than perceived.",
+      "concerns": "Sources are not clearly cited. Some figures look questionable, for example the Banqiao toll of 26,000 against the usual ~171,000, and the rooftop solar numbers. Text is truncated before the nuclear conclusion. Contains some inaccurate technical descriptions."
+    },
+    {
+      "title": "Why the Safest Form of Power Is Also the Most Feared",
+      "url": "https://www.fool.com/investing/general/2014/09/14/why-the-safest-form-of-power-is-also-the-most-fear.aspx",
+      "snippet": "No snippet returned; only the title is available.",
+      "domain": "fool.com",
+      "found_by": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Cites a 2010 WHO/CDC/NAS study via a mortality-per-TWh table, plus NRC statements and accident summaries; no direct links to the study",
+      "main_point": "Nuclear has the lowest death rate per unit of electricity of the major sources, even counting Chernobyl and Fukushima, so fears of it are exaggerated.",
+      "concerns": "Investment-advice site with a promotional stock pitch; the study attribution is vague and probably garbled (the figures resemble Markandya & Wilkinson and Forbes/Shellenberger); the table has inconsistencies (e.g. the '40% less deadly than wind' claim); includes speculative claims on reactor design and Hitachi; dismisses critics as having agendas; dated 2014."
+    },
+    {
+      "title": "Death rates per unit of electricity production",
+      "url": "https://ourworldindata.org/grapher/health-effects-of-energy-production",
+      "snippet": "No snippet returned. Data page for Our World in Data's energy health-effects chart.",
+      "domain": "ourworldindata.org",
+      "found_by": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Our World in Data chart page of death rates per TWh (Markandya & Wilkinson; Sovacool et al.), but the captured text has only download and API boilerplate with no data or findings",
+      "main_point": "The page hosts a chart comparing deaths per TWh across energy sources, which in the underlying data puts nuclear among the lowest.",
+      "concerns": "The captured snippet contains no actual figures or methodology, so the stance rests on knowledge of the chart rather than the text; the underlying data is older (2016) and includes estimates and assumptions about accident deaths."
+    },
+    {
+      "title": "Death rates per unit of electricity production",
+      "url": "https://ourworldindata.org/grapher/death-rates-from-energy-production-per-twh",
+      "snippet": "No snippet returned. Data page for Our World in Data's death-rates-per-TWh chart.",
+      "domain": "ourworldindata.org",
+      "found_by": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Same OWID chart page, with only download and API instructions captured and no data shown",
+      "main_point": "The page hosts the OWID chart of death rates per TWh by energy source, where nuclear is among the safest.",
+      "concerns": "The snippet has no substantive content; this duplicates Document 6; the underlying data is dated and relies on estimates."
+    },
+    {
+      "title": "Death rates per unit of electricity production",
+      "url": "https://archive.ourworldindata.org/20260511-092124/grapher/death-rates-from-energy-production-per-twh.html",
+      "snippet": "Our World in Data chart of death rates from energy production per TWh. The search returned only the URL, not page text. Search summary said OWID's metric is deaths per TWh of electricity produced, with fossil-fuel figures from Markandya and Wilkinson (2007) and solar/wind from Sovacool et al. (2016).",
+      "domain": "ourworldindata.org",
+      "found_by": "deaths per terawatt-hour by energy source nuclear coal oil gas hydro wind solar Markandya Wilkinson Lancet 2007 Sovacool 2016 comparison",
+      "angle": "Primary data / strongest evidence FOR: comparative mortality rates per TWh",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Archived OWID data page with only citation and processing boilerplate; names Markandya & Wilkinson and Sovacool et al. as sources",
+      "main_point": "An archived data page for the death-rates-per-TWh chart that names its sources but states no findings in the captured text.",
+      "concerns": "No figures or conclusions visible; duplicates the other OWID pages; the underlying sources are from 2016 or earlier."
+    },
+    {
+      "title": "Death rates per unit of electricity production",
+      "url": "https://archive.ourworldindata.org/20260518-093348/grapher/death-rates-from-energy-production-per-twh.html",
+      "snippet": "Later archived snapshot of the OWID death-rates chart. The search returned only the URL, not page text. Search summary noted that OWID's article versions disagree on hydropower (1.3 vs 0.04 deaths per TWh).",
+      "domain": "ourworldindata.org",
+      "found_by": "deaths per terawatt-hour by energy source nuclear coal oil gas hydro wind solar Markandya Wilkinson Lancet 2007 Sovacool 2016 comparison",
+      "angle": "Primary data / strongest evidence FOR: comparative mortality rates per TWh",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Archived OWID data page with citation and processing boilerplate; names Markandya & Wilkinson and Sovacool et al.",
+      "main_point": "A later archived copy of the same death-rates-per-TWh data page, showing sources but no results in the text.",
+      "concerns": "No substantive content captured; effectively a duplicate of Document 8; the underlying data is dated."
+    },
+    {
+      "title": "What are the safest and cleanest sources of energy?",
+      "url": "https://ourworldindata.org/what-is-the-safest-form-of-energy/",
+      "snippet": "Alternate URL for the OWID article on the safest and cleanest energy sources. The search returned only the URL, not page text. Same article as the safest-sources-of-energy page; listed separately in results.",
+      "domain": "ourworldindata.org",
+      "found_by": "deaths per terawatt-hour by energy source nuclear coal oil gas hydro wind solar Markandya Wilkinson Lancet 2007 Sovacool 2016 comparison",
+      "angle": "Primary data / strongest evidence FOR: comparative mortality rates per TWh",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Death rates per TWh from published literature (Markandya & Wilkinson, Sovacool etc.), with accident tolls and air pollution estimates; methods explained",
+      "main_point": "Nuclear causes roughly 99.8%+ fewer deaths per unit of electricity than coal and is comparable to wind and solar, making it among the safest sources.",
+      "concerns": "Secondary synthesis by a single author. Uses relatively low Chernobyl and Fukushima death tolls. Based on European plants. Uncertainty ranges overlap between low-carbon sources."
+    },
+    {
+      "title": "archive.ourworldindata.org metadata (indicator 1206542)",
+      "url": "https://archive.ourworldindata.org/api/v1/indicators/1206542.51z4ehe3vi.metadata.json",
+      "snippet": "Machine-readable metadata JSON for an OWID indicator, not a readable article. The search returned only the URL; contents not checked. Included because it was among the results.",
+      "domain": "ourworldindata.org",
+      "found_by": "deaths per terawatt-hour by energy source nuclear coal oil gas hydro wind solar Markandya Wilkinson Lancet 2007 Sovacool 2016 comparison",
+      "angle": "Primary data / strongest evidence FOR: comparative mortality rates per TWh",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Machine-readable metadata only; contents not checked",
+      "main_point": "It is a JSON metadata file for an OWID indicator with no readable content on the claim.",
+      "concerns": "No readable content, so it can't be assessed as evidence."
+    },
+    {
+      "title": "TORCH report",
+      "url": "https://www.wikipedia.org/wiki/TORCH_report",
+      "snippet": "Snippet not returned by the search. Wikipedia article on the 2006 TORCH report, an alternate assessment of Chernobyl health effects commissioned by a German Green MEP.",
+      "domain": "wikipedia.org",
+      "found_by": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Wikipedia summary of the TORCH report, which was commissioned by the Greens and projects 30,000-60,000 excess cancer deaths from Chernobyl",
+      "main_point": "The Greens-commissioned TORCH report projects much higher Chernobyl health impacts than the official reports, which challenges low estimates of nuclear accident harm.",
+      "concerns": "The underlying report was commissioned by anti-nuclear political and advocacy groups. The article is an encyclopedic summary and doesn't compare nuclear with other energy sources. The estimates are contested and rest on the linear no-threshold model."
+    },
+    {
+      "title": "Fukushima likely not as bad as Chernobyl, but what does that mean?",
+      "url": "https://www.pri.org/stories/2013/08/14/fukushima-likely-not-bad-chernobyl-what-does-mean",
+      "snippet": "Snippet not returned by the search.",
+      "domain": "pri.org",
+      "found_by": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Cites UN, Greenpeace and UCS estimates of Chernobyl deaths (4,000 to 90,000); commentary on Fukushima",
+      "main_point": "Chernobyl death estimates range widely, so low-casualty comparisons shouldn't be treated as reassurance, though the author says other energy sources have impacts as bad or worse.",
+      "concerns": "Written in April 2011 during the Fukushima crisis, so it is dated. It is partly opinion and doesn't directly compare death rates across energy sources. The UCS figures are contested."
+    },
+    {
+      "title": "What was the death toll from Chernobyl and Fukushima?",
+      "url": "https://ourworldindata.org/grapher/estimated-number-of-deaths-from-the-chernobyl-nuclear-disaster",
+      "snippet": "Snippet not returned by the search.",
+      "domain": "ourworldindata.org",
+      "found_by": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Cites UNSCEAR 2008 and 2018 and WHO 2005, with transparent reasoning on ranges and uncertainty",
+      "main_point": "The Chernobyl and Fukushima death tolls are real but fairly low, from dozens to a few thousand depending on assumptions, which supports the view that nuclear is relatively safe.",
+      "concerns": "Excerpt is truncated. It leans on UNSCEAR and WHO figures, which anti-nuclear groups dispute. Estimates for the general population are uncertain and depend on the linear no-threshold model. It is not a direct cross-source comparison."
+    },
+    {
+      "title": "Fukushima likely not as bad as Chernobyl, but what does that mean?",
+      "url": "https://www.wgbh.org/news/2016-01-21/fukushima-likely-not-as-bad-as-chernobyl-but-what-does-that-mean",
+      "snippet": "Snippet not returned by the search.",
+      "domain": "wgbh.org",
+      "found_by": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Commentary citing UN, Greenpeace and UCS Chernobyl death estimates; no original analysis",
+      "main_point": "Chernobyl's death toll is highly uncertain (4,000 to 90,000), and Fukushima being 'less bad' is no comfort, though the author says he is not arguing against nuclear power and that other energy sources have serious impacts too.",
+      "concerns": "Opinion piece from 2011 (republished). Doesn't compare death rates per unit energy. Ambivalent on the claim. Stresses uncertainty."
+    },
+    {
+      "title": "What was the death toll from Chernobyl and Fukushima?",
+      "url": "https://ourworldindata.org/grapher/estimated-mortality-from-fukushima-nuclear-disaster",
+      "snippet": "Snippet not returned by the search.",
+      "domain": "ourworldindata.org",
+      "found_by": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Synthesizes UNSCEAR and WHO reports with cited footnotes and explicit calculations; snippet truncated",
+      "main_point": "Chernobyl's confirmed deaths are in the tens, with estimated eventual deaths from thyroid cancer in the low hundreds and possibly up to about 4,000 more, and UNSCEAR expects no widespread adverse health effects in the general public. This puts the worst nuclear accident in context.",
+      "concerns": "Snippet is cut off before the Fukushima section and the comparison with other energy sources. Our World in Data is generally pro-low-carbon. Relies on contested LNT-based estimates and ranges."
+    },
+    {
+      "title": "The Chernobyl death toll (WISE)",
+      "url": "https://www.wiseinternational.org/book/export/html/4257",
+      "snippet": "Snippet not returned by the search.",
+      "domain": "wiseinternational.org",
+      "found_by": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "advocacy",
+      "evidence_basis": "No content available; title only",
+      "main_point": "Title suggests an anti-nuclear group's account of the Chernobyl death toll, but the content is unavailable.",
+      "concerns": "No text to evaluate. WISE is an anti-nuclear advocacy organization, so its stance is inferred from the source."
+    },
+    {
+      "title": "What was the death toll from Chernobyl and Fukushima?",
+      "url": "https://ourworldindata.org/what-was-the-death-toll-from-chernobyl-and-fukushima",
+      "snippet": "Snippet not returned by the search.",
+      "domain": "ourworldindata.org",
+      "found_by": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Synthesizes UNSCEAR and WHO reports with cited footnotes and explicit calculations; snippet truncated",
+      "main_point": "Chernobyl's confirmed deaths are in the tens, with estimated eventual deaths from thyroid cancer in the low hundreds and possibly up to about 4,000 more, and UNSCEAR expects no widespread adverse health effects in the general public. This puts the worst nuclear accident in context.",
+      "concerns": "Duplicate of Document 16. Snippet is cut off before the Fukushima section and the comparison with other energy sources. Our World in Data is generally pro-low-carbon. Relies on contested LNT-based estimates."
+    },
+    {
+      "title": "How Many Cancers Did Chernobyl Really Cause?\u2014Updated Version",
+      "url": "https://blog.ucs.org/post/4704112149/how-many-cancers-did-chernobyl-really-cause-updated",
+      "snippet": "Snippet not returned by the search.",
+      "domain": "ucs.org",
+      "found_by": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "evidence_basis": "Re-analysis of UNSCEAR collective dose data using the LNT model, with confidence intervals",
+      "main_point": "Chernobyl will likely cause around 53,000 excess cancers and 27,000 cancer deaths worldwide, far above the UN's 4,000 figure. This implies the worst nuclear accident was much deadlier than often claimed.",
+      "concerns": "Published by the Union of Concerned Scientists, a nuclear-critical advocacy group. Depends on the LNT model applied to very low doses, which is contested. Doesn't compare with other energy sources. Says nothing directly about nuclear power's overall safety."
+    },
+    {
+      "title": "Life Cycle Assessment of Power Plants: A Systematic Review of Environmental Impacts Across Electricity Generation Technologies",
+      "url": "https://www.mdpi.com/2071-1050/18/4/1994",
+      "snippet": "No snippet returned. The search gave only this page title, which is a navigation label, so the paper's topic could not be confirmed.",
+      "domain": "mdpi.com",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Systematic review of peer-reviewed LCA studies and EPDs across solar, wind, hydro, nuclear, and gas, focused on global warming potential",
+      "main_point": "The review consolidates life-cycle environmental impact ranges across power technologies, including nuclear. It stresses large variability and methodological gaps, including the lack of explicit attention to technological risk.",
+      "concerns": "It covers environmental impacts, mainly GWP, and not safety in terms of deaths or accidents. Only the abstract and introduction are visible, so nuclear-specific results are not shown. It notes that technological risk is poorly handled."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://doi.org/10.1007/s11367-024-02293-y",
+      "snippet": "No snippet returned. The search gave only a DOI link with a filename-style title; the page content was not retrieved.",
+      "domain": "doi.org",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None. This is a bot-challenge page with no content.",
+      "main_point": "The page is a JavaScript client challenge message and has no retrievable content on the claim.",
+      "concerns": "The content is inaccessible, so the document cannot be assessed."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/article/10.1007/s10098-024-02998-6",
+      "snippet": "No snippet returned. The search gave only a filename-style title; the page content was not retrieved.",
+      "domain": "springer.com",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None. This is a bot-challenge page with no content.",
+      "main_point": "The page is a JavaScript client challenge message and has no retrievable content on the claim.",
+      "concerns": "The content is inaccessible, so the document cannot be assessed."
+    },
+    {
+      "title": "Life Cycle Greenhouse Gas Emissions of Nuclear Electricity Generation: Systematic Review and Harmonization",
+      "url": "https://www.osti.gov/biblio/1040918",
+      "snippet": "Systematic review of life cycle greenhouse gas estimates for nuclear electricity generation, harmonizing published results. Per the search summary, the review screened 274 references and found 27 reporting 99 estimates for light water reactors, with a median of 13 g CO2-eq/kWh.",
+      "domain": "osti.gov",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Systematic review and harmonization of 27 LCA studies (99 estimates) screened from 274 references; NREL, Journal of Industrial Ecology",
+      "main_point": "Harmonized life-cycle GHG emissions for nuclear power have a median of about 12 g CO2-eq/kWh, a small fraction of fossil sources and comparable to renewables.",
+      "concerns": "It covers only life-cycle GHG emissions and does not address accident or health safety directly. It is a 2012 study. It was funded by DOE, though it is a rigorous NREL study."
+    },
+    {
+      "title": "Myllyviita et al 2026",
+      "url": "https://tethys.pnnl.gov/sites/default/files/publications/Myllyviita_et_al_2026.pdf",
+      "snippet": "No snippet returned. The search gave only the document title; the content was not retrieved. The 2026 date suggests a recent publication, but the topic was not confirmed.",
+      "domain": "pnnl.gov",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None. No snippet or content was retrieved.",
+      "main_point": "No content was retrieved, so the document's topic and position are unknown.",
+      "concerns": "The content is unavailable and the topic is unconfirmed."
+    },
+    {
+      "title": "Warner et al 2012 Journal of Industrial Ecology",
+      "url": "https://tuda.triumf.ca/Global_warming/nuclear_power/Warner_et_al-2012-Journal_of_Industrial_Ecology.pdf",
+      "snippet": "Warner and Heath 2012 review of life cycle GHG emissions for nuclear power. The search summary reports a pooled median of 13 g CO2-eq/kWh (IQR 23, range 220) for light water reactors and projected median emissions of 9 to 110 g CO2-eq/kWh by 2050. The match to this PDF is inferred from the author and year, not confirmed on the page.",
+      "domain": "triumf.ca",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet of a systematic review/harmonization of LCA literature (median 13 g CO2-eq/kWh); PDF match inferred, not confirmed",
+      "main_point": "Life cycle GHG emissions of nuclear (LWR) are low, with a pooled median around 12-13 g CO2-eq/kWh, far below fossil sources.",
+      "concerns": "Snippet only and match inferred; covers GHG emissions only, not accident or health safety; conservatively rated."
+    },
+    {
+      "title": "Life Cycle Greenhouse Gas Emissions of Nuclear Electricity G",
+      "url": "https://ideas.repec.org/a/bla/inecol/v16y2012is1ps73-s92.html",
+      "snippet": "No snippet returned. The record is a bibliographic listing for the 2012 Journal of Industrial Ecology supplement (volume 16, issue s1, pages s73\u2013s92), which appears to be the Warner and Heath article; the abstract was not retrieved.",
+      "domain": "repec.org",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Systematic review and harmonization of 27 LCA studies (99 estimates) screened from 274 references",
+      "main_point": "Nuclear's life cycle GHG emissions are a small fraction of fossil sources, with a harmonized median of about 12 g CO2-eq/kWh, though variability depends on assumptions.",
+      "concerns": "Addresses climate impact, not safety (accidents, deaths); abstract-only page via RePEc; relevance to 'safe' is indirect."
+    },
+    {
+      "title": "Assessing the environmental sustainability and justice dimensions of nuclear electricity under circular economy and energy transition frameworks",
+      "url": "https://ricerca.uniparthenope.it/handle/11367/143758",
+      "snippet": "No snippet returned. The search gave only a repository handle; the record content was not retrieved.",
+      "domain": "uniparthenope.it",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_basis": "Systematic literature review of LCA and justice studies on nuclear electricity; abstract only",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "main_point": "The review finds nuclear has environmental burdens (ionizing radiation, uranium depletion, water use, material needs higher than wind) and justice concerns for mining and disposal communities, and calls for broader assessment frameworks.",
+      "concerns": "Abstract only; no quantified safety comparison; focuses on sustainability rather than direct safety such as mortality per kWh."
+    },
+    {
+      "title": "comparing nuclear accident risks with those from other energy sources 9789264097995 en",
+      "url": "https://www.oecd.org/nuclear-energy/comparing-nuclear-accident-risks-with-those-from-other-energy-sources_9789264097995-en",
+      "snippet": "OECD NEA publication page for Comparing Nuclear Accident Risks with Those from Other Energy Sources. The search returned only the title and URL, with no body text.",
+      "domain": "oecd.org",
+      "found_by": "UNSCEAR OR IAEA OR OECD NEA OR IPCC assessment nuclear power safety severe accident risk compared with other electricity sources",
+      "angle": "Expert and institutional assessments",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Title and URL only; no body text",
+      "main_point": "The OECD NEA publication evidently compares nuclear accident risks with other energy sources, but no content is available to show its findings.",
+      "concerns": "No content; cannot judge conclusions; NEA is a nuclear-promoting agency, which may be a conflict of interest."
+    },
+    {
+      "title": "comparing nuclear accident risks with those from other energy sources 9789264097995 en",
+      "url": "https://www.oecd.org/en/publications/comparing-nuclear-accident-risks-with-those-from-other-energy-sources_9789264097995-en",
+      "snippet": "Same OECD publication, English publications page. The search returned only the title and URL, with no body text.",
+      "domain": "oecd.org",
+      "found_by": "UNSCEAR OR IAEA OR OECD NEA OR IPCC assessment nuclear power safety severe accident risk compared with other electricity sources",
+      "angle": "Expert and institutional assessments",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Title and URL only; no body text",
+      "main_point": "This duplicate page for the OECD publication comparing nuclear accident risks with other energy sources provides no content to show its findings.",
+      "concerns": "No content; duplicate of document 28; NEA is a nuclear-promoting agency, which may be a conflict of interest."
+    },
+    {
+      "title": "Comparing Nuclear Accident Risks with Those from Other Energy Sources",
+      "url": "https://www.oecd-nea.org/jcms/pl_14538/upload/docs/application/pdf/2019-12/nea6861-comparing-risks.pdf",
+      "snippet": "PDF of the NEA report (nea6861). The search summary says the indexed text covers only the table of contents and front matter, not the numerical risk comparison.",
+      "domain": "oecd-nea.org",
+      "found_by": "UNSCEAR OR IAEA OR OECD NEA OR IPCC assessment nuclear power safety severe accident risk compared with other electricity sources",
+      "angle": "Expert and institutional assessments",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "OECD NEA institutional report using core damage frequencies, large release frequencies by reactor generation, and severe accident (5+ fatalities) data across energy sources",
+      "main_point": "The report argues nuclear's safety record is very good compared with other electricity sources, with safety improving across reactor generations.",
+      "concerns": "NEA is an intergovernmental body that promotes nuclear energy cooperation, so possible institutional bias; only the abstract is visible; severe-accident (5+ deaths) metric excludes smaller accidents; latent fatality estimates are uncertain."
+    },
+    {
+      "title": "nea6861 comparing risks",
+      "url": "https://git2.oecd-nea.org/upload/docs/application/pdf/2019-12/nea6861-comparing-risks.pdf",
+      "snippet": "Mirror copy of the same NEA nea6861 PDF on a different host. The search returned only the title and URL, with no body text.",
+      "domain": "oecd-nea.org",
+      "found_by": "UNSCEAR OR IAEA OR OECD NEA OR IPCC assessment nuclear power safety severe accident risk compared with other electricity sources",
+      "angle": "Expert and institutional assessments",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Mirror of the NEA report, but only title and URL are available; no text seen",
+      "main_point": "This is a mirror copy of the NEA report on comparing nuclear accident risks, with no content visible.",
+      "concerns": "No body text available, so the content cannot be assessed; it duplicates document 30."
+    },
+    {
+      "title": "Comparing Nuclear Accident Risks with Those from Other Energy Sources",
+      "url": "https://www.oecd-nea.org/jcms/pl_14538",
+      "snippet": "NEA project page for the report. Per the search summary, the report counts severe accidents as those with five or more fatalities, looks at immediate and latent deaths, and tracks falling core damage and large release frequencies across reactor generations.",
+      "domain": "oecd-nea.org",
+      "found_by": "UNSCEAR OR IAEA OR OECD NEA OR IPCC assessment nuclear power safety severe accident risk compared with other electricity sources",
+      "angle": "Expert and institutional assessments",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "NEA project page summary of the report's methodology (severe accidents, immediate and latent deaths, falling core damage frequencies)",
+      "main_point": "The NEA page summarizes a report that compares severe accident fatalities across energy sources and notes falling core damage and release frequencies across reactor generations.",
+      "concerns": "Only a summary snippet; it duplicates the report; NEA's institutional pro-nuclear orientation."
+    },
+    {
+      "title": "Comparing Nuclear Accident Risks with Those from Other Energy Sources",
+      "url": "https://oecd-nea.org/jcms/pl_14538/comparing-nuclear-accident-risks-with-those-from-other-energy-sources",
+      "snippet": "Alternate NEA project page for the same report. The search returned only the title and URL, with no body text.",
+      "domain": "oecd-nea.org",
+      "found_by": "UNSCEAR OR IAEA OR OECD NEA OR IPCC assessment nuclear power safety severe accident risk compared with other electricity sources",
+      "angle": "Expert and institutional assessments",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "OECD NEA institutional report abstract: core damage frequencies, severe accident data across energy sources, public surveys",
+      "main_point": "The report concludes nuclear plants' safety record is very good relative to other electricity sources, and that safety improved across reactor generations.",
+      "concerns": "Duplicate of document 30; the NEA may be biased toward nuclear; only the abstract is visible; severe-accident threshold limits the comparison."
+    },
+    {
+      "title": "The Nuclear Industry\u2019s Really Bad Safety Analysis",
+      "url": "https://cleantechnica.com/2020/12/31/the-nuclear-industrys-really-bad-safety-analysis/",
+      "snippet": "Advocacy piece arguing that Chernobyl death toll estimates vary widely and that industry safety analyses understate risk, including the claim that core-damage events occurred more often than the stated probabilities imply. Treat as a critique, not settled evidence.",
+      "domain": "cleantechnica.com",
+      "found_by": "critique of deaths per TWh nuclear safety statistics methodology: linear no-threshold, severe accident tail risk, Sovacool 2008 energy accidents economic cost, uncertainty",
+      "angle": "Critiques of the methods behind the popular evidence",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Author's opinion, personal anecdotes, a conversation with engineers in 1978, and cited Chernobyl death estimates from Wikipedia; no systematic analysis",
+      "main_point": "The author argues that nuclear industry safety numbers, such as core damage probabilities and Chernobyl death tolls, are overly optimistic and unreliable, so claims of nuclear safety are suspect.",
+      "concerns": "Admits no careful study; anecdotal; relies on Wikipedia; text is truncated; opinion piece in an advocacy-leaning outlet; does not compare per-energy deaths directly and concedes coal causes many deaths."
+    },
+    {
+      "title": "The Chances of Another Chernobyl Before 2050? 50%, Say Safety Specialists",
+      "url": "https://www.technologyreview.com/2015/04/17/168600/the-chances-of-another-chernobyl-before-2050-50-say-safety-specialists/",
+      "snippet": "MIT Technology Review on Wheatley and colleagues' work: averages hide tail risk. Median accident damage fell after Chernobyl, but the tail became heavier and fits a Pareto distribution; the authors call public industry data 'flawed and woefully incomplete'.",
+      "domain": "technologyreview.com",
+      "found_by": "critique of deaths per TWh nuclear safety statistics methodology: linear no-threshold, severe accident tail risk, Sovacool 2008 energy accidents economic cost, uncertainty",
+      "angle": "Critiques of the methods behind the popular evidence",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Summarizes Wheatley, Sovacool & Sornette statistical analysis of 174 nuclear accidents (1946-2014), costed in USD",
+      "main_point": "Reports a study estimating a 50% chance of a Chernobyl-scale or larger nuclear accident by 2050, while noting accident rates and median severity have declined since Three Mile Island and Chernobyl.",
+      "concerns": "Secondary reporting; extrapolates from rare dragon-king events with few data points; cost metric includes a $6M value of life; accident database built partly from press sources; article text truncated; the headline is alarmist."
+    },
+    {
+      "title": "News article",
+      "url": "https://www.sussex.ac.uk/news/article/36929-risk-of-another-chernobyl-or-fukushima-type-accident-plausible-experts-say",
+      "snippet": "University of Sussex news release on the Wheatley, Sovacool and Sornette study of nuclear accidents. Reports a roughly 50% chance of a Chernobyl-scale or larger event in the next 27 years, and argues that accident frequency fell partly by suppressing moderate-to-large events.",
+      "domain": "sussex.ac.uk",
+      "found_by": "critique of deaths per TWh nuclear safety statistics methodology: linear no-threshold, severe accident tail risk, Sovacool 2008 energy accidents economic cost, uncertainty",
+      "angle": "Critiques of the methods behind the popular evidence",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only cookie-consent text is visible; the article content is not available. The title suggests a university news piece on accident risk.",
+      "main_point": "The page content is not visible beyond a cookie banner. The URL slug suggests experts say another Chernobyl- or Fukushima-type accident is plausible.",
+      "concerns": "No substantive content to assess; any stance is inferred from the URL alone."
+    },
+    {
+      "title": "Of Disasters and Dragon Kings: A Statistical Analysis of Nuclear Power Incidents & Accidents",
+      "url": "https://arxiv.org/pdf/1504.02380",
+      "snippet": "Preprint by Wheatley, Sovacool and Sornette applying heavy-tailed (power-law / dragon-king) statistics to more than 200 nuclear incidents, with dollar costs per event including deaths valued at $6 million each. Directly relevant to the tail-risk and economic-cost questions.",
+      "domain": "arxiv.org",
+      "found_by": "critique of deaths per TWh nuclear safety statistics methodology: linear no-threshold, severe accident tail risk, Sovacool 2008 energy accidents economic cost, uncertainty",
+      "angle": "Critiques of the methods behind the popular evidence",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Preprint applying heavy-tailed statistics to 200+ nuclear incidents with dollar-cost estimates (snippet only)",
+      "main_point": "Statistical analysis of nuclear accident costs finds heavy-tailed risk, implying that rare extreme accidents remain a significant possibility.",
+      "concerns": "Preprint, not peer-reviewed in this form; only a snippet is available; cost-based metric and extrapolation of tail events are uncertain; it does not compare against other energy sources."
+    },
+    {
+      "title": "The costs of failure: A preliminary assessment of major ener",
+      "url": "https://ideas.repec.org/a/eee/enepol/v36y2008i5p1802-1820.html",
+      "snippet": "Bibliographic record for Sovacool's 2008 Energy Policy paper on the social and economic costs of major energy accidents, 1907-2007. Per the search summary, it covers 279 incidents with about $41 billion in property damage and 182,156 deaths. It is an all-energy survey, so the nuclear-only subtotal is not shown here.",
+      "domain": "repec.org",
+      "found_by": "critique of deaths per TWh nuclear safety statistics methodology: linear no-threshold, severe accident tail risk, Sovacool 2008 energy accidents economic cost, uncertainty",
+      "angle": "Critiques of the methods behind the popular evidence",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Bibliographic listing for Sovacool 2008 Energy Policy paper on costs of major energy accidents 1907-2007; no abstract or findings shown",
+      "main_point": "This is a catalog page for a paper assessing the costs of major energy accidents, but the page shows no findings on nuclear safety.",
+      "concerns": "Page contains no content from the paper, only reference lists and admin text; stance can't be determined; the underlying paper may be relevant but isn't presented."
+    },
+    {
+      "title": "EU Taxonomy review (\u00d6ko-Institut working paper)",
+      "url": "https://www.oeko.de/fileadmin/oekodoc/04-WP-EU-Taxonomy.pdf",
+      "snippet": "\u00d6ko-Institut working paper that reviews the JRC's severe-accident chapter for the EU taxonomy. Per the search summary, it finds significant shortcomings, contradictions and open issues in that analysis. Policy critique with a clear advocacy angle.",
+      "domain": "oeko.de",
+      "found_by": "critique of deaths per TWh nuclear safety statistics methodology: linear no-threshold, severe accident tail risk, Sovacool 2008 energy accidents economic cost, uncertainty",
+      "angle": "Critiques of the methods behind the popular evidence",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "advocacy",
+      "evidence_basis": "\u00d6ko-Institut working paper critiquing the JRC severe-accident chapter for the EU taxonomy (snippet only)",
+      "main_point": "Argues that the JRC's severe-accident analysis for the EU taxonomy has major shortcomings and contradictions, challenging the case that nuclear is safe enough.",
+      "concerns": "\u00d6ko-Institut is known for anti-nuclear positions; only a snippet is available; critique of a methodology rather than new safety data."
+    },
+    {
+      "title": "Understanding energy: Why are we talking about nuclear energy again?",
+      "url": "https://energyethics.st-andrews.ac.uk/blog/understanding-energy-why-are-we-talking-about-nuclear-energy-again/",
+      "snippet": "A St Andrews energy-ethics blog post that argues renewables are preferable in most ways. It frames the choice as fossil fuel air pollution versus radioactive waste from nuclear. It cites about 0.07 deaths per TWh for nuclear and 24.6 and 18.4 for coal and oil. Summary only; page not opened.",
+      "domain": "st-andrews.ac.uk",
+      "found_by": "is nuclear power safe fact check explainer Our World in Data vs critics: waste storage, tail risk, proliferation, Fukushima evacuation deaths, cost of accidents",
+      "angle": "Fact-checks and explainers mapping the debate, including non-mortality safety concerns",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Cites deaths per TWh figures (0.07 nuclear vs 24.6 coal, 18.4 oil), apparently from Our World in Data, with a figure; acknowledges estimate uncertainty",
+      "main_point": "Despite Chernobyl and Fukushima, nuclear causes far fewer deaths per unit of energy than fossil fuels, so it is much safer than them and a tolerable trade-off for climate goals.",
+      "concerns": "Academic blog post, not peer-reviewed; the data source isn't clearly cited in the text shown; text is truncated; frames nuclear as 'inherently dangerous' and waste as a long-term problem; compares mainly with fossil fuels, not renewables."
+    },
+    {
+      "title": "Nuclear energy is the safest major energy source, says University of Oxford group",
+      "url": "https://boingboing.net/2017/07/31/nuclear-energy-is-the-safest-m.html",
+      "snippet": "Boing Boing write-up of an Oxford group's finding that nuclear is the safest major energy source. The search summary says it reports OWID's estimate of about 1,600 Fukushima deaths from evacuation stress rather than radiation. That claim was not checked against the page or the original study.",
+      "domain": "boingboing.net",
+      "found_by": "is nuclear power safe fact check explainer Our World in Data vs critics: waste storage, tail risk, proliferation, Fukushima evacuation deaths, cost of accidents",
+      "angle": "Fact-checks and explainers mapping the debate, including non-mortality safety concerns",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 1,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Snippet only: a blog summary of an Oxford group's finding (via OWID); the summary was not verified against the page or the original study",
+      "main_point": "A Boing Boing post reports that an Oxford-affiliated group found nuclear to be the safest major energy source, with Fukushima deaths mostly from evacuation stress.",
+      "concerns": "Snippet only, secondhand blog summary, no methods visible, claims unchecked. The 'Oxford group' attribution and the 1,600 figure are unverified."
+    },
+    {
+      "title": "Atomic collision",
+      "url": "https://robeco.substack.com/p/atomic-collision",
+      "snippet": "Robeco Substack piece. No snippet returned. The search summary says it argues that cost has been undercut by onshore wind and solar. Not verified by opening the page.",
+      "domain": "substack.com",
+      "found_by": "is nuclear power safe fact check explainer Our World in Data vs critics: waste storage, tail risk, proliferation, Fukushima evacuation deaths, cost of accidents",
+      "angle": "Fact-checks and explainers mapping the debate, including non-mortality safety concerns",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "industry",
+      "evidence_basis": "Cites Our World in Data (March 2024) death rates: nuclear 0.03, coal 24.6, oil 18.4, gas 2.8 per TWh",
+      "main_point": "Data show nuclear has a very low death rate per TWh compared with fossil fuels, so fears based on Chernobyl and Fukushima are overstated.",
+      "concerns": "Short asset-manager newsletter note with no methods. It relies on a single secondary source (OWID). Nuclear is not compared with wind, solar or hydro. The commercial context may bias it. It also admits nuclear is less cost-competitive."
+    }
+  ],
+  "selected": [
+    {
+      "title": "Nuclear Energy",
+      "url": "https://ourworldindata.org/nuclear-energy",
+      "snippet": "No snippet returned by the search for this page.",
+      "domain": "ourworldindata.org",
+      "found_by": "Nuclear power is one of the safest sources of electricity",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Our World in Data synthesis of global energy data and death-rate-per-TWh comparisons (truncated before the chart)",
+      "main_point": "Nuclear and renewables are far safer than fossil fuels per unit of energy, so nuclear ranks among the safest electricity sources.",
+      "concerns": "Text is truncated before the death-rate data. Part of the page is generation statistics rather than safety. OWID is generally credible but not primary research."
+    },
+    {
+      "title": "The Chances of Another Chernobyl Before 2050? 50%, Say Safety Specialists",
+      "url": "https://www.technologyreview.com/2015/04/17/168600/the-chances-of-another-chernobyl-before-2050-50-say-safety-specialists/",
+      "snippet": "MIT Technology Review on Wheatley and colleagues' work: averages hide tail risk. Median accident damage fell after Chernobyl, but the tail became heavier and fits a Pareto distribution; the authors call public industry data 'flawed and woefully incomplete'.",
+      "domain": "technologyreview.com",
+      "found_by": "critique of deaths per TWh nuclear safety statistics methodology: linear no-threshold, severe accident tail risk, Sovacool 2008 energy accidents economic cost, uncertainty",
+      "angle": "Critiques of the methods behind the popular evidence",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Summarizes Wheatley, Sovacool & Sornette statistical analysis of 174 nuclear accidents (1946-2014), costed in USD",
+      "main_point": "Reports a study estimating a 50% chance of a Chernobyl-scale or larger nuclear accident by 2050, while noting accident rates and median severity have declined since Three Mile Island and Chernobyl.",
+      "concerns": "Secondary reporting; extrapolates from rare dragon-king events with few data points; cost metric includes a $6M value of life; accident database built partly from press sources; article text truncated; the headline is alarmist."
+    },
+    {
+      "title": "Comparing Nuclear Accident Risks with Those from Other Energy Sources",
+      "url": "https://oecd-nea.org/jcms/pl_14538/comparing-nuclear-accident-risks-with-those-from-other-energy-sources",
+      "snippet": "Alternate NEA project page for the same report. The search returned only the title and URL, with no body text.",
+      "domain": "oecd-nea.org",
+      "found_by": "UNSCEAR OR IAEA OR OECD NEA OR IPCC assessment nuclear power safety severe accident risk compared with other electricity sources",
+      "angle": "Expert and institutional assessments",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "OECD NEA institutional report abstract: core damage frequencies, severe accident data across energy sources, public surveys",
+      "main_point": "The report concludes nuclear plants' safety record is very good relative to other electricity sources, and that safety improved across reactor generations.",
+      "concerns": "Duplicate of document 30; the NEA may be biased toward nuclear; only the abstract is visible; severe-accident threshold limits the comparison."
+    },
+    {
+      "title": "Assessing the environmental sustainability and justice dimensions of nuclear electricity under circular economy and energy transition frameworks",
+      "url": "https://ricerca.uniparthenope.it/handle/11367/143758",
+      "snippet": "No snippet returned. The search gave only a repository handle; the record content was not retrieved.",
+      "domain": "uniparthenope.it",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_basis": "Systematic literature review of LCA and justice studies on nuclear electricity; abstract only",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "main_point": "The review finds nuclear has environmental burdens (ionizing radiation, uranium depletion, water use, material needs higher than wind) and justice concerns for mining and disposal communities, and calls for broader assessment frameworks.",
+      "concerns": "Abstract only; no quantified safety comparison; focuses on sustainability rather than direct safety such as mortality per kWh."
+    },
+    {
+      "title": "Understanding energy: Why are we talking about nuclear energy again?",
+      "url": "https://energyethics.st-andrews.ac.uk/blog/understanding-energy-why-are-we-talking-about-nuclear-energy-again/",
+      "snippet": "A St Andrews energy-ethics blog post that argues renewables are preferable in most ways. It frames the choice as fossil fuel air pollution versus radioactive waste from nuclear. It cites about 0.07 deaths per TWh for nuclear and 24.6 and 18.4 for coal and oil. Summary only; page not opened.",
+      "domain": "st-andrews.ac.uk",
+      "found_by": "is nuclear power safe fact check explainer Our World in Data vs critics: waste storage, tail risk, proliferation, Fukushima evacuation deaths, cost of accidents",
+      "angle": "Fact-checks and explainers mapping the debate, including non-mortality safety concerns",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Cites deaths per TWh figures (0.07 nuclear vs 24.6 coal, 18.4 oil), apparently from Our World in Data, with a figure; acknowledges estimate uncertainty",
+      "main_point": "Despite Chernobyl and Fukushima, nuclear causes far fewer deaths per unit of energy than fossil fuels, so it is much safer than them and a tolerable trade-off for climate goals.",
+      "concerns": "Academic blog post, not peer-reviewed; the data source isn't clearly cited in the text shown; text is truncated; frames nuclear as 'inherently dangerous' and waste as a long-term problem; compares mainly with fossil fuels, not renewables."
+    },
+    {
+      "title": "Life Cycle Greenhouse Gas Emissions of Nuclear Electricity Generation: Systematic Review and Harmonization",
+      "url": "https://www.osti.gov/biblio/1040918",
+      "snippet": "Systematic review of life cycle greenhouse gas estimates for nuclear electricity generation, harmonizing published results. Per the search summary, the review screened 274 references and found 27 reporting 99 estimates for light water reactors, with a median of 13 g CO2-eq/kWh.",
+      "domain": "osti.gov",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Systematic review and harmonization of 27 LCA studies (99 estimates) screened from 274 references; NREL, Journal of Industrial Ecology",
+      "main_point": "Harmonized life-cycle GHG emissions for nuclear power have a median of about 12 g CO2-eq/kWh, a small fraction of fossil sources and comparable to renewables.",
+      "concerns": "It covers only life-cycle GHG emissions and does not address accident or health safety directly. It is a 2012 study. It was funded by DOE, though it is a rigorous NREL study."
+    },
+    {
+      "title": "Life Cycle Assessment of Power Plants: A Systematic Review of Environmental Impacts Across Electricity Generation Technologies",
+      "url": "https://www.mdpi.com/2071-1050/18/4/1994",
+      "snippet": "No snippet returned. The search gave only this page title, which is a navigation label, so the paper's topic could not be confirmed.",
+      "domain": "mdpi.com",
+      "found_by": "systematic review life cycle assessment health and environmental risks of nuclear electricity generation compared with other sources",
+      "angle": "Systematic reviews / meta-analyses",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Systematic review of peer-reviewed LCA studies and EPDs across solar, wind, hydro, nuclear, and gas, focused on global warming potential",
+      "main_point": "The review consolidates life-cycle environmental impact ranges across power technologies, including nuclear. It stresses large variability and methodological gaps, including the lack of explicit attention to technological risk.",
+      "concerns": "It covers environmental impacts, mainly GWP, and not safety in terms of deaths or accidents. Only the abstract and introduction are visible, so nuclear-specific results are not shown. It notes that technological risk is poorly handled."
+    },
+    {
+      "title": "How Many Cancers Did Chernobyl Really Cause?\u2014Updated Version",
+      "url": "https://blog.ucs.org/post/4704112149/how-many-cancers-did-chernobyl-really-cause-updated",
+      "snippet": "Snippet not returned by the search.",
+      "domain": "ucs.org",
+      "found_by": "Chernobyl Fukushima projected cancer deaths estimates WHO UNSCEAR versus Greenpeace TORCH linear no-threshold disagreement",
+      "angle": "Strongest evidence AGAINST / contested: accident health toll and the dispute over estimates",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "evidence_basis": "Re-analysis of UNSCEAR collective dose data using the LNT model, with confidence intervals",
+      "main_point": "Chernobyl will likely cause around 53,000 excess cancers and 27,000 cancer deaths worldwide, far above the UN's 4,000 figure. This implies the worst nuclear accident was much deadlier than often claimed.",
+      "concerns": "Published by the Union of Concerned Scientists, a nuclear-critical advocacy group. Depends on the LNT model applied to very low doses, which is contested. Doesn't compare with other energy sources. Says nothing directly about nuclear power's overall safety."
+    }
+  ],
+  "excluded": {
+    "off_topic": 5,
+    "below_quality_floor": {
+      "supports": 2,
+      "opposes": 1,
+      "neutral": 2
+    },
+    "not_selected": 25
+  },
+  "report": {
+    "overall": {
+      "summary": "The claim is reasonably well supported, mainly for safety measured as deaths per unit of electricity, and especially against fossil fuels. The strongest direct evidence is weaker than it looks. Source [0] has its death-rate data truncated. Source [4] is a blog that appears to repeat OWID figures (0.07 deaths/TWh versus 24.6 for coal). Source [2] is an institutional report from a pro-nuclear-leaning body and only its abstract is visible. The best-quality source, [5], measures greenhouse gas emissions and not safety. The opposing material doesn't show that nuclear is unsafe compared with other sources. It points to low-probability, high-consequence tail risk [1], contested long-term health estimates for Chernobyl [7], and wider sustainability concerns [3]. The result depends on how 'safe' is defined. By mortality per TWh the claim holds up well. By catastrophic-tail risk, or by broader environmental and justice impacts, it is less clear. Nothing here compares nuclear with wind, solar or hydro on safety.",
+      "confidence": "moderate",
+      "leaning": "partly_supported"
+    },
+    "supporting": [
+      {
+        "point": "On deaths per TWh, which counts accidents, occupational harm and air pollution, nuclear is far lower than fossil fuels: about 0.07 versus 24.6 for coal and 18.4 for oil. The figure includes Chernobyl and Fukushima. The source acknowledges that these estimates are uncertain.",
+        "source_ids": [
+          4,
+          0
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The OECD NEA concludes that nuclear's safety record is 'very good' compared with other electricity sources. It supports this with core damage frequencies that improve from Generation I to III and with severe-accident comparisons (5 or more fatalities) across energy sources. Only the abstract is visible, and the NEA has an institutional interest in nuclear.",
+        "source_ids": [
+          2
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "OWID frames nuclear and renewables as far better than fossil fuels on local air pollution, and its page is organized around a safety comparison across energy sources. The death-rate data itself is cut off in the text provided.",
+        "source_ids": [
+          0
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Life-cycle assessment shows nuclear's greenhouse gas emissions are a fraction of fossil sources (harmonized median about 12 g CO2-eq/kWh). This is a high-quality systematic review, but it measures climate impact and not accident or health safety. It is relevant only to the broader sense of 'safe' that includes avoided fossil pollution harms.",
+        "source_ids": [
+          5
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "A statistical analysis of 174 accidents suggests a roughly 50% chance of a Chernobyl-scale or larger event by 2050. This points to heavy-tailed, catastrophic risk that average death rates may understate. The finding is extrapolated from very few extreme events, uses a cost metric that includes a $6M value of life, and is reported second-hand with an alarmist headline.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Estimates of Chernobyl's long-term toll are contested. One re-analysis using the linear no-threshold model gives about 27,000 excess cancer deaths, well above the roughly 4,000 often cited. If higher figures are right, nuclear's per-TWh death rate would be higher than the low figures suggest. The source is an advocacy group, depends on a contested low-dose model, and does not compare nuclear with other energy sources.",
+        "source_ids": [
+          7
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "A systematic review finds nuclear has higher ionizing radiation, uranium depletion, water use and material requirements than some renewables, plus justice concerns for mining and disposal communities. It also raises the risk of attacks on plants during war. These are broader sustainability and security concerns, not direct mortality comparisons, and the source is an abstract only.",
+        "source_ids": [
+          3
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Even the supportive blog describes nuclear as 'inherently dangerous', with long-lived waste and disaster potential. Its favorable comparison is mainly against fossil fuels and not against renewables.",
+        "source_ids": [
+          4
+        ],
+        "strength": "weak"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "OWID is a credible secondary synthesis, but the text is truncated before the death-rate data, so the key safety numbers can't be checked here."
+      },
+      {
+        "source_id": 1,
+        "note": "News summary of an academic analysis. The method has limits: sparse extreme-event data, a monetary cost metric and press-derived data. It is a real risk-modelling study, but the article is secondary and alarmist in framing."
+      },
+      {
+        "source_id": 2,
+        "note": "Institutional report by the OECD NEA with a likely pro-nuclear lean. Only the abstract is visible. The severe-accident threshold limits the comparison."
+      },
+      {
+        "source_id": 3,
+        "note": "Peer-reviewed literature review, but only the abstract is available. It addresses sustainability and justice, not mortality, so it is only tangential to 'safety'."
+      },
+      {
+        "source_id": 4,
+        "note": "Academic blog, not peer-reviewed. Its figures appear to come from OWID without clear citation in the visible text. It is candid about uncertainty."
+      },
+      {
+        "source_id": 5,
+        "note": "Highest methodological quality here (a harmonized systematic review of 27 LCA studies), but it covers only greenhouse gas emissions and is from 2012, so it doesn't speak to accident or health safety."
+      },
+      {
+        "source_id": 6,
+        "note": "Solid systematic review, but only the abstract and introduction are shown. It notes that LCAs handle technological risk poorly, which is itself a gap for this claim. It offers no direct evidence for or against."
+      },
+      {
+        "source_id": 7,
+        "note": "Advocacy-group analysis relying on LNT extrapolation. It is transparent about its confidence intervals but doesn't address comparative safety."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "What 'safe' means: average mortality per TWh versus tail risk of catastrophic accidents",
+        "positions": [
+          {
+            "position": "Safety is best measured by deaths per unit of energy. On that measure nuclear is comparable to the safest sources and far safer than fossil fuels, even counting Chernobyl and Fukushima.",
+            "source_ids": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "position": "Average rates can hide rare, extremely costly events. Statistical modelling suggests a substantial probability of another major accident in coming decades.",
+            "source_ids": [
+              1
+            ]
+          }
+        ],
+        "kind": "definitional",
+        "why": "Expected-value metrics and tail-risk metrics can rank the same technology differently. The sources do not offer a shared definition of safety."
+      },
+      {
+        "source_id_note": "",
+        "issue": "How many deaths Chernobyl caused",
+        "positions": [
+          {
+            "position": "Official expert-group estimates are of the order of a few thousand to under 10,000 excess cancer deaths. These are cited by the UCS source, which regards them as understated.",
+            "source_ids": [
+              7
+            ]
+          },
+          {
+            "position": "A re-analysis that includes low doses across wide populations gives about 27,000 excess cancer deaths (95% CI 12,000\u201357,000). Even the low-end figures leave nuclear's per-TWh rate small relative to coal.",
+            "source_ids": [
+              7,
+              4
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "The gap comes from whether the linear no-threshold model is applied to very low doses across millions of people. This is contested, and the sources here do not settle it."
+      },
+      {
+        "issue": "Whether nuclear's accident record is well documented",
+        "positions": [
+          {
+            "position": "The NEA presents the accident record as favorable, based on severe-accident data and core damage frequencies.",
+            "source_ids": [
+              2
+            ]
+          },
+          {
+            "position": "Independent data are scarce, because the industry compiles much of it and the IAEA has a dual promotion and regulation role. Researchers had to build their own database from press and other sources.",
+            "source_ids": [
+              1
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "Differences in data provenance and in the thresholds for counting accidents (5+ deaths versus 1 death or $50k damage) affect how the record looks."
+      },
+      {
+        "issue": "Whether the broader environmental and social profile counts toward 'safety'",
+        "positions": [
+          {
+            "position": "Low emissions and low air pollution make nuclear environmentally safe compared with fossil fuels.",
+            "source_ids": [
+              5,
+              0
+            ]
+          },
+          {
+            "position": "Radiation, uranium depletion, water use and justice impacts on mining and disposal communities complicate the picture, especially compared with renewables.",
+            "source_ids": [
+              3
+            ]
+          }
+        ],
+        "kind": "values",
+        "why": "Deciding whether these impacts belong under 'safety' or are separate sustainability questions is a value judgment about scope and comparators."
+      }
+    ],
+    "unresolved_questions": [
+      "How does nuclear compare on deaths per TWh with wind, solar and hydro, as opposed to fossil fuels? The sources here don't give that comparison.",
+      "What are the actual underlying death-rate figures and methods behind the OWID numbers, given that the page text is truncated?",
+      "How should low-probability, high-consequence events such as another Chernobyl be weighed against steady, diffuse harms from other sources?",
+      "How do newer reactor designs change the risk? The NEA suggests improvement across generations, but the visible text gives no data.",
+      "How much does the risk of attacks on plants in war zones add to the risk profile?"
+    ],
+    "what_would_change_the_picture": [
+      "Full-text, peer-reviewed death-rate-per-TWh studies with transparent methods that include renewables.",
+      "Independent validation of the probabilistic accident-frequency estimates, or evidence that the heavy-tailed extrapolation is unreliable.",
+      "Resolution of the low-dose radiation question, which would settle the Chernobyl and Fukushima toll.",
+      "A major new accident, or conversely decades without one at the many new reactors planned.",
+      "Evidence on whether wartime attacks on plants or severe accidents in newer designs change risk estimates."
+    ],
+    "limits_of_this_evidence_set": [
+      "Several sources are truncated or abstract-only ([0], [1], [2], [3], [6]), so key data and nuclear-specific results are not visible.",
+      "No source gives a direct, fully visible, primary peer-reviewed death-rate comparison across all energy sources. The mortality claim rests on an OWID-derived figure repeated by a blog [4], an OWID page truncated before its data [0], and an institutional abstract [2].",
+      "The highest-rated source [5] and the LCA review [6] address emissions and environmental impact, not safety, so they bear on the claim only indirectly.",
+      "Five other documents (2 supporting, 1 opposing, 2 neutral) were excluded for low evidence quality. This probably does not change the picture much, but the set is a filtered sample, not the whole literature.",
+      "Little visible comparison with renewables on safety, and no coverage of waste storage safety over long timescales beyond passing mentions."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Nuclear Energy",
+        "url": "https://ourworldindata.org/nuclear-energy",
+        "snippet": "No snippet returned by the search for this page.",
+        "domain": "ourworldindata.org",
+        "found_by": "Nuclear power is one of the safest sources of electricity",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 4,
+        "source_type": "reference",
+        "evidence_basis": "Our World in Data synthesis of global energy data and death-rate-per-TWh comparisons (truncated before the chart)",
+        "main_point": "Nuclear and renewables are far safer than fossil fuels per unit of energy, so nuclear ranks among the safest electricity sources.",
+        "concerns": "Text is truncated before the death-rate data. Part of the page is generation statistics rather than safety. OWID is generally credible but not primary research."
+      },
+      {
+        "title": "What are the safest and cleanest sources of energy?",
+        "url": "https://ourworldindata.org/safest-sources-of-energy",
+        "snippet": "Says fossil fuels and biomass kill many more people than nuclear and modern renewables per unit of electricity, measured as deaths per terawatt-hour (TWh). Low-carbon sources are also the safest.",
+        "domain": "ourworldindata.org",
+        "found_by": "Nuclear power is one of the safest sources of electricity",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 4,
+        "source_type": "reference",
+        "evidence_basis": "Deaths per TWh estimates covering air pollution and supply-chain accidents, with assumed Chernobyl (433) and Fukushima (2,314) death tolls, and comparisons across sources",
+        "main_point": "Nuclear has a death rate comparable to solar and wind and 97\u201399.9% lower than fossil fuels, making it among the safest electricity sources.",
+        "concerns": "Rests on assumed accident death tolls that are disputed (the low Chernobyl figure especially). Fossil fuel rates use European plants. Excludes long-term waste and proliferation risks. Single-author synthesis."
+      },
+      {
+        "title": "The deadliest form of energy: debunking misconceptions",
+        "url": "https://www.power-technology.com/features/nuclear-mortality-rate-safe-energy",
+        "snippet": "Summarizes a Forbes analysis finding nuclear had the lowest global mortality rate, with about 90 deaths per trillion kWh produced (as reported in the search summary).",
+        "domain": "power-technology.com",
+        "found_by": "Nuclear power is one of the safest sources of electricity",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "news",
+        "evidence_basis": "Cites a Forbes deathprint analysis (nuclear 90 deaths per trillion kWh), IAEA standards and WHO figures",
+        "main_point": "Nuclear has the lowest mortality rate per kWh of the energy sources analyzed, helped by strict regulation, though its rare accidents are dramatic.",
+        "concerns": "Relies on a secondary Forbes figure rather than primary data. Trade-publication feature with sponsored-content elements. Regulatory claims are somewhat promotional. Text is truncated."
+      },
+      {
+        "title": "New Data Proves Nuclear Energy Is Safer Than You Think",
+        "url": "https://sg.finance.yahoo.com/news/data-proves-nuclear-energy-safer-150000063.html",
+        "snippet": "No snippet returned; only the title is available.",
+        "domain": "yahoo.com",
+        "found_by": "Nuclear power is one of the safest sources of electricity",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": false,
+        "relevance": 2,
+        "stance": "supports",
+        "evidence_quality": 1,
+        "source_type": "news",
+        "evidence_basis": "Title only; no content available",
+        "main_point": "The title suggests data show nuclear is safer than people think, but no content is available.",
+        "concerns": "No snippet, so the claims and sources can't be assessed."
+      },
+      {
+        "title": "What\u2019s the Death Toll of Nuclear vs Other Energy Sources?",
+        "url": "https://www.engineering.com/?p=42294",
+        "snippet": "No snippet returned. The search summary cited death-per-TWh figures (coal 24.6, oil 18.4, natural gas 2.8, nuclear 0.07) from an unnamed analysis, which is not confirmed to come from this page.",
+        "domain": "engineering.com",
+        "found_by": "Nuclear power is one of the safest sources of electricity",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "news",
+        "evidence_basis": "Engineering explainer comparing deaths per 1000 TWh across sources, with accident histories (truncated before the nuclear figures)",
+        "main_point": "Compares death tolls across energy sources to test whether fear of nuclear is justified, implying it is safer than perceived.",
+        "concerns": "Sources are not clearly cited. Some figures look questionable, for example the Banqiao toll of 26,000 against the usual ~171,000, and the rooftop solar numbers. Text is truncated before the nuclear conclusion. Contains some inaccurate technical descriptions."
+      },
+      {
+        "title": "Why the Safest Form of Power Is Also the Most Feared",
+        "url": "https://www.fool.com/investing/general/2014/09/14/why-the-safest-form-of-power-is-also-the-most-fear.aspx",
+        "snippet": "No snippet returned; only the title is available.",
+        "domain": "fool.com",
+        "found_by": "Nuclear power is one of the safest sources of electricity",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "news",
+        "evidence_basis": "Cites a 2010 WHO/CDC/NAS study via a mortality-per-TWh table, plus NRC statements and accident summaries; no direct links to the study",
+        "main_point": "Nuclear has the lowest death rate per unit of electricity of the major sources, even counting Chernobyl and Fukushima, so fears of it are exaggerated.",
+        "concerns": "Investment-advice site with a promotional stock pitch; the study attribution is vague and probably garbled (the figures resemble Markandya & Wilkinson and Forbes/Shellenberger); the table has inconsistencies (e.g. the '40% less deadly than wind' claim); includes speculative claims on reactor design and Hitachi; dismisses critics as having agendas; dated 2014."
+      },
+      {
+        "title": "Death rates per unit of electricity production",
+        "url": "https://ourworldindata.org/grapher/health-effects-of-energy-production",
+        "snippet": "No snippet returned. Data page for Our World in Data's energy health-effects chart.",
+        "domain": "ourworldindata.org",
+        "found_by": "Nuclear power is one of the safest sources of electricity",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "reference",
+        "evidence_basis": "Our World in Data chart page of death rates per TWh (Markandya & Wilkinson; Sovacool et al.), but the captured text has only download and API boilerplate with no data or findings",
+        "main_point": "The page hosts a chart comparing deaths per TWh across energy sources, which in the underlying data puts nuclear among the lowest.",
+        "concerns": "The captured snippet contains no actual figures or methodology, so the stance rests on knowledge of the chart rather than the text; the underlying data is older (2016) and includes estimates and assumptions about accident deaths."
+      },
+      {
+        "title": "Death rates per unit of electricity production",
+        "url": "https://ourworldindata.org/grapher/death-rates-from-energy-production-per-twh",
+        "snippet": "No snippet returned. Data page for Our World in Data's death-rates-per-TWh chart.",
+        "domain": "ourworldindata.org",
+        "found_by": "Nuclear power is one of the safest sources of electricity",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "reference",
+        "evidence_basis": "Same OWID chart page, with only download and API instructions captured and no data shown",
+        "main_point": "The page hosts the OWID chart of death rates per TWh by energy source, where nuclear is among the safest.",
+        "concerns": "The snippet has no substantive content; this duplicates Document 6; the underlying data is dated and relies on estimates."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "Within this evidence set, the claim is well supported on the metric the sources use, which is deaths per unit of electricity. Nuclear is consistently placed alongside wind and solar and far below coal, oil, gas and biomass. The best source [1] (with [0]) is a credible synthesis, but it depends on assumed accident death tolls. The other sources are weaker, and several repeat the same underlying figures instead of confirming them independently. The claim also depends on how 'safe' is defined. The sources mostly measure deaths and say little about long-term waste, proliferation, or the tail risk of rare, severe accidents.",
+        "confidence": "moderate",
+        "leaning": "well_supported"
+      },
+      "supporting": [
+        {
+          "point": "Per unit of electricity, nuclear and modern renewables are 'vastly safer' than fossil fuels and biomass. The comparison covers air pollution and supply-chain accidents, and coal is by far the worst. This is the strongest source in the set.",
+          "source_ids": [
+            1
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "The OWID data comparison is built on deaths per TWh and includes the Chernobyl and Fukushima accidents. The nuclear energy page frames its safety record against other sources in the same way. The chart pages [6][7] contain no captured data, so they add little beyond confirming the dataset exists.",
+          "source_ids": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Several independent-looking secondary sources report nuclear at about 90 deaths per trillion kWh, the lowest of the sources they compare. Coal is about 170,000, gas about 4,000, hydro about 1,400, rooftop solar about 440 and wind about 150. These figures include Chernobyl and Fukushima, so routine operation would look even safer. The sources are low quality and probably trace back to the same few underlying studies, so they are not truly independent confirmation.",
+          "source_ids": [
+            2,
+            5,
+            4
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Accident narratives support the idea that nuclear risk is rare but highly visible. Three Mile Island had no detectable health effects. Chernobyl and Fukushima involved identifiable design or siting failures: a flawed reactor with untrained staff, and a tsunami flooding the cooling systems. Industry-wide responses followed, including more than 200 IAEA safety standards. The regulatory claims here are partly promotional.",
+          "source_ids": [
+            2,
+            4,
+            5
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "The favourable ranking depends on assumed accident death tolls (433 for Chernobyl, 2,314 for Fukushima). The low Chernobyl figure in particular is disputed. Higher estimates would raise nuclear's death rate and narrow its lead over wind and solar.",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The metric captures deaths from air pollution and accidents only. Long-term waste and proliferation risks fall outside it, as does the possibility that rare, severe accidents carry costs beyond mortality. One source says nuclear risk is 'extremes': few accidents but dramatic consequences. Fukushima also led countries to take plants offline over safety concerns, and the sources note that public fear is persistent.",
+          "source_ids": [
+            1,
+            2,
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The quantitative tables have visible weaknesses. The Motley Fool piece has a garbled study attribution and internal inconsistencies, such as the '40% less deadly than wind' claim, and it is a promotional investment pitch. The engineering.com piece has questionable figures such as the Banqiao toll. This lowers confidence in the secondary numbers, though not in the overall direction.",
+          "source_ids": [
+            5,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The comparison favours nuclear partly because fossil estimates use European plants, which probably understates fossil harm. That cuts in nuclear's favour, but the data are also uncertain. Wind and solar are close to nuclear in the tables, so 'one of the safest' is better supported than 'the safest'.",
+          "source_ids": [
+            1,
+            5
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "OWID synthesis, credible but not primary research. Text is truncated before the death-rate data, and much of it concerns generation statistics rather than safety."
+        },
+        {
+          "source_id": 1,
+          "note": "Best source here. It is a transparent synthesis with explicit assumptions, but single-author, and its accident tolls are disputed and it excludes waste and proliferation."
+        },
+        {
+          "source_id": 2,
+          "note": "Trade-publication feature with sponsored elements. It relies on a secondary Forbes figure and its regulatory claims are somewhat promotional."
+        },
+        {
+          "source_id": 3,
+          "note": "Title only, no content. It cannot be weighed and is given no weight."
+        },
+        {
+          "source_id": 4,
+          "note": "Engineering explainer with unclear sourcing and some questionable figures. Truncated before its conclusion."
+        },
+        {
+          "source_id": 5,
+          "note": "Investment-advice site from 2014 with a stock pitch. The study attribution is vague and the table is inconsistent. Useful mainly as an echo of the figures in [2]."
+        },
+        {
+          "source_id": 6,
+          "note": "OWID chart page with only download and API boilerplate captured. Stance rests on knowledge of the chart, not the text, so it adds nothing here."
+        },
+        {
+          "source_id": 7,
+          "note": "Duplicate of [6] with no substantive content."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "How many deaths to attribute to Chernobyl and Fukushima",
+          "positions": [
+            {
+              "position": "Use relatively low assumed tolls (433 and 2,314), which keep nuclear's rate very low.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "position": "Use figures from other tables that count only a few dozen direct deaths. Those summaries are vaguer and their attribution is unclear.",
+              "source_ids": [
+                5,
+                2
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "Estimates of deaths from radiation depend on the exposure model, which is uncertain. Different choices move the nuclear rate, though probably not enough to lift it above coal or gas."
+        },
+        {
+          "issue": "Whether 'safe' means deaths per TWh or a broader risk concept",
+          "positions": [
+            {
+              "position": "Safety is best measured by deaths per unit of electricity, where nuclear ranks among the lowest.",
+              "source_ids": [
+                1,
+                2,
+                5
+              ]
+            },
+            {
+              "position": "Rare, severe accidents stand out in public consciousness, and public fear persists. This implies risk perception and tail risk matter beyond average mortality.",
+              "source_ids": [
+                2,
+                4,
+                0
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "The claim is true on average-mortality terms. Whether it holds depends on whether low-probability, high-consequence events and non-mortality harms are weighed more heavily."
+        },
+        {
+          "issue": "Whether nuclear is the safest or just among the safest",
+          "positions": [
+            {
+              "position": "Nuclear has the lowest mortality rate of the sources compared.",
+              "source_ids": [
+                2,
+                5
+              ]
+            },
+            {
+              "position": "Nuclear and modern renewables are grouped together as vastly safer than fossil fuels, with no single winner.",
+              "source_ids": [
+                1
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "Differences among nuclear, wind and solar are small relative to uncertainty in the underlying estimates, so rankings vary by dataset."
+        }
+      ],
+      "unresolved_questions": [
+        "What do the actual OWID death-rate figures show? The captured text for [0], [6] and [7] omits them.",
+        "How sensitive is nuclear's rank to higher Chernobyl and Fukushima death estimates?",
+        "How should long-term waste and proliferation risk be weighed against mortality?",
+        "Do the death rates hold for newer reactor designs and for countries with weaker regulation?",
+        "What does the article [3] titled 'New Data Proves Nuclear Energy Is Safer Than You Think' actually contain?"
+      ],
+      "what_would_change_the_picture": [
+        "Credible estimates putting Chernobyl or Fukushima deaths far above the assumed values, enough to erase nuclear's lead over wind and solar.",
+        "Quantified costs for waste storage, decommissioning or proliferation, if they could be put on the same footing as deaths per TWh.",
+        "Primary data showing that recent operating reactors or new builds perform worse than the historical record.",
+        "Full access to the primary studies behind the secondary tables, to confirm the numbers and their independence."
+      ],
+      "limits_of_this_evidence_set": [
+        "Only one source [1] contains substantive, well-documented evidence, and it is a synthesis rather than primary research. [0] has the right frame but its data are truncated.",
+        "Several of the death-rate figures in [2], [4] and [5] appear to derive from the same few underlying studies, so agreement among them is not independent corroboration.",
+        "[3], [6] and [7] contain no usable content.",
+        "All sources lean supportive, and none argues that nuclear is unsafe. The evidence set therefore lacks a strong critical voice, and weaknesses are inferred from the sources' own caveats.",
+        "Long-term waste, proliferation, cost, and catastrophic tail risks are barely covered."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "By the most common metric, deaths per unit of electricity generated (including accidents and air pollution), nuclear is among the safest sources. Estimates are typically on the order of a few hundredths of a death per terawatt-hour, similar to wind and solar and far below coal, oil and gas. The claim is well supported on that measure. The picture is less tidy on tail risk, on how safety is defined, and on non-fatality harms such as long-term waste, proliferation and displacement. These concerns are mostly about different things than the headline death-rate comparison. The figures come from my general knowledge, not from sources checked here.",
+        "confidence": "moderate",
+        "leaning": "well_supported"
+      },
+      "supporting": [
+        {
+          "point": "Comparative death-rate analyses (for example, those popularized by Our World in Data, drawing on work by Markandya and Wilkinson and by Sovacool) put nuclear at roughly 0.03 deaths per TWh. Coal is about 25 or more, oil about 18, and gas about 3. Wind, solar and hydro are also low, though hydro is skewed by rare dam failures.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Most of the harm from fossil fuels comes from routine air pollution, which kills millions of people a year. Nuclear has almost no operational emissions, so displacing fossil generation avoids many deaths.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Operating record: Three Mile Island caused no identified radiation deaths. Fukushima's radiation produced no clearly attributable acute deaths, though the evacuation was linked to many deaths. Chernobyl is the main case with large casualties: about 30 acute deaths, plus a disputed number of eventual cancer deaths, with estimates from the low thousands to tens of thousands.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Lifecycle analyses of occupational and mining risks keep nuclear low because of the very high energy density of the fuel. This means small fuel volumes and few workers per unit of energy.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Tail risk: nuclear accidents are rare but can be severe and costly, with large evacuation zones, long-term land loss and psychological harm. Per-TWh averages can understate how the public weighs low-probability, high-consequence events.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Radiation health effects are uncertain at low doses. Under the linear no-threshold model, Chernobyl and Fukushima casualty estimates could be much higher than direct counts suggest. Critics such as Greenpeace and some epidemiological groups cite higher Chernobyl figures.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Long-lived waste, decommissioning, and proliferation or security risks are not captured in death-per-TWh metrics. Waste is well contained in practice, but permanent repositories exist in few countries.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "The safe record depends on regulation, safety culture and competent operation. Safety may not transfer evenly to new builds or to countries with weaker oversight. Older Soviet-era designs show this risk.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "How many deaths Chernobyl and similar accidents will ultimately cause",
+          "positions": [
+            {
+              "position": "Low estimates, such as a few thousand eventual deaths or fewer, support a very low per-TWh rate.",
+              "source_ids": []
+            },
+            {
+              "position": "Higher estimates, in the tens of thousands or more, would raise nuclear's rate but probably leave it well below coal and oil.",
+              "source_ids": []
+            }
+          ],
+          "kind": "empirical",
+          "why": "Low-dose radiation risk is hard to measure, and the choice between a threshold model and linear no-threshold changes the projected cancer toll."
+        },
+        {
+          "issue": "Whether deaths per TWh is the right definition of safety",
+          "positions": [
+            {
+              "position": "Deaths per unit of energy is the fairest comparable metric across sources.",
+              "source_ids": []
+            },
+            {
+              "position": "Safety should also account for catastrophic tail risk, waste stewardship, proliferation and land contamination.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "The two views weigh different harms and have different attitudes to risk. Many people dislike involuntary, dreaded, low-probability risks more than the statistics alone would suggest."
+        },
+        {
+          "issue": "How to weigh dread and catastrophic risk against statistically smaller everyday harms",
+          "positions": [
+            {
+              "position": "Policy should follow expected harm, which favors nuclear over fossil fuels.",
+              "source_ids": []
+            },
+            {
+              "position": "Society may reasonably give extra weight to rare catastrophes and to long-term intergenerational burdens.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "This is a disagreement about values and risk preferences, not about the data."
+        }
+      ],
+      "unresolved_questions": [
+        "How well will the historical safety record carry over to new reactor designs, new operators and new countries?",
+        "What is the right long-run accounting for waste and decommissioning risk?",
+        "What is the true low-dose radiation risk, and how much does it change accident death estimates?",
+        "How should the comparison treat wars or attacks on nuclear plants, such as those in Ukraine?"
+      ],
+      "what_would_change_the_picture": [
+        "A major accident at a modern Western-regulated plant with significant off-site health effects.",
+        "Strong evidence that low-dose radiation is much more harmful than current models assume.",
+        "Evidence of serious failures in long-term waste containment.",
+        "A rise in security or proliferation incidents tied to civilian nuclear programs."
+      ],
+      "limits_of_this_evidence_set": [
+        "No sources were consulted. Everything here comes from my general knowledge, so the figures are approximate and should be checked against the primary studies.",
+        "Death-rate comparisons depend on the studies chosen, on system boundaries, and on assumptions about accident tolls.",
+        "The analysis covers mainly mortality, not morbidity, environmental or economic harms.",
+        "My knowledge may not include the newest data or events."
+      ]
+    }
+  },
+  "seconds": 143.7
+}

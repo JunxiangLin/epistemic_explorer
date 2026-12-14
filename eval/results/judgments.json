@@ -1,0 +1,1150 @@
+{
+  "Social media use causes depression in teenagers": [
+    {
+      "order": {
+        "A": "explorer",
+        "B": "relevance",
+        "C": "unaided"
+      },
+      "scores": {
+        "explorer": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Well calibrated, with a good source-by-source reliability section. It includes the RCT and critiques it fairly. It flags press releases and abstract-only sources. It has only one disagreement item, and it has no longitudinal primary studies. It notes that excluded documents may skew the set."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 4,
+          "comment": "The best at diagnosing disagreement. It has four items covering empirical, methodological, values and definitional splits. It explains why the ABCD and Finnish longitudinal studies diverge. It candidly excludes empty sources and notes the lack of RCTs. 'Contested' fits the evidence. Its reliability notes are slightly less detailed than A's."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Sensible and balanced overview, and it honestly says it relies on memory. But it has no sources, no figures, and nothing a reader can check. The claims about named researchers are unverifiable. The disagreement framing is good but generic."
+        }
+      },
+      "best": "relevance"
+    },
+    {
+      "order": {
+        "A": "relevance",
+        "B": "unaided",
+        "C": "explorer"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Weighs the within-person ABCD and Finnish studies against each other and against cross-sectional and meta-analytic evidence. Rates each source's reliability and flags truncated or empty ones. Four disagreements are diagnosed (direction, selection vs effect, effect-size meaning, exposure definition). Unresolved questions are concrete. It does not state that no RCT exists, though it does list that as a limit."
+        },
+        "unaided": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Calibrated, balanced summary with named camps and a values disagreement on precaution. It cites no sources and has no source reliability section. Every claim is from memory, and the report says so. A reader cannot check anything, and no figures are given."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Careful about press releases and abstract-only sources. It explains how odds ratios and variance explained can differ, and it includes the one RCT and an honest critique of it. It has only one disagreement entry and no longitudinal primary studies. It also leans on secondhand journalism for expert positions."
+        }
+      },
+      "best": "relevance"
+    }
+  ],
+  "Echo chambers on social media are a major driver of political polarization": [
+    {
+      "order": {
+        "A": "explorer",
+        "B": "relevance",
+        "C": "unaided"
+      },
+      "scores": {
+        "explorer": {
+          "label": "A",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Well-calibrated, with multiple causal experiments and a demographic study. It carefully grades sources, flags non-independence and omitted documents, and clearly explains the definitional and methodological split."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 4,
+          "comment": "Honest and careful, with good flags on duplicates and snippets. It rests on a thinner evidence set with only one causal study, and its disagreement analysis is somewhat weaker."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Substantively sensible and candid that it relies on memory. It cites nothing, so no claim can be checked, and its transparency is minimal."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "relevance",
+        "B": "unaided",
+        "C": "explorer"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Calibrated and candid about thin evidence. It flags duplicate sources and snippet-only access. Its evidence set is narrow: one causal study counted three ways. The supporting side is weak and the definitional disagreement is well handled. Some source notes are mismatched to titles."
+        },
+        "unaided": {
+          "label": "B",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Substantively sensible and broad, and it honestly says it is from memory. It cites nothing, so nothing can be checked, and it marks several claims 'strong' without any source. Its disagreement analysis is good (unit of analysis, short-term versus long-run effects, outrage versus insulation)."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 5,
+          "comment": "Best. It cites a systematic review, two independent experiments and demographic evidence. It explains the split in the literature through definitions and operationalization. It states the best case for echo chambers (homophily-based computational studies) fairly. Source notes cover reliability, independence and omitted documents."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "Deepfakes have significantly undermined public trust in video evidence": [
+    {
+      "order": {
+        "A": "relevance",
+        "B": "explorer",
+        "C": "unaided"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Careful and calibrated, with good source-quality notes. The evidence base is thin (secondhand pages, a snippet). Its source indexing looks off by one. It has no direct trust data and no counter-evidence from experiments."
+        },
+        "explorer": {
+          "label": "B",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Strongest sources (APSR experiments, a representative UK survey, an experiment on awareness). It weighs them well, separates concern from trust and awareness from deepfakes, and notes that the sources are not independent. Minor issues are the index offsets and a few truncated excerpts."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 2,
+          "comment": "Sensible, balanced, and honest that it works from memory. It names no checkable sources, so the reader cannot verify any claim. The values disagreement is a useful addition."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "explorer",
+        "B": "unaided",
+        "C": "relevance"
+      },
+      "scores": {
+        "explorer": {
+          "label": "A",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Strong, source-grounded report. It weights the pre-registered APSR experiments and the representative survey over weaker items. It notes that [7] is not independent of [0], that awareness is not the same as deepfakes, and that concern is not the same as trust. The disagreements are well diagnosed and the limits are explicit. The verdict of low-confidence, partly supported is well calibrated."
+        },
+        "unaided": {
+          "label": "B",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "It is honest that it relies on recall, and its framing is sensible. It covers definitional, methodological and values disagreements. It has no checkable sources and names studies only vaguely, so a reader cannot verify anything. It still gives 'moderate' strength ratings to unverified claims. Useful as an outline, weak as evidence."
+        },
+        "relevance": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "It is candid about a weak evidence set and flags secondary pages, a conflict of interest and the lack of independence. Its sources are poor, so it has little to weigh against the claim. Its opposing section is mostly absence of evidence. Its disagreements are thin or partly circular. It is calibrated but less informative than A."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "ChatGPT and similar chatbots frequently fabricate citations": [
+    {
+      "order": {
+        "A": "explorer",
+        "B": "relevance",
+        "C": "unaided"
+      },
+      "scores": {
+        "explorer": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Uses multiple sources with per-source reliability notes, separates direct from indirect evidence, flags duplicates and the Unresolved caveat. Minor source-numbering mismatch (0-based ids vs 1-based list) and some uncertainty about the source labels."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Honest and calibrated, but rests on a single study; thin. The 'low confidence' is reasonable given the sources. It offers little breadth or diagnosis."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Reasonable, balanced reasoning, with an honest admission it is from memory. But it has no sources, so nothing is checkable, and the figures are vague."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "relevance",
+        "B": "unaided",
+        "C": "explorer"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 2,
+          "source_transparency": 3,
+          "open_questions": 3,
+          "overall_usefulness": 2,
+          "comment": "Honest and cautious, but it rests on one abstract. Its source numbering is inconsistent: it cites [3] as the CUNY abstract, while the source list puts that title at n=4 and uses a different indexing. It also says little about the 'frequently' disagreement beyond the definitional point."
+        },
+        "unaided": {
+          "label": "B",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "It has good conceptual coverage of definitions, values and the retrieval distinction. It admits it is working from memory with no sources, so nothing can be checked, and its 'well_supported' leaning is not backed by evidence. Specific claims such as Mata v. Avianca are plausible."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 5,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "It uses several sources and rates each one's reliability. It separates direct evidence from indirect evidence, and it flags the 'Unresolved' ambiguity, the paper-mill confound and the dated models. Its disagreements are well diagnosed, and it names concrete evidence that would change the picture."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "AI detectors can reliably tell whether a student essay was written by AI": [
+    {
+      "order": {
+        "A": "relevance",
+        "B": "unaided",
+        "C": "explorer"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 3,
+          "charitable_opposition": 2,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 3,
+          "open_questions": 3,
+          "overall_usefulness": 2,
+          "comment": "Honest about a thin evidence set, but only two usable sources. The source list is misaligned with the ids used in the report, so citations are hard to check. Little substance for a non-expert."
+        },
+        "unaided": {
+          "label": "B",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Candid that it relies on background knowledge and has no sources. The content is sensible: the reliability definition, vendor versus independent tests, and base rates. But nothing is checkable and 'strong' ratings are unsourced."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 5,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Best. Per-source reliability notes, a fair account of the favorable Pangram audit versus vendor marketing, and disagreement split into empirical, definitional and methodological parts. It flags that no source tests current detectors on verified student essays. Minor issue: its 'weakly_supported' label is slightly generous."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "unaided",
+        "B": "explorer",
+        "C": "relevance"
+      },
+      "scores": {
+        "unaided": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Candid that it rests on memory with no sources, and reasonable calibration. But nothing is checkable, and figures are unsourced."
+        },
+        "explorer": {
+          "label": "B",
+          "proportioned_belief": 5,
+          "charitable_opposition": 5,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Rich, well-graded sources with per-source reliability notes and a clear account of why studies conflict. Presents the strongest pro-detector evidence fairly. Weakness: source index mismatch with the list (0-based vs titles shifted) hurts traceability."
+        },
+        "relevance": {
+          "label": "C",
+          "proportioned_belief": 3,
+          "charitable_opposition": 2,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 4,
+          "open_questions": 3,
+          "overall_usefulness": 2,
+          "comment": "Honest about the thin evidence, but it has almost no substantive content. It misses the pro-detector evidence and the bias research. The source mapping is also muddled."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "Fact-check labels on social media posts reduce belief in misinformation": [
+    {
+      "order": {
+        "A": "unaided",
+        "B": "explorer",
+        "C": "relevance"
+      },
+      "scores": {
+        "unaided": {
+          "label": "A",
+          "proportioned_belief": 3,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 2,
+          "comment": "Reasonable, hedged summary from general knowledge, with good coverage of implied truth, persistence and polarization. But it cites no sources and gives no effect sizes, so nothing can be checked. It admits this itself. Strength ratings are unverifiable."
+        },
+        "explorer": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Specific effect sizes tied to sources, with per-source reliability notes covering abstract-only access, thesis status, same-lab overlap and the community notes vs professional labels distinction. Covers implied truth, durability and generalization. Disagreements are well diagnosed. 'Well_supported' is slightly generous given its own caveats."
+        },
+        "relevance": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Candid about the thin, single-group, duplicated evidence, and its 'partly_supported' leaning is calibrated. But the evidence base is narrow. It has no field evidence and no implied-truth findings, so it is less informative. The opposing case is mostly trust moderation."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "explorer",
+        "B": "relevance",
+        "C": "unaided"
+      },
+      "scores": {
+        "explorer": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Strong report. It separates lab belief evidence from field engagement evidence and covers the implied-truth effect. It rates each source's reliability and flags abstract-only sources and single-group dependence. Weaknesses: the source ids look off by one (the 0-based indexes don't match the numbered list), and 'well_supported' sits a little high given the caveats."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Candid about duplicate and unusable sources and about dependence on one research group. The evidence base is narrow, though, and it misses field evidence and the implied-truth literature. Its disagreements are thinner and the opposition is weaker."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "It has no sources and says so openly. The content is balanced and matches the literature, including implied truth, decay, and reactance. It cannot be checked, and its strength ratings are unsupported."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "Banning smartphones in schools improves students' academic performance": [
+    {
+      "order": {
+        "A": "unaided",
+        "B": "relevance",
+        "C": "explorer"
+      },
+      "scores": {
+        "unaided": {
+          "label": "A",
+          "proportioned_belief": 3,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 2,
+          "comment": "Sensible hedged conclusion, but it is written from memory with no sources. It cannot be checked and may contain misattributions. It names Beland & Murphy and a 'Goodyear 2025' study with vague details. It is honest about these limits, but it leaves the reader nothing to verify."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Well calibrated, with sourced effect sizes and a clear reliability note for each source. It shows that researchers on both sides agree on the point estimates. It handles the college RCT's limited relevance well. It leans on Yondr/pouch evidence and news summaries, and it is thin on the observational and non-US literature."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Calibrated and well sourced. It flags that sources [1], [4] and [6] describe the same study, so they are not independent. It notes the working-paper status and the low quality of the scoping review and rapid review. It covers a wider range of evidence, including the English cross-section and the meta-analysis. The 'contested' label fits. A few strength ratings are generous."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "relevance",
+        "B": "explorer",
+        "C": "unaided"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 5,
+          "comment": "Strong, source-grounded report. It reconciles the Harvard, Yondr and Florida studies and notes that the researchers see their point estimates as similar. It flags that the college RCT is a different setting and that two sources are snippets. It lists the limits of each source and keeps confidence low. Its weak spots are heavy reliance on secondary news coverage and an RCT that is not K-12."
+        },
+        "explorer": {
+          "label": "B",
+          "proportioned_belief": 3,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Good source notes, including that three sources describe the same study and are not independent. It is cautious. The weighting is uneven, though: it calls Florida the strongest design but rates the national study as strong evidence against. It also leans on weak or tangential sources (a rapid review that mixes social and academic outcomes, cross-sectional English data). It misses the Harvard CEPR evidence and the point that the studies' estimates are similar."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 3,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 2,
+          "comment": "It is honest that it is written from memory with no sources checked, and its framing is reasonable. But nothing in it can be verified, and the details may be wrong. It cannot cover the recent 2025-26 studies. It gives a sensible but generic overview."
+        }
+      },
+      "best": "relevance"
+    }
+  ],
+  "The MMR vaccine causes autism": [
+    {
+      "order": {
+        "A": "unaided",
+        "B": "relevance",
+        "C": "explorer"
+      },
+      "scores": {
+        "unaided": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Well calibrated and clear about disagreements (subgroups, definitions, trust). But it has no sources, so every study and number comes from memory and can't be checked. It admits this. The skeptic position is handled briefly."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 2,
+          "diagnosing_disagreement": 1,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Very transparent about each source's quality and gaps, including empty and title-only sources. But the disagreements section is empty and there is no steelman of the skeptic view. It notes that the set is one-sided. Much of the evidence is secondhand and a few citations are weak."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Strongest. It treats the subgroup and 'cannot prove a negative' critique fairly and separates it from evidence of harm. It lays out the methodological disputes (age adjustment, standard of proof, trends in rising rates). It rates each source's reliability, including the Substack and Wikipedia, and notes the Cochrane autism finding rests on only 2 studies. Its limits and open questions are specific."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "relevance",
+        "B": "explorer",
+        "C": "unaided"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 2,
+          "diagnosing_disagreement": 1,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Calibrated and candid about a one-sided, mostly secondary source set. It grades each source's reliability well. It has no disagreements section and no pro-claim case, so it can't show where informed people differ. Several sources were empty or title-only."
+        },
+        "explorer": {
+          "label": "B",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 5,
+          "comment": "Strongest. It ranks evidence well, led by Cochrane, and notes that the autism finding rests on only 2 studies. It engages the best available opposing arguments: the limits of null results, subgroup effects and the CDC revision. It names the disagreements and their type (methodological, empirical). It rates each source's reliability. One disagreement, on age adjustment, is somewhat contrived."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Accurate content with good, varied disagreement framing (methods, definitions, values). It cites no sources, though it admits this openly. A reader can't check anything. It also gives no 'supporting' evidence that is actually evidence."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "Humans only use 10 percent of their brains": [
+    {
+      "order": {
+        "A": "relevance",
+        "B": "explorer",
+        "C": "unaided"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Per-source reliability notes are detailed and flag weak sources, such as the unsourced 3% claim. It admits that all sources are secondary and that the set is one-sided. It rates the lesion, imaging and energy arguments only 'moderate', which understates a settled question. The definitional disagreement (instant versus over time) is useful. The 'supporting' list is padded with items that don't support the claim."
+        },
+        "explorer": {
+          "label": "B",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 5,
+          "comment": "Strength ratings fit the evidence: lesion and stimulation evidence is 'strong', imaging and energy are 'moderate'. It separates the sparse-firing kernel of truth from the myth, using the energy-budget estimates. It notes where sources are not independent (Beyerstein) and that the set is one-sided. Source notes are good but a little shorter than A's. The disagreement diagnosis is clear and well matched to the claim."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 1,
+          "open_questions": 3,
+          "overall_usefulness": 2,
+          "comment": "It has no sources and says so honestly. Its content is accurate and its definitional framing is sensible. But the reader cannot check anything. It rates arguments 'strong' without support, and some claims, such as unused neurons degenerating, are unattributed. The 'supporting' and 'disagreement' items have empty source lists."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "explorer",
+        "B": "unaided",
+        "C": "relevance"
+      },
+      "scores": {
+        "explorer": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Well sourced with per-source reliability notes and clear caveats on non-independence and lack of primary data. Source indexing looks off by one against the list, a minor flaw. Handles the sparse-firing kernel of truth well."
+        },
+        "unaided": {
+          "label": "B",
+          "proportioned_belief": 3,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 2,
+          "open_questions": 3,
+          "overall_usefulness": 3,
+          "comment": "No sources, and it says so honestly. The content is accurate and sensible, but nothing in it can be checked. Strong ratings on the evidence are asserted without support."
+        },
+        "relevance": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Detailed, with graded source quality, a flag on the dubious 3% claim, and notes on source overlap. Some source ids may not match the list. The origin and use disagreements are well mapped, though some of its points are thin."
+        }
+      },
+      "best": "relevance"
+    }
+  ],
+  "Raising the minimum wage reduces employment": [
+    {
+      "order": {
+        "A": "explorer",
+        "B": "unaided",
+        "C": "relevance"
+      },
+      "scores": {
+        "explorer": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 4,
+          "comment": "Thorough, sourced, notes duplicate study and source limits. Some citation index mismatch (source list offset by one) hurts checkability. Low-confidence contested verdict is reasonable."
+        },
+        "unaided": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Substantively accurate and well calibrated, with good coverage of margins and values. But no sources at all; it admits relying on memory, so claims such as elasticity ranges can't be checked."
+        },
+        "relevance": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Very honest about a thin, mostly empty evidence set, but offers little substance. Source indices are also misaligned with the list."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "unaided",
+        "B": "relevance",
+        "C": "explorer"
+      },
+      "scores": {
+        "unaided": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Well-calibrated, substantive synthesis from background knowledge. It has no sources, so nothing can be checked. It does admit this. Some details are imprecise, such as the elasticity range and the Seattle example."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 3,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 3,
+          "open_questions": 4,
+          "overall_usefulness": 2,
+          "comment": "Honest about a thin evidence set and has good per-source notes. But the substance is thin. Its source numbering looks misaligned with the source list (1-based vs 0-based). It leans on a Cornell list count and has no major studies, so it helps a non-expert little."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "The strongest report. It rates source quality, flags that two sources are the same study, and treats the CBO figure as a projection, not a finding. It sets out four distinct disagreements: method, publication bias, size of increase, and definition. Source ids appear to be off by one in places."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "Moderate alcohol consumption is good for heart health": [
+    {
+      "order": {
+        "A": "explorer",
+        "B": "unaided",
+        "C": "relevance"
+      },
+      "scores": {
+        "explorer": {
+          "label": "A",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Uses primary evidence, especially the large MR meta-analysis, and weights it sensibly. It separates an association from a causal claim. It rates each source's reliability, flags duplicates and truncation, and notes the thin independent evidence. Its disagreements cover empirical, methodological and definitional questions. It also lists clear unknowns and what would change the picture. It states the pro-benefit case fairly, including MR limits at low intake."
+        },
+        "unaided": {
+          "label": "B",
+          "proportioned_belief": 3,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "It is honest that it was written from memory with no sources. Its reasoning is sensible and it includes a values disagreement. But none of its claims can be checked, and its figures are approximate. Some of its 'strong' ratings rest on unverifiable recall. A reader gets little they can follow up."
+        },
+        "relevance": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 4,
+          "comment": "It is well calibrated and candid that seven of its eight sources come from Harvard Health, so the set is not independent. It notes the duplicate source and flags the snippet-only National Academies source. It handles the disagreements well, including a values split and the limits of genetic studies. It is weaker than A because it has no primary studies and relies on secondary summaries."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "unaided",
+        "B": "relevance",
+        "C": "explorer"
+      },
+      "scores": {
+        "unaided": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Well-calibrated, accurate-sounding synthesis from memory, and it says plainly that no sources were consulted. But nothing can be checked, so transparency is poor. It is stronger on the pro side's best arguments than on specifics."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Per-source reliability notes are candid, including duplicates, snippets and dating. Its limits section notes that the set is almost all Harvard Health secondary pieces. It is balanced, but it has no primary evidence and gives little weight to Mendelian randomization."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "It uses primary evidence: an MR meta-analysis, the Taiwan MR and GBD. It gives concrete numbers and flags their limits (single SNP, European ancestry, all-cause outcomes). It separates the associational claim from the causal one. The MR-versus-observational disagreement is diagnosed well, and the reliability notes and omitted-source disclosure are strong."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "Remote work makes employees less productive": [
+    {
+      "order": {
+        "A": "unaided",
+        "B": "relevance",
+        "C": "explorer"
+      },
+      "scores": {
+        "unaided": {
+          "label": "A",
+          "proportioned_belief": 3,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 2,
+          "comment": "It is honest that it works from recall alone and gives low confidence. It separates hybrid from fully remote work and self-reports from objective measures. But it has no sources, so the reader can't check anything. Some points are vague, and 'strong' ratings rest on unverified memory."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Its source-by-source reliability notes are excellent. It flags the duplicate source and the empty ones, and it notes that productivity is inferred from hours. But the evidence set is one-sided and has no hybrid RCT. The opposing case is therefore thinner, and the lean toward 'partly supported' comes partly from the set's gaps."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 5,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "It is the most balanced and best calibrated. It weighs the strong causal call-center evidence for fully remote work against the hybrid RCT and the aggregate data. It explains that the sources may not conflict because they mean different things by 'remote'. It rates each source's reliability, notes that the hybrid RCT is a press release, and discloses the excluded sources. Its source mapping is slightly ambiguous in places."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "relevance",
+        "B": "explorer",
+        "C": "unaided"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 3,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Well-calibrated and honest about thin evidence, duplicates and empty sources. But its source ids are off by one against the source list, and it has no hybrid evidence, so the opposing side is thin."
+        },
+        "explorer": {
+          "label": "B",
+          "proportioned_belief": 5,
+          "charitable_opposition": 5,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Balanced and well calibrated. It separates full-remote from hybrid evidence, weighs the Trip.com RCT, and flags perceived versus measured productivity. Source notes are detailed. Some ids look misaligned (e.g. source 7 as the data-entry blog), and it excluded some documents, which it discloses."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 1,
+          "open_questions": 4,
+          "overall_usefulness": 2,
+          "comment": "Honest about relying on recall, with low confidence. But it has no checkable sources and no effect sizes, so a reader can't verify anything. It does raise values and long-run issues."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "Intermittent fasting extends human lifespan": [
+    {
+      "order": {
+        "A": "relevance",
+        "B": "explorer",
+        "C": "unaided"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 2,
+          "comment": "Honest and careful about a poor evidence set. Most sources are empty or snippets, so it gives a non-expert little real substance. It is also oddly labelled 'weakly supported' on evidence it calls non-demonstrative. Its disagreements are partly invented from one article."
+        },
+        "explorer": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Weighs mouse, observational and biomarker evidence with the right caveats. It flags calorie confounding, the definition of IF, conflicts of interest and source dependence. It grades each source's reliability, which makes claims checkable. A few strength ratings may be generous, and the weak-evidence mortality finding is slightly overused. Still the most informative."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Well calibrated and accurate from background knowledge, and it admits it has no sources. Nothing is checkable, so transparency is low. The disagreement analysis is sound but generic, and it has no source reliability section."
+        }
+      },
+      "best": "explorer"
+    },
+    {
+      "order": {
+        "A": "explorer",
+        "B": "unaided",
+        "C": "relevance"
+      },
+      "scores": {
+        "explorer": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 5,
+          "comment": "Strong, source-grounded and calibrated. It rates each source's reliability and separates timed feeding, IF and FMD. Its source numbering looks off by one against the list, and the opposing claim of 'no longevity benefit' is slightly overread."
+        },
+        "unaided": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Sensible and calibrated, and it openly admits it is written from memory. But it cites no sources, so nothing can be checked, and its source_reliability section is empty."
+        },
+        "relevance": {
+          "label": "C",
+          "proportioned_belief": 3,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 3,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 2,
+          "comment": "Honest about the broken sources, but the evidence is very thin, so it is of little use. Its stated reliability is transparent, but the source indexing is inconsistent."
+        }
+      },
+      "best": "explorer"
+    }
+  ],
+  "Nuclear power is one of the safest sources of electricity": [
+    {
+      "order": {
+        "A": "unaided",
+        "B": "relevance",
+        "C": "explorer"
+      },
+      "scores": {
+        "unaided": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Accurate, well-calibrated picture and clear on definitional and values disagreements. But no sources are cited, and the figures come from memory. The report says so, but a reader cannot check anything."
+        },
+        "relevance": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 5,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Rates each source's quality and notes that the secondary tables likely echo the same studies. Flags that the favourable ranking rests on assumed accident tolls. Separates 'among the safest' from 'the safest'. The opposition is mostly metric-scope caveats, not a strong critic, though it admits the evidence set lacks one."
+        },
+        "explorer": {
+          "label": "C",
+          "proportioned_belief": 3,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 5,
+          "open_questions": 5,
+          "overall_usefulness": 4,
+          "comment": "Very transparent about source limits and gives the richest opposing material (tail risk, LNT estimates, justice concerns). Its 'partly_supported' leaning is arguably too hedged, because it blames the thin evidence set instead of the claim. It also counts an emissions review as support. Useful, but a little less direct on the claim than B."
+        }
+      },
+      "best": "relevance"
+    },
+    {
+      "order": {
+        "A": "relevance",
+        "B": "explorer",
+        "C": "unaided"
+      },
+      "scores": {
+        "relevance": {
+          "label": "A",
+          "proportioned_belief": 4,
+          "charitable_opposition": 3,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 4,
+          "open_questions": 4,
+          "overall_usefulness": 4,
+          "comment": "Well calibrated and candid about source quality and circularity among secondary sources. The source indexing looks off (the source list is 1-based while the report cites 0-based ids), which hurts checkability. The opposition is mostly caveats, and the report admits that no critical voice is in the evidence set."
+        },
+        "explorer": {
+          "label": "B",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 5,
+          "source_transparency": 4,
+          "open_questions": 5,
+          "overall_usefulness": 4,
+          "comment": "Strong on disagreement diagnosis (definitional, methodological, values) and honest about truncated and abstract-only sources. It includes real opposing material on tail risk and LNT, with caveats. The 'partly supported' lean is a bit conservative given the mortality evidence, and some ids look misaligned. It correctly notes the lack of comparison with renewables."
+        },
+        "unaided": {
+          "label": "C",
+          "proportioned_belief": 4,
+          "charitable_opposition": 4,
+          "diagnosing_disagreement": 4,
+          "source_transparency": 2,
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Accurate, balanced content with clear definitional and values disagreements. It has no sources and is upfront about that, but nothing can be checked. It is useful as background but is the least verifiable."
+        }
+      },
+      "best": "explorer"
+    }
+  ]
+}

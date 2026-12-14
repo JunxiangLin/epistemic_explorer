@@ -1,0 +1,1807 @@
+{
+  "claim": "Moderate alcohol consumption is good for heart health",
+  "queries": [
+    {
+      "query": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written"
+    },
+    {
+      "query": "moderate alcohol intake cardiovascular disease J-shaped curve cohort study protective effect HDL cholesterol mechanisms",
+      "angle": "Strongest evidence FOR: observational J-curve findings and proposed biological mechanisms"
+    },
+    {
+      "query": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality"
+    },
+    {
+      "query": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses"
+    },
+    {
+      "query": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit"
+    },
+    {
+      "query": "American Heart Association OR WHO OR European Society of Cardiology OR 2020-2025 Dietary Guidelines alcohol heart health scientific statement position",
+      "angle": "Expert and institutional assessments, including how guidance has shifted"
+    },
+    {
+      "query": "does moderate drinking protect the heart? fact check evidence review confounding randomized trial CASCADE or Moderate Alcohol and Cardiovascular Health trial",
+      "angle": "Fact-checks/explainers mapping the debate, plus the status of randomized trial evidence"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Is alcohol good for your heart?",
+      "url": "https://www.health.harvard.edu/healthy-aging-and-longevity/is-alcohol-good-for-your-heart",
+      "snippet": "Harvard Health page on whether alcohol is good for the heart. Per the search summary, large observational studies find moderate drinkers have lower rates of coronary artery disease, but researchers note confounding by other healthy habits.",
+      "domain": "harvard.edu",
+      "found_by": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Explainer summarizing a 2022 JAMA Netw Open study (n=371,463) with expert quotes from a Harvard-affiliated cardiologist",
+      "main_point": "Light-to-moderate drinkers' lower heart risk appears to be explained by healthier lifestyles rather than alcohol, and risk rises with higher weekly intake.",
+      "concerns": "Secondary reporting; the study is observational/genetic-type and the study is not linked directly; headline claim that moderate drinking may raise risk is somewhat overstated; the study is described only through the article."
+    },
+    {
+      "title": "Is alcohol good for your heart?",
+      "url": "https://www.health.harvard.edu/staying-healthy/is-alcohol-good-for-your-heart",
+      "snippet": "Harvard Health page with the same title. Per the search summary, it argues that healthy habits, not alcohol itself, may explain the protection seen in moderate drinkers. The search summary did not describe this page's content in detail.",
+      "domain": "harvard.edu",
+      "found_by": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Explainer summarizing a 2022 JAMA Netw Open study (n=371,463) with expert quotes from a Harvard-affiliated cardiologist",
+      "main_point": "Light-to-moderate drinkers' lower heart risk appears to be explained by healthier lifestyles rather than alcohol, and risk rises with higher weekly intake.",
+      "concerns": "Duplicate of document 0; secondary reporting without a direct link to the study; headline somewhat overstates that moderate drinking may raise risk."
+    },
+    {
+      "title": "Is moderate drinking heart-healthy?",
+      "url": "https://www.health.harvard.edu/heart-health/is-moderate-drinking-heart-healthy",
+      "snippet": "Harvard heart-health article. Per the search summary, none of the guidelines it reports recommend moderate drinking as a way to protect against heart disease.",
+      "domain": "harvard.edu",
+      "found_by": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Explainer on observational research and the lack of randomized trials, plus dietary guideline positions, with an expert editor's commentary",
+      "main_point": "Observational studies show lower heart disease among moderate drinkers but cannot prove causation, so moderate drinking may offer benefits that are unproven and is not recommended for that purpose.",
+      "concerns": "No specific studies cited or linked; undated and possibly older; the snippet is truncated; the speculative gene hypothetical is illustrative only."
+    },
+    {
+      "title": "Alcohol and heart health: A complex relationship",
+      "url": "https://www.health.harvard.edu/heart-health/alcohol-and-heart-health-a-complex-relationship",
+      "snippet": "Harvard heart-health article. The search summary did not describe this page's content in detail.",
+      "domain": "harvard.edu",
+      "found_by": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Summarizes the 2025 AHA scientific statement in Circulation with comments from a statement author; discusses observational, genetic emulation and afib trial evidence",
+      "main_point": "Observational data link light-to-moderate drinking with lower cardiovascular risk, but confounding and genetic-study evidence leave causal benefit unestablished, while heavy drinking is clearly harmful.",
+      "concerns": "Secondary summary rather than the statement itself; the snippet is truncated; relies on a single author's interpretation."
+    },
+    {
+      "title": "A closer look at alcohol's effect on heart health",
+      "url": "https://www.health.harvard.edu/heart-health/a-closer-look-at-alcohols-effect-on-heart-health",
+      "snippet": "Harvard heart-health article. The search summary did not describe this page's content in detail.",
+      "domain": "harvard.edu",
+      "found_by": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Explainer citing a 2023 JACC brain-imaging study, a 2022 diabetes study, short-term trials, and expert comment",
+      "main_point": "Possible mechanisms such as reduced stress and better glucose control could explain an association between moderate drinking and heart health, but the evidence is limited and the AHA discourages drinking for health.",
+      "concerns": "Cited studies are not linked; the stress study used cancer-scan patients, which limits its generalizability; the mechanisms are speculative and indirect markers."
+    },
+    {
+      "title": "Want a healthier heart? Seriously consider skipping the drinks",
+      "url": "https://www.health.harvard.edu/heart-health/want-a-healthier-heart-seriously-consider-skipping-the-drinks",
+      "snippet": "Harvard heart-health article. Per the search summary, it covers the World Heart Federation's 2022 policy brief arguing no alcohol is good for the heart, and says there is no safe amount of alcohol for the heart.",
+      "domain": "harvard.edu",
+      "found_by": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Interview with Dr. JoAnn Manson citing the 2022 World Heart Federation policy brief and methodological critiques of prior observational research",
+      "main_point": "Even moderate alcohol isn't good for the heart; earlier apparent benefits stemmed from flawed comparisons (sick quitters), observational designs, and industry-funded studies, and randomized trials show no benefit.",
+      "concerns": "Secondary reporting of a policy brief; the statistics table is missing from the text; it overstates 'debunked' somewhat, since Manson admits the evidence on coronary disease is less clear; it does not directly cite the trials."
+    },
+    {
+      "title": "Review of Evidence on Alcohol and Health (2025)",
+      "url": "https://www.nationalacademies.org/read/28582/chapter/8",
+      "snippet": "National Academies 2025 review chapter. Per the search summary, it reports strong observational evidence that moderate alcohol consumption is associated with lower risk of cardiovascular disease, and no higher hypertension or stroke risk compared with not drinking.",
+      "domain": "nationalacademies.org",
+      "found_by": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Search snippet only, summarizing a National Academies 2025 review chapter of observational evidence",
+      "main_point": "The snippet says observational evidence links moderate drinking to lower cardiovascular disease risk, with no higher hypertension or stroke risk than abstaining.",
+      "concerns": "Only a snippet is available and its summary may be inaccurate; the evidence is observational and so open to confounding and sick-quitter bias; methods can't be checked. The claim as summarized is conservative."
+    },
+    {
+      "title": "Alcohol and heart health",
+      "url": "https://www.health.harvard.edu/blog/alcohol-and-heart-health-2018070614199",
+      "snippet": "Harvard Health blog post from 2018. The search summary did not describe this page's content in detail.",
+      "domain": "harvard.edu",
+      "found_by": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Harvard Health blog quoting Dr. Gaziano, plus a 2018 Lancet study of about 600,000 people and ESC heart-rate research",
+      "main_point": "The research is conflicting and mostly observational; alcohol raises HDL and moderate intake (up to one drink a day) may offer some benefit, but heavier drinking is harmful.",
+      "concerns": "It is a dated 2018 blog post with weak sourcing and no links. The Lancet study it cites concerns mortality at high intake, not heart benefits from moderate drinking. The HDL argument is a weak surrogate marker."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9308455",
+      "snippet": "Title is only the domain name. The search summary does not attribute a specific finding to this URL, so no snippet is available from the search.",
+      "domain": "nih.gov",
+      "found_by": "moderate alcohol intake cardiovascular disease J-shaped curve cohort study protective effect HDL cholesterol mechanisms",
+      "angle": "Strongest evidence FOR: observational J-curve findings and proposed biological mechanisms",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check page",
+      "main_point": "The page shows only a bot-check message, so nothing about the claim can be assessed.",
+      "concerns": "No usable content."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5366050",
+      "snippet": "Title is only the domain name. The search summary does not attribute a specific finding to this URL, so no snippet is available from the search.",
+      "domain": "nih.gov",
+      "found_by": "moderate alcohol intake cardiovascular disease J-shaped curve cohort study protective effect HDL cholesterol mechanisms",
+      "angle": "Strongest evidence FOR: observational J-curve findings and proposed biological mechanisms",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check page",
+      "main_point": "The page shows only a bot-check message, so nothing about the claim can be assessed.",
+      "concerns": "No usable content."
+    },
+    {
+      "title": "Cardioprotective effects of light-moderate consumption of alcohol: a review of putative mechanisms",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12217928/",
+      "snippet": "Review of putative cardioprotective mechanisms of light-to-moderate alcohol consumption. The search summary does not confirm the page text beyond this title.",
+      "domain": "nih.gov",
+      "found_by": "moderate alcohol intake cardiovascular disease J-shaped curve cohort study protective effect HDL cholesterol mechanisms",
+      "angle": "Strongest evidence FOR: observational J-curve findings and proposed biological mechanisms",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title only of a review of putative mechanisms (PubMed record); no text available",
+      "main_point": "A review title indicating light-to-moderate alcohol may be cardioprotective through proposed biological mechanisms.",
+      "concerns": "Snippet only; mechanisms are putative and say nothing on net benefit or causality; findings unconfirmed."
+    },
+    {
+      "title": "www.pubmed.gov",
+      "url": "https://www.pubmed.gov/19597054/",
+      "snippet": "Title is only the domain name. The search summary does not attribute a specific finding to this URL, so no snippet is available from the search.",
+      "domain": "pubmed.gov",
+      "found_by": "moderate alcohol intake cardiovascular disease J-shaped curve cohort study protective effect HDL cholesterol mechanisms",
+      "angle": "Strongest evidence FOR: observational J-curve findings and proposed biological mechanisms",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_basis": "No content available; only a domain-name title",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "main_point": "No usable content; the page cannot be assessed for the claim.",
+      "concerns": "No snippet or title information; cannot determine the topic."
+    },
+    {
+      "title": "Alcohol\u2019s Effects on the Cardiovascular System",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5513687",
+      "snippet": "Title is only the domain name. The search summary does not attribute a specific finding to this URL, so no snippet is available from the search.",
+      "domain": "nih.gov",
+      "found_by": "moderate alcohol intake cardiovascular disease J-shaped curve cohort study protective effect HDL cholesterol mechanisms",
+      "angle": "Strongest evidence FOR: observational J-curve findings and proposed biological mechanisms",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Narrative review of epidemiologic studies and mechanisms (NIAAA journal, PMC), with citations",
+      "main_point": "Low-to-moderate drinking is associated with reduced CV disease and mortality, but heavier or binge drinking raises risk, and benefits must be weighed against physiological harms.",
+      "concerns": "Narrative rather than systematic review; relies on self-reported observational data with confounding; the text is truncated."
+    },
+    {
+      "title": "Effect of Alcohol on Risk of Coronary Heart Disease and Stroke: Causality, Bias, or a Bit of Both?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1993990",
+      "snippet": "Title is only the domain name. The search summary does not attribute a specific finding to this URL, so no snippet is available from the search.",
+      "domain": "nih.gov",
+      "found_by": "moderate alcohol intake cardiovascular disease J-shaped curve cohort study protective effect HDL cholesterol mechanisms",
+      "angle": "Strongest evidence FOR: observational J-curve findings and proposed biological mechanisms",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Review of case-control and cohort literature, weighing causality against bias",
+      "main_point": "Moderate drinking probably reduces vascular risk (20\u201330% lower in J-shaped studies), but part of the apparent benefit is likely bias and confounding, and promoting alcohol for health would do more harm than good.",
+      "concerns": "Narrative review from 2006, so it predates newer Mendelian randomization work; the text is truncated."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/content/pdf/10.1186/s12937-021-00671-y.pdf",
+      "snippet": "Title is a filename-style string. The search summary associates a Nutrition Journal cohort of 83,732 adults with the lowest CVD risk at about 25 g alcohol per week, but it does not confirm this URL is that paper.",
+      "domain": "springer.com",
+      "found_by": "moderate alcohol intake cardiovascular disease J-shaped curve cohort study protective effect HDL cholesterol mechanisms",
+      "angle": "Strongest evidence FOR: observational J-curve findings and proposed biological mechanisms",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; a bot-challenge page",
+      "main_point": "The page is a JavaScript/client challenge with no article content, so nothing can be assessed.",
+      "concerns": "No content retrieved; the URL suggests a Nutrition Journal 2021 article, but that is unverified."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/10.1007/s00424-023-02818-8",
+      "snippet": "Title is a filename-style string. The search summary does not attribute a specific finding to this URL, so no snippet is available from the search.",
+      "domain": "springer.com",
+      "found_by": "moderate alcohol intake cardiovascular disease J-shaped curve cohort study protective effect HDL cholesterol mechanisms",
+      "angle": "Strongest evidence FOR: observational J-curve findings and proposed biological mechanisms",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a JavaScript/bot challenge page",
+      "main_point": "The page failed to load and has no visible content about alcohol or heart health.",
+      "concerns": "No usable content; cannot be assessed."
+    },
+    {
+      "title": "Alcohol Consumption: The Less, the Better",
+      "url": "https://clinician.nejm.org/nejm-jw.NA35303",
+      "snippet": "No snippet returned by the search; title only. Page not opened.",
+      "domain": "nejm.org",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journal Watch summary of a Mendelian randomization meta-analysis of 56 studies (ADH1B rs1229984)",
+      "main_point": "Summarizes a genetic study suggesting the apparent cardioprotection of light-to-moderate drinking in observational studies may be confounded, and that less alcohol is better.",
+      "concerns": "Snippet is truncated. It is secondary commentary. Its conclusions depend on the underlying MR study."
+    },
+    {
+      "title": "Association between alcohol and cardiovascular disease: Mendelian randomisation analysis based on individual participant data",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091648",
+      "snippet": "No snippet returned by the search; title only. Page not opened.",
+      "domain": "nih.gov",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Mendelian randomisation meta-analysis of 56 studies, n=261,991, 20,259 CHD cases, with methods shown",
+      "main_point": "Carriers of a genetic variant linked to lower alcohol intake had lower coronary heart disease and ischaemic stroke risk, so cutting alcohol even in light-to-moderate drinkers appears beneficial.",
+      "concerns": "MR relies on a single SNP, so pleiotropy is possible. Participants were of European descent only. The study cannot easily test non-linear effects at low intake levels. Funding is public."
+    },
+    {
+      "title": "Association between alcohol and cardiovascular disease: Mendelian randomisation analysis based on individual participant data.",
+      "url": "https://www.repository.cam.ac.uk/handle/1810/282974",
+      "snippet": "No snippet returned by the search; title only. Page not opened.",
+      "domain": "cam.ac.uk",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Repository record with the abstract of the BMJ MR meta-analysis (56 studies, n=261,991)",
+      "main_point": "The abstract reports lower CHD and ischaemic stroke odds in carriers of the lower-alcohol ADH1B variant. It concludes that reducing alcohol, even from light to moderate levels, benefits cardiovascular health.",
+      "concerns": "Only the abstract is shown, with no methods. It duplicates Document 17. Single-SNP MR limitations apply."
+    },
+    {
+      "title": "Alcohol use and cardiometabolic risk in the UK Biobank: A Mendelian randomization study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8357114",
+      "snippet": "No snippet returned by the search; title only. Page not opened.",
+      "domain": "nih.gov",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "One- and two-sample Mendelian randomization in the UK Biobank (about 500k participants) with external consortia replication",
+      "main_point": "Genetic analyses found alcohol was never protective and was harmful or null for cardiometabolic outcomes, including higher blood pressure, hemorrhagic stroke and atrial fibrillation. The authors conclude that even moderate drinking should not be promoted.",
+      "concerns": "MR assumptions may not hold. Two-sample replication results were mostly null. Power for non-linear, moderate-intake effects is limited. UK Biobank participants are healthier than the general population."
+    },
+    {
+      "title": "Examining the causal association between moderate alcohol consumption and cardiovascular risk factors in the Taiwan Biobank: a Mendelian randomization analysis",
+      "url": "https://www.frontiersin.org/articles/10.3389/fcvm.2024.1456777/full",
+      "snippet": "No snippet returned by the search; title only. Page not opened. The DOI (10.3389/fcvm.2024.1456777) suggests a 2024 Frontiers in Cardiovascular Medicine article.",
+      "domain": "frontiersin.org",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Mendelian randomization using ADH1B rs1229984 and ALDH2 rs671 in Taiwan Biobank, n=129,032",
+      "main_point": "Genetically instrumented alcohol drinking was linked to higher BMI, blood pressure, glucose and triglycerides (mainly in men), with only a few benefits such as higher HDL-c, so drinking appears detrimental to many cardiovascular risk factors.",
+      "concerns": "Outcomes are risk factors, not cardiovascular events. Results differ by sex and by variant, and MR assumptions such as pleiotropy are open to question (the authors say so). Genotype-based drinking status is crude. Only the abstract and introduction were seen."
+    },
+    {
+      "title": "Reducing alcohol intake improves heart health",
+      "url": "https://www.nature.com/articles/nrcardio.2014.106.pdf",
+      "snippet": "No snippet returned by the search; title only. Page not opened. The DOI (10.1038/nrcardio.2014.106) suggests a Nature Reviews Cardiology article from 2014.",
+      "domain": "nature.com",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Research highlight summarizing Holmes/Dale et al. Mendelian randomization of ADH1B rs1229984 in over 260,000 people from 56 studies",
+      "main_point": "Lighter drinking linked to the genetic variant went with better cardiovascular indicators (lower SBP, BMI, non-HDL cholesterol, IL-6 and CRP), which argues against a protective effect of light-to-moderate drinking seen in observational studies.",
+      "concerns": "Short paywalled summary, so methods can't be checked. Secondary reporting of a study that was not read directly. European ancestry only. Findings rest on risk markers rather than events."
+    },
+    {
+      "title": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30955975/",
+      "snippet": "No snippet returned by the search; title only. Page not opened.",
+      "domain": "nih.gov",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_basis": "No content available; title and URL only",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "main_point": "No content was retrieved, so the document's position on the claim can't be judged.",
+      "concerns": "Nothing to assess. No snippet was returned."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4276061/",
+      "snippet": "No snippet returned by the search; the title indicates a Mendelian randomization study testing non-linear causal effects of alcohol on cardiovascular traits using a binary genotype. Page not opened.",
+      "domain": "nih.gov",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None; browser-check interstitial page only",
+      "main_point": "The page is a browser-verification placeholder with no article content.",
+      "concerns": "No content available."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4803651",
+      "snippet": "No snippet returned. The search result title field contains only the domain name.",
+      "domain": "nih.gov",
+      "found_by": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None; browser-check interstitial page only",
+      "main_point": "The page is a browser-verification placeholder with no article content.",
+      "concerns": "No content available."
+    },
+    {
+      "title": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26997174/",
+      "snippet": "No snippet returned. The search result title field contains only the domain name.",
+      "domain": "nih.gov",
+      "found_by": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a PubMed domain and ID with no snippet",
+      "main_point": "No content was returned, so the document's position on moderate drinking and heart health can't be determined.",
+      "concerns": "No visible content to assess. The PubMed ID can't be verified from the snippet, so I'm not inferring the paper's content."
+    },
+    {
+      "title": "Answers to questions on notice - FARE and NAPPA - received 8 January 2018 - Attachment 1",
+      "url": "https://www.parliament.nsw.gov.au/lcdocs/other/11217/Answers%20to%20questions%20on%20notice%20-%20FARE%20and%20NAPPA%20-%20received%208%20January%202018%20-%20Attachment%201.PDF",
+      "snippet": "No snippet returned. Title only.",
+      "domain": "nsw.gov.au",
+      "found_by": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Title only; an attachment to answers to parliamentary questions on notice from FARE and NAPPA",
+      "main_point": "This is an attachment to FARE and NAPPA answers submitted to a NSW parliamentary inquiry, and its content is unknown.",
+      "concerns": "No text available. FARE is an alcohol-policy advocacy group, but the stance can't be judged from the title."
+    },
+    {
+      "title": "infographic moderate drinkers live longer",
+      "url": "https://uvic.ca/research/centres/cisur/assets/docs/infographic-moderate-drinkers-live-longer.pdf",
+      "snippet": "No snippet returned. Title only.",
+      "domain": "uvic.ca",
+      "found_by": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Title only: 'infographic moderate drinkers live longer' hosted by the UVic CISUR centre; no content seen",
+      "main_point": "The title suggests an infographic on moderate drinkers living longer, possibly a critique of that claim, but its content is unknown.",
+      "concerns": "No content seen. CISUR research often critiques the moderate-drinking benefit, so the title may be a misleading guide to stance. Concerns about all-cause mortality rather than heart health specifically."
+    },
+    {
+      "title": "Answers to questions on notice - FARE and NAPPA - received 8 January 2018 - Attachment 2",
+      "url": "https://www.parliament.nsw.gov.au/lcdocs/other/11217/Answers%20to%20questions%20on%20notice%20-%20FARE%20and%20NAPPA%20-%20received%208%20January%202018%20-%20Attachment%202.PDF",
+      "snippet": "No snippet returned. Title only.",
+      "domain": "nsw.gov.au",
+      "found_by": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Title only; an attachment to answers to parliamentary questions on notice from FARE and NAPPA",
+      "main_point": "This is a second attachment to FARE and NAPPA answers submitted to a NSW parliamentary inquiry, and its content is unknown.",
+      "concerns": "No text available. The stance can't be judged from the title."
+    },
+    {
+      "title": "Recovery & Continuing Care: There is an App For That",
+      "url": "https://www.recoveryanswers.org/?p=670",
+      "snippet": "No snippet returned. Title only.",
+      "domain": "recoveryanswers.org",
+      "found_by": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "other",
+      "evidence_basis": "Summary of Stockwell et al. meta-analysis of 87 studies (about 4 million participants, 367,103 deaths) on alcohol and all-cause mortality",
+      "main_point": "A summary of Stockwell et al. reports that the apparent survival benefit of low-volume drinking disappeared once abstainer-group biases and study-quality problems were controlled, which undermines the J-curve.",
+      "concerns": "This is secondary reporting of a study on all-cause mortality, not heart disease specifically. The text is truncated. It may be hosted by a recovery-oriented organization, and the summary says little about cardiovascular outcomes."
+    },
+    {
+      "title": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38289182/",
+      "snippet": "No snippet returned. The search result title field contains only the domain name.",
+      "domain": "nih.gov",
+      "found_by": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only the domain name appeared as a title.",
+      "main_point": "No usable content was returned, so the document cannot be assessed.",
+      "concerns": "No snippet or text, so nothing can be judged. The PubMed ID alone says nothing about the content."
+    },
+    {
+      "title": "Recovery & Continuing Care: There is an App For That",
+      "url": "https://www.recoveryanswers.org/research-post/one-glass-a-day-the-impact-of-low-volume-drinking-on-mortality-risk/",
+      "snippet": "No snippet returned. Title only.",
+      "domain": "recoveryanswers.org",
+      "found_by": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "other",
+      "evidence_basis": "Summary of Stockwell et al. meta-analysis of 87 studies, about 4 million participants, 367,103 deaths, on all-cause mortality",
+      "main_point": "The apparent mortality benefit of low-volume drinking disappears once studies correct for abstainer bias (such as sick quitters), short follow-up, and other biases, so the J-shaped curve is probably an artifact.",
+      "concerns": "This is a secondary summary from a recovery-oriented site. It is truncated and covers all-cause mortality rather than heart health specifically. The underlying meta-analysis is solid, but its conclusions have been debated. The page is not fully shown."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/10.1038/s44360-026-00139-5",
+      "snippet": "Springer Nature link returned for the query. The search result gave only an identifier as the title, so its content on GBD alcohol analyses is not verified. I did not open the page.",
+      "domain": "springer.com",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None; only a JavaScript or browser-check error page was returned.",
+      "main_point": "No article content was retrieved, only a client challenge page.",
+      "concerns": "No content to assess. The DOI hints at a 2026 Nature-family journal, but nothing can be inferred from it."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9831798/",
+      "snippet": "PubMed Central article returned for the query. The search result gave no title or text, so I cannot confirm from the result whether it is the 2022 GBD 2020 alcohol paper. I did not open the page.",
+      "domain": "nih.gov",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None; only a browser-check interstitial page was returned.",
+      "main_point": "No article content was retrieved, only a bot-check page.",
+      "concerns": "No content to assess."
+    },
+    {
+      "title": "Why one alcoholic drink a day is one too many, according to big new study",
+      "url": "https://www.scmp.com/lifestyle/health-wellness/article/2161030/there-no-safe-level-alcohol-consumption-big-global-study",
+      "snippet": "South China Morning Post news coverage of the 2018 GBD study on alcohol. The search summary reported that the study found no safe level of drinking. I did not open the page.",
+      "domain": "scmp.com",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports the 2018 Global Burden of Disease study in The Lancet, covering alcohol-related risk worldwide",
+      "main_point": "The news article reports that the GBD Lancet study found no safe level of alcohol use and that the supposed benefits of light drinking need revising, since even one drink a day raises risks of several diseases.",
+      "concerns": "This is secondary reporting from a snippet. It focuses on overall disease burden and not specifically on heart health, and the Lancet study did find some protective effect for ischemic heart disease. The headline may overstate the findings."
+    },
+    {
+      "title": "No safe level of alcohol, scientific study concludes",
+      "url": "https://newsroom.uw.edu/news/no-safe-level-alcohol-scientific-study-concludes",
+      "snippet": "University of Washington newsroom coverage of the 2018 GBD alcohol study. The search summary reported that the study found no safe level of drinking. I did not open the page.",
+      "domain": "uw.edu",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "University press release on GBD 2016 Lancet study: 694 data sources, 592 studies, 195 countries, 23 outcomes",
+      "main_point": "Press release reports that the GBD 2016 Lancet study found no safe level of alcohol and calls the idea that one or two drinks daily benefit health a myth.",
+      "concerns": "Institutional press release, not the paper itself; strong quotes ('shatters that myth') overstate relative to the later 2020 GBD analysis, which found risk varies by age and region; the study is about overall health burden, not heart disease specifically; the text is truncated."
+    },
+    {
+      "title": "topSkip to main content",
+      "url": "https://www.aau.edu/node/20616",
+      "snippet": "Page returned for the query. The search result gave only a garbled title, so its content is not verified. I did not open the page.",
+      "domain": "aau.edu",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; garbled title only",
+      "main_point": "Nothing can be determined about this page's content; it is unverified.",
+      "concerns": "Snippet only, no content, unverifiable."
+    },
+    {
+      "title": "www.healthdata.org",
+      "url": "https://www.healthdata.org/node/9987",
+      "snippet": "IHME (Institute for Health Metrics and Evaluation) page returned for the query. The search result gave no title or text, so its content is not verified. I did not open the page.",
+      "domain": "healthdata.org",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; IHME page with no title or text",
+      "main_point": "The page is an IHME (healthdata.org) page whose content is unknown, so no position can be assessed.",
+      "concerns": "Snippet only, no content visible; unverified."
+    },
+    {
+      "title": "No Amount Of Alcohol Is Good For Your Health, Global Study Says",
+      "url": "https://www.npr.org/2018/08/24/641618937/no-amount-of-alcohol-is-good-for-your-health-global-study-claims",
+      "snippet": "NPR news coverage, dated August 24, 2018, of the 2018 GBD alcohol study. The headline states that no amount of alcohol is good for health. I did not open the page.",
+      "domain": "npr.org",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Headline and description of NPR coverage of the 2018 GBD Lancet study; article not seen",
+      "main_point": "NPR reports the 2018 GBD study as finding that no amount of alcohol is good for health.",
+      "concerns": "Only headline/snippet available, so the quality is judged conservatively; the headline may overgeneralize the study's findings."
+    },
+    {
+      "title": "Population-level risks of alcohol consumption by amount, geography, age, sex, and year: a systematic analysis for the Global Burden of Disease Study 2020",
+      "url": "https://spiral.imperial.ac.uk/handle/10044/1/99607",
+      "snippet": "Imperial College London repository record returned for the query. The search result gave no title or text, so its content is not verified. I did not open the page.",
+      "domain": "imperial.ac.uk",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "GBD 2020 systematic analysis; burden-weighted dose-response curves across 22 outcomes, 204 countries, 1990-2020",
+      "main_point": "Risk from alcohol varies by age and region: for young people the optimal intake is near zero, while for people 40 and older the risk curve is J-shaped, with small amounts of alcohol associated with lower overall risk.",
+      "concerns": "Estimates are for all health outcomes combined, not heart disease alone; relies on observational data with modeling uncertainty and wide intervals; funded by the Gates Foundation (not an alcohol industry source)."
+    },
+    {
+      "title": "Alcohol Use and Cardiovascular Disease",
+      "url": "https://newsroom.heart.org/facts/alcohol-use-and-cardiovascular-disease",
+      "snippet": "AHA's 2025 scientific statement on alcohol and cardiovascular disease. People who don't currently drink should not start. No research has proven a direct cause-and-effect link between drinking and better heart health, so the AHA does not recommend alcohol for potential benefits. Per the search summary, the AHA's chief science officer said that if one doesn't drink, do not start, and if one does, limit intake.",
+      "domain": "heart.org",
+      "found_by": "American Heart Association OR WHO OR European Society of Cardiology OR 2020-2025 Dietary Guidelines alcohol heart health scientific statement position",
+      "angle": "Expert and institutional assessments, including how guidance has shifted",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "evidence_basis": "Summary of the 2025 AHA Scientific Statement; no direct citations in the page itself",
+      "main_point": "The AHA says no research proves alcohol improves heart health, does not recommend drinking for benefit, and warns that any level of drinking carries risk, even though it gives limits for those who do drink.",
+      "concerns": "This is a secondary fact sheet from a health organization, not primary data. It names no studies. The statement it summarizes has been criticized for lacking systematic review methods."
+    },
+    {
+      "title": "Top Things to Know: Alcohol Use and Cardiovascular Disease (AHA Professional)",
+      "url": "https://professional.heart.org/en/science-news/alcohol-use-and-cardiovascular-disease\\top-things-to-know",
+      "snippet": "AHA professional summary of its alcohol and cardiovascular disease scientific statement. Listed in search results as the clinician-facing key points. Opened page not reviewed, so content is unverified beyond the title.",
+      "domain": "heart.org",
+      "found_by": "American Heart Association OR WHO OR European Society of Cardiology OR 2020-2025 Dietary Guidelines alcohol heart health scientific statement position",
+      "angle": "Expert and institutional assessments, including how guidance has shifted",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "advocacy",
+      "evidence_basis": "Title and search snippet only; page not reviewed",
+      "main_point": "This is a clinician-facing summary of the AHA alcohol and CVD statement. Its content is unverified, though it likely mirrors the statement's cautious position.",
+      "concerns": "No content was available, so stance and quality are inferred from the title."
+    },
+    {
+      "title": "Prioritizing Health | Uncorking the Evidence: The Relationship Between Alcohol and CV Health",
+      "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/06/01/01/Prioritizing-Health-Uncorking-the-Evidence",
+      "snippet": "American College of Cardiology article from June 2026 on alcohol and cardiovascular health. Per the search summary, it notes the 2021 ESC prevention guideline recommends limiting alcohol to under 100 grams per week and that newer Mendelian randomization studies do not support protective effects.",
+      "domain": "acc.org",
+      "found_by": "American Heart Association OR WHO OR European Society of Cardiology OR 2020-2025 Dietary Guidelines alcohol heart health scientific statement position",
+      "angle": "Expert and institutional assessments, including how guidance has shifted",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Narrative review citing Framingham, a meta-analysis of 14 interventional studies, Mendelian randomization, GBD 2016, and ESC and ACC/AHA guidelines",
+      "main_point": "Early observational studies suggested that light drinking protects the heart, but the effects on risk factors are small. Newer Mendelian randomization and individual-participant data show no clinically significant benefit, so abstinence appears optimal.",
+      "concerns": "This is a narrative commentary, not a systematic review. The text is truncated. Citation selection may be uneven. It acknowledges that large RCTs are lacking."
+    },
+    {
+      "title": "Letter and response on AHA Alcohol CVD Statement (PDF)",
+      "url": "https://professional.heart.org/en/-/media/PHD-Files/Guidelines-and-Statements/Correspondence/Letter-and-response-on-AHA-Alcohol-CVD-Statement.pdf?sc_lang=en",
+      "snippet": "Published correspondence on the AHA alcohol and CVD statement. Per the search summary, one letter argues the statement appears to have been developed without systematic review methodology, and the AHA author's reply defends it as a review of the most current science.",
+      "domain": "heart.org",
+      "found_by": "American Heart Association OR WHO OR European Society of Cardiology OR 2020-2025 Dietary Guidelines alcohol heart health scientific statement position",
+      "angle": "Expert and institutional assessments, including how guidance has shifted",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Published letter and author reply, seen only as a search summary",
+      "main_point": "A letter criticizes the AHA alcohol statement for not using systematic review methodology, and the author replies that it reviews the most current science.",
+      "concerns": "Only a snippet was available. Correspondence is not primary evidence, and it does not itself assess the claim."
+    },
+    {
+      "title": "Piano et al., Alcohol Use and Cardiovascular Disease: A Scientific Statement from the American Heart Association (PDF)",
+      "url": "https://www.portailvasculaire.fr/sites/default/files/docs/piano-et-al-alcohol-use-and-cardiovascular-disease-a-scientific-statement-from-the-american-heart-association.pdf",
+      "snippet": "Copy of the full AHA scientific statement on alcohol use and cardiovascular disease, hosted on a French vascular portal. Opened document not reviewed, so content is unverified beyond the title.",
+      "domain": "portailvasculaire.fr",
+      "found_by": "American Heart Association OR WHO OR European Society of Cardiology OR 2020-2025 Dietary Guidelines alcohol heart health scientific statement position",
+      "angle": "Expert and institutional assessments, including how guidance has shifted",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Full AHA scientific statement (narrative review); content not reviewed, only the title and snippet",
+      "main_point": "This copy of the AHA scientific statement reviews alcohol and cardiovascular disease. Based on the AHA's own summary, it finds no proven causal cardiovascular benefit from alcohol.",
+      "concerns": "The content was not verified. The statement is a narrative review, not a systematic one, and it is hosted on a third-party site. The conservative quality rating reflects the snippet-only access."
+    },
+    {
+      "title": "Reducing Alcohol Harm for a Healthier Europe",
+      "url": "https://world-heart-federation.org/?p=34748",
+      "snippet": "World Heart Federation material on alcohol harm in Europe. Per the search summary, the WHF position is that no amount of alcohol is good for the heart, and its 2025 WHO Europe submission says alcohol offers no health benefits, including for heart health, even at low or moderate levels.",
+      "domain": "world-heart-federation.org",
+      "found_by": "American Heart Association OR WHO OR European Society of Cardiology OR 2020-2025 Dietary Guidelines alcohol heart health scientific statement position",
+      "angle": "Expert and institutional assessments, including how guidance has shifted",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "advocacy",
+      "evidence_basis": "Position statement by WHF/EHN to WHO Regional Committee citing WHO figures on deaths and burden; no methods or primary data shown",
+      "main_point": "The World Heart Federation states alcohol offers no protective effect for heart health even at low or moderate levels and urges stronger alcohol control policies.",
+      "concerns": "Advocacy policy statement with assertions and few explicit citations; policy-oriented; but consistent with WHO position."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://clinicaltrials.gov/study/NCT00784433",
+      "snippet": "Registry entry for CASCADE, sponsored by Ben-Gurion University of the Negev, with official title \"Cardiovascular and Metabolic Effects of Moderate Alcohol Consumption in Type 2 Diabetes.\" The registry page does not report outcomes.",
+      "domain": "clinicaltrials.gov",
+      "found_by": "does moderate drinking protect the heart? fact check evidence review confounding randomized trial CASCADE or Moderate Alcohol and Cardiovascular Health trial",
+      "angle": "Fact-checks/explainers mapping the debate, plus the status of randomized trial evidence",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only a browser check page; no content retrieved",
+      "main_point": "The page only shows a browser verification message, so nothing about the claim is available.",
+      "concerns": "No usable content; the URL may be a ClinicalTrials.gov record (NCT00784433) but its content is unknown."
+    },
+    {
+      "title": "Alcohol Consumption and Cardiovascular Disease Risk: Placing New Data in Context",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8924109",
+      "snippet": "Review article; the search result shows only the generic title \"Purpose of Review.\" Page content was not retrieved.",
+      "domain": "nih.gov",
+      "found_by": "does moderate drinking protect the heart? fact check evidence review confounding randomized trial CASCADE or Moderate Alcohol and Cardiovascular Health trial",
+      "angle": "Fact-checks/explainers mapping the debate, plus the status of randomized trial evidence",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Narrative review of observational studies, meta-analyses, short-term RCTs on risk factors, and Mendelian randomization studies",
+      "main_point": "The review finds observational data show lower CHD/MI risk in moderate drinkers, but bias-adjusted meta-analyses and MR studies challenge causality, and no long-term RCT exists.",
+      "concerns": "Narrative rather than systematic review; text truncated; calls for long-term RCT, leaving conclusion open."
+    },
+    {
+      "title": "Effect of alcohol on risk of coronary heart disease and stroke: causality, bias, or a bit of both?",
+      "url": "https://www.ctsu.ox.ac.uk/publications/164888",
+      "snippet": "Oxford Clinical Trial Service Unit publication asking whether the alcohol\u2013coronary heart disease association is causal, biased, or both. Abstract text was not retrieved.",
+      "domain": "ox.ac.uk",
+      "found_by": "does moderate drinking protect the heart? fact check evidence review confounding randomized trial CASCADE or Moderate Alcohol and Cardiovascular Health trial",
+      "angle": "Fact-checks/explainers mapping the debate, plus the status of randomized trial evidence",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet only; title and a brief description, no abstract retrieved",
+      "main_point": "The publication's title asks whether the alcohol\u2013CHD and stroke association is causal, biased, or both, but no findings are available.",
+      "concerns": "No abstract or content; stance cannot be determined."
+    },
+    {
+      "title": "Alcohol may not benefit the heart, researchers say",
+      "url": "https://news.harvard.edu/gazette/story/2022/03/alcohol-may-not-benefit-the-heart-researchers-say/",
+      "snippet": "Harvard Gazette news story (March 2022) with the headline that alcohol may not benefit the heart. Article text was not retrieved; the headline is from search metadata.",
+      "domain": "harvard.edu",
+      "found_by": "does moderate drinking protect the heart? fact check evidence review confounding randomized trial CASCADE or Moderate Alcohol and Cardiovascular Health trial",
+      "angle": "Fact-checks/explainers mapping the debate, plus the status of randomized trial evidence",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports a JAMA Network Open study using UK Biobank (n=371,463) with non-linear Mendelian randomization, replicated in MGB Biobank (n=30,716)",
+      "main_point": "A large genetic study found that apparent heart benefits of light drinking largely reflect healthier lifestyles, with risk rising even at levels deemed low-risk, so alcohol shouldn't be recommended for heart health.",
+      "concerns": "Secondary university news summary; MR assumptions and UK Biobank healthy-volunteer bias; funded by NIH and AHA; no stated conflicts."
+    },
+    {
+      "title": "Alcohol and cardiovascular disease research report final version",
+      "url": "https://ehnheart.org/wp-content/uploads/2025/06/Alcohol-and-cardiovascular-disease-research-report-final-version.pdf",
+      "snippet": "2025 UK-based research report on alcohol and cardiovascular disease. Document text was not retrieved; the title is from search metadata.",
+      "domain": "ehnheart.org",
+      "found_by": "does moderate drinking protect the heart? fact check evidence review confounding randomized trial CASCADE or Moderate Alcohol and Cardiovascular Health trial",
+      "angle": "Fact-checks/explainers mapping the debate, plus the status of randomized trial evidence",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only title and search metadata; no text retrieved",
+      "main_point": "A 2025 UK report on alcohol and cardiovascular disease, but its content and conclusions are unknown from the snippet.",
+      "concerns": "No content available; stance cannot be determined. Hosted on a heart-health network site (ehnheart.org), but authorship and methods are unverified."
+    },
+    {
+      "title": "Moderate Alcohol and Cardiovascular Health Trial",
+      "url": "https://ctv.veeva.com/study/moderate-alcohol-and-cardiovascular-health-trial",
+      "snippet": "Trial registry listing for a moderate alcohol and cardiovascular health trial (the MACH15 study). Page content was not retrieved.",
+      "domain": "veeva.com",
+      "found_by": "does moderate drinking protect the heart? fact check evidence review confounding randomized trial CASCADE or Moderate Alcohol and Cardiovascular Health trial",
+      "angle": "Fact-checks/explainers mapping the debate, plus the status of randomized trial evidence",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Trial registry description of MACH15, a planned RCT of ~15 g alcohol daily vs abstention, ~7,800 participants (listing shows 103 enrolled)",
+      "main_point": "This is the registry entry for a randomized trial designed to test whether moderate daily drinking reduces cardiovascular events versus abstention. It reports no results.",
+      "concerns": "No findings, so it neither supports nor opposes the claim. The trial was reportedly halted. The listing shows only 103 participants. Original funding included alcohol industry money, which raised concerns, though this page doesn't discuss it."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/10.1007/s11883-022-00992-1",
+      "snippet": "Springer review article (Current Atherosclerosis Reports, DOI 10.1007/s11883-022-00992-1). Only the raw filename title was returned; page content was not retrieved.",
+      "domain": "springer.com",
+      "found_by": "does moderate drinking protect the heart? fact check evidence review confounding randomized trial CASCADE or Moderate Alcohol and Cardiovascular Health trial",
+      "angle": "Fact-checks/explainers mapping the debate, plus the status of randomized trial evidence",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "None; page is a bot-check/JavaScript error",
+      "main_point": "The page only shows a client challenge error, so no article content was retrieved.",
+      "concerns": "No content. The URL suggests a 2022 Current Atherosclerosis Reports article, but its content can't be assessed."
+    }
+  ],
+  "selected": [
+    {
+      "title": "Association between alcohol and cardiovascular disease: Mendelian randomisation analysis based on individual participant data",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091648",
+      "snippet": "No snippet returned by the search; title only. Page not opened.",
+      "domain": "nih.gov",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Mendelian randomisation meta-analysis of 56 studies, n=261,991, 20,259 CHD cases, with methods shown",
+      "main_point": "Carriers of a genetic variant linked to lower alcohol intake had lower coronary heart disease and ischaemic stroke risk, so cutting alcohol even in light-to-moderate drinkers appears beneficial.",
+      "concerns": "MR relies on a single SNP, so pleiotropy is possible. Participants were of European descent only. The study cannot easily test non-linear effects at low intake levels. Funding is public."
+    },
+    {
+      "title": "Population-level risks of alcohol consumption by amount, geography, age, sex, and year: a systematic analysis for the Global Burden of Disease Study 2020",
+      "url": "https://spiral.imperial.ac.uk/handle/10044/1/99607",
+      "snippet": "Imperial College London repository record returned for the query. The search result gave no title or text, so its content is not verified. I did not open the page.",
+      "domain": "imperial.ac.uk",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "GBD 2020 systematic analysis; burden-weighted dose-response curves across 22 outcomes, 204 countries, 1990-2020",
+      "main_point": "Risk from alcohol varies by age and region: for young people the optimal intake is near zero, while for people 40 and older the risk curve is J-shaped, with small amounts of alcohol associated with lower overall risk.",
+      "concerns": "Estimates are for all health outcomes combined, not heart disease alone; relies on observational data with modeling uncertainty and wide intervals; funded by the Gates Foundation (not an alcohol industry source)."
+    },
+    {
+      "title": "Alcohol and heart health: A complex relationship",
+      "url": "https://www.health.harvard.edu/heart-health/alcohol-and-heart-health-a-complex-relationship",
+      "snippet": "Harvard heart-health article. The search summary did not describe this page's content in detail.",
+      "domain": "harvard.edu",
+      "found_by": "Moderate alcohol consumption is good for heart health",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "reference",
+      "evidence_basis": "Summarizes the 2025 AHA scientific statement in Circulation with comments from a statement author; discusses observational, genetic emulation and afib trial evidence",
+      "main_point": "Observational data link light-to-moderate drinking with lower cardiovascular risk, but confounding and genetic-study evidence leave causal benefit unestablished, while heavy drinking is clearly harmful.",
+      "concerns": "Secondary summary rather than the statement itself; the snippet is truncated; relies on a single author's interpretation."
+    },
+    {
+      "title": "Examining the causal association between moderate alcohol consumption and cardiovascular risk factors in the Taiwan Biobank: a Mendelian randomization analysis",
+      "url": "https://www.frontiersin.org/articles/10.3389/fcvm.2024.1456777/full",
+      "snippet": "No snippet returned by the search; title only. Page not opened. The DOI (10.3389/fcvm.2024.1456777) suggests a 2024 Frontiers in Cardiovascular Medicine article.",
+      "domain": "frontiersin.org",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Mendelian randomization using ADH1B rs1229984 and ALDH2 rs671 in Taiwan Biobank, n=129,032",
+      "main_point": "Genetically instrumented alcohol drinking was linked to higher BMI, blood pressure, glucose and triglycerides (mainly in men), with only a few benefits such as higher HDL-c, so drinking appears detrimental to many cardiovascular risk factors.",
+      "concerns": "Outcomes are risk factors, not cardiovascular events. Results differ by sex and by variant, and MR assumptions such as pleiotropy are open to question (the authors say so). Genotype-based drinking status is crude. Only the abstract and introduction were seen."
+    },
+    {
+      "title": "Association between alcohol and cardiovascular disease: Mendelian randomisation analysis based on individual participant data.",
+      "url": "https://www.repository.cam.ac.uk/handle/1810/282974",
+      "snippet": "No snippet returned by the search; title only. Page not opened.",
+      "domain": "cam.ac.uk",
+      "found_by": "Mendelian randomization alcohol consumption cardiovascular disease ALDH2 ADH1B no protective effect of light drinking",
+      "angle": "Strongest evidence AGAINST: genetic/causal-inference studies that test causality",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Repository record with the abstract of the BMJ MR meta-analysis (56 studies, n=261,991)",
+      "main_point": "The abstract reports lower CHD and ischaemic stroke odds in carriers of the lower-alcohol ADH1B variant. It concludes that reducing alcohol, even from light to moderate levels, benefits cardiovascular health.",
+      "concerns": "Only the abstract is shown, with no methods. It duplicates Document 17. Single-SNP MR limitations apply."
+    },
+    {
+      "title": "Recovery & Continuing Care: There is an App For That",
+      "url": "https://www.recoveryanswers.org/research-post/one-glass-a-day-the-impact-of-low-volume-drinking-on-mortality-risk/",
+      "snippet": "No snippet returned. Title only.",
+      "domain": "recoveryanswers.org",
+      "found_by": "Stockwell 2016 systematic review alcohol all-cause mortality abstainer bias sick quitters meta-analysis",
+      "angle": "Methodological critique: abstainer-reference-group bias, sick-quitter effect, and adjusted meta-analyses",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "other",
+      "evidence_basis": "Summary of Stockwell et al. meta-analysis of 87 studies, about 4 million participants, 367,103 deaths, on all-cause mortality",
+      "main_point": "The apparent mortality benefit of low-volume drinking disappears once studies correct for abstainer bias (such as sick quitters), short follow-up, and other biases, so the J-shaped curve is probably an artifact.",
+      "concerns": "This is a secondary summary from a recovery-oriented site. It is truncated and covers all-cause mortality rather than heart health specifically. The underlying meta-analysis is solid, but its conclusions have been debated. The page is not fully shown."
+    },
+    {
+      "title": "Alcohol Use and Cardiovascular Disease",
+      "url": "https://newsroom.heart.org/facts/alcohol-use-and-cardiovascular-disease",
+      "snippet": "AHA's 2025 scientific statement on alcohol and cardiovascular disease. People who don't currently drink should not start. No research has proven a direct cause-and-effect link between drinking and better heart health, so the AHA does not recommend alcohol for potential benefits. Per the search summary, the AHA's chief science officer said that if one doesn't drink, do not start, and if one does, limit intake.",
+      "domain": "heart.org",
+      "found_by": "American Heart Association OR WHO OR European Society of Cardiology OR 2020-2025 Dietary Guidelines alcohol heart health scientific statement position",
+      "angle": "Expert and institutional assessments, including how guidance has shifted",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "evidence_basis": "Summary of the 2025 AHA Scientific Statement; no direct citations in the page itself",
+      "main_point": "The AHA says no research proves alcohol improves heart health, does not recommend drinking for benefit, and warns that any level of drinking carries risk, even though it gives limits for those who do drink.",
+      "concerns": "This is a secondary fact sheet from a health organization, not primary data. It names no studies. The statement it summarizes has been criticized for lacking systematic review methods."
+    },
+    {
+      "title": "No safe level of alcohol, scientific study concludes",
+      "url": "https://newsroom.uw.edu/news/no-safe-level-alcohol-scientific-study-concludes",
+      "snippet": "University of Washington newsroom coverage of the 2018 GBD alcohol study. The search summary reported that the study found no safe level of drinking. I did not open the page.",
+      "domain": "uw.edu",
+      "found_by": "Global Burden of Disease 2020 alcohol use risk factor no safe level Lancet 2018 and 2022 analysis cardiovascular",
+      "angle": "Primary data / large-scale burden estimates challenging the benefit",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "University press release on GBD 2016 Lancet study: 694 data sources, 592 studies, 195 countries, 23 outcomes",
+      "main_point": "Press release reports that the GBD 2016 Lancet study found no safe level of alcohol and calls the idea that one or two drinks daily benefit health a myth.",
+      "concerns": "Institutional press release, not the paper itself; strong quotes ('shatters that myth') overstate relative to the later 2020 GBD analysis, which found risk varies by age and region; the study is about overall health burden, not heart disease specifically; the text is truncated."
+    }
+  ],
+  "excluded": {
+    "off_topic": 18,
+    "below_quality_floor": {
+      "supports": 1,
+      "opposes": 1,
+      "neutral": 2
+    },
+    "not_selected": 23
+  },
+  "report": {
+    "overall": {
+      "summary": "The claim is weakly supported to contradicted at the causal level. Observational studies show a J-shaped curve with lower heart disease among light-to-moderate drinkers. The best causal-leaning evidence (Mendelian randomisation, MR) points the other way: genetically lower alcohol intake is linked to lower coronary heart disease (CHD) risk, even among light and moderate drinkers. The AHA statement, as summarised in sources [2] and [6], says benefit cannot be established and does not recommend drinking for heart health. The GBD analysis [1] shows a J-shape only in older adults and only for overall burden, not heart disease alone. 'Moderate drinking is associated with lower heart disease in observational data' is defensible. 'Moderate drinking is good for the heart' is not well supported.",
+      "confidence": "moderate",
+      "leaning": "weakly_supported"
+    },
+    "supporting": [
+      {
+        "point": "Observational studies consistently find lower coronary disease, stroke and heart failure risk in people who have one or two drinks a day than in nondrinkers and heavy drinkers (the U/J-shaped association). This is the origin of the claim.",
+        "source_ids": [
+          2,
+          0,
+          5
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Within current moderate limits there is no evidence of increased risk for the most common forms of heart disease, according to an AHA statement author. This is weaker than showing benefit.",
+        "source_ids": [
+          2
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "For adults aged 40 and over, GBD 2020 found a J-shaped burden-weighted risk curve in all regions. The level of lowest risk was above zero in many regions, so small amounts were compatible with minimal overall risk in older adults. This covers all outcomes combined, not the heart specifically, and intervals are wide.",
+        "source_ids": [
+          1
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Some mechanistic and biomarker evidence is favourable. Alcohol raises HDL cholesterol, and in the Taiwan MR, drinking was linked to higher HDL and lower LDL in men and to lower blood pressure, HbA1c and triglycerides in women. The authors say HDL's causal role is unclear, and the same study found many harmful effects.",
+        "source_ids": [
+          3,
+          0
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "A large MR meta-analysis (56 studies, n\u2248262,000, about 20,000 CHD cases) found that carriers of the ADH1B variant, who drink less, had lower CHD odds (OR 0.90) and lower ischaemic stroke odds. They also had lower blood pressure, BMI and IL-6. The protective effect of the variant was the same across all drinking categories (P=0.83). This implies that cutting down helps even light and moderate drinkers. It is the strongest causal-style evidence in the set. [4] is the same abstract as [0].",
+        "source_ids": [
+          0,
+          4
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "The AHA statement says observational benefit cannot be separated from confounding (drinkers tend to be wealthier and better educated) and from reverse causation (nondrinkers may have quit because of illness). Genetic 'trial emulations' suggest any amount of alcohol may raise risk. Whether light-to-moderate drinking lowers risk 'is not possible to answer with the current level of evidence'. The AHA does not recommend drinking for heart benefit, and says non-drinkers should not start.",
+        "source_ids": [
+          2,
+          6
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The Taiwan Biobank MR found alcohol was beneficial for a few cardiovascular risk factors but detrimental to many others. This includes higher systolic blood pressure, BMI, glucose and triglycerides in men. The outcomes are risk factors, not events, and results differ by sex and variant.",
+        "source_ids": [
+          3
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The 'sick quitter' bias, short follow-up, and exclusion of people with prior illness may inflate the apparent benefit in observational data. A meta-analysis of 87 studies is reported to address these biases and to challenge the all-cause mortality benefit of low-volume drinking. This is reported second-hand, and the conclusions are debated.",
+        "source_ids": [
+          5
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Even moderate drinking (1\u20132 drinks a day) may worsen high blood pressure in people who already have it. Heavy drinking is clearly linked to hypertension, coronary disease, stroke, arrhythmia, cardiomyopathy and heart failure. Atrial fibrillation risk from modest amounts is uncertain but potentially worrisome.",
+        "source_ids": [
+          6,
+          2
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Global Burden of Disease analyses find overall risk is lowest at zero or very low intake in younger people. TMREL was 0 in some groups aged 15\u201339. The 2016 press release's 'no safe level' framing is stronger than the later 2020 analysis supports, which found risk varies by age and region. Both concern total health burden, not the heart specifically.",
+        "source_ids": [
+          1,
+          7
+        ],
+        "strength": "weak"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Peer-reviewed individual-participant MR meta-analysis, publicly funded, large. Limits: single SNP (pleiotropy possible), European ancestry only, and little power to test non-linear effects at low intake. Highest-quality source on causation."
+      },
+      {
+        "source_id": 1,
+        "note": "Rigorous GBD 2020 analysis, Gates-funded rather than industry-funded. It covers all-cause burden across 22 outcomes, not the heart alone, and relies on modelled observational data with wide intervals. Useful context, indirect for the claim."
+      },
+      {
+        "source_id": 2,
+        "note": "Harvard Health summary of the 2025 AHA statement, with comments from a statement author. Reasonable, but it is secondary, truncated, and reflects one author's interpretation."
+      },
+      {
+        "source_id": 3,
+        "note": "Peer-reviewed MR in 129,032 people. Outcomes are risk factors only, results are sex- and variant-specific, and the authors acknowledge assumption problems. I saw only the abstract and introduction."
+      },
+      {
+        "source_id": 4,
+        "note": "Repository copy of the abstract of [0]. It duplicates [0] and adds no independent evidence, so it should not be counted twice."
+      },
+      {
+        "source_id": 5,
+        "note": "Secondary summary on a recovery-oriented site, so it may be inclined to emphasise harm. It covers all-cause mortality, not the heart. The underlying meta-analysis is solid, but its conclusions are debated, and the page is truncated."
+      },
+      {
+        "source_id": 6,
+        "note": "American Heart Association fact sheet. It is a secondary advocacy-type summary with no cited studies. The statement behind it has been criticised for lacking systematic-review methods. It is cautious by institutional stance."
+      },
+      {
+        "source_id": 7,
+        "note": "University press release on GBD 2016. Its wording ('no safe level') overstates relative to the later GBD 2020 analysis, and it concerns overall burden. Low weight."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Is the J-shaped association between moderate drinking and heart disease causal?",
+        "kind": "empirical",
+        "why": "Observational data show a J-curve, but it can be produced by confounding, sick-quitter bias and reverse causation. MR is less prone to these but has its own limits at low intake, so the data do not settle causation.",
+        "positions": [
+          {
+            "position": "Not established. Confounding, sick-quitter bias and reverse causation likely explain much or all of it, and MR indicates lower intake is better even for light drinkers.",
+            "source_ids": [
+              0,
+              2,
+              5
+            ]
+          },
+          {
+            "position": "The consistent observational finding of lower risk at one to two drinks a day is real and has not been disproven, because MR has limits at low intake.",
+            "source_ids": [
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "issue": "How much weight should MR evidence get versus observational data?",
+        "kind": "methodological",
+        "why": "The two designs fail in different ways. Observational studies suffer from confounding. MR suffers from possible pleiotropy and weak instruments. Weighting them is a judgement about which flaws are worse.",
+        "positions": [
+          {
+            "position": "MR mimics randomisation, since genes are assigned at conception, so it is less prone to confounding and reverse causation. It therefore deserves more weight on causation.",
+            "source_ids": [
+              0,
+              3
+            ]
+          },
+          {
+            "position": "MR rests on assumptions, especially the absence of pleiotropy. A single SNP, European-only samples and limited power at low doses weaken inference. The Taiwan authors themselves say the assumptions need careful scrutiny.",
+            "source_ids": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "issue": "Which outcome defines 'heart health': single risk factors, heart disease events, or overall health burden?",
+        "kind": "definitional",
+        "why": "The claim does not say what 'good for heart health' means. Different outcomes give different answers, so sources can appear to conflict while measuring different things.",
+        "positions": [
+          {
+            "position": "Some biomarkers (HDL, LDL, and in women blood pressure and triglycerides) improve with drinking, but others worsen.",
+            "source_ids": [
+              3
+            ]
+          },
+          {
+            "position": "CHD and ischaemic stroke events are lower with genetically reduced drinking.",
+            "source_ids": [
+              0
+            ]
+          },
+          {
+            "position": "Overall burden is minimised at zero in younger people and at low levels in older people. This depends on background disease rates by age and region, not on the heart alone.",
+            "source_ids": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "unresolved_questions": [
+      "Is there any real cardiovascular benefit at very low intake (under one drink a day) that single-SNP MR cannot detect?",
+      "Do the findings hold in non-European populations, and by sex? The Taiwan results differed by sex and by variant.",
+      "Does the pattern matter (for example, drinking with meals versus binge drinking), as well as the average amount?",
+      "What does the AHA statement's evidence base show for atrial fibrillation and heart failure separately from CHD?",
+      "Would a long-term randomised trial be feasible, and what would it show?"
+    ],
+    "what_would_change_the_picture": [
+      "A well-powered MR or trial emulation using multiple independent instruments that finds a nonlinear, protective effect at low intake",
+      "A long-term randomised trial of low-dose alcohol on cardiovascular events",
+      "Replication of the MR findings in non-European populations that confirms or contradicts the pooled result",
+      "Evidence that pleiotropy of ADH1B rs1229984 explains the CHD association",
+      "Observational studies that adequately remove sick-quitter and confounding bias and still find a J-curve"
+    ],
+    "limits_of_this_evidence_set": [
+      "The set contains only eight sources, and [4] duplicates [0], so the independent evidence is thinner than it looks.",
+      "Several sources are truncated, or are secondary summaries or press releases ([2], [5], [6], [7]). The Taiwan study was seen only as abstract and introduction.",
+      "No individual observational cohort or randomised trial was provided. The observational side is represented only through summaries and the intros of other papers.",
+      "Four further documents (1 supporting, 1 opposing, 2 neutral) were left out for low evidence quality. The omitted supporting document means the best case for benefit may be under-represented, though low quality suggests this changes little.",
+      "The GBD papers concern all-cause burden, not heart disease. The AHA material is institutional and may be conservative by design.",
+      "Most sources oppose or are mixed. This may reflect the available literature, or the selection of the set."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Is alcohol good for your heart?",
+        "url": "https://www.health.harvard.edu/healthy-aging-and-longevity/is-alcohol-good-for-your-heart",
+        "snippet": "Harvard Health page on whether alcohol is good for the heart. Per the search summary, large observational studies find moderate drinkers have lower rates of coronary artery disease, but researchers note confounding by other healthy habits.",
+        "domain": "harvard.edu",
+        "found_by": "Moderate alcohol consumption is good for heart health",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "reference",
+        "evidence_basis": "Explainer summarizing a 2022 JAMA Netw Open study (n=371,463) with expert quotes from a Harvard-affiliated cardiologist",
+        "main_point": "Light-to-moderate drinkers' lower heart risk appears to be explained by healthier lifestyles rather than alcohol, and risk rises with higher weekly intake.",
+        "concerns": "Secondary reporting; the study is observational/genetic-type and the study is not linked directly; headline claim that moderate drinking may raise risk is somewhat overstated; the study is described only through the article."
+      },
+      {
+        "title": "Is alcohol good for your heart?",
+        "url": "https://www.health.harvard.edu/staying-healthy/is-alcohol-good-for-your-heart",
+        "snippet": "Harvard Health page with the same title. Per the search summary, it argues that healthy habits, not alcohol itself, may explain the protection seen in moderate drinkers. The search summary did not describe this page's content in detail.",
+        "domain": "harvard.edu",
+        "found_by": "Moderate alcohol consumption is good for heart health",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "reference",
+        "evidence_basis": "Explainer summarizing a 2022 JAMA Netw Open study (n=371,463) with expert quotes from a Harvard-affiliated cardiologist",
+        "main_point": "Light-to-moderate drinkers' lower heart risk appears to be explained by healthier lifestyles rather than alcohol, and risk rises with higher weekly intake.",
+        "concerns": "Duplicate of document 0; secondary reporting without a direct link to the study; headline somewhat overstates that moderate drinking may raise risk."
+      },
+      {
+        "title": "Is moderate drinking heart-healthy?",
+        "url": "https://www.health.harvard.edu/heart-health/is-moderate-drinking-heart-healthy",
+        "snippet": "Harvard heart-health article. Per the search summary, none of the guidelines it reports recommend moderate drinking as a way to protect against heart disease.",
+        "domain": "harvard.edu",
+        "found_by": "Moderate alcohol consumption is good for heart health",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 3,
+        "source_type": "reference",
+        "evidence_basis": "Explainer on observational research and the lack of randomized trials, plus dietary guideline positions, with an expert editor's commentary",
+        "main_point": "Observational studies show lower heart disease among moderate drinkers but cannot prove causation, so moderate drinking may offer benefits that are unproven and is not recommended for that purpose.",
+        "concerns": "No specific studies cited or linked; undated and possibly older; the snippet is truncated; the speculative gene hypothetical is illustrative only."
+      },
+      {
+        "title": "Alcohol and heart health: A complex relationship",
+        "url": "https://www.health.harvard.edu/heart-health/alcohol-and-heart-health-a-complex-relationship",
+        "snippet": "Harvard heart-health article. The search summary did not describe this page's content in detail.",
+        "domain": "harvard.edu",
+        "found_by": "Moderate alcohol consumption is good for heart health",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 4,
+        "source_type": "reference",
+        "evidence_basis": "Summarizes the 2025 AHA scientific statement in Circulation with comments from a statement author; discusses observational, genetic emulation and afib trial evidence",
+        "main_point": "Observational data link light-to-moderate drinking with lower cardiovascular risk, but confounding and genetic-study evidence leave causal benefit unestablished, while heavy drinking is clearly harmful.",
+        "concerns": "Secondary summary rather than the statement itself; the snippet is truncated; relies on a single author's interpretation."
+      },
+      {
+        "title": "A closer look at alcohol's effect on heart health",
+        "url": "https://www.health.harvard.edu/heart-health/a-closer-look-at-alcohols-effect-on-heart-health",
+        "snippet": "Harvard heart-health article. The search summary did not describe this page's content in detail.",
+        "domain": "harvard.edu",
+        "found_by": "Moderate alcohol consumption is good for heart health",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 3,
+        "source_type": "reference",
+        "evidence_basis": "Explainer citing a 2023 JACC brain-imaging study, a 2022 diabetes study, short-term trials, and expert comment",
+        "main_point": "Possible mechanisms such as reduced stress and better glucose control could explain an association between moderate drinking and heart health, but the evidence is limited and the AHA discourages drinking for health.",
+        "concerns": "Cited studies are not linked; the stress study used cancer-scan patients, which limits its generalizability; the mechanisms are speculative and indirect markers."
+      },
+      {
+        "title": "Want a healthier heart? Seriously consider skipping the drinks",
+        "url": "https://www.health.harvard.edu/heart-health/want-a-healthier-heart-seriously-consider-skipping-the-drinks",
+        "snippet": "Harvard heart-health article. Per the search summary, it covers the World Heart Federation's 2022 policy brief arguing no alcohol is good for the heart, and says there is no safe amount of alcohol for the heart.",
+        "domain": "harvard.edu",
+        "found_by": "Moderate alcohol consumption is good for heart health",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Interview with Dr. JoAnn Manson citing the 2022 World Heart Federation policy brief and methodological critiques of prior observational research",
+        "main_point": "Even moderate alcohol isn't good for the heart; earlier apparent benefits stemmed from flawed comparisons (sick quitters), observational designs, and industry-funded studies, and randomized trials show no benefit.",
+        "concerns": "Secondary reporting of a policy brief; the statistics table is missing from the text; it overstates 'debunked' somewhat, since Manson admits the evidence on coronary disease is less clear; it does not directly cite the trials."
+      },
+      {
+        "title": "Review of Evidence on Alcohol and Health (2025)",
+        "url": "https://www.nationalacademies.org/read/28582/chapter/8",
+        "snippet": "National Academies 2025 review chapter. Per the search summary, it reports strong observational evidence that moderate alcohol consumption is associated with lower risk of cardiovascular disease, and no higher hypertension or stroke risk compared with not drinking.",
+        "domain": "nationalacademies.org",
+        "found_by": "Moderate alcohol consumption is good for heart health",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "government_or_ngo",
+        "evidence_basis": "Search snippet only, summarizing a National Academies 2025 review chapter of observational evidence",
+        "main_point": "The snippet says observational evidence links moderate drinking to lower cardiovascular disease risk, with no higher hypertension or stroke risk than abstaining.",
+        "concerns": "Only a snippet is available and its summary may be inaccurate; the evidence is observational and so open to confounding and sick-quitter bias; methods can't be checked. The claim as summarized is conservative."
+      },
+      {
+        "title": "Alcohol and heart health",
+        "url": "https://www.health.harvard.edu/blog/alcohol-and-heart-health-2018070614199",
+        "snippet": "Harvard Health blog post from 2018. The search summary did not describe this page's content in detail.",
+        "domain": "harvard.edu",
+        "found_by": "Moderate alcohol consumption is good for heart health",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 2,
+        "source_type": "news",
+        "evidence_basis": "Harvard Health blog quoting Dr. Gaziano, plus a 2018 Lancet study of about 600,000 people and ESC heart-rate research",
+        "main_point": "The research is conflicting and mostly observational; alcohol raises HDL and moderate intake (up to one drink a day) may offer some benefit, but heavier drinking is harmful.",
+        "concerns": "It is a dated 2018 blog post with weak sourcing and no links. The Lancet study it cites concerns mortality at high intake, not heart benefits from moderate drinking. The HDL argument is a weak surrogate marker."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The claim is contested and, on this evidence, unproven rather than established. Observational studies consistently show light-to-moderate drinkers with lower rates of coronary disease, stroke and heart failure than abstainers. The sources say this is probably explained by confounding: healthier lifestyles, higher socioeconomic status, and 'sick quitters' in the abstainer group. Genetic trial-emulation studies and a World Heart Federation brief point to no benefit or possible harm. An author of the 2025 AHA statement says moderate drinking is not shown to raise risk of the most common heart diseases, but a benefit can't be shown either. Atrial fibrillation is a worrisome exception. No source presents randomized evidence of benefit. One source says the trials that were done found none.",
+        "confidence": "moderate",
+        "leaning": "weakly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Large, long-running observational cohorts find that moderate drinkers have lower rates of coronary artery disease, including fewer heart attacks, than nondrinkers and heavy drinkers. Lower stroke and heart failure risk is also reported.",
+          "source_ids": [
+            2,
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A 2022 JAMA Netw Open study of 371,463 adults, as summarized, found light and moderate drinkers had the lowest heart disease risk, even lower than abstainers. So the raw association replicates, though the study itself attributes it to lifestyle confounding.",
+          "source_ids": [
+            0,
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A snippet of a 2025 National Academies review reports strong observational evidence of lower cardiovascular disease risk with moderate drinking, and no higher hypertension or stroke risk than not drinking. It is a snippet only, and observational evidence has the same confounding problems.",
+          "source_ids": [
+            6
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Some mechanisms have limited support: higher HDL cholesterol, less clotting, better blood flow, and possibly reduced stress-related brain activity. The authors call these unconvincing or preliminary. The HDL point is a surrogate marker, and exercise raises HDL too.",
+          "source_ids": [
+            2,
+            4,
+            7
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "An author of the 2025 AHA statement says staying within moderate limits has no evidence of raising risk for the most common forms of heart disease. This is a neutral-to-reassuring position, not evidence of benefit.",
+          "source_ids": [
+            3
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "In the 2022 JAMA Netw Open study, alcohol did not improve blood pressure, cholesterol, triglycerides or C-reactive protein. Moderate drinkers were more active, ate better, smoked less and had lower BMI. Adjusting for just a few lifestyle factors substantially reduced the apparent benefit. This is the strongest direct test of confounding in the set.",
+          "source_ids": [
+            0,
+            1
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "Observational findings are vulnerable to confounding. Moderate drinkers tend to be better educated and wealthier. Abstainers include people who quit because of illness, medication or past heavy drinking. Self-reported intake is also unreliable. Studies that excluded former drinkers and people with health problems reportedly did not show the same benefit.",
+          "source_ids": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "Genetic trial-emulation studies suggest that any amount of alcohol, even one drink a day, may raise heart disease risk, which is the opposite of the observational pattern.",
+          "source_ids": [
+            3,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The World Heart Federation brief, via Dr. Manson, says alcohol is linked to hypertension, heart failure, stroke, cardiomyopathy, aortic aneurysm and atrial fibrillation. She says the 'alcohol is good for the heart' message has been debunked, though she concedes the coronary evidence is less clear. The brief also notes that randomized trials found no benefit and that alcohol-industry funding may have biased favorable studies.",
+          "source_ids": [
+            5
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The Dietary Guidelines, CDC, AHA and NIAAA do not recommend drinking to protect the heart, and say nondrinkers should not start. Atrial fibrillation risk from even modest drinking is described as uncertain but potentially worrisome.",
+          "source_ids": [
+            2,
+            3,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Even sources that mention benefits note that heavier drinking harms every type of heart disease, and that there is no extra benefit beyond about one drink a day. The 2018 Lancet study cited found shorter life expectancy at 10 or more drinks per week.",
+          "source_ids": [
+            3,
+            7
+          ],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Harvard Health explainer on a large 2022 study. Secondary, with no direct link to the study. The headline that moderate drinking may raise risk goes beyond what the study found, which was no benefit after accounting for confounding. Useful but not primary."
+        },
+        {
+          "source_id": 1,
+          "note": "Duplicate of source 0, so it adds no independent weight."
+        },
+        {
+          "source_id": 2,
+          "note": "Clear, balanced explanation of observational limits and the need for randomized trials. Undated and possibly older. The gene hypothetical is illustrative, not evidence. Snippet is truncated."
+        },
+        {
+          "source_id": 3,
+          "note": "The most current and authoritative in the set. It summarizes the 2025 AHA scientific statement, with comment from a statement author. It is still a secondary summary, relying on one author's interpretation, and the snippet is truncated."
+        },
+        {
+          "source_id": 4,
+          "note": "Useful on the limits of the genetic studies, which relied on variants for alcohol use disorder or binge drinking and may not reflect light drinking. The stress study used cancer-scan patients, so it is weak and speculative."
+        },
+        {
+          "source_id": 5,
+          "note": "Interview-based and the most strongly worded against alcohol. It overstates 'debunked' by its own admission on coronary disease. It makes claims about trials and industry funding without citing them. It reports on the WHF brief, which is a policy document rather than a trial."
+        },
+        {
+          "source_id": 6,
+          "note": "Snippet only, and the summary may be inaccurate. The institution is credible but the methods can't be checked. Observational evidence, so subject to sick-quitter bias."
+        },
+        {
+          "source_id": 7,
+          "note": "Dated 2018 blog post with weak sourcing. The Lancet study it cites is about mortality at high intake, not heart benefits from moderate drinking. Low weight."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Does the observed lower heart disease risk in moderate drinkers reflect a causal effect of alcohol?",
+          "positions": [
+            {
+              "position": "It may be causal or partly causal. Observational cohorts are consistent, and the National Academies summary calls the evidence strong. Plausible mechanisms exist (HDL, clotting, stress).",
+              "source_ids": [
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "position": "It is mostly or entirely confounding. Lifestyle adjustment erased much of the benefit, markers did not improve, and sick-quitter bias inflates it.",
+              "source_ids": [
+                0,
+                1,
+                3,
+                5
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "No randomized trials exist, and observational data cannot separate alcohol from the traits of people who drink moderately. Sources weigh the same associations differently depending on how much confounding they think remains."
+        },
+        {
+          "issue": "Do genetic (Mendelian-style) studies show that even light drinking is harmful?",
+          "positions": [
+            {
+              "position": "They suggest any amount may raise heart disease risk, mimicking a trial.",
+              "source_ids": [
+                3,
+                4
+              ]
+            },
+            {
+              "position": "They rely on variants for alcohol use disorder or binge drinking, which may not reflect light to moderate drinking, so they are an imperfect guide.",
+              "source_ids": [
+                4
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "The dispute is about whether genetic proxies for heavy-drinking tendencies can stand in for the effects of low-level drinking."
+        },
+        {
+          "issue": "What does 'good for heart health' mean, and how strongly should it be worded?",
+          "positions": [
+            {
+              "position": "The idea that moderate drinking protects the heart is a myth, and alcohol may be harmful across many heart conditions.",
+              "source_ids": [
+                5
+              ]
+            },
+            {
+              "position": "Benefit is uncertain and can't be answered with current evidence, but there is no evidence moderate drinking raises risk for the most common heart diseases.",
+              "source_ids": [
+                3
+              ]
+            },
+            {
+              "position": "Moderate drinking is 'probably' heart-healthy, with caution.",
+              "source_ids": [
+                2
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "Sources differ on whether the claim means a proven benefit, an association, or an absence of harm, and on which heart conditions count. Coronary disease evidence is more favorable than evidence for atrial fibrillation, hypertension or cardiomyopathy."
+        },
+        {
+          "issue": "How much should alcohol-related risks outside the heart shape advice?",
+          "positions": [
+            {
+              "position": "Guidelines say drinkers should keep to moderation, but nondrinkers should not start for health reasons.",
+              "source_ids": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "position": "Alcohol's broader harms (cancers including breast cancer, liver disease, greater susceptibility in women) weigh against any heart benefit.",
+              "source_ids": [
+                5
+              ]
+            }
+          ],
+          "kind": "values",
+          "why": "Whether a small possible cardiac benefit justifies other risks is a judgment about trade-offs, not a purely empirical question."
+        }
+      ],
+      "unresolved_questions": [
+        "Is there any true causal cardiovascular benefit from light to moderate drinking once confounding is fully handled?",
+        "Do genetic studies based on heavy-drinking variants generalize to one drink a day?",
+        "Does the effect differ by condition: coronary disease may look more favorable, while atrial fibrillation, hypertension and cardiomyopathy look worse?",
+        "Do effects differ by sex, age, or baseline risk? Women are said to be more susceptible.",
+        "Are the stress-reduction and diabetes-related mechanisms real, and do they matter for outcomes?",
+        "What exactly did the cited randomized trials show? Source 5 asserts they found no benefit but does not cite them."
+      ],
+      "what_would_change_the_picture": [
+        "A large, long-term randomized trial of moderate drinking versus abstention with cardiovascular events as outcomes, showing benefit or no benefit.",
+        "Observational analyses restricted to lifelong abstainers and adjusted for socioeconomic and lifestyle factors, showing a persistent benefit.",
+        "Genetic instruments specific to light-to-moderate drinking, rather than alcohol use disorder, giving consistent results.",
+        "Direct access to the primary studies and the full AHA, WHF and National Academies documents, to check what the secondary summaries say.",
+        "Evidence of a validated mechanism, such as a lasting change in risk markers attributable to alcohol."
+      ],
+      "limits_of_this_evidence_set": [
+        "Seven of eight sources are Harvard Health pieces, and sources 0 and 1 are duplicates. The set is not independent and has little primary research.",
+        "No primary studies, trials or meta-analyses are included. Everything is secondary summary or a snippet, and several snippets are truncated.",
+        "Source 6, the one source clearly in favor, is only a search snippet, so the pro side is thinly documented.",
+        "Source 7 is dated 2018 and source 2 is undated, so they may predate the newer genetic and 2025 AHA evidence.",
+        "The set does not cover the cancer or other non-cardiac harms of alcohol in detail, and does not cover drinking patterns such as binge versus steady use.",
+        "Source 5's claims about randomized trials and industry funding are not backed by citations in the excerpt."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "The claim rests on decades of observational data showing a J-shaped curve, with light-to-moderate drinkers having lower cardiovascular events than abstainers. Its causal interpretation has weakened substantially. Abstainer-group bias (former drinkers who quit due to illness, and other confounding), Mendelian randomization findings that show no protective effect, and the lack of a completed large RCT all undermine it. A plausible biological mechanism exists (HDL, anti-platelet effects), but it is not shown to translate into net benefit. Some benefit for coronary disease may exist, but alcohol raises risks of hypertension, atrial fibrillation, cardiomyopathy, stroke (hemorrhagic), and cancer. The claim is best viewed as weakly supported as a causal statement, with the observational association real but likely overstated.",
+        "confidence": "moderate",
+        "leaning": "weakly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Many large prospective cohorts and meta-analyses report a J- or U-shaped relationship, with light-to-moderate drinkers having roughly 20-30% lower coronary heart disease and all-cause cardiovascular mortality than lifelong abstainers.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Plausible mechanisms exist: moderate alcohol raises HDL cholesterol, reduces platelet aggregation and fibrinogen, and may improve insulin sensitivity. Short-term feeding trials show favorable changes in these biomarkers.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "The association persists in some analyses that exclude former drinkers and adjust for socioeconomic factors, so bias does not obviously explain all of it. Benefit appears most consistently for ischemic heart disease and, in some data, for diabetes-related risk.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "The 'sick quitter' effect and other abstainer-group biases: reference groups often include former drinkers who stopped for health reasons, inflating apparent benefit. Moderate drinkers also tend to be wealthier, healthier, more active and better educated. Studies correcting for this often show attenuated or null benefit.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Mendelian randomization studies, using genetic variants (e.g., ALDH2 in East Asian populations) as proxies for drinking, generally find that lower alcohol intake is associated with lower blood pressure, stroke, and coronary risk, with no protective effect at low levels. These are less vulnerable to confounding, although they have their own assumptions (pleiotropy, lifetime exposure).",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Alcohol raises blood pressure, increases atrial fibrillation risk even at modest intake, and contributes to cardiomyopathy and hemorrhagic stroke. HDL raising has not been shown to reduce events, as pharmacological HDL-raising trials failed.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Net health effects: alcohol increases cancer risk (breast, colorectal, others) with no clearly safe threshold. Global burden analyses and recent guidance (e.g., the 2023 Canadian guidance, WHO statements) have moved toward recommending lower intake and say that no level is without risk, although the cardiovascular benefit at low intake in older adults remains debated.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "No large randomized trial of long-term outcomes exists. The MACH15 trial was halted in 2018 after funding controversies involving alcohol industry sponsorship, so the most direct test of the claim was never completed.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "Is the observed J-curve causal?",
+          "positions": [
+            {
+              "position": "Yes, at least partly: the association is consistent across cohorts and has plausible biology, and it survives some bias corrections.",
+              "source_ids": []
+            },
+            {
+              "position": "No, mostly artifact: abstainer-group misclassification and confounding explain it, and genetic evidence finds no protection.",
+              "source_ids": []
+            }
+          ],
+          "kind": "methodological",
+          "why": "Observational data cannot separate alcohol's effect from who chooses to drink. Mendelian randomization and cohort studies make different assumptions and give different answers."
+        },
+        {
+          "issue": "Does 'good for heart health' mean any cardiac benefit, or net health benefit?",
+          "positions": [
+            {
+              "position": "A narrow reading looks only at coronary events, where some benefit may exist.",
+              "source_ids": []
+            },
+            {
+              "position": "A broad reading weighs arrhythmia, blood pressure, cardiomyopathy, stroke and cancer, where the balance is unfavorable or neutral for most people.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "The answer changes depending on which outcomes count as 'heart health'."
+        },
+        {
+          "issue": "How should public guidance treat uncertain small benefits?",
+          "positions": [
+            {
+              "position": "Do not discourage light drinking given possible cardiovascular benefit.",
+              "source_ids": []
+            },
+            {
+              "position": "Do not recommend drinking for health, and advise minimizing intake, given the cancer and other harms.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "This reflects different weightings of precaution, autonomy and uncertain benefit against known harms."
+        }
+      ],
+      "unresolved_questions": [
+        "Is there any real protective effect at low intake (about one drink a day or less) once bias is fully handled?",
+        "Do benefits differ by age, sex, baseline risk, drinking pattern (with meals vs. binge) or beverage type?",
+        "Does the ALDH2 finding generalize to populations with different genetics and drinking cultures?",
+        "What is the net effect on total mortality for older adults with existing cardiovascular risk?"
+      ],
+      "what_would_change_the_picture": [
+        "A well-run long-term RCT showing fewer cardiovascular events with low-dose alcohol versus abstention.",
+        "Mendelian randomization or sibling/within-person designs consistently showing protection at low doses.",
+        "Evidence that specific HDL or anti-thrombotic pathways affected by alcohol causally reduce events.",
+        "Large cohorts with careful lifelong-abstainer reference groups that still show benefit after full confounder control."
+      ],
+      "limits_of_this_evidence_set": [
+        "No sources were consulted. This analysis comes from my own memory of the literature, and I cannot verify specific figures, studies or recent guidance.",
+        "Effect sizes are approximate and the details of individual studies may be inaccurate.",
+        "My knowledge may miss very recent studies or reviews, including any published in 2025-2026.",
+        "Because no sources were provided, source_ids and source_reliability are left empty."
+      ]
+    }
+  },
+  "seconds": 247.5
+}

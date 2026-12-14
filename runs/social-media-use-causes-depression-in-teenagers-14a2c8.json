@@ -1,0 +1,1684 @@
+{
+  "claim": "Social media use causes depression in teenagers",
+  "queries": [
+    {
+      "query": "Social media use causes depression in teenagers",
+      "angle": "claim as written"
+    },
+    {
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "query": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults"
+    },
+    {
+      "angle": "Strongest evidence FOR (longitudinal/prospective cohort)",
+      "query": "longitudinal cohort study time spent on social media predicts later depressive symptoms adolescents within-person"
+    },
+    {
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "query": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect"
+    },
+    {
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "query": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission"
+    },
+    {
+      "angle": "Critiques of methods behind popular evidence",
+      "query": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review"
+    },
+    {
+      "angle": "Fact-checks and explainers mapping the debate",
+      "query": "does social media cause teen depression debate explained evidence causation vs correlation heterogeneity vulnerable subgroups"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Does Social Media Use Cause Depression?",
+      "url": "https://childmind.org/article/is-social-media-use-causing-depression/",
+      "snippet": "Studies show a correlation between heavy social media use and teen depression, not proven causation. One review of over 100 studies linked use to higher depression and anxiety, and another work estimated a 13% increase in depression risk per additional daily hour. Proposed mechanisms include isolation, self-esteem from comparison, and sleep disruption.",
+      "domain": "childmind.org",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "evidence_basis": "Cites a review of 100+ studies, Twenge 2017 trend data, a 2017 PSI study, and clinician quotes; explicitly notes correlation not causation",
+      "main_point": "Social media use is correlated with teen depression and plausible mechanisms exist (isolation, curated images, FOMO), but causation is not established.",
+      "concerns": "Leans on temporal-trend correlation and theory; Twenge's work is contested; the text is truncated; the nonprofit has a clinical/parenting-advice framing; some stats are cited without links."
+    },
+    {
+      "title": "Does time on social media make teens anxious and depressed? The evidence is not so clear",
+      "url": "https://medicalxpress.com/news/2026-11-social-media-teens-anxious-depressed.html",
+      "snippet": "A review of 37 longitudinal and experimental studies (about 80,000 people aged 10-24) found social media time explained less than 1% of the variation in anxiety and depressive symptoms. Most of the evidence was observational, which limits causal conclusions.",
+      "domain": "medicalxpress.com",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Snippet only: review of 37 longitudinal and experimental studies, about 80,000 people aged 10-24, finding under 1% of variance explained",
+      "main_point": "A review of longitudinal and experimental studies finds social media time explains under 1% of variation in teen anxiety and depression, and the evidence is mostly observational.",
+      "concerns": "Only a snippet is available, so methods and the original study can't be checked; the sample age range extends to 24; a small effect size doesn't rule out causation."
+    },
+    {
+      "title": "Teens' Social Media Use Does Not Raise Risk for Depression: Study",
+      "url": "https://www.publichealth.columbia.edu/news/teens-social-media-use-does-not-raise-risk-depression-study",
+      "snippet": "A Columbia Mailman School study in the Journal of Adolescent Health found daily social media use was not associated with depressive symptoms once baseline mental health was accounted for.",
+      "domain": "columbia.edu",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Analysis of Monitoring the Future survey data, n=74,472 8th and 10th graders, 2009-2017, published in the Journal of Adolescent Health (via university press release)",
+      "main_point": "After accounting for baseline depression risk, daily social media use was not a strong or consistent risk factor for adolescent depressive symptoms.",
+      "concerns": "Press release rather than the paper; daily use is a crude exposure measure; the data are repeated cross-sections, so causal inference is limited; the headline is stronger than the weak girl-specific association found; funded by NIDA."
+    },
+    {
+      "title": "Time Spent on Social Media and Risk of Depression in Adolescents: A Dose\u2013Response Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9103874/",
+      "snippet": "A dose-response meta-analysis estimating roughly a 13% higher depression risk per additional hour of daily social media use, with stronger associations for adolescent girls than boys. (Snippet taken from the search summary; the page itself was not opened.)",
+      "domain": "nih.gov",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Dose-response meta-analysis of 26 studies (21 cross-sectional, 5 longitudinal), 55,340 participants; pooled OR 1.60, 13% per hour",
+      "main_point": "More time on social media is associated with higher odds of adolescent depression in a linear dose-response pattern, but the authors say causation remains unproven.",
+      "concerns": "Mostly cross-sectional studies; high heterogeneity (I2=72.6%); only 5 studies in the dose-response analysis; reverse causation and confounding can't be excluded; the authors call for RCTs."
+    },
+    {
+      "title": "Social Media Use and Depressive Symptoms\u2014A Longitudinal Study from Early to Late Adolescence",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7459880/",
+      "snippet": "No snippet returned by the search for this link. Title indicates a longitudinal study of social media use and depressive symptoms across adolescence.",
+      "domain": "nih.gov",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Five-wave longitudinal study of 2,891 Finnish adolescents aged 13-19 using a within-person cross-lagged panel model",
+      "main_point": "Depressive symptoms predicted slight increases in later active social media use, but social media use did not predict later depressive symptoms, and the associations were very small.",
+      "concerns": "One country; measures only active use, not passive use; self-reported data; effects were weak and inconsistent; the text is truncated."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10294999/",
+      "snippet": "No snippet returned by the search for this link. Title indicates a scoping review of social media use and depression in adolescents.",
+      "domain": "nih.gov",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check interstitial page",
+      "main_point": "The page is a browser verification screen and contains no article content to assess.",
+      "concerns": "No usable content; cannot be evaluated."
+    },
+    {
+      "title": "Full article: A systematic review: the influence of social media on depression, anxiety and psychological distress in adolescents",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/02673843.2019.1590851",
+      "snippet": "No snippet returned by the search for this link. Title indicates a systematic review of social media's influence on depression, anxiety and psychological distress in adolescents.",
+      "domain": "tandfonline.com",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Title only; snippet unavailable, appears to be a systematic review of adolescent social media and depression/anxiety/distress",
+      "main_point": "Title indicates a systematic review of social media's influence on adolescent depression, anxiety and distress, but no findings are visible.",
+      "concerns": "No text available; conclusions unknown. Quality is rated conservatively from the title alone, though a systematic review would normally rate higher."
+    },
+    {
+      "title": "Social Media Use and Depressive Symptoms During Early Adolescence",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12096259/",
+      "snippet": "No snippet returned by the search for this link. Title indicates a study of social media use and depressive symptoms during early adolescence.",
+      "domain": "nih.gov",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Prospective cohort, ABCD Study, n=11,876, 4 annual waves, random-intercept cross-lagged panel models",
+      "main_point": "Within-person increases in social media use predicted higher depressive symptoms a year later, while depressive symptoms did not predict later use.",
+      "concerns": "Observational, so causation is not established. Effects are small (\u03b2\u22480.07-0.09). Between-person associations were null. Social media use was self-reported time only. Attrition and residual confounding are possible. Participants were aged 9-12, so findings may not generalize to older teens."
+    },
+    {
+      "title": "Social Media Detox and Youth Mental Health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41284297/",
+      "snippet": "PubMed listing for the 2025 detox study that got wide press coverage. According to the search summary, PubMed classifies it as an observational study, not a randomized trial, so it does not establish causation.",
+      "domain": "nih.gov",
+      "found_by": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults",
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet only: PubMed listing of a 2025 observational study on social media detox; not an RCT",
+      "main_point": "A listing for a 2025 observational study of social media detox and youth mental health, which per the summary does not establish causation.",
+      "concerns": "Only a snippet is available, so the findings and methods are unseen. The summary says it is observational, which limits any causal reading."
+    },
+    {
+      "title": "nx s1 5616412",
+      "url": "https://www.npr.org/transcripts/nx-s1-5616412",
+      "snippet": "NPR transcript. The search returned only the title, so I can't say what it covers.",
+      "domain": "npr.org",
+      "found_by": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults",
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Title only; no content retrieved",
+      "main_point": "An NPR transcript whose subject is unknown because only the title was returned.",
+      "concerns": "No content, so relevance and stance cannot be determined."
+    },
+    {
+      "title": "A short social media detox improves mental health, a study shows. Here's how to do it",
+      "url": "https://www.npr.org/2025/12/02/nx-s1-5627156/social-media-digital-detox-depression-anxiety",
+      "snippet": "NPR article from December 2025 on a short social media detox and depression and anxiety. Based on the title, it covers the same observational detox study as the PubMed entry, not an RCT.",
+      "domain": "npr.org",
+      "found_by": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults",
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "NPR report on a JAMA Network Open study (n=373 aged 18-24, uncontrolled 1-week detox with app-tracked data) plus expert quotes and a meta-analysis mention",
+      "main_point": "A one-week social media detox cut depression symptoms by 24%, anxiety by 16% and insomnia by 14.5% in young adults, suggesting use affects mental health.",
+      "concerns": "The study had no control group, and 80% of participants chose to opt in. Most participants were subclinical, so the results may reflect expectancy effects. The sample is young adults, not teens. Reduced symptoms after a detox don't establish that use causes depression. Expert quotes are enthusiastic (\"wow\")."
+    },
+    {
+      "title": "Social media detox and youth mental health",
+      "url": "https://researchportal.bath.ac.uk/en/publications/social-media-detox-and-youth-mental-health/",
+      "snippet": "University of Bath research portal entry for a study on social media detox and youth mental health. The search returned only the title.",
+      "domain": "bath.ac.uk",
+      "found_by": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults",
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "Only a title from a university research portal; no content available",
+      "main_point": "A research portal entry titled 'Social media detox and youth mental health' with no available content.",
+      "concerns": "No abstract or findings are available, so no stance or quality can be judged."
+    },
+    {
+      "title": "Limiting Social Media Use Decreases Depression, Anxiety, and Fear of Missing Out in Youth With Emotional Distress: A Randomized Controlled Trial",
+      "url": "https://www.epistemonikos.org/nl/documents/5b4c9d01943edf57f8548fe3c8871d99c7f2f3fd",
+      "snippet": "Epistemonikos evidence database entry. The search returned only the URL, so I can't describe its content.",
+      "domain": "epistemonikos.org",
+      "found_by": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults",
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "RCT, n=220 youth aged 17-25 with emotional distress, 3-week intervention, objectively tracked use",
+      "main_point": "Randomized reduction of social media use to about 1 hr/day lowered depression, anxiety and FoMO and improved sleep in distressed youth versus controls.",
+      "concerns": "Participants were distressed undergraduates who were open to cutting back. Outcomes were self-reported and no blinding was possible. The trial was short. It shows that reducing use helps, not that use causes depression. It includes young adults, not only teens. The record is an abstract on an aggregator."
+    },
+    {
+      "title": "For Young Adults, Limiting Social Media Use Doesn\u2019t Improve Well-Being",
+      "url": "https://www.psychologicalscience.org/?p=224714",
+      "snippet": "Psychological Science news item reporting that limiting social media use did not improve well-being in young adults. This matches the null-result trials described in the search summary.",
+      "domain": "psychologicalscience.org",
+      "found_by": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults",
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Press report on a 4-study randomized replication (n=644 in the first three studies, plus 229 in the fourth) in Clinical Psychological Science, not yet published",
+      "main_point": "Randomized limits on social media gave no well-being gains in young adults, but adherence was very poor, so the studies can't show what substantial reduction would do.",
+      "concerns": "The reporting is secondary, and the paper was still in press. Low adherence weakens the test. The sample was iPhone users, mostly white women, and young adults rather than teens. The null results are inconclusive, not evidence of no effect."
+    },
+    {
+      "title": "Experiment finds limiting social media use can reduce mental health issues in distressed youth",
+      "url": "https://www.psypost.org/experiment-finds-limiting-social-media-use-can-reduce-mental-health-issues-in-distressed-youth/",
+      "snippet": "PsyPost coverage of an experiment in which limiting social media use reduced mental health problems in distressed youth. The search summary links this to a 2024 trial of 220 people aged 17 to 25 that found reduced depression, anxiety, and FoMO.",
+      "domain": "psypost.org",
+      "found_by": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults",
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "PsyPost report on an RCT in Psychology of Popular Media (n=220 distressed undergraduates, 3 weeks), with author quotes",
+      "main_point": "Limiting use to 1 hr/day for three weeks reduced depression, anxiety and FoMO and increased sleep in distressed young adults, though the author says it doesn't show use causes mental health problems.",
+      "concerns": "The sample was self-selected undergraduates who were open to cutting back. Outcomes were self-reported and compliance was imperfect. The author explicitly cautions against a causal reading. The sample is young adults, not teens."
+    },
+    {
+      "title": "Limiting Social Media Use Decreases Depression, Anxiety, & FOMO In Youth",
+      "url": "https://www.simplypsychology.org/?p=62268",
+      "snippet": "Simply Psychology article reporting that limiting social media use decreased depression, anxiety, and FOMO in youth. This is a secondary summary of the positive trial, so it is weaker evidence than the trial itself.",
+      "domain": "simplypsychology.org",
+      "found_by": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults",
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "reference",
+      "evidence_basis": "Summary of an RCT (Davis & Goldfield 2024), n=220 university students aged 17-25 with emotional distress, 3-week limit to 1 hr/day",
+      "main_point": "Limiting social media to 1 hour/day for 3 weeks reduced depression, anxiety and FoMO in distressed, heavy-using young people versus controls.",
+      "concerns": "Secondary summary, not the paper itself. Self-reported outcomes with no blinding. Short follow-up. Sample is mostly female university students who were distressed and wanted to change use, so it may not generalize to teenagers. The summary overstates causation (\"strong evidence for a causal link\"). It shows that reducing use helps this group, not that social media causes depression generally."
+    },
+    {
+      "title": "Key Points",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2834349",
+      "snippet": "ABCD cohort (about 11,900 youth). Within-person increases in social media time were linked to more depressive symptoms a year later. Between-person differences in average use were not associated with symptoms (\u03b2 = -0.01; 95% CI, -0.04 to 0.02; P = .46) after adjusting for demographic and family factors.",
+      "domain": "jamanetwork.com",
+      "found_by": "longitudinal cohort study time spent on social media predicts later depressive symptoms adolescents within-person",
+      "angle": "Strongest evidence FOR (longitudinal/prospective cohort)",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet of a JAMA Network Open analysis of the ABCD longitudinal cohort, ~11,900 youth, with within- and between-person effects",
+      "main_point": "Within-person increases in social media time predicted more depressive symptoms a year later, but average use differences between people were not associated with depression.",
+      "concerns": "Only a snippet is available, so methods and effect sizes for the within-person finding are not shown. Observational design, so causation cannot be established. Self-reported use is likely. Conservative rating."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7459880/",
+      "snippet": "Longitudinal study of social media use and depressive symptoms from early to late adolescence. No snippet text was returned by the search, so the findings are not confirmed here.",
+      "domain": "nih.gov",
+      "found_by": "longitudinal cohort study time spent on social media predicts later depressive symptoms adolescents within-person",
+      "angle": "Strongest evidence FOR (longitudinal/prospective cohort)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check interstitial page",
+      "main_point": "No usable content was retrieved, so nothing can be assessed.",
+      "concerns": "Content is inaccessible, so it can't be assessed."
+    },
+    {
+      "title": "escholarship.org",
+      "url": "https://escholarship.org/uc/item/2fv8t7j6",
+      "snippet": "Returned by the search with only a URL and domain as its title. No description text was returned.",
+      "domain": "escholarship.org",
+      "found_by": "longitudinal cohort study time spent on social media predicts later depressive symptoms adolescents within-person",
+      "angle": "Strongest evidence FOR (longitudinal/prospective cohort)",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a URL and domain returned",
+      "main_point": "No content was retrieved, so nothing can be assessed.",
+      "concerns": "No text is available, so the topic and quality are unknown."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11413103",
+      "snippet": "Returned by the search with only a URL and domain as its title. No description text was returned.",
+      "domain": "nih.gov",
+      "found_by": "longitudinal cohort study time spent on social media predicts later depressive symptoms adolescents within-person",
+      "angle": "Strongest evidence FOR (longitudinal/prospective cohort)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check interstitial page",
+      "main_point": "No usable content was retrieved, so nothing can be assessed.",
+      "concerns": "Content is inaccessible, so it can't be assessed."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12096259/",
+      "snippet": "Companion analysis of the ABCD data. Per the search summary, it uses a random-intercept cross-lagged panel model to test both directions of association between social media use and depressive symptoms. No direct snippet text was returned.",
+      "domain": "nih.gov",
+      "found_by": "longitudinal cohort study time spent on social media predicts later depressive symptoms adolescents within-person",
+      "angle": "Strongest evidence FOR (longitudinal/prospective cohort)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check interstitial page was returned",
+      "main_point": "The page shows only a browser verification message, so nothing about the article is known.",
+      "concerns": "No content available; cannot be assessed. The PMC ID alone does not confirm the topic."
+    },
+    {
+      "title": "www.researchsquare.com",
+      "url": "https://www.researchsquare.com/article/rs-10831501/v1.pdf",
+      "snippet": "Research Square preprint (PDF). Returned by the search with only a URL and domain as its title. No description text was returned, so its content is not confirmed here.",
+      "domain": "researchsquare.com",
+      "found_by": "longitudinal cohort study time spent on social media predicts later depressive symptoms adolescents within-person",
+      "angle": "Strongest evidence FOR (longitudinal/prospective cohort)",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a URL for a Research Square preprint",
+      "main_point": "Content is unknown; it is a preprint whose topic is not confirmed.",
+      "concerns": "No text or snippet; preprints are not peer reviewed; cannot be assessed."
+    },
+    {
+      "title": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38789876/",
+      "snippet": "Returned by the search with only a URL and domain as its title. No description text was returned.",
+      "domain": "nih.gov",
+      "found_by": "longitudinal cohort study time spent on social media predicts later depressive symptoms adolescents within-person",
+      "angle": "Strongest evidence FOR (longitudinal/prospective cohort)",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a PubMed URL",
+      "main_point": "Content is unknown; only a PubMed ID was returned with no title or abstract.",
+      "concerns": "No text or snippet; cannot be assessed. Relevance is not confirmed."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6632122",
+      "snippet": "ABCD-based cohort of 3,826 adolescents. Per the search summary, a further 1-hour increase in social media use in a year was associated with a further 0.41-unit increase in depressive symptoms in that same year. Between-person associations were larger.",
+      "domain": "nih.gov",
+      "found_by": "longitudinal cohort study time spent on social media predicts later depressive symptoms adolescents within-person",
+      "angle": "Strongest evidence FOR (longitudinal/prospective cohort)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a browser-check interstitial page was returned",
+      "main_point": "The page shows only a browser verification message, so nothing about the article is known.",
+      "concerns": "No content available; cannot be assessed."
+    },
+    {
+      "title": "ora.ox.ac.uk (Oxford Research Archive file)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:198781ae-35b8-4898-b482-8df7201b59e1/files/m90aa4980a150917bcc6c33d5460cfd50",
+      "snippet": "No snippet returned for this page. The search returned only the URL and a generic title.",
+      "domain": "ox.ac.uk",
+      "found_by": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect",
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; only a URL to an Oxford Research Archive file",
+      "main_point": "Content is unknown; no snippet was returned.",
+      "concerns": "No text or snippet; cannot be assessed. Relevance is not confirmed."
+    },
+    {
+      "title": "Client Challenge",
+      "url": "https://link.springer.com/article/10.1038/s41562-018-0506-1",
+      "snippet": "Search summary says the authors used specification curve analysis on three large datasets (combined N = 355,358) and found digital technology use explains at most 0.4% of the variation in adolescent well-being. Page text itself was not returned.",
+      "domain": "springer.com",
+      "found_by": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect",
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; JavaScript block/challenge page",
+      "main_point": "The page returned only a browser challenge message, so nothing about the claim can be assessed (the URL suggests a Nature Human Behaviour article, but this is not confirmed by content).",
+      "concerns": "No usable content; cannot judge."
+    },
+    {
+      "title": "Technology use explains at most 0.4% of adolescent wellbeing, new study finds",
+      "url": "https://www.ox.ac.uk/node/1434409",
+      "snippet": "Title only was returned for this page. The search summary attributes press-release comparisons to the authors (eating potatoes, wearing glasses) but does not confirm this page contains them.",
+      "domain": "ox.ac.uk",
+      "found_by": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect",
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "Title only; snippet attributes press-release comparisons to authors but page content unconfirmed",
+      "main_point": "Title says technology use explains at most 0.4% of adolescent wellbeing, implying a very weak link and against a strong causal claim.",
+      "concerns": "Only a title is available; no methods or data visible. Likely a university press release of the same study as Document 27."
+    },
+    {
+      "title": "Technology use explains at most 0.4% of adolescent wellbeing",
+      "url": "https://www.oii.ox.ac.uk/technology-use-explains-at-most-0-4-of-adolescent-wellbeing/",
+      "snippet": "Title only was returned for this page. No body text was included in the search results.",
+      "domain": "ox.ac.uk",
+      "found_by": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect",
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "other",
+      "evidence_basis": "University press release on a Nature Human Behaviour study using Specification Curve Analysis of 3 datasets (MTF, YRBS, MCS), n>300,000, correlational",
+      "main_point": "Screen use is associated with at most 0.4% of variance in adolescent wellbeing, a tiny association comparable to eating potatoes, and analytic flexibility explains inconsistent findings.",
+      "concerns": "Press release by the study's own institution and authors, with promotional framing (potatoes comparison). Data are correlational and cross-sectional, so they cannot rule out causation, though they weigh against a large effect. The wellbeing measures are broad, not clinical depression. Screen or technology time is a crude exposure measure. Later critics disputed the effect-size interpretation."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7116236",
+      "snippet": "No title or snippet returned for this page. The search results list the URL only.",
+      "domain": "nih.gov",
+      "found_by": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect",
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check page",
+      "main_point": "Only a 'Checking your browser' interstitial was returned, so the article's content is unknown.",
+      "concerns": "No usable content; cannot judge."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6512056",
+      "snippet": "No title or snippet returned for this page. The search results list the URL only.",
+      "domain": "nih.gov",
+      "found_by": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect",
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check page",
+      "main_point": "Only a 'Checking your browser' interstitial was returned, so the article's content is unknown.",
+      "concerns": "No usable content; cannot judge."
+    },
+    {
+      "title": "The association between adolescent well-being and digital te",
+      "url": "https://ideas.repec.org/a/nat/nathum/v3y2019i2d10.1038_s41562-018-0506-1.html",
+      "snippet": "Bibliographic listing for the article in Nature Human Behaviour, volume 3, issue 2 (2019), DOI 10.1038/s41562-018-0506-1. The search returned no abstract text.",
+      "domain": "repec.org",
+      "found_by": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect",
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "RePEc bibliographic record only; no abstract or content visible",
+      "main_point": "A bibliographic catalog entry for the Orben & Przybylski 2019 Nature Human Behaviour paper, with no findings shown.",
+      "concerns": "No substantive content; only title and metadata, so it cannot be assessed as evidence."
+    },
+    {
+      "title": "Technology use explains at most 0.4% of adolescent wellbeing",
+      "url": "https://www.oii.ox.ac.uk/?p=10846",
+      "snippet": "No title or snippet returned for this page. The search results list the URL only.",
+      "domain": "ox.ac.uk",
+      "found_by": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect",
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "University press release on a Nature Human Behaviour study using specification curve analysis of three datasets, n>300,000 (MTF, YRBS, MCS)",
+      "main_point": "Technology use explains at most 0.4% of variation in adolescent wellbeing, a tiny association comparable to eating potatoes, so it is not a major driver of mental health problems.",
+      "concerns": "Institutional press release with promotional framing (potatoes comparison, 'most definitive'). Data are correlational and cross-sectional, and the wellbeing measures are broad rather than depression-specific. Screen time is not the same as social media use. Association size does not rule out harm to subgroups. Authors are the same as the paper."
+    },
+    {
+      "title": "Social media use and its impact on adolescent mental health: An umbrella review of the evidence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34563980/",
+      "snippet": "PubMed record for an umbrella review of the evidence on social media use and adolescent mental health. The search returned only the title and link, so I did not read the abstract.",
+      "domain": "nih.gov",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "PubMed record only; title and link, abstract not read",
+      "main_point": "This is a PubMed entry for an umbrella review on social media and adolescent mental health, but no findings are available from it.",
+      "concerns": "Snippet only, with no content to evaluate. Stance cannot be determined from this record."
+    },
+    {
+      "title": "Social media use and its impact on adolescent mental health: An umbrella review of the evidence",
+      "url": "https://dare.uva.nl/id/07562e63-5608-4af8-bfc3-70d0a2c34390",
+      "snippet": "University of Amsterdam repository entry for the same umbrella review. The search returned only the title and link, so I did not read the content.",
+      "domain": "uva.nl",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Umbrella review of 25 reviews (7 meta-analyses, 9 systematic, 9 narrative) published 2019 to mid-2021; only the abstract is visible",
+      "main_point": "Most reviews found associations between social media use and adolescent mental health to be weak or inconsistent, though a few called them substantial and harmful, so the evidence does not establish causation.",
+      "concerns": "Only the abstract is available, so methods are not visible. The review covers a limited time window and is a review of reviews, so it inherits the weaknesses of the underlying correlational studies. It does not directly assess causation or depression specifically."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12108867/",
+      "snippet": "PubMed Central article page returned for this query. The search gave no title or description, so its content is unverified.",
+      "domain": "nih.gov",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content; browser check page only",
+      "main_point": "The page is a bot-check interstitial and has no readable content about the claim.",
+      "concerns": "No substantive content to assess."
+    },
+    {
+      "title": "Review: Social media use and adolescent mental health \u2013 an umbrella review and power analysis",
+      "url": "https://ifp.nyu.edu/2026/journal-article-abstracts/camh-70071/",
+      "snippet": "NYU Institute of Family Health page listing a 2026 Child & Adolescent Mental Health article abstract. Per the search summary, it covers an umbrella review of 72 reviews, finds general use weakly and inconsistently linked to well-being, finds problematic use consistently linked to ill-being, and argues that mixed findings may reflect limited statistical power. I did not open the page itself.",
+      "domain": "nyu.edu",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Umbrella review of 72 reviews (2021-2025) across four databases, plus power analysis of 1070 effect estimates from 452 studies",
+      "main_point": "General social media use shows weak, inconsistent links to mental health, while problematic use is consistently linked to ill-being, and inconsistencies may reflect low statistical power rather than no effect.",
+      "concerns": "Based on associations, so it cannot establish causation. Only an abstract is available. Power analysis assumes the reported effect sizes are accurate. The age range of 10-24 is broad."
+    },
+    {
+      "title": "Sala Social Media Use 2024",
+      "url": "https://iris.uniroma1.it/retrieve/12b5710c-3fc1-40af-a3e0-87abb7c9f17b/Sala_Social-Media-Use_2024.pdf",
+      "snippet": "PDF from the Sapienza University of Rome repository, apparently Sala et al. 2024 on social media use. The search summary links it to an umbrella review of 24 reviews and meta-analyses that calls for better primary research and platform design changes. I did not open the PDF.",
+      "domain": "uniroma1.it",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Snippet only; reportedly the Sala et al. 2024 umbrella review of 24 reviews, but the PDF was not opened",
+      "main_point": "Appears to be the Sala et al. umbrella review that calls for better primary research and platform design changes, but no findings are visible.",
+      "concerns": "No content was seen, so stance and quality can't be judged. It likely duplicates Document 38."
+    },
+    {
+      "title": "impact smartphones social media children study",
+      "url": "https://assets.publishing.service.gov.uk/media/696e0b46bbcea094189e2366/impact-smartphones-social_media-children-study.pdf",
+      "snippet": "UK government PDF on the impact of smartphones and social media on children, with umbrella review appendices and a causal-evidence section. I only saw the table of contents, so I cannot report its conclusions.",
+      "domain": "service.gov.uk",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Only a table of contents was seen; the document reportedly has umbrella review appendices and a causal-evidence section",
+      "main_point": "UK government study on the impact of smartphones and social media on children that includes a causal-evidence section, but its conclusions are not visible.",
+      "concerns": "No conclusions were seen, so it can't be used as evidence either way."
+    },
+    {
+      "title": "Social Media Use and Adolescents' Mental Health and Well-being: an Umbrella Review",
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC135339",
+      "snippet": "European Commission Joint Research Centre repository record. The search summary associates it with Sala, Porcaro & G\u00f3mez (2024), an umbrella review of 24 reviews and meta-analyses that followed PRIOR guidelines and searched January 2015 to April 2023. I did not open the record.",
+      "domain": "europa.eu",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Umbrella review following PRIOR guidelines; 1470 records screened and 24 reviews and meta-analyses analyzed (2015-April 2023)",
+      "main_point": "The review covers both risks and opportunities of social media for adolescent mental health. It notes gaps in the research and argues that platforms should adopt ethical design to shift the burden away from individuals.",
+      "concerns": "The abstract does not state any causal conclusion. It includes narrative and scoping reviews, and the included reviews are mostly correlational. It makes policy-oriented arguments. The authors are EU Commission researchers, and the paper is framed around regulation."
+    },
+    {
+      "title": "Social media use and its impact on adolescent mental health: An umbrella review of the evidence",
+      "url": "https://cris.fau.de/publications/265530524",
+      "snippet": "FAU Erlangen-N\u00fcrnberg research repository entry for the same umbrella review. The search returned only the title and link, so I did not read the content.",
+      "domain": "fau.de",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Umbrella review of 25 reviews (7 meta-analyses, 9 systematic, 9 narrative) published 2019 to mid-2021",
+      "main_point": "Most reviews describe the links between social media use and adolescent mental health as weak or inconsistent, though a few call them substantial and harmful, so causation is not established.",
+      "concerns": "This is a short Current Opinion paper, and only the abstract is available. Its coverage is limited to 2019-2021 reviews, and the underlying studies are mostly correlational."
+    },
+    {
+      "title": "The great rewiring: is social media really behind an epidemic of teenage mental illness?",
+      "url": "https://www.nature.com/articles/d41586-024-00902-2?ref=refind",
+      "snippet": "No page text was returned for this result. The search summary attributes Odgers' Nature critique (March 2024) to a Nature piece, but it does not say which URL that is.",
+      "domain": "nature.com",
+      "found_by": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Expert book review in Nature citing meta-analyses, a 72-country analysis, ABCD study, and the author's own research experience",
+      "main_point": "Odgers argues Haidt's claim that social media causes a teen mental illness epidemic is unsupported, since evidence is mostly correlational and small or mixed, and other causes are neglected.",
+      "concerns": "Commentary/book review rather than primary research; the author is a researcher in the debate; reviews are cited by number and not shown in the excerpt; the text is truncated."
+    },
+    {
+      "title": "Do smartphones really cause mental illness among adolescents? Ten problems with Jonathan Haidt\u2019s book",
+      "url": "https://blogs.lse.ac.uk/parenting4digitalfuture/2024/05/15/haidt",
+      "snippet": "No page text was returned for this result. Title is only the domain name.",
+      "domain": "lse.ac.uk",
+      "found_by": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Critique by researchers who study adolescent technology use, citing HBSC data, sleep reviews, and EU prevalence studies",
+      "main_point": "Four researchers list ten problems with Haidt's book, including cherry-picking, drawing causal conclusions from correlational data, and dismissing alternative explanations.",
+      "concerns": "Blog post by authors with a stake in the debate; it is a point-by-point critique and not a systematic evaluation; the text is truncated."
+    },
+    {
+      "title": "Odgers Nature 2024",
+      "url": "https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-11/Odgers_Nature_2024.pdf",
+      "snippet": "No page text was returned for this result. The search summary describes Odgers' Nature critique as arguing the causal case rests mostly on correlational work, and as saying no consistent or measurable associations were found across a 70+ country analysis.",
+      "domain": "wisc.edu",
+      "found_by": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Only a search summary is available; the full text could not be read",
+      "main_point": "Odgers' Nature piece argues the causal case rests mostly on correlational work and that a 70+ country analysis found no consistent associations.",
+      "concerns": "No page text; the assessment relies on a secondhand summary. It is the same piece as Document 40."
+    },
+    {
+      "title": "Inside the debate over The Anxious Generation",
+      "url": "https://platformer.news/anxious-generation-jonathan-haidt-debate-critique/",
+      "snippet": "No page text was returned for this result. Title only.",
+      "domain": "platformer.news",
+      "found_by": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalism with interviews of Przybylski and Ferguson and references to Odgers, Haidt and Rausch's rebuttals",
+      "main_point": "The article lays out the Haidt\u2013Odgers dispute and finds the evidence mixed, with critics saying Haidt overreaches from conflicting data.",
+      "concerns": "Journalist is not an expert; the skeptic voices (Przybylski, Ferguson) get more space than Haidt's side; Odgers and Haidt were not interviewed; the text is truncated."
+    },
+    {
+      "title": "Social Media, Not the Economy, is Harming Teen Mental Health",
+      "url": "https://www.persuasion.community/p/social-media-not-the-economy-is-harming",
+      "snippet": "No page text was returned for this result. The search summary describes Haidt's rebuttal, which argues he has shown evidence of causation, and notes that the piece is written by Haidt himself.",
+      "domain": "persuasion.community",
+      "found_by": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Haidt's own argument citing experimental studies on social media reduction, Instagram and phone-free schools, but without detailed methods or citations in the excerpt",
+      "main_point": "Haidt argues that experiments consistently show harm from social media and that economic explanations do not fit the facts, so social media is causing teen mental illness.",
+      "concerns": "Author is the book's author and defends his own thesis; evidence is selectively summarized; the experiments cited are small, short-term, or involve college students; the excerpt is truncated."
+    },
+    {
+      "title": "Is social media harming teens? Yes and no.",
+      "url": "https://www.cjr.org/the_media_today/social_media_harm_teens_jonathan_haidt.php",
+      "snippet": "No page text was returned for this result. Title only.",
+      "domain": "cjr.org",
+      "found_by": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalistic summary of Haidt's book, Surgeon General advisory, Haugen leaks, and Odgers' critique in Nature; links sources",
+      "main_point": "Presents the Haidt-vs-skeptics debate over whether social media harms teens, noting strong claims of causation alongside researchers who say concerns are overstated.",
+      "concerns": "Snippet truncated; no original data; mostly reports positions rather than evaluating the evidence."
+    },
+    {
+      "title": "Jonathan Haidt\u2019s Claims On Kids & Tech Crumble Under Scrutiny From Top Expert, Candice Odgers",
+      "url": "https://www.techdirt.com/?p=451668",
+      "snippet": "No page text was returned for this result. Title only; the headline frames Odgers as a top expert scrutinizing Haidt's claims.",
+      "domain": "techdirt.com",
+      "found_by": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Commentary on a UVA debate between Haidt and Odgers, quoting Odgers and citing a 2023 Lancet paper",
+      "main_point": "Argues Haidt's claim that social media causes teen mental illness is not supported by data, citing Odgers' rebuttal on cross-country trends and correlation.",
+      "concerns": "Highly partisan and loaded language (\"moral panic\", \"crumble\"); author admits prior hostility to Haidt; relies on one expert's statements; no primary analysis."
+    },
+    {
+      "title": "A new book has amplified fierce debate around teens, mental health and smartphones",
+      "url": "https://www.nbcnews.com/news/amp/rcna145928",
+      "snippet": "No page text was returned for this result. Title is only the domain name.",
+      "domain": "nbcnews.com",
+      "found_by": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "News reporting with quotes from Haidt, Odgers, Ferguson, Twenge, Bak-Coleman; cites Surgeon General advisory",
+      "main_point": "Describes the academic dispute over whether smartphones and social media causally harm teen mental health, noting experts disagree and the research is hard to interpret.",
+      "concerns": "No original data; balanced but quote-driven; snippet truncated."
+    },
+    {
+      "title": "Does Social Media Use Cause Depression?",
+      "url": "https://childmind.org/article/is-social-media-use-causing-depression/amp/",
+      "snippet": "Child Mind Institute article. Says the studies show a correlation rather than causation, and that establishing causation is much harder given how individually complex each teen's interaction with social media is. Also says we don't yet have conclusive evidence that social media use causes depression, though there are plenty of warning signs. Covers subgroup points: intense offline interaction, isolated teens for whom online connection can be lifesaving, and image-driven platforms like Instagram linked to anxiety and body image worries.",
+      "domain": "childmind.org",
+      "found_by": "does social media cause teen depression debate explained evidence causation vs correlation heterogeneity vulnerable subgroups",
+      "angle": "Fact-checks and explainers mapping the debate",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "advocacy",
+      "evidence_basis": "Cites a review of 100+ studies, Twenge's 2017 study of 500k+ students, and clinician commentary; explicitly says correlation not causation",
+      "main_point": "Social media use is correlated with teen depression and plausible mechanisms exist, but causation is not established and some teens benefit.",
+      "concerns": "Nonprofit explainer, not primary research; leans on Twenge's correlational trend data; some speculative mechanisms; snippet truncated."
+    },
+    {
+      "title": "Hype Versus Fact on Social Media and Teens\u2019 Mental Health",
+      "url": "https://www.psychologytoday.com/us/blog/freedom-learn/202011/myth-versus-fact-social-media-and-teens-mental-health",
+      "snippet": "Critical commentary on the Twenge-style claim. Asks whether social media causes depression, depression drives social media use, or a third variable drives both. Cites a study finding depression leading to more social media use is the more likely direction. Argues the reported correlation was significant only for girls and the effect size was tiny. This is one side of the debate, not a settled reading.",
+      "domain": "psychologytoday.com",
+      "found_by": "does social media cause teen depression debate explained evidence causation vs correlation heterogeneity vulnerable subgroups",
+      "angle": "Fact-checks and explainers mapping the debate",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Author's critique of Twenge's studies, referencing Orben and large-sample statistical significance; author's own hypothesis",
+      "main_point": "Argues the evidence linking social media to teen depression is weak, small, and not clearly causal, and proposes school pressure and restricted freedom as alternative causes.",
+      "concerns": "Opinion blog from a researcher with own competing hypothesis (Gray); selective citing; 2020 and dated; snippet truncated."
+    }
+  ],
+  "selected": [
+    {
+      "title": "Time Spent on Social Media and Risk of Depression in Adolescents: A Dose\u2013Response Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9103874/",
+      "snippet": "A dose-response meta-analysis estimating roughly a 13% higher depression risk per additional hour of daily social media use, with stronger associations for adolescent girls than boys. (Snippet taken from the search summary; the page itself was not opened.)",
+      "domain": "nih.gov",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Dose-response meta-analysis of 26 studies (21 cross-sectional, 5 longitudinal), 55,340 participants; pooled OR 1.60, 13% per hour",
+      "main_point": "More time on social media is associated with higher odds of adolescent depression in a linear dose-response pattern, but the authors say causation remains unproven.",
+      "concerns": "Mostly cross-sectional studies; high heterogeneity (I2=72.6%); only 5 studies in the dose-response analysis; reverse causation and confounding can't be excluded; the authors call for RCTs."
+    },
+    {
+      "title": "Limiting Social Media Use Decreases Depression, Anxiety, and Fear of Missing Out in Youth With Emotional Distress: A Randomized Controlled Trial",
+      "url": "https://www.epistemonikos.org/nl/documents/5b4c9d01943edf57f8548fe3c8871d99c7f2f3fd",
+      "snippet": "Epistemonikos evidence database entry. The search returned only the URL, so I can't describe its content.",
+      "domain": "epistemonikos.org",
+      "found_by": "randomized controlled trial reducing social media use effect on depression symptoms adolescents young adults",
+      "angle": "Strongest evidence FOR (causal/experimental)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "RCT, n=220 youth aged 17-25 with emotional distress, 3-week intervention, objectively tracked use",
+      "main_point": "Randomized reduction of social media use to about 1 hr/day lowered depression, anxiety and FoMO and improved sleep in distressed youth versus controls.",
+      "concerns": "Participants were distressed undergraduates who were open to cutting back. Outcomes were self-reported and no blinding was possible. The trial was short. It shows that reducing use helps, not that use causes depression. It includes young adults, not only teens. The record is an abstract on an aggregator."
+    },
+    {
+      "title": "Teens' Social Media Use Does Not Raise Risk for Depression: Study",
+      "url": "https://www.publichealth.columbia.edu/news/teens-social-media-use-does-not-raise-risk-depression-study",
+      "snippet": "A Columbia Mailman School study in the Journal of Adolescent Health found daily social media use was not associated with depressive symptoms once baseline mental health was accounted for.",
+      "domain": "columbia.edu",
+      "found_by": "Social media use causes depression in teenagers",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Analysis of Monitoring the Future survey data, n=74,472 8th and 10th graders, 2009-2017, published in the Journal of Adolescent Health (via university press release)",
+      "main_point": "After accounting for baseline depression risk, daily social media use was not a strong or consistent risk factor for adolescent depressive symptoms.",
+      "concerns": "Press release rather than the paper; daily use is a crude exposure measure; the data are repeated cross-sections, so causal inference is limited; the headline is stronger than the weak girl-specific association found; funded by NIDA."
+    },
+    {
+      "title": "Review: Social media use and adolescent mental health \u2013 an umbrella review and power analysis",
+      "url": "https://ifp.nyu.edu/2026/journal-article-abstracts/camh-70071/",
+      "snippet": "NYU Institute of Family Health page listing a 2026 Child & Adolescent Mental Health article abstract. Per the search summary, it covers an umbrella review of 72 reviews, finds general use weakly and inconsistently linked to well-being, finds problematic use consistently linked to ill-being, and argues that mixed findings may reflect limited statistical power. I did not open the page itself.",
+      "domain": "nyu.edu",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 5,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Umbrella review of 72 reviews (2021-2025) across four databases, plus power analysis of 1070 effect estimates from 452 studies",
+      "main_point": "General social media use shows weak, inconsistent links to mental health, while problematic use is consistently linked to ill-being, and inconsistencies may reflect low statistical power rather than no effect.",
+      "concerns": "Based on associations, so it cannot establish causation. Only an abstract is available. Power analysis assumes the reported effect sizes are accurate. The age range of 10-24 is broad."
+    },
+    {
+      "title": "Social Media Use and Adolescents' Mental Health and Well-being: an Umbrella Review",
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC135339",
+      "snippet": "European Commission Joint Research Centre repository record. The search summary associates it with Sala, Porcaro & G\u00f3mez (2024), an umbrella review of 24 reviews and meta-analyses that followed PRIOR guidelines and searched January 2015 to April 2023. I did not open the record.",
+      "domain": "europa.eu",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Umbrella review following PRIOR guidelines; 1470 records screened and 24 reviews and meta-analyses analyzed (2015-April 2023)",
+      "main_point": "The review covers both risks and opportunities of social media for adolescent mental health. It notes gaps in the research and argues that platforms should adopt ethical design to shift the burden away from individuals.",
+      "concerns": "The abstract does not state any causal conclusion. It includes narrative and scoping reviews, and the included reviews are mostly correlational. It makes policy-oriented arguments. The authors are EU Commission researchers, and the paper is framed around regulation."
+    },
+    {
+      "title": "Social media use and its impact on adolescent mental health: An umbrella review of the evidence",
+      "url": "https://dare.uva.nl/id/07562e63-5608-4af8-bfc3-70d0a2c34390",
+      "snippet": "University of Amsterdam repository entry for the same umbrella review. The search returned only the title and link, so I did not read the content.",
+      "domain": "uva.nl",
+      "found_by": "umbrella review meta-analysis social media use adolescent mental health causal evidence National Academies OR Surgeon General advisory OR Lancet commission",
+      "angle": "Systematic reviews, meta-analyses, institutional assessments",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Umbrella review of 25 reviews (7 meta-analyses, 9 systematic, 9 narrative) published 2019 to mid-2021; only the abstract is visible",
+      "main_point": "Most reviews found associations between social media use and adolescent mental health to be weak or inconsistent, though a few called them substantial and harmful, so the evidence does not establish causation.",
+      "concerns": "Only the abstract is available, so methods are not visible. The review covers a limited time window and is a review of reviews, so it inherits the weaknesses of the underlying correlational studies. It does not directly assess causation or depression specifically."
+    },
+    {
+      "title": "Inside the debate over The Anxious Generation",
+      "url": "https://platformer.news/anxious-generation-jonathan-haidt-debate-critique/",
+      "snippet": "No page text was returned for this result. Title only.",
+      "domain": "platformer.news",
+      "found_by": "Haidt Twenge Anxious Generation critique correlational evidence reverse causality measurement self-reported screen time Odgers Candice Odgers review",
+      "angle": "Critiques of methods behind popular evidence",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalism with interviews of Przybylski and Ferguson and references to Odgers, Haidt and Rausch's rebuttals",
+      "main_point": "The article lays out the Haidt\u2013Odgers dispute and finds the evidence mixed, with critics saying Haidt overreaches from conflicting data.",
+      "concerns": "Journalist is not an expert; the skeptic voices (Przybylski, Ferguson) get more space than Haidt's side; Odgers and Haidt were not interviewed; the text is truncated."
+    },
+    {
+      "title": "Technology use explains at most 0.4% of adolescent wellbeing",
+      "url": "https://www.oii.ox.ac.uk/technology-use-explains-at-most-0-4-of-adolescent-wellbeing/",
+      "snippet": "Title only was returned for this page. No body text was included in the search results.",
+      "domain": "ox.ac.uk",
+      "found_by": "Orben Przybylski association between adolescent well-being and digital technology use specification curve analysis small effect",
+      "angle": "Strongest evidence AGAINST (small/null effects)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "other",
+      "evidence_basis": "University press release on a Nature Human Behaviour study using Specification Curve Analysis of 3 datasets (MTF, YRBS, MCS), n>300,000, correlational",
+      "main_point": "Screen use is associated with at most 0.4% of variance in adolescent wellbeing, a tiny association comparable to eating potatoes, and analytic flexibility explains inconsistent findings.",
+      "concerns": "Press release by the study's own institution and authors, with promotional framing (potatoes comparison). Data are correlational and cross-sectional, so they cannot rule out causation, though they weigh against a large effect. The wellbeing measures are broad, not clinical depression. Screen or technology time is a crude exposure measure. Later critics disputed the effect-size interpretation."
+    }
+  ],
+  "excluded": {
+    "off_topic": 16,
+    "below_quality_floor": {
+      "opposes": 2,
+      "neutral": 3
+    },
+    "not_selected": 21
+  },
+  "report": {
+    "overall": {
+      "summary": "The evidence supports an association between social media use and adolescent depressive symptoms, strongest for heavy or problematic use and for girls. It does not establish that social media causes depression in teens. The causal evidence is thin: one short RCT of distressed 17-25-year-olds shows that cutting back helps, and the rest is mostly correlational. Large analyses suggest the average association for general use is small or inconsistent. The claim as worded, a general causal statement, is only partly supported.",
+      "confidence": "moderate",
+      "leaning": "partly_supported"
+    },
+    "supporting": [
+      {
+        "point": "A dose-response meta-analysis of 26 studies (55,340 participants) found more time on social media was associated with higher odds of depressive symptoms (OR 1.60). The odds rose about 13% per added hour, and the association was stronger in girls (OR 1.72) than in boys (OR 1.20).",
+        "source_ids": [
+          0
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "An RCT in distressed youth aged 17-25 found that cutting smartphone social media use to about 1 hr/day for 3 weeks reduced depression, anxiety and FoMO more than no restriction, and improved sleep. Use was objectively tracked. This is the only experimental evidence in the set and it points toward a causal role for use in symptoms.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "An umbrella review with power analysis found that problematic social media use is consistently linked to ill-being, with very high power. It argues that inconsistent findings on general use may reflect low statistical power rather than no real effect.",
+        "source_ids": [
+          3
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Some reviews and commentators rate the associations as substantial and deleterious. Haidt's argument is that phone-based childhood has harmed adolescent mental health. This is a minority reading of the reviews, and the Haidt claim is reported secondhand in a news piece.",
+        "source_ids": [
+          5,
+          6
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "The meta-analysis is mostly cross-sectional (21 of 26 studies) with high heterogeneity (I2 72.6%). Only 5 studies fed the dose-response analysis. Reverse causation and confounding cannot be excluded, and the authors themselves call for RCTs. It shows association, not cause.",
+        "source_ids": [
+          0
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "Monitoring the Future data on 74,472 8th and 10th graders found that daily use was not associated with depressive symptoms once baseline symptoms were accounted for. The girl-specific association was weak, and boys showed no link and possibly a protective one. This is a press release, and the data are repeated cross-sections.",
+        "source_ids": [
+          2
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "A specification-curve analysis of three datasets (over 300,000 participants) found that technology use explains at most about 0.4% of adolescent wellbeing. Smoking cannabis and being bullied had larger associations. The source is a press release from the authors' own institution, the outcome is broad wellbeing rather than clinical depression, and later critics disputed the effect-size interpretation.",
+        "source_ids": [
+          7
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Two umbrella reviews found that most reviews describe associations between general social media use and mental health as weak or inconsistent. Reviews of reviews inherit the weaknesses of correlational primary studies.",
+        "source_ids": [
+          3,
+          5
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Odgers argues that the claim that social media is causing an epidemic of mental illness is not supported by science. Przybylski warns against counting studies instead of weighing their quality. Both are reported in a journalistic piece, and Odgers was not interviewed.",
+        "source_ids": [
+          6
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "The RCT does not show that use causes depression. It shows that reducing use helps distressed volunteers who were willing to cut back. It was short, relied on self-report, could not be blinded, and included young adults.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Peer-reviewed dose-response meta-analysis. It is the strongest quantitative source here, but it is limited by cross-sectional designs, heterogeneity, and few longitudinal studies."
+      },
+      {
+        "source_id": 1,
+        "note": "RCT, the only experimental evidence. The record is an abstract on an aggregator, the sample is selected and 17-25 years old, and the trial was short with self-reported outcomes."
+      },
+      {
+        "source_id": 2,
+        "note": "This is a university press release about a peer-reviewed paper, so the headline may overstate the findings. The large sample is useful, but daily use is a crude exposure measure and the data are not longitudinal at the individual level."
+      },
+      {
+        "source_id": 3,
+        "note": "Large umbrella review with power analysis. It is useful for explaining why findings conflict, but only the abstract was seen and the evidence is associational."
+      },
+      {
+        "source_id": 4,
+        "note": "Umbrella review of 24 reviews. The abstract states no causal conclusion or effect size, so it adds little to this question beyond noting both risks and opportunities. It is policy-framed."
+      },
+      {
+        "source_id": 5,
+        "note": "Umbrella review (abstract only). It documents that reviews diverge in interpretation, but it does not address depression or causation specifically."
+      },
+      {
+        "source_id": 6,
+        "note": "Journalism, useful for mapping the expert debate. The skeptics get more space, and the text is truncated."
+      },
+      {
+        "source_id": 7,
+        "note": "Press release from the authors' institution with promotional framing. The underlying study is well regarded but contested on effect-size interpretation. Its outcome is broad wellbeing rather than depression."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Is the association between social media and teen depression meaningful or negligible?",
+        "positions": [
+          {
+            "position": "It is meaningful: OR 1.60 overall and 13% higher odds per hour, with problematic use consistently linked to ill-being.",
+            "source_ids": [
+              0,
+              3
+            ]
+          },
+          {
+            "position": "It is small or inconsistent for general use: about 0.4% of wellbeing variance, and no robust link after adjusting for baseline symptoms.",
+            "source_ids": [
+              2,
+              7,
+              5
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "The sources use different exposure measures (time, daily use, problematic use), different outcomes (depressive symptoms vs broad wellbeing), and different statistical framings (odds ratios vs variance explained, with or without baseline adjustment). A given effect can look large as an odds ratio and tiny as variance explained. Statistical power and the choice between general and problematic use also differ across the studies."
+      }
+    ],
+    "unresolved_questions": [
+      "Does social media use precede depression, or do depressed teens use more social media, or both? Few longitudinal studies are available here.",
+      "Do effects differ by type of use (passive vs active, problematic vs general), by platform, and by gender?",
+      "Do the RCT findings generalize to younger adolescents and to non-distressed teens, and do they last beyond 3 weeks?",
+      "Does a small average effect hide larger harms in vulnerable subgroups?"
+    ],
+    "what_would_change_the_picture": [
+      "Large, preregistered longitudinal studies with repeated within-person measurements showing use predicting later depression after controlling for baseline symptoms.",
+      "Longer RCTs or natural experiments in younger teens (under 17) and in non-distressed samples.",
+      "Objectively measured use by content and type, rather than self-reported time.",
+      "Evidence that the effect is concentrated in identifiable subgroups, such as girls or problematic users, which would resolve the apparent conflict."
+    ],
+    "limits_of_this_evidence_set": [
+      "Only one RCT is included, and it covers ages 17-25 and distressed participants rather than typical teens. There are no longitudinal primary studies.",
+      "Several sources are abstracts or press releases (1, 2, 3, 4, 5, 7), so methods and full results could not be checked.",
+      "The sources split between press releases from the authors' own institutions and reviews. Excluded material (2 opposing and 3 neutral documents, rated too low in quality) was not considered, so the set could slightly understate skeptical or neutral views.",
+      "Several sources concern wellbeing or general mental health rather than clinical depression, so inference to depression specifically is indirect."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Does Social Media Use Cause Depression?",
+        "url": "https://childmind.org/article/is-social-media-use-causing-depression/",
+        "snippet": "Studies show a correlation between heavy social media use and teen depression, not proven causation. One review of over 100 studies linked use to higher depression and anxiety, and another work estimated a 13% increase in depression risk per additional daily hour. Proposed mechanisms include isolation, self-esteem from comparison, and sleep disruption.",
+        "domain": "childmind.org",
+        "found_by": "Social media use causes depression in teenagers",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 3,
+        "source_type": "advocacy",
+        "evidence_basis": "Cites a review of 100+ studies, Twenge 2017 trend data, a 2017 PSI study, and clinician quotes; explicitly notes correlation not causation",
+        "main_point": "Social media use is correlated with teen depression and plausible mechanisms exist (isolation, curated images, FOMO), but causation is not established.",
+        "concerns": "Leans on temporal-trend correlation and theory; Twenge's work is contested; the text is truncated; the nonprofit has a clinical/parenting-advice framing; some stats are cited without links."
+      },
+      {
+        "title": "Does time on social media make teens anxious and depressed? The evidence is not so clear",
+        "url": "https://medicalxpress.com/news/2026-11-social-media-teens-anxious-depressed.html",
+        "snippet": "A review of 37 longitudinal and experimental studies (about 80,000 people aged 10-24) found social media time explained less than 1% of the variation in anxiety and depressive symptoms. Most of the evidence was observational, which limits causal conclusions.",
+        "domain": "medicalxpress.com",
+        "found_by": "Social media use causes depression in teenagers",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 2,
+        "source_type": "news",
+        "evidence_basis": "Snippet only: review of 37 longitudinal and experimental studies, about 80,000 people aged 10-24, finding under 1% of variance explained",
+        "main_point": "A review of longitudinal and experimental studies finds social media time explains under 1% of variation in teen anxiety and depression, and the evidence is mostly observational.",
+        "concerns": "Only a snippet is available, so methods and the original study can't be checked; the sample age range extends to 24; a small effect size doesn't rule out causation."
+      },
+      {
+        "title": "Teens' Social Media Use Does Not Raise Risk for Depression: Study",
+        "url": "https://www.publichealth.columbia.edu/news/teens-social-media-use-does-not-raise-risk-depression-study",
+        "snippet": "A Columbia Mailman School study in the Journal of Adolescent Health found daily social media use was not associated with depressive symptoms once baseline mental health was accounted for.",
+        "domain": "columbia.edu",
+        "found_by": "Social media use causes depression in teenagers",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 4,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Analysis of Monitoring the Future survey data, n=74,472 8th and 10th graders, 2009-2017, published in the Journal of Adolescent Health (via university press release)",
+        "main_point": "After accounting for baseline depression risk, daily social media use was not a strong or consistent risk factor for adolescent depressive symptoms.",
+        "concerns": "Press release rather than the paper; daily use is a crude exposure measure; the data are repeated cross-sections, so causal inference is limited; the headline is stronger than the weak girl-specific association found; funded by NIDA."
+      },
+      {
+        "title": "Time Spent on Social Media and Risk of Depression in Adolescents: A Dose\u2013Response Meta-Analysis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9103874/",
+        "snippet": "A dose-response meta-analysis estimating roughly a 13% higher depression risk per additional hour of daily social media use, with stronger associations for adolescent girls than boys. (Snippet taken from the search summary; the page itself was not opened.)",
+        "domain": "nih.gov",
+        "found_by": "Social media use causes depression in teenagers",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 5,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Dose-response meta-analysis of 26 studies (21 cross-sectional, 5 longitudinal), 55,340 participants; pooled OR 1.60, 13% per hour",
+        "main_point": "More time on social media is associated with higher odds of adolescent depression in a linear dose-response pattern, but the authors say causation remains unproven.",
+        "concerns": "Mostly cross-sectional studies; high heterogeneity (I2=72.6%); only 5 studies in the dose-response analysis; reverse causation and confounding can't be excluded; the authors call for RCTs."
+      },
+      {
+        "title": "Social Media Use and Depressive Symptoms\u2014A Longitudinal Study from Early to Late Adolescence",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7459880/",
+        "snippet": "No snippet returned by the search for this link. Title indicates a longitudinal study of social media use and depressive symptoms across adolescence.",
+        "domain": "nih.gov",
+        "found_by": "Social media use causes depression in teenagers",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 4,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Five-wave longitudinal study of 2,891 Finnish adolescents aged 13-19 using a within-person cross-lagged panel model",
+        "main_point": "Depressive symptoms predicted slight increases in later active social media use, but social media use did not predict later depressive symptoms, and the associations were very small.",
+        "concerns": "One country; measures only active use, not passive use; self-reported data; effects were weak and inconsistent; the text is truncated."
+      },
+      {
+        "title": "Checking your browser",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10294999/",
+        "snippet": "No snippet returned by the search for this link. Title indicates a scoping review of social media use and depression in adolescents.",
+        "domain": "nih.gov",
+        "found_by": "Social media use causes depression in teenagers",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 0,
+        "stance": "neutral",
+        "evidence_quality": 1,
+        "source_type": "other",
+        "evidence_basis": "No content; only a browser-check interstitial page",
+        "main_point": "The page is a browser verification screen and contains no article content to assess.",
+        "concerns": "No usable content; cannot be evaluated."
+      },
+      {
+        "title": "Full article: A systematic review: the influence of social media on depression, anxiety and psychological distress in adolescents",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/02673843.2019.1590851",
+        "snippet": "No snippet returned by the search for this link. Title indicates a systematic review of social media's influence on depression, anxiety and psychological distress in adolescents.",
+        "domain": "tandfonline.com",
+        "found_by": "Social media use causes depression in teenagers",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "mixed",
+        "evidence_quality": 2,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Title only; snippet unavailable, appears to be a systematic review of adolescent social media and depression/anxiety/distress",
+        "main_point": "Title indicates a systematic review of social media's influence on adolescent depression, anxiety and distress, but no findings are visible.",
+        "concerns": "No text available; conclusions unknown. Quality is rated conservatively from the title alone, though a systematic review would normally rate higher."
+      },
+      {
+        "title": "Social Media Use and Depressive Symptoms During Early Adolescence",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12096259/",
+        "snippet": "No snippet returned by the search for this link. Title indicates a study of social media use and depressive symptoms during early adolescence.",
+        "domain": "nih.gov",
+        "found_by": "Social media use causes depression in teenagers",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 4,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "Prospective cohort, ABCD Study, n=11,876, 4 annual waves, random-intercept cross-lagged panel models",
+        "main_point": "Within-person increases in social media use predicted higher depressive symptoms a year later, while depressive symptoms did not predict later use.",
+        "concerns": "Observational, so causation is not established. Effects are small (\u03b2\u22480.07-0.09). Between-person associations were null. Social media use was self-reported time only. Attrition and residual confounding are possible. Participants were aged 9-12, so findings may not generalize to older teens."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The sources support an association between social media time and adolescent depressive symptoms, but not a firm causal claim. Associations are small and inconsistent. The strongest causal-leaning evidence is one large within-person cohort of 9-12 year olds [7]. Against it stand a Finnish longitudinal study suggesting the reverse direction [4], a review finding <1% variance explained [1], and a null result in 8th/10th graders after adjusting for baseline symptoms [2]. A cautious reading is that a causal effect is plausible for some subgroups and uses, but is unproven and probably small on average.",
+        "confidence": "moderate",
+        "leaning": "contested"
+      },
+      "supporting": [
+        {
+          "point": "Meta-analysis of 26 studies (55,340 participants) found more time on social media associated with higher depression risk (pooled OR 1.60). Dose-response was linear, with 13% higher odds per hour, and the association was stronger in girls (OR 1.72) than boys (1.20).",
+          "source_ids": [
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The ABCD cohort (n=11,876, ages 9-12) found within-person increases in social media time predicted higher depressive symptoms a year later (\u03b2 0.07-0.09), while symptoms did not predict later use. This temporal ordering is the best direct evidence in the set for a causal direction from use to symptoms.",
+          "source_ids": [
+            7
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Depressive symptoms and counseling visits rose alongside smartphone adoption (2010-2015), and clinicians propose mechanisms such as displaced in-person contact, curated images, and disrupted sleep. These are temporal-trend correlations and theory, so they are weak causal evidence.",
+          "source_ids": [
+            0
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Even the skeptical Columbia analysis found a weak association between daily use and symptoms among girls at the lowest baseline risk.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "The Finnish five-wave within-person study (n=2,891) found depressive symptoms predicted small increases in active social media use, with no evidence of the reverse path. Associations were very small and inconsistent, suggesting reverse causation or exaggerated direct links.",
+          "source_ids": [
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "After accounting for baseline depressive symptoms, daily social media use was not associated with symptoms in 74,472 US 8th/10th graders. Some evidence suggested use may be protective in boys.",
+          "source_ids": [
+            2
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A review of 37 longitudinal and experimental studies reports that social media time explained under 1% of variance in anxiety and depressive symptoms. Most evidence was observational, which limits causal conclusions.",
+          "source_ids": [
+            1
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "The meta-analysis is mostly cross-sectional (21 of 26 studies), has high heterogeneity (I\u00b2=72.6%), and drew its dose-response estimate from only 5 studies. Reverse causation and confounding cannot be excluded, and the authors call for randomized studies.",
+          "source_ids": [
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The ABCD effects are small, and between-person associations were null. The findings may not generalize beyond ages 9-12, and observational data cannot establish causation.",
+          "source_ids": [
+            7
+          ],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Advocacy/parenting-advice site. It is explicit that the evidence is correlational. It relies on Twenge's contested trend data, is truncated, and gives some stats without links. Useful for framing and hypothesized mechanisms, not for causal evidence."
+        },
+        {
+          "source_id": 1,
+          "note": "News snippet of a review. Methods are not checkable, ages extend to 24, and a small effect size does not rule out causation. Low weight."
+        },
+        {
+          "source_id": 2,
+          "note": "Peer-reviewed analysis of a large national survey, seen via press release. The 'does not raise risk' headline overstates the findings. Repeated cross-sections and a crude daily-use measure limit causal inference in either direction."
+        },
+        {
+          "source_id": 3,
+          "note": "Highest-quality synthesis in the set, but dominated by cross-sectional data and heterogeneous. It supports association, not causation."
+        },
+        {
+          "source_id": 4,
+          "note": "Rigorous within-person longitudinal design, but a single country, self-reported, active use only, and weak inconsistent effects. Text is truncated."
+        },
+        {
+          "source_id": 5,
+          "note": "Browser-check page with no content. Excluded from the analysis."
+        },
+        {
+          "source_id": 6,
+          "note": "Title only, no content. Cannot be used to support any conclusion."
+        },
+        {
+          "source_id": 7,
+          "note": "Large prospective cohort with strong within-person modelling. It is observational, effects are small, and it covers ages 9-12 only, which is mostly pre-teen."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Direction of the longitudinal effect: does use predict depression, or depression predict use?",
+          "positions": [
+            {
+              "position": "Use predicts later symptoms, not the reverse.",
+              "source_ids": [
+                7
+              ]
+            },
+            {
+              "position": "Symptoms predict later use, with no reverse path, and effects are tiny.",
+              "source_ids": [
+                4
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "The samples differ: ABCD covers ages 9-12 in the US with a time measure, while the Finnish study covers ages 13-19 and measures active use. Developmental stage, exposure definition, country and era may all matter. Both use within-person models, so the divergence is not simply a method difference."
+        },
+        {
+          "issue": "Whether the association reflects an effect of use or pre-existing differences in who uses social media",
+          "positions": [
+            {
+              "position": "Dose-response associations suggest use raises risk.",
+              "source_ids": [
+                3
+              ]
+            },
+            {
+              "position": "The association disappears after adjusting for baseline symptoms.",
+              "source_ids": [
+                2
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "Pooled mostly cross-sectional associations cannot separate selection from effect, while adjusting for baseline symptoms may over- or under-control. Heavy users may already be more depressed."
+        },
+        {
+          "issue": "Whether a small effect counts as meaningful",
+          "positions": [
+            {
+              "position": "Under 1% of variance means social media is a negligible explanation.",
+              "source_ids": [
+                1,
+                4
+              ]
+            },
+            {
+              "position": "Small per-person effects can still matter at population scale, and a 13% increase per hour is notable.",
+              "source_ids": [
+                3,
+                0
+              ]
+            }
+          ],
+          "kind": "values",
+          "why": "This is a judgment about practical significance and about how to interpret variance explained versus odds ratios, as well as about the facts."
+        },
+        {
+          "issue": "Whether 'social media use' should be measured as total time",
+          "positions": [
+            {
+              "position": "Time-based measures are adequate and show some signal.",
+              "source_ids": [
+                3,
+                7
+              ]
+            },
+            {
+              "position": "Time misses content, motivation and active vs. passive use, which may produce both harm and benefit.",
+              "source_ids": [
+                2,
+                3,
+                4
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "Aggregating diverse behaviors may mask subgroup harms or benefits and produce inconsistent results across studies."
+        }
+      ],
+      "unresolved_questions": [
+        "Is there a causal effect in some subgroups (younger adolescents, girls, particular uses) that average estimates hide?",
+        "Why do the ABCD and Finnish studies find opposite directions?",
+        "What do the 37-study review [1] and the systematic review [6] actually conclude in full, given that only a snippet or a title is available?",
+        "Do randomized or experimental reductions in use change depression outcomes?",
+        "How much of the rise in teen depression, if any, is attributable to social media?"
+      ],
+      "what_would_change_the_picture": [
+        "Randomized trials of reduced social media use in teens with clinical depression outcomes.",
+        "Replication of the ABCD within-person result in older adolescents and other countries.",
+        "Studies that separate active, passive and content-specific use, with objective usage logs rather than self-report.",
+        "Full texts for the truncated or missing sources [1], [5], [6], to check methods and conclusions."
+      ],
+      "limits_of_this_evidence_set": [
+        "Only eight sources, two of which (5, 6) have no usable content and one of which (1) is only a snippet.",
+        "Evidence is almost entirely observational. No randomized trial is included.",
+        "Several sources are truncated or are press releases or advocacy pieces rather than full papers.",
+        "Sample ages vary (9-12, 10-24, 13-19, 8th-10th grade), complicating the 'teenager' framing. ABCD participants are mostly pre-teens.",
+        "Predominantly Western samples (US, Finland), with some pooled studies of unspecified origin.",
+        "Measures are mostly self-reported time and depressive symptoms, not clinical depression diagnoses."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "The claim as a blanket causal statement is only partly supported. Social media use is reliably associated with depressive symptoms in teens, and the association is somewhat larger for girls and for heavy or problematic use. Causation is much less clear. Most correlational studies find small effects. Longitudinal studies show bidirectional or inconsistent links. Experimental studies, such as reduction trials and deactivation studies, show small and mixed mood benefits. A more defensible claim is that for some teens, some patterns of use (heavy use, cyberbullying, sleep disruption, social comparison) probably contribute to depression risk. The evidence does not show that social media use in general causes clinical depression in teens at population scale. This summary comes from memory, not from sources checked in this session.",
+        "confidence": "moderate",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Large surveys across several countries find a positive correlation between time on social media and depressive symptoms in adolescents. The correlation tends to be stronger in girls, and heavy users (several hours a day) show higher risk.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Depression and anxiety rose among US teens, especially girls, from about 2012 onward. This coincided with smartphone and social media adoption. Some researchers read this as consistent with a causal role.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Plausible mechanisms exist. These include displaced sleep, cyberbullying, upward social comparison, body-image pressure, and displacement of in-person activity. Some of these, especially cyberbullying and sleep loss, have independent evidence of links to depression.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Some experiments that limited use for a few weeks found small improvements in well-being or depressive symptoms, particularly among people who were more depressed at baseline. Some longitudinal studies find that earlier heavy use predicts later symptoms, especially in girls during certain developmental windows.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Correlations are small. Some analyses put social media use at well under 1% of the variance in well-being, which is comparable to other everyday factors. Others argue that small average effects can hide larger effects in vulnerable subgroups.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Reverse causation is plausible. Depressed or lonely teens may use social media more, whether to seek connection, to avoid distress, or out of rumination. Longitudinal studies often find effects in both directions, or stronger effects from depression to use than from use to depression.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Confounding is likely. Family environment, genetics, bullying, socioeconomic factors, and other screen or sleep behaviors can drive both use and depression. Most studies are observational and rely on self-reported use, which is measured poorly.",
+          "source_ids": [],
+          "strength": "strong"
+        },
+        {
+          "point": "Experimental trials are short, often use college-age or adult samples, and show mixed results. Few trials test clinical depression in adolescents. Trends in other countries do not all track the US pattern, which weakens the population-level causal story.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Social media can also help some teens. It can offer social support, community for marginalized youth, and access to information. The net effect may differ by individual and by type of use.",
+          "source_ids": [],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "Is the observed association large enough to matter and to reflect causation?",
+          "positions": [
+            {
+              "position": "Researchers such as Jonathan Haidt and Jean Twenge argue that the effects are meaningful, that the timing of the rise in teen distress fits, and that precaution is warranted.",
+              "source_ids": []
+            },
+            {
+              "position": "Researchers such as Candice Odgers, Amy Orben and Andrew Przybylski argue that effects are tiny and inconsistent, that causation is unproven, and that focusing on social media may distract from other causes.",
+              "source_ids": []
+            }
+          ],
+          "kind": "empirical",
+          "why": "Both camps look at similar kinds of data but weigh small effect sizes, confounding, and reverse causation differently."
+        },
+        {
+          "issue": "How to analyze the data",
+          "positions": [
+            {
+              "position": "Average effects across all teens are the right yardstick for policy, and they are small.",
+              "source_ids": []
+            },
+            {
+              "position": "Average effects hide heterogeneity, so subgroup effects (girls, heavy users, vulnerable teens) are what matter.",
+              "source_ids": []
+            }
+          ],
+          "kind": "methodological",
+          "why": "The choice between population-average and subgroup analysis, and between self-reported and logged use, changes the conclusion."
+        },
+        {
+          "issue": "What counts as depression and as social media use",
+          "positions": [
+            {
+              "position": "Depressive symptom scales and general screen time are acceptable proxies.",
+              "source_ids": []
+            },
+            {
+              "position": "Clinical diagnosis and specific behaviors (passive scrolling, cyberbullying, night-time use) must be separated from generic time spent.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "Studies use different measures, which makes results hard to compare and a single causal claim hard to test."
+        },
+        {
+          "issue": "How much precaution is warranted without proof",
+          "positions": [
+            {
+              "position": "Regulate or restrict now, because the harms are plausible and the cost of waiting is high.",
+              "source_ids": []
+            },
+            {
+              "position": "Wait for stronger causal evidence, because restrictions have costs and may not help.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "This turns on how to weigh uncertain harm against the costs of intervention."
+        }
+      ],
+      "unresolved_questions": [
+        "Which specific uses (passive scrolling, comparison, cyberbullying, late-night use) carry risk, and which are neutral or protective?",
+        "Are there developmental windows, such as early puberty, when teens are more vulnerable?",
+        "How large is the causal effect in the most affected subgroups, and does it reach clinical depression?",
+        "How much of the rise in teen depression since about 2012 is due to social media versus other factors?",
+        "Do long-term reduction or restriction policies, such as school phone bans or age limits, improve mental health?"
+      ],
+      "what_would_change_the_picture": [
+        "Large, preregistered, long-term randomized trials in adolescents with objective usage logs and clinical outcomes that show clear benefits from reduced use.",
+        "Platform data shared with independent researchers that link actual use patterns to later diagnoses.",
+        "Natural experiments, such as staggered platform rollouts or policy bans, showing consistent changes in depression rates.",
+        "Cross-national studies in which trends in teen depression closely track social media adoption, or clearly fail to."
+      ],
+      "limits_of_this_evidence_set": [
+        "No sources were provided or consulted. This analysis rests on recalled knowledge and may be out of date or inaccurate in its details.",
+        "Named researchers and their positions are described from memory and could be imprecise.",
+        "No specific effect sizes or study counts are cited, so the strength ratings are rough judgments.",
+        "The evidence base is dominated by Western, English-language samples and may not generalize."
+      ]
+    }
+  },
+  "seconds": 101.6
+}

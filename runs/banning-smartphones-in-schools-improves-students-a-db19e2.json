@@ -1,0 +1,1683 @@
+{
+  "claim": "Banning smartphones in schools improves students' academic performance",
+  "queries": [
+    {
+      "query": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written"
+    },
+    {
+      "query": "school smartphone ban academic achievement test scores natural experiment Beland Murphy \"Ill Communication\"",
+      "angle": "Evidence FOR (primary research): quasi-experimental study of mobile phone bans and test scores, with heterogeneous effects for low-achieving students"
+    },
+    {
+      "query": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention"
+    },
+    {
+      "query": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)"
+    },
+    {
+      "query": "PISA OECD analysis students distracted by digital devices in class and mathematics performance country-level data",
+      "angle": "Primary data: large-scale international datasets linking device distraction and phone use to achievement"
+    },
+    {
+      "query": "smartphone ban schools evidence causal inference limitations selection bias confounding compliance enforcement critique of studies",
+      "angle": "Methodological critiques of the popular evidence (causality, selection, enforcement, short follow-up)"
+    },
+    {
+      "query": "do school phone bans work? fact check explainer what the research shows Netherlands Denmark England Australia policy evaluation",
+      "angle": "Fact-checks and explainers mapping the debate, plus real-world policy evaluations across countries"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Can Classroom Cell Phone Bans Boost Grades?",
+      "url": "https://knowledge.wharton.upenn.edu/article/can-classroom-cell-phone-bans-boost-grades/",
+      "snippet": "Wharton article asking whether classroom phone bans can raise grades. The search returned no page text, so its conclusion is unconfirmed.",
+      "domain": "upenn.edu",
+      "found_by": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Wharton Knowledge summary of an RCT with ~17,000 college students at 10 Indian institutions; 0.07 SD grade gain",
+      "main_point": "Randomized collection of phones during lectures raised college grades by 0.07 SD, most for low performers, with no harm to well-being apart from slightly higher FOMO.",
+      "concerns": "Secondary write-up by the school's own outlet, with promotional framing. Evidence comes from college lectures in India, not K-12 schools. It tests a class-time ban, not a school-wide ban. The effect is small, and there was no effect in science and engineering."
+    },
+    {
+      "title": "Do Student Cellphone Bans Improve Academic Achievement?",
+      "url": "https://www.edweek.org/technology/do-student-cellphone-bans-improve-academic-achievement/2026/05?view=register",
+      "snippet": "Education Week piece (May 2026) on whether phone bans improve achievement. The page sits behind a registration prompt; its text was not seen.",
+      "domain": "edweek.org",
+      "found_by": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "EdWeek report on an NBER-type national study (Dee et al.) of 4,600 Yondr schools, plus an EdWeek survey of 79 district leaders, 122 school leaders and 395 teachers",
+      "main_point": "A national study of Yondr pouch schools found close to zero effect on achievement, with a small gain in high school and a small loss in middle school, plus a temporary rise in suspensions. The authors urge continued study.",
+      "concerns": "Secondary reporting; the underlying methods are not shown. The study covers only Yondr schools and short-term effects. The perception survey is subjective and conflicts with the study. The Yondr spokesperson quote is a company view."
+    },
+    {
+      "title": "School phone bans work, but don\u2019t expect straight-A students overnight",
+      "url": "https://digitaltrends.com/phones/school-phone-bans-academic-gains-study",
+      "snippet": "Coverage of a study on academic gains from school phone bans. No page text was returned.",
+      "domain": "digitaltrends.com",
+      "found_by": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Report on a Harvard CEPR/NWEA/Dartmouth study of 3.3 million students in 4,600 schools; 0.01 SD annual growth gain",
+      "main_point": "Strict pouch-based phone bans were linked to modest gains in annual growth, about 1\u20132 weeks of learning, though the study's authors say it is not a panacea.",
+      "concerns": "Secondary tech-site coverage. The effect is tiny and the design is observational, a before/after comparison. Dee says the estimates are small and sensitive. It notes workarounds such as laptops and out-of-school phone use."
+    },
+    {
+      "title": "Cellphone bans have little impact on academics or behavior, study finds",
+      "url": "https://edsource.org/2021/latest-news-in-brief/cellphone-bans-have-little-impact-on-academics-or-behavior-study-finds",
+      "snippet": "EdSource (2021) report that a study found little impact of cellphone bans on academics or behavior.",
+      "domain": "edsource.org",
+      "found_by": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Search snippet only; a 2021 brief says a study found little impact",
+      "main_point": "A 2021 brief reports that a study found cellphone bans had little effect on academics or behavior.",
+      "concerns": "Only a snippet, with no methods or data visible. It is dated (2021) and predates the newer large studies. The study is not identified."
+    },
+    {
+      "title": "New evidence shows school phone bans are gradually improving test scores",
+      "url": "https://www.bostonglobe.com/2026/11/17/nation/new-evidence-shows-school-phone-bans-are-gradually-improving-test-scores/",
+      "snippet": "Boston Globe (Nov 2026) report that new evidence shows phone bans are gradually improving test scores.",
+      "domain": "bostonglobe.com",
+      "found_by": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "NYT article (via Boston Globe) on the Harvard CEPR study of 3.3 million students using MAP scores, compared with similar schools and with earlier studies",
+      "main_point": "Strict phone bans modestly improve math and reading growth, about 1\u20132 extra weeks a year, with gains seeming to build over time and similar across achievement levels.",
+      "concerns": "Secondary reporting. The design is observational and the effects are modest. Less strict bans show gains but with less confidence. Other studies found nonsignificant effects. It says out-of-school phone use may matter more. The headline slightly overstates the case."
+    },
+    {
+      "title": "Students Made More Math, Reading Progress After Their Schools Banned Phones",
+      "url": "https://www.edweek.org/technology/students-made-more-math-reading-progress-after-their-schools-banned-phones/2026/11",
+      "snippet": "Education Week (Nov 2026) reports math and reading progress after schools banned phones. This is the most direct match for the claim searched.",
+      "domain": "edweek.org",
+      "found_by": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports Harvard CEPR analysis of 3.3M students, 4,600 schools, MAP scores, Yondr pouch schools vs. others; also cites other studies and an EdWeek survey",
+      "main_point": "Strict bell-to-bell phone bans were associated with about two extra weeks of annual math and reading growth, though other studies found mixed or null short-term effects.",
+      "concerns": "Secondary reporting of a study; Yondr data came from the pouch vendor; quasi-experimental comparison; modest effects; notes mixed prior findings and increased discipline."
+    },
+    {
+      "title": "School Cell Phone Bans and Student Achievement",
+      "url": "https://www.nber.org/digest/202512/school-cell-phone-bans-and-student-achievement",
+      "snippet": "NBER digest (Dec 2025). Per the search summary, a broad NBER-linked study of over 43,000 middle and high schools found no major impact on test scores.",
+      "domain": "nber.org",
+      "found_by": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "NBER working paper summary: one large Florida district, administrative data, difference-in-differences with smartphone ping data",
+      "main_point": "An all-day phone ban in a large Florida district raised test scores in year two (about 1 percentile), after no change in year one and a temporary rise in suspensions.",
+      "concerns": "Single district; a digest of a working paper that has not been peer reviewed; effect is small and delayed; the attendance mechanism is speculative; early discipline costs."
+    },
+    {
+      "title": "Smartphone bans in schools: impact research on students in Brazil",
+      "url": "https://news.stanford.edu/stories/2026/03/smartphone-bans-schools-impact-research-students-brazil",
+      "snippet": "Stanford News (Mar 2026) on smartphone bans in Brazil. Per the search summary, the research found improved standardized test scores in Brazil's largest public school district.",
+      "domain": "stanford.edu",
+      "found_by": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "news",
+      "evidence_basis": "Search snippet only; says research found improved test scores in Brazil's largest public school district",
+      "main_point": "Research on Brazil's largest public school district reportedly found smartphone bans improved standardized test scores.",
+      "concerns": "Snippet only; methods and effect size unknown; generalizability to other countries is unclear."
+    },
+    {
+      "title": "Schools that ban cellphones see uptick in test scores",
+      "url": "https://news.harvard.edu/gazette/story/2026/11/schools-that-ban-cellphones-see-uptick-in-test-scores/",
+      "snippet": "No snippet text was returned by the search for this result. The search result title was 'Nation & World'; the URL slug indicates the article's subject.",
+      "domain": "harvard.edu",
+      "found_by": "school smartphone ban academic achievement test scores natural experiment Beland Murphy \"Ill Communication\"",
+      "angle": "Evidence FOR (primary research): quasi-experimental study of mobile phone bans and test scores, with heterogeneous effects for low-achieving students",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Interview with Thomas Kane about Harvard CEPR national study of strict bans (about 0.01 SD gain in growth)",
+      "main_point": "The first large national study finds strict school phone bans yield small but meaningful gains of about 0.01 SD, roughly 1\u20132 weeks of instruction a year, and these may accumulate.",
+      "concerns": "Interview by the researcher's own institution; the methods are described only briefly; the effect is small; causation is inferred from a natural experiment; out-of-school use is unmeasured."
+    },
+    {
+      "title": "ai25 1315",
+      "url": "https://edworkingpapers.com/sites/default/files/ai25-1315.pdf",
+      "snippet": "No snippet text was returned by the search for this result. Title only.",
+      "domain": "edworkingpapers.com",
+      "found_by": "school smartphone ban academic achievement test scores natural experiment Beland Murphy \"Ill Communication\"",
+      "angle": "Evidence FOR (primary research): quasi-experimental study of mobile phone bans and test scores, with heterogeneous effects for low-achieving students",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_basis": "No snippet text; title only (an EdWorkingPapers PDF)",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "main_point": "No content is available, so the document's position on the claim cannot be determined.",
+      "concerns": "Title only; the topic cannot be verified."
+    },
+    {
+      "title": "web.stanford.edu",
+      "url": "https://web.stanford.edu/~gentzkow/research/RioPhoneBans.pdf",
+      "snippet": "No snippet text was returned by the search for this result. Title only.",
+      "domain": "stanford.edu",
+      "found_by": "school smartphone ban academic achievement test scores natural experiment Beland Murphy \"Ill Communication\"",
+      "angle": "Evidence FOR (primary research): quasi-experimental study of mobile phone bans and test scores, with heterogeneous effects for low-achieving students",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No snippet text; title/URL only (appears to be a Stanford-hosted paper on Rio phone bans, but content unseen)",
+      "main_point": "No content available; the URL suggests a research paper on phone bans in Rio schools but its findings cannot be assessed.",
+      "concerns": "No content to evaluate; any inference from the URL is speculative."
+    },
+    {
+      "title": "School cell phone bans may boost student well-being\u2014but not test scores, new study suggests",
+      "url": "https://www.scientificamerican.com/article/school-cell-phone-bans-may-boost-student-well-being-but-not-test-scores-new-study-suggests/",
+      "snippet": "No snippet text was returned by the search for this result. The URL slug indicates the article's subject.",
+      "domain": "scientificamerican.com",
+      "found_by": "school smartphone ban academic achievement test scores natural experiment Beland Murphy \"Ill Communication\"",
+      "angle": "Evidence FOR (primary research): quasi-experimental study of mobile phone bans and test scores, with heterogeneous effects for low-achieving students",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Secondary reporting on an NBER working paper comparing 40,000+ schools (2019-2026) using pouch bans, with test, attendance, discipline, GPS and survey data",
+      "main_point": "A large working paper finds pouch-based school phone bans reduce phone use and raise well-being over time but do not change test scores or attendance.",
+      "concerns": "Working paper not peer reviewed; covers only pouch policies and up to three years of follow-up; the article does not link the paper directly; paywall promo text included."
+    },
+    {
+      "title": "Are School Phone Restriction Policies Working?",
+      "url": "https://www.stern.nyu.edu/experience-stern/faculty-research/research-highlights/are-school-phone-restriction-policies-working",
+      "snippet": "No snippet text was returned by the search for this result. Title only.",
+      "domain": "nyu.edu",
+      "found_by": "school smartphone ban academic achievement test scores natural experiment Beland Murphy \"Ill Communication\"",
+      "angle": "Evidence FOR (primary research): quasi-experimental study of mobile phone bans and test scores, with heterogeneous effects for low-achieving students",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "advocacy",
+      "evidence_basis": "Summary of a working paper by Haidt and Rausch reviewing natural-experiment studies; no data or methods shown in the excerpt",
+      "main_point": "The NYU Tech and Society Lab argues that the available natural experiments show beneficial or neutral effects of phone restrictions, including promising test score effects, and that headlines have understated this.",
+      "concerns": "Authors are prominent advocates of phone-free schools (Haidt), so there is a conflict of interest; it is a working paper; the summary is selective and rebuts the news coverage; it admits that causes of declining scores are unknown; the excerpt shows no study details."
+    },
+    {
+      "title": "Should schools ban mobile phones? (World Economic Forum)",
+      "url": "https://www.weforum.org/stories/2015/05/should-schools-ban-mobile-phones/",
+      "snippet": "No snippet text was returned by the search for this result. Title only. Note: the URL date (2015) suggests it predates the recent studies.",
+      "domain": "weforum.org",
+      "found_by": "school smartphone ban academic achievement test scores natural experiment Beland Murphy \"Ill Communication\"",
+      "angle": "Evidence FOR (primary research): quasi-experimental study of mobile phone bans and test scores, with heterogeneous effects for low-achieving students",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "No snippet text; title only, and the 2015 date predates recent studies",
+      "main_point": "The title suggests a 2015 discussion of whether schools should ban mobile phones, but its content is unavailable.",
+      "concerns": "No content available; likely outdated relative to the recent evidence."
+    },
+    {
+      "title": "Checking your browser",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11850730/",
+      "snippet": "PubMed Central article page. The search result gave no page text. Based on the search summary, it is likely the Goodyear et al. SMART Schools paper, which found no association between restrictive school phone policies and wellbeing, attention or attainment. Unverified.",
+      "domain": "nih.gov",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 0,
+      "fetched": true,
+      "relevance": 0,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Only a browser check page was returned; no article content",
+      "main_point": "There is no usable content because only a bot-check interstitial was captured.",
+      "concerns": "The content could not be accessed, so it cannot be assessed, although the PMC URL suggests a possible journal article."
+    },
+    {
+      "title": "School bans alone not enough to tackle negative impacts of phone and social media use",
+      "url": "https://www.birmingham.ac.uk/news/2025/school-bans-alone-not-enough-to-tackle-negative-impacts-of-phone-and-social-media-use",
+      "snippet": "University of Birmingham news release (2025) on the SMART Schools study. Title indicates bans alone do not address the negative effects of phone and social media use. Snippet is from the title only.",
+      "domain": "birmingham.ac.uk",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "University press release on a Lancet Regional Health Europe cross-sectional observational study, 1227 students, 30 English schools, NIHR-funded, validated measures",
+      "main_point": "Students in schools with restrictive phone bans showed no differences in English/Maths attainment, classroom behaviour, wellbeing, sleep or activity versus permissive schools, though bans modestly reduced in-school phone use.",
+      "concerns": "Press release rather than the paper; cross-sectional design cannot establish causation; only 10 permissive schools; small sample; self-reported phone use; institutional self-promotion; bans vary in enforcement."
+    },
+    {
+      "title": "Cellulare.pdf (orizzontescuola.it)",
+      "url": "https://www.orizzontescuola.it/wp-content/uploads/2025/02/Cellulare.pdf",
+      "snippet": "PDF uploaded February 2025 to an Italian education news site. Title only; the content was not retrieved and may relate to the same study.",
+      "domain": "orizzontescuola.it",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content retrieved; title only",
+      "main_point": "A PDF titled 'Cellulare' on an Italian education news site, with unknown content that may relate to the same study.",
+      "concerns": "No content available, so it cannot be assessed."
+    },
+    {
+      "title": "School bans alone not enough to tackle negative impacts of phone and social media use",
+      "url": "https://www.eurekalert.org/news-releases/1072641",
+      "snippet": "EurekAlert press release, number 1072641. Title is generic; content was not retrieved. Likely a press release on the SMART Schools findings.",
+      "domain": "eurekalert.org",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "news",
+      "evidence_basis": "EurekAlert reposting of the University of Birmingham release on a Lancet Regional Health Europe cross-sectional observational study (n=1227, 30 schools)",
+      "main_point": "Restrictive school phone policies were not associated with better educational outcomes, including attainment and classroom behaviour, or with better wellbeing, and did not meaningfully cut overall phone use.",
+      "concerns": "Duplicate of the press release; cross-sectional and observational, so no causal inference; few permissive schools; outcomes depend on school-level confounding."
+    },
+    {
+      "title": "School phone policies and their association with mental wellbeing",
+      "url": "https://research.birmingham.ac.uk/en/publications/school-phone-policies-and-their-association-with-mental-wellbeing/",
+      "snippet": "University of Birmingham research portal entry for the publication on school phone policies and mental wellbeing. Title only; abstract not retrieved.",
+      "domain": "birmingham.ac.uk",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "reference",
+      "evidence_basis": "Research portal entry; snippet only, abstract not retrieved",
+      "main_point": "A catalogue entry for the SMART Schools publication on school phone policies and mental wellbeing.",
+      "concerns": "No abstract or findings retrieved; judged only by title; conservative rating."
+    },
+    {
+      "title": "Cell Phone Bans Don\u2019t Boost Student Mental Health",
+      "url": "https://www.psychiatrist.com/news/cell-phone-bans-dont-boost-student-mental-health",
+      "snippet": "Psychiatrist.com news article. Title states that cell phone bans do not improve student mental health. Snippet is from the title only.",
+      "domain": "psychiatrist.com",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Secondary reporting on the Lancet Regional Health Europe study (1,227 adolescents, 30 schools), quoting the authors",
+      "main_point": "Reports that the Birmingham study found no academic, mental health, sleep or activity benefits from school phone bans, while heavy overall phone use correlates with worse outcomes.",
+      "concerns": "Secondary coverage that does not link the paper directly; inherits the study's cross-sectional limits; framing as 'don't boost' overstates a null association; mentions only one study; some political context padding."
+    },
+    {
+      "title": "SMART Schools study newsletter issue 2",
+      "url": "https://www.birmingham.ac.uk/documents/college-les/sportex/smart-schools/smart-schools-study-newsletter-issue-2.pdf",
+      "snippet": "Issue 2 newsletter from the SMART Schools study team at the University of Birmingham. Title only; content not retrieved.",
+      "domain": "birmingham.ac.uk",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Title only; snippet has no content",
+      "main_point": "Newsletter from the SMART Schools study team at Birmingham; content not retrieved, so it gives no findings on the claim.",
+      "concerns": "No content available; the study is related but nothing can be assessed."
+    },
+    {
+      "title": "Smartphone bans in schools are not associated with better mental wellbeing or reduced screen-time out of school",
+      "url": "https://www.nationalelfservice.net/treatment/digital-health/smartphone-bans-schools-not-associated-better-mental-wellbeing/",
+      "snippet": "NIHR Evidence/ELF service summary. Title states that smartphone bans are not associated with better mental wellbeing or reduced out-of-school screen time. Snippet is from the title only.",
+      "domain": "nationalelfservice.net",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "other",
+      "evidence_basis": "Summary of Goodyear et al. 2025 observational study, 30 schools, n=1,127 pupils, with teacher-reported attainment in English and Maths and linear regression",
+      "main_point": "Pupils in schools with restrictive phone policies showed no significant differences in wellbeing, anxiety, depression, behaviour or English and Maths attainment compared with permissive schools. Phone use outside school was the part linked to worse outcomes.",
+      "concerns": "Cross-sectional, observational and school-level, with only 30 schools and few completely phone-free ones (n=4). Attainment was teacher-reported, and phone use was self-reported. It is a blog summary rather than the paper itself, and has a typo (\"restrictive\" for \"permissive\"). The conclusion is cut off. Academic performance was a secondary outcome."
+    },
+    {
+      "title": "opus.bibliothek.uni-augsburg.de (PDF, doc 115172)",
+      "url": "https://opus.bibliothek.uni-augsburg.de/opus4/files/115172/115172.pdf",
+      "snippet": "Search result with no description and no page content retrieved. The search summary linked the Augsburg material to the B\u00f6ttger and Zierer (2024) PRISMA rapid review of school smartphone bans, but I did not open the PDF to confirm this.",
+      "domain": "uni-augsburg.de",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "Snippet only; the PDF was not opened. Possibly linked to the B\u00f6ttger & Zierer 2024 rapid review, but this is unconfirmed",
+      "main_point": "No retrievable content; it may be a review of school smartphone bans, but this can't be confirmed.",
+      "concerns": "Content unverified, so it can't be used as evidence."
+    },
+    {
+      "title": "Education Sciences (Aug 2024), DOAJ record",
+      "url": "https://doaj.org/article/8b3371303a5a4d2c88dd26e236f64089",
+      "snippet": "Search result listed as Education Sciences, August 2024. Only the listing was returned; the article was not opened, so its content is unverified.",
+      "domain": "doaj.org",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 1,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "reference",
+      "evidence_basis": "Listing only; the article was not opened",
+      "main_point": "DOAJ listing for an Education Sciences article from August 2024. No content is available.",
+      "concerns": "No content or findings. It is a bare index record."
+    },
+    {
+      "title": "We looked at all the recent evidence on mobile phone bans in schools \u2013 this is what we found",
+      "url": "https://blogs.lse.ac.uk/parenting4digitalfuture/2024/04/10/phone-bans",
+      "snippet": "Blog post on phone bans. Per the search summary, it mentions an LSE scoping review on academic, mental health and cyberbullying outcomes that was pending publication at the time, and a forthcoming meta-analysis by Sonia Livingstone. Not opened directly.",
+      "domain": "lse.ac.uk",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Scoping review of 22 before-and-after studies screened from 1,317 records, described by its authors in a blog post. The review is pending publication",
+      "main_point": "Evidence for school phone bans is weak and inconclusive. Four studies found slight academic gains, mostly for disadvantaged or low-achieving students, and three found no difference, including large Norwegian and Swedish samples.",
+      "concerns": "The review is not yet peer-reviewed, and the blog summarises it without full methods. About half the studies are unreviewed theses. The authors lean toward leaving decisions to schools. Study quality is mixed, and the review compares partial and full bans."
+    },
+    {
+      "title": "To Ban or Not to Ban? A Rapid Review on the Impact of Smartphone Bans in Schools on Social Well-Being and Academic Performance",
+      "url": "https://mdpi.com/2919370",
+      "snippet": "MDPI page returned with a generic title and no description. Its relevance to school phone bans is unverified.",
+      "domain": "mdpi.com",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "PRISMA-guided rapid systematic review and meta-analysis of five quantitative studies, pooled d=0.162",
+      "main_point": "A rapid review finds smartphone bans have a significant but modest overall effect, stronger for social well-being than for academic performance, and recommends bans with accompanying measures.",
+      "concerns": "Only five studies; rapid-review shortcuts; pooled effect mixes academic and social outcomes; academic-specific effect small and uncertain; authors acknowledge limited long-term evidence."
+    },
+    {
+      "title": "Do School Phone Bans Help Kids?",
+      "url": "https://www.scientificamerican.com/article/do-school-phone-bans-help-students/",
+      "snippet": "Scientific American article asking whether school phone bans help students. The search returned only the link and title; the article text was not retrieved.",
+      "domain": "scientificamerican.com",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalism citing Beland's UK study, a Swedish replication with null result, UNESCO report, King's College PISA analysis, Yondr and survey data",
+      "main_point": "Some evidence (UK study) suggests bans raise performance, especially for low achievers, but replications and cross-country data are inconsistent and the debate is unresolved.",
+      "concerns": "Leans on interviews with authors of the studies; mentions vendor Yondr's claims (company marketing); snippet truncated; headline claim of 'data back this view' somewhat overstated given mixed evidence."
+    },
+    {
+      "title": "News \u2022 Canada",
+      "url": "https://www.cbc.ca/lite/story/1.7304816",
+      "snippet": "CBC news story on school cellphone bans around the world and whether they work. Only the link and title were returned; the article text was not retrieved.",
+      "domain": "cbc.ca",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 5,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "CBC reporting with interviews of researchers (Campbell, Maharaj) and references to UNESCO, a Norway 2024 study and an England study",
+      "main_point": "Research on school phone bans is sparse and conflicting; some studies show gains especially for low achievers and girls, but experts say evidence is insufficient to say bans work.",
+      "concerns": "Secondary reporting; snippet truncated; limited detail on study methods."
+    },
+    {
+      "title": "Banning Smartphones in Schools: Review of the Literature Shows Positive Impact",
+      "url": "https://paragoninstitute.org/public-health/banning-smartphones-in-schools/",
+      "snippet": "Policy page on banning smartphones in schools. Per the search summary, it cites a 2019 systematic review and meta-analysis finding no necessary link between student phone use and grades. Not opened directly.",
+      "domain": "paragoninstitute.org",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 2,
+      "source_type": "advocacy",
+      "evidence_basis": "Policy literature review citing a UK study (6.4% exam score increase), a scoping review of seven studies, and surveys",
+      "main_point": "The think-tank review argues cell phone bans can improve academic achievement, particularly for low achievers, while mental-health evidence is mixed.",
+      "concerns": "Think-tank/advocacy source with a title framing a positive impact; non-systematic review; acknowledges mixed results yet headline is stronger; snippet truncated."
+    },
+    {
+      "title": "Aberdeen City Council committee document (PDF, ID 176620)",
+      "url": "https://committees.aberdeencity.gov.uk/mgConvert2PDF.aspx?ID=176620",
+      "snippet": "Council committee PDF. Per the search summary, it contains a 2026 rapid evidence review concluding that effective approaches move away from blanket bans toward clear, regulated, age-appropriate restrictions. Not opened directly.",
+      "domain": "aberdeencity.gov.uk",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 1,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Search snippet summary only; document not opened, reportedly a 2026 rapid evidence review",
+      "main_point": "A council committee document reportedly concludes that effective approaches favor clear, regulated, age-appropriate restrictions over blanket bans.",
+      "concerns": "Only a search summary available, no visible methods or data; cannot verify content; says nothing directly about academic performance."
+    },
+    {
+      "title": "Managing screen time (OECD)",
+      "url": "https://www.oecd.org/education/managing-screen-time-7c225af4-en.htm",
+      "snippet": "OECD report on managing students' screen time. The search summary says PISA 2022 links classroom digital distraction to lower maths scores: 15-year-olds distracted by peers' device use in at least some maths lessons scored about 15 points lower on average across OECD countries.",
+      "domain": "oecd.org",
+      "found_by": "PISA OECD analysis students distracted by digital devices in class and mathematics performance country-level data",
+      "angle": "Primary data: large-scale international datasets linking device distraction and phone use to achievement",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "PISA 2022 observational data, via search snippet only",
+      "main_point": "PISA 2022 shows students distracted by peers' devices in maths lessons scored about 15 points lower, which suggests limiting classroom distraction but doesn't test a ban.",
+      "concerns": "Snippet only. Correlational evidence, not a ban evaluation. Confounding is possible. The distraction measure is not specific to smartphones."
+    },
+    {
+      "title": "Digital Distractions in Class Linked to Lower Academic Performance",
+      "url": "https://edweek.org/leadership/digital-distractions-in-class-linked-to-lower-academic-performance/2023/12",
+      "snippet": "Education Week article on the OECD finding that digital distractions in class are associated with lower academic performance. Summarizes the PISA link between device-related distraction and lower scores.",
+      "domain": "edweek.org",
+      "found_by": "PISA OECD analysis students distracted by digital devices in class and mathematics performance country-level data",
+      "angle": "Primary data: large-scale international datasets linking device distraction and phone use to achievement",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Reports PISA 2022 survey data (OECD analysis), with a district superintendent quote and a Common Sense Media statistic",
+      "main_point": "PISA 2022 finds a correlation between digital distraction in class and lower maths scores, and schools are restricting phones, but the article shows no evidence that bans raise performance.",
+      "concerns": "Correlation only, with no causal or ban-outcome evidence. Devices are broader than smartphones. The article itself says 1-to-1 laptops complicate restrictions. Superintendent quote is anecdotal."
+    },
+    {
+      "title": "Managing screen time (OECD Publications, 2024/05)",
+      "url": "https://www.oecd.org/en/publications/2024/05/managing-screen-time_023f2390.html",
+      "snippet": "OECD publication page for Managing Screen Time, published May 2024. Based on PISA 2022 data on students' device use and distraction in class.",
+      "domain": "oecd.org",
+      "found_by": "PISA OECD analysis students distracted by digital devices in class and mathematics performance country-level data",
+      "angle": "Primary data: large-scale international datasets linking device distraction and phone use to achievement",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_basis": "Publication page for an OECD report on PISA 2022 data; snippet only",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "main_point": "This is the OECD publication page for Managing Screen Time, based on PISA 2022 data on device use and distraction in class.",
+      "concerns": "Snippet only, with no findings stated. It gives no direct evidence on bans."
+    },
+    {
+      "title": "Managing screen time (OECD Publications)",
+      "url": "https://www.oecd.org/publications/managing-screen-time-7c225af4-en.htm",
+      "snippet": "OECD publications page for Managing Screen Time. Covers PISA-based evidence on digital device use and learning outcomes across countries.",
+      "domain": "oecd.org",
+      "found_by": "PISA OECD analysis students distracted by digital devices in class and mathematics performance country-level data",
+      "angle": "Primary data: large-scale international datasets linking device distraction and phone use to achievement",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Publication page covering PISA-based cross-country evidence; snippet only",
+      "main_point": "This OECD publications page covers PISA evidence on digital device use and learning outcomes but gives no specifics in the snippet.",
+      "concerns": "Snippet only. It is a duplicate of the same report. It has no stated findings on bans."
+    },
+    {
+      "title": "Managing screen time (OECD Education)",
+      "url": "https://www.oecd.org/education/managing-screen-time_7c225af4-en",
+      "snippet": "OECD education page for Managing Screen Time. Same report as the other OECD entries, under an alternate URL.",
+      "domain": "oecd.org",
+      "found_by": "PISA OECD analysis students distracted by digital devices in class and mathematics performance country-level data",
+      "angle": "Primary data: large-scale international datasets linking device distraction and phone use to achievement",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Alternate URL for the same OECD report; snippet only",
+      "main_point": "This is the same OECD Managing Screen Time report under another URL, with no content shown.",
+      "concerns": "Snippet only. It duplicates other entries and provides no independent evidence."
+    },
+    {
+      "title": "Finite Time to Learn and Play, Component 8 (OECD)",
+      "url": "https://www.oecd.org/en/publications/finite-time-to-learn-and-play_edbaa4bb-en/full-report/component-8.html",
+      "snippet": "Chapter component of the OECD report Finite Time to Learn and Play. Covers student time use and its relation to learning outcomes.",
+      "domain": "oecd.org",
+      "found_by": "PISA OECD analysis students distracted by digital devices in class and mathematics performance country-level data",
+      "angle": "Primary data: large-scale international datasets linking device distraction and phone use to achievement",
+      "search_rank": 5,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 2,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Snippet only; OECD chapter on student time use and learning outcomes",
+      "main_point": "OECD chapter on how students spend their time and its relation to learning, with no visible content on school phone bans.",
+      "concerns": "Full text unavailable; tangential to phone bans; cannot verify content."
+    },
+    {
+      "title": "PISA 2022 Results (Volume II), Component 12 (OECD)",
+      "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en/full-report/component-12.html",
+      "snippet": "Chapter component of PISA 2022 Results Volume II. Likely the source of the official country-level tables on student distraction and maths performance. Verify the specific tables on the page.",
+      "domain": "oecd.org",
+      "found_by": "PISA OECD analysis students distracted by digital devices in class and mathematics performance country-level data",
+      "angle": "Primary data: large-scale international datasets linking device distraction and phone use to achievement",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "PISA 2022 large international assessment data (per snippet description, unverified tables)",
+      "main_point": "PISA 2022 chapter likely reports associations between digital distraction in class and lower maths performance across countries.",
+      "concerns": "Snippet only; tables not verified; PISA is cross-sectional and correlational, so it doesn't show that bans improve performance."
+    },
+    {
+      "title": "The Impact of Digital Technologies on Students' Learning in Ireland (OECD, 2025), Component 4",
+      "url": "https://www.oecd.org/en/publications/2025/09/the-impact-of-digital-technologies-on-students-learning-in-ireland_55b00feb/full-report/component-4.html",
+      "snippet": "OECD 2025 report chapter on digital technologies and student learning in Ireland. Search summary says 20% of Irish 15-year-olds attend classes where own device use distracts students, and 16% where peers' use does, versus OECD averages of 30% and 25%.",
+      "domain": "oecd.org",
+      "found_by": "PISA OECD analysis students distracted by digital devices in class and mathematics performance country-level data",
+      "angle": "Primary data: large-scale international datasets linking device distraction and phone use to achievement",
+      "search_rank": 7,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "neutral",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "OECD 2025 report using PISA survey data on distraction rates (per search summary)",
+      "main_point": "Fewer Irish 15-year-olds report device distraction in class than the OECD average (20% vs 30% for own use, 16% vs 25% for peers' use).",
+      "concerns": "Snippet only; describes prevalence of distraction, not the effect of bans on performance."
+    },
+    {
+      "title": "Mobile Devices and Childrens Development The Case for School Restrictions",
+      "url": "https://publications.iadb.org/publications/english/document/Mobile-Devices-and-Childrens-Development-The-Case-for-School-Restrictions.pdf",
+      "snippet": "Search summary attributes to Rau's cross-sectional analysis: effects appear only in schools where enforcement is likely, suggesting effects depend on compliance. The authors call the results indicative correlations rather than definitive causal estimates. (Snippet from the search summary; I did not open the page.)",
+      "domain": "iadb.org",
+      "found_by": "smartphone ban schools evidence causal inference limitations selection bias confounding compliance enforcement critique of studies",
+      "angle": "Methodological critiques of the popular evidence (causality, selection, enforcement, short follow-up)",
+      "search_rank": 0,
+      "fetched": false,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "government_or_ngo",
+      "evidence_basis": "Cross-sectional analysis by Rau et al. summarized in an IDB policy report; snippet only",
+      "main_point": "Benefits of school phone restrictions appear mainly where enforcement is likely, suggesting effects depend on compliance, but the authors call the results correlations rather than causal estimates.",
+      "concerns": "Snippet only; cross-sectional, with authors' own caveat on causality; the title frames it as 'the case for' restrictions, which hints at advocacy."
+    },
+    {
+      "title": "web.stanford.edu (phone bans paper)",
+      "url": "https://web.stanford.edu/~gentzkow/research/PhoneBans.pdf",
+      "snippet": "No snippet text was returned for this link, and the search summary did not attribute specific content to it. The title is only a domain name.",
+      "domain": "stanford.edu",
+      "found_by": "smartphone ban schools evidence causal inference limitations selection bias confounding compliance enforcement critique of studies",
+      "angle": "Methodological critiques of the popular evidence (causality, selection, enforcement, short follow-up)",
+      "search_rank": 2,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "No content available; only a URL and domain-name title",
+      "main_point": "No content was returned, so the document's position can't be determined, though the URL suggests a phone-bans paper.",
+      "concerns": "No snippet; nothing to assess. The URL alone can't be treated as evidence."
+    },
+    {
+      "title": "school phone bans research",
+      "url": "https://news.stanford.edu/stories/2026/11/school-phone-bans-research",
+      "snippet": "Stanford News story on school phone-ban research, dated November 2026. The search summary cites it as a summary of the research, but returned no specific text from the page.",
+      "domain": "stanford.edu",
+      "found_by": "smartphone ban schools evidence causal inference limitations selection bias confounding compliance enforcement critique of studies",
+      "angle": "Methodological critiques of the popular evidence (causality, selection, enforcement, short follow-up)",
+      "search_rank": 3,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "snippet only; no page text returned, just a search summary calling it a summary of research",
+      "main_point": "Stanford News story reportedly summarizing school phone-ban research, but its content is unknown.",
+      "concerns": "No actual content available; cannot assess findings or methods."
+    },
+    {
+      "title": "Youth Mental Health and School Smartphone Bans: Early Evidence (NBER working paper w35181, PDF)",
+      "url": "https://www.nber.org/system/files/working_papers/w35181/w35181.pdf",
+      "snippet": "Search summary attributes to Saffer's paper: explicitly preliminary evidence based on two states with one post-ban period, with no clear improvement in wellbeing found. (Snippet from the search summary; I did not open the page.)",
+      "domain": "nber.org",
+      "found_by": "smartphone ban schools evidence causal inference limitations selection bias confounding compliance enforcement critique of studies",
+      "angle": "Methodological critiques of the popular evidence (causality, selection, enforcement, short follow-up)",
+      "search_rank": 4,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 2,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "search summary of Saffer NBER paper: two states, one post-ban period, no clear wellbeing improvement (snippet only, not opened)",
+      "main_point": "Early evidence suggests school phone bans did not clearly improve youth wellbeing.",
+      "concerns": "Snippet only; outcome is mental health, not academics; explicitly preliminary; duplicate of document 43."
+    },
+    {
+      "title": "docs.iza.org (IZA Discussion Paper 18426)",
+      "url": "https://docs.iza.org/dp18426.pdf",
+      "snippet": "No snippet text was returned for this link. The search summary cites IZA DP 18426 among its sources but does not say what the paper finds.",
+      "domain": "iza.org",
+      "found_by": "smartphone ban schools evidence causal inference limitations selection bias confounding compliance enforcement critique of studies",
+      "angle": "Methodological critiques of the popular evidence (causality, selection, enforcement, short follow-up)",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 1,
+      "stance": "neutral",
+      "evidence_quality": 1,
+      "source_type": "other",
+      "evidence_basis": "no snippet text; only cited by a search summary",
+      "main_point": "IZA DP 18426 content is unknown; it was only listed as a source.",
+      "concerns": "No information about findings; cannot be judged."
+    },
+    {
+      "title": "Youth Mental Health and School Smartphone Bans: Early Evidence",
+      "url": "https://www.nber.org/papers/w35181",
+      "snippet": "NBER abstract page for working paper w35181, titled Youth Mental Health and School Smartphone Bans: Early Evidence. The search summary attributes the preliminary-evidence caveats to this paper. I did not open the page.",
+      "domain": "nber.org",
+      "found_by": "smartphone ban schools evidence causal inference limitations selection bias confounding compliance enforcement critique of studies",
+      "angle": "Methodological critiques of the popular evidence (causality, selection, enforcement, short follow-up)",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 2,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "Synthetic difference-in-differences on NSCH 2016\u20132025 data, about 11,500 children aged 14\u201317 per year, 21 states with bans in fall 2025",
+      "main_point": "Early causal estimates find no evidence that school phone bans improved student mental health, and no shift of screen time to after school.",
+      "concerns": "Outcome is mental health, not academic performance, so it is indirect for the claim. Only one post-ban year, low power, working paper not yet peer reviewed, and the author calls the results preliminary."
+    },
+    {
+      "title": "Do School Cellphone Bans Work? What Early Findings Tell Us",
+      "url": "https://www.edweek.org/technology/do-school-cellphone-bans-work-what-early-findings-tell-us/2025/10?view=register",
+      "snippet": "Title only; the page is behind a registration prompt in the URL, and no text was retrieved.",
+      "domain": "edweek.org",
+      "found_by": "do school phone bans work? fact check explainer what the research shows Netherlands Denmark England Australia policy evaluation",
+      "angle": "Fact-checks and explainers mapping the debate, plus real-world policy evaluations across countries",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Education Week reporting on a Phones in Focus teacher survey (20,000 teachers, preliminary) and a non-peer-reviewed Florida study by Figlio and \u00d6zek using test and attendance data in one district",
+      "main_point": "Early research suggests modest test-score and attendance gains after Florida's ban, but also more suspensions. Teacher surveys link stricter policies to more focused classrooms.",
+      "concerns": "Florida study is a single district, not peer reviewed, and uses an indirect phone-use measure from foot-traffic data. The effects are small, at about 0.6 to 1.1 percentile points. The teacher survey is self-reported and preliminary. The article is truncated."
+    },
+    {
+      "title": "National study of school cellphone bans shows benefits are not immediate",
+      "url": "https://humsci.stanford.edu/node/2633",
+      "snippet": "Per the search summary, a national study found benefits of school cellphone bans are not immediate. Page text not retrieved.",
+      "domain": "stanford.edu",
+      "found_by": "do school phone bans work? fact check explainer what the research shows Netherlands Denmark England Australia policy evaluation",
+      "angle": "Fact-checks and explainers mapping the debate, plus real-world policy evaluations across countries",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "University press release on a pre-registered NBER quasi-experimental difference-in-differences study of ~43,000 schools over three years, using test scores, attendance, discipline, surveys, GPS data",
+      "main_point": "Strict pouch-based phone bans cut phone use but had near-zero average effects on test scores (slight high-school math gain, slight middle-school decline), with early discipline and well-being setbacks that faded by year three.",
+      "concerns": "Secondary press release from the authors' own institution, so methods are summarized rather than shown. The design is quasi-experimental, not randomized. It covers only pouch policies. Funders are philanthropic. Test scores may miss some learning effects."
+    },
+    {
+      "title": "School phone bans: are they working so far? Here's what early studies show (Fast Company)",
+      "url": "https://www.fastcompany.com/91643972/school-phone-bans-working-so-far-heres-early-studies-show",
+      "snippet": "Per the search summary, a psychologist quoted in the article noted that bans existing on paper does not mean they are enforced; students have found workarounds such as hiding burner phones in pouches. Page text not retrieved.",
+      "domain": "fastcompany.com",
+      "found_by": "do school phone bans work? fact check explainer what the research shows Netherlands Denmark England Australia policy evaluation",
+      "angle": "Fact-checks and explainers mapping the debate, plus real-world policy evaluations across countries",
+      "search_rank": 6,
+      "fetched": false,
+      "relevance": 2,
+      "stance": "mixed",
+      "evidence_quality": 1,
+      "source_type": "news",
+      "evidence_basis": "Search snippet only; a psychologist's comment on enforcement and workarounds",
+      "main_point": "Bans on paper aren't necessarily enforced, since students find workarounds such as burner phones in pouches. This suggests bans' effects may be diluted.",
+      "concerns": "Only a snippet is available. The claim rests on an anecdotal expert comment, and the underlying studies can't be assessed."
+    },
+    {
+      "title": "Do school phone bans help students learn? So far, gains are \u2018modest.\u2019",
+      "url": "https://www.bostonglobe.com/2026/11/17/metro/school-phone-bans-study/",
+      "snippet": "Title only; no page text was retrieved.",
+      "domain": "bostonglobe.com",
+      "found_by": "do school phone bans work? fact check explainer what the research shows Netherlands Denmark England Australia policy evaluation",
+      "angle": "Fact-checks and explainers mapping the debate, plus real-world policy evaluations across countries",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalism reporting a Harvard CEPR study (3.3M students, 4,600 schools, test-score growth) and the NBER study, with expert quotes from Kane, Dee and Twenge",
+      "main_point": "A large Harvard study finds strict phone bans give modest gains, about 1-2 weeks of learning per year, while the NBER study found near-zero effects. Researchers disagree on whether the gains accumulate.",
+      "concerns": "Secondary reporting with no direct links to the studies visible. Methods are only summarized. The two studies conflict and each has limitations, such as enforcement and out-of-school phone use. Its description of the NBER sample (4,600 schools) differs from the Stanford release (43,000 schools)."
+    }
+  ],
+  "selected": [
+    {
+      "title": "School Cell Phone Bans and Student Achievement",
+      "url": "https://www.nber.org/digest/202512/school-cell-phone-bans-and-student-achievement",
+      "snippet": "NBER digest (Dec 2025). Per the search summary, a broad NBER-linked study of over 43,000 middle and high schools found no major impact on test scores.",
+      "domain": "nber.org",
+      "found_by": "Banning smartphones in schools improves students' academic performance",
+      "angle": "claim as written",
+      "search_rank": 6,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "NBER working paper summary: one large Florida district, administrative data, difference-in-differences with smartphone ping data",
+      "main_point": "An all-day phone ban in a large Florida district raised test scores in year two (about 1 percentile), after no change in year one and a temporary rise in suspensions.",
+      "concerns": "Single district; a digest of a working paper that has not been peer reviewed; effect is small and delayed; the attendance mechanism is speculative; early discipline costs."
+    },
+    {
+      "title": "School bans alone not enough to tackle negative impacts of phone and social media use",
+      "url": "https://www.eurekalert.org/news-releases/1072641",
+      "snippet": "EurekAlert press release, number 1072641. Title is generic; content was not retrieved. Likely a press release on the SMART Schools findings.",
+      "domain": "eurekalert.org",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "news",
+      "evidence_basis": "EurekAlert reposting of the University of Birmingham release on a Lancet Regional Health Europe cross-sectional observational study (n=1227, 30 schools)",
+      "main_point": "Restrictive school phone policies were not associated with better educational outcomes, including attainment and classroom behaviour, or with better wellbeing, and did not meaningfully cut overall phone use.",
+      "concerns": "Duplicate of the press release; cross-sectional and observational, so no causal inference; few permissive schools; outcomes depend on school-level confounding."
+    },
+    {
+      "title": "National study of school cellphone bans shows benefits are not immediate",
+      "url": "https://humsci.stanford.edu/node/2633",
+      "snippet": "Per the search summary, a national study found benefits of school cellphone bans are not immediate. Page text not retrieved.",
+      "domain": "stanford.edu",
+      "found_by": "do school phone bans work? fact check explainer what the research shows Netherlands Denmark England Australia policy evaluation",
+      "angle": "Fact-checks and explainers mapping the debate, plus real-world policy evaluations across countries",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "University press release on a pre-registered NBER quasi-experimental difference-in-differences study of ~43,000 schools over three years, using test scores, attendance, discipline, surveys, GPS data",
+      "main_point": "Strict pouch-based phone bans cut phone use but had near-zero average effects on test scores (slight high-school math gain, slight middle-school decline), with early discipline and well-being setbacks that faded by year three.",
+      "concerns": "Secondary press release from the authors' own institution, so methods are summarized rather than shown. The design is quasi-experimental, not randomized. It covers only pouch policies. Funders are philanthropic. Test scores may miss some learning effects."
+    },
+    {
+      "title": "To Ban or Not to Ban? A Rapid Review on the Impact of Smartphone Bans in Schools on Social Well-Being and Academic Performance",
+      "url": "https://mdpi.com/2919370",
+      "snippet": "MDPI page returned with a generic title and no description. Its relevance to school phone bans is unverified.",
+      "domain": "mdpi.com",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 3,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "supports",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "PRISMA-guided rapid systematic review and meta-analysis of five quantitative studies, pooled d=0.162",
+      "main_point": "A rapid review finds smartphone bans have a significant but modest overall effect, stronger for social well-being than for academic performance, and recommends bans with accompanying measures.",
+      "concerns": "Only five studies; rapid-review shortcuts; pooled effect mixes academic and social outcomes; academic-specific effect small and uncertain; authors acknowledge limited long-term evidence."
+    },
+    {
+      "title": "School bans alone not enough to tackle negative impacts of phone and social media use",
+      "url": "https://www.birmingham.ac.uk/news/2025/school-bans-alone-not-enough-to-tackle-negative-impacts-of-phone-and-social-media-use",
+      "snippet": "University of Birmingham news release (2025) on the SMART Schools study. Title indicates bans alone do not address the negative effects of phone and social media use. Snippet is from the title only.",
+      "domain": "birmingham.ac.uk",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 1,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 4,
+      "source_type": "peer_reviewed",
+      "evidence_basis": "University press release on a Lancet Regional Health Europe cross-sectional observational study, 1227 students, 30 English schools, NIHR-funded, validated measures",
+      "main_point": "Students in schools with restrictive phone bans showed no differences in English/Maths attainment, classroom behaviour, wellbeing, sleep or activity versus permissive schools, though bans modestly reduced in-school phone use.",
+      "concerns": "Press release rather than the paper; cross-sectional design cannot establish causation; only 10 permissive schools; small sample; self-reported phone use; institutional self-promotion; bans vary in enforcement."
+    },
+    {
+      "title": "We looked at all the recent evidence on mobile phone bans in schools \u2013 this is what we found",
+      "url": "https://blogs.lse.ac.uk/parenting4digitalfuture/2024/04/10/phone-bans",
+      "snippet": "Blog post on phone bans. Per the search summary, it mentions an LSE scoping review on academic, mental health and cyberbullying outcomes that was pending publication at the time, and a forthcoming meta-analysis by Sonia Livingstone. Not opened directly.",
+      "domain": "lse.ac.uk",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 2,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "blog_or_opinion",
+      "evidence_basis": "Scoping review of 22 before-and-after studies screened from 1,317 records, described by its authors in a blog post. The review is pending publication",
+      "main_point": "Evidence for school phone bans is weak and inconclusive. Four studies found slight academic gains, mostly for disadvantaged or low-achieving students, and three found no difference, including large Norwegian and Swedish samples.",
+      "concerns": "The review is not yet peer-reviewed, and the blog summarises it without full methods. About half the studies are unreviewed theses. The authors lean toward leaving decisions to schools. Study quality is mixed, and the review compares partial and full bans."
+    },
+    {
+      "title": "Smartphone bans in schools are not associated with better mental wellbeing or reduced screen-time out of school",
+      "url": "https://www.nationalelfservice.net/treatment/digital-health/smartphone-bans-schools-not-associated-better-mental-wellbeing/",
+      "snippet": "NIHR Evidence/ELF service summary. Title states that smartphone bans are not associated with better mental wellbeing or reduced out-of-school screen time. Snippet is from the title only.",
+      "domain": "nationalelfservice.net",
+      "found_by": "school mobile phone bans no effect on wellbeing, attention or academic attainment cross-sectional study Goodyear Lancet Regional Health Europe",
+      "angle": "Evidence AGAINST (primary research): studies finding no association between school phone policies and grades, mental health, or attention",
+      "search_rank": 7,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "opposes",
+      "evidence_quality": 3,
+      "source_type": "other",
+      "evidence_basis": "Summary of Goodyear et al. 2025 observational study, 30 schools, n=1,127 pupils, with teacher-reported attainment in English and Maths and linear regression",
+      "main_point": "Pupils in schools with restrictive phone policies showed no significant differences in wellbeing, anxiety, depression, behaviour or English and Maths attainment compared with permissive schools. Phone use outside school was the part linked to worse outcomes.",
+      "concerns": "Cross-sectional, observational and school-level, with only 30 schools and few completely phone-free ones (n=4). Attainment was teacher-reported, and phone use was self-reported. It is a blog summary rather than the paper itself, and has a typo (\"restrictive\" for \"permissive\"). The conclusion is cut off. Academic performance was a secondary outcome."
+    },
+    {
+      "title": "Do School Phone Bans Help Kids?",
+      "url": "https://www.scientificamerican.com/article/do-school-phone-bans-help-students/",
+      "snippet": "Scientific American article asking whether school phone bans help students. The search returned only the link and title; the article text was not retrieved.",
+      "domain": "scientificamerican.com",
+      "found_by": "systematic review meta-analysis school cellphone restrictions academic outcomes UNESCO GEM report technology in education smartphone ban",
+      "angle": "Systematic reviews, meta-analyses, and institutional assessments (UNESCO, OECD, etc.)",
+      "search_rank": 4,
+      "fetched": true,
+      "relevance": 3,
+      "stance": "mixed",
+      "evidence_quality": 3,
+      "source_type": "news",
+      "evidence_basis": "Journalism citing Beland's UK study, a Swedish replication with null result, UNESCO report, King's College PISA analysis, Yondr and survey data",
+      "main_point": "Some evidence (UK study) suggests bans raise performance, especially for low achievers, but replications and cross-country data are inconsistent and the debate is unresolved.",
+      "concerns": "Leans on interviews with authors of the studies; mentions vendor Yondr's claims (company marketing); snippet truncated; headline claim of 'data back this view' somewhat overstated given mixed evidence."
+    }
+  ],
+  "excluded": {
+    "off_topic": 15,
+    "below_quality_floor": {
+      "opposes": 1,
+      "mixed": 2
+    },
+    "not_selected": 22
+  },
+  "report": {
+    "overall": {
+      "summary": "The evidence suggests that school phone bans have small, conditional and slow-to-appear effects on academic performance, if any. The strongest causal design (Florida, [0]) finds a modest test-score gain only in year two, after a year with no gain and more discipline problems. The national pouch-policy study [2] finds almost no average test-score effect over three years, apart from a slight high-school math bump. A rapid meta-analysis [3] reports a small pooled effect that is mostly driven by social outcomes rather than academics. Observational and scoping evidence [1,4,5,6] mostly finds no attainment difference, but these designs cannot establish causation either way. The claim is therefore partly supported at best: bans may help modestly under strict enforcement and after an adjustment period, but a general improvement in academic performance is not established.",
+      "confidence": "low",
+      "leaning": "contested"
+    },
+    "supporting": [
+      {
+        "point": "A difference-in-differences study of a large Florida district with an all-day ban found test scores rose significantly in year two. The gain was about 1.1 percentiles overall, 1.3 for middle and high school students and 1.4 for male students. It also found fewer unexcused absences. Phone pings fell by roughly two-thirds, which supports the claim that the ban changed behaviour.",
+        "source_ids": [
+          0
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The national pre-registered quasi-experiment of about 43,000 schools found a slight bump in high-school math scores. It also found that disciplinary problems faded and well-being rose by year three. This suggests benefits may emerge with persistence.",
+        "source_ids": [
+          2
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "A rapid meta-analysis of five studies found a significant but modest pooled effect (d=0.162) and recommended bans. The academic-specific effect is smaller than the social effect.",
+        "source_ids": [
+          3
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "The scoping review found four studies with slight academic improvements under bans. In two of them the improvement applied only to disadvantaged or low-achieving students. The Scientific American piece cites an economist (Beland) who reports improved performance from bans.",
+        "source_ids": [
+          5,
+          7
+        ],
+        "strength": "weak"
+      }
+    ],
+    "opposing": [
+      {
+        "point": "An English cross-sectional study of 30 schools found no difference in English and Maths attainment or in disruptive behaviour between schools with restrictive and permissive policies. Bans only slightly reduced phone use, by about 40 minutes a day in school. The design is observational and underpowered, with few permissive schools, so it is suggestive rather than decisive.",
+        "source_ids": [
+          1,
+          4,
+          6
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The large national pouch study found almost zero average effect on test scores, attendance or attention over three years. Discipline rose and well-being fell at first. This is the largest quasi-experimental dataset in the set.",
+        "source_ids": [
+          2
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "The scoping review found three studies with no academic difference, including two with very large samples (Norway, Sweden). It also notes that several jurisdictions reversed bans because they were hard to maintain. Its conclusions are limited by half the studies being unreviewed theses and by its being only a blog summary.",
+        "source_ids": [
+          5
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "The Florida study found no significant score change in year one, and suspensions rose 25 percent (Black male students saw a 30 percent rise in in-school suspensions). Any academic gain comes after a costly adjustment period.",
+        "source_ids": [
+          0
+        ],
+        "strength": "moderate"
+      }
+    ],
+    "source_reliability": [
+      {
+        "source_id": 0,
+        "note": "Strongest single-district causal design with administrative data. It is a digest of a working paper, covers one district, and the attendance mechanism is speculative. Effects are small."
+      },
+      {
+        "source_id": 1,
+        "note": "Press release repost of a Lancet Regional Health Europe paper. Cross-sectional with few permissive schools, so it cannot support causal claims. It duplicates [4]."
+      },
+      {
+        "source_id": 2,
+        "note": "Press release from the authors' institution on a large, pre-registered quasi-experiment. High quality design, but it covers only pouch policies and is not randomized."
+      },
+      {
+        "source_id": 3,
+        "note": "Systematic review but based on only five studies. The pooled effect mixes academic and social outcomes, so it says little about academics specifically."
+      },
+      {
+        "source_id": 4,
+        "note": "University press release on the same study as [1]. Not independent of [1] or [6], so it should not be counted as separate confirmation."
+      },
+      {
+        "source_id": 5,
+        "note": "Blog summary of an unpublished scoping review. Mixed study quality and many theses. Useful for mapping the literature, weak for estimating effects."
+      },
+      {
+        "source_id": 6,
+        "note": "Secondary blog summary of the same observational study. Attainment was teacher-reported, and academics were a secondary outcome."
+      },
+      {
+        "source_id": 7,
+        "note": "Journalism that includes vendor marketing claims (Yondr) and relies on author interviews. Useful context but weak evidence."
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Do bans raise test scores?",
+        "positions": [
+          {
+            "position": "Yes, modestly, after a delay (about 1 percentile in year two).",
+            "source_ids": [
+              0,
+              3
+            ]
+          },
+          {
+            "position": "No meaningful average effect (national pouch study, English cross-section, Norway and Sweden studies).",
+            "source_ids": [
+              1,
+              2,
+              5
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "The studies differ in the strictness of the ban, the time horizon and the population. The Florida district was a single site with a strict all-day ban, and its gain only appeared in year two. The national study found essentially no average effect over three years. Differences in follow-up length and in how well bans were enforced could explain the split."
+      },
+      {
+        "issue": "What counts as evidence of an effect",
+        "positions": [
+          {
+            "position": "Quasi-experimental difference-in-differences designs with administrative outcomes are most credible.",
+            "source_ids": [
+              0,
+              2
+            ]
+          },
+          {
+            "position": "Cross-sectional comparisons across policy types are informative about whether bans change overall phone use.",
+            "source_ids": [
+              1,
+              4,
+              6
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "Cross-sectional designs cannot separate the policy from school differences. Difference-in-differences designs are better at causal inference but cover limited samples or policy types."
+      },
+      {
+        "issue": "Whether a ban is the right unit of intervention",
+        "positions": [
+          {
+            "position": "Strict in-school restrictions reduce distraction and can help learning.",
+            "source_ids": [
+              0,
+              3
+            ]
+          },
+          {
+            "position": "School bans alone are insufficient because overall phone use, much of it outside school, is unaffected.",
+            "source_ids": [
+              1,
+              4
+            ]
+          }
+        ],
+        "kind": "values",
+        "why": "The positions weigh the plausible benefit of reduced in-school distraction against the view that the problem lies in total phone use. They also differ on how much weight to give small effects."
+      }
+    ],
+    "unresolved_questions": [
+      "Do the year-two gains in Florida persist and replicate in other districts with different policies?",
+      "Is the benefit concentrated among particular groups, such as boys, low achievers or disadvantaged students?",
+      "Is the mechanism reduced distraction, better attendance or something else?",
+      "How much does enforcement strictness (full-day pouch versus partial restriction) matter?",
+      "Do test scores capture the learning effects that bans might have?"
+    ],
+    "what_would_change_the_picture": [
+      "Multi-district replications showing consistent year-two or year-three test-score gains.",
+      "Randomized or staggered-rollout evaluations with long follow-up.",
+      "Peer-reviewed publication of the Florida and national working papers, and of the scoping review, with their full methods.",
+      "Evidence separating the effects of strict enforcement from those of policies that are only nominal."
+    ],
+    "limits_of_this_evidence_set": [
+      "Several sources are press releases or blog summaries rather than the papers themselves, and [1], [4] and [6] describe the same study, so they are not independent.",
+      "The two strongest causal studies are working papers (NBER) and are not peer reviewed, and one covers a single district.",
+      "Most evidence comes from the US and England. Policies, enforcement and populations vary widely.",
+      "One opposing and two mixed documents were left out for low evidence quality, which may slightly bias the picture.",
+      "Several sources are truncated, so some findings and caveats may be missing."
+    ]
+  },
+  "baseline_relevance": {
+    "selected": [
+      {
+        "title": "Can Classroom Cell Phone Bans Boost Grades?",
+        "url": "https://knowledge.wharton.upenn.edu/article/can-classroom-cell-phone-bans-boost-grades/",
+        "snippet": "Wharton article asking whether classroom phone bans can raise grades. The search returned no page text, so its conclusion is unconfirmed.",
+        "domain": "upenn.edu",
+        "found_by": "Banning smartphones in schools improves students' academic performance",
+        "angle": "claim as written",
+        "search_rank": 0,
+        "fetched": true,
+        "relevance": 2,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Wharton Knowledge summary of an RCT with ~17,000 college students at 10 Indian institutions; 0.07 SD grade gain",
+        "main_point": "Randomized collection of phones during lectures raised college grades by 0.07 SD, most for low performers, with no harm to well-being apart from slightly higher FOMO.",
+        "concerns": "Secondary write-up by the school's own outlet, with promotional framing. Evidence comes from college lectures in India, not K-12 schools. It tests a class-time ban, not a school-wide ban. The effect is small, and there was no effect in science and engineering."
+      },
+      {
+        "title": "Do Student Cellphone Bans Improve Academic Achievement?",
+        "url": "https://www.edweek.org/technology/do-student-cellphone-bans-improve-academic-achievement/2026/05?view=register",
+        "snippet": "Education Week piece (May 2026) on whether phone bans improve achievement. The page sits behind a registration prompt; its text was not seen.",
+        "domain": "edweek.org",
+        "found_by": "Banning smartphones in schools improves students' academic performance",
+        "angle": "claim as written",
+        "search_rank": 1,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "opposes",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "EdWeek report on an NBER-type national study (Dee et al.) of 4,600 Yondr schools, plus an EdWeek survey of 79 district leaders, 122 school leaders and 395 teachers",
+        "main_point": "A national study of Yondr pouch schools found close to zero effect on achievement, with a small gain in high school and a small loss in middle school, plus a temporary rise in suspensions. The authors urge continued study.",
+        "concerns": "Secondary reporting; the underlying methods are not shown. The study covers only Yondr schools and short-term effects. The perception survey is subjective and conflicts with the study. The Yondr spokesperson quote is a company view."
+      },
+      {
+        "title": "School phone bans work, but don\u2019t expect straight-A students overnight",
+        "url": "https://digitaltrends.com/phones/school-phone-bans-academic-gains-study",
+        "snippet": "Coverage of a study on academic gains from school phone bans. No page text was returned.",
+        "domain": "digitaltrends.com",
+        "found_by": "Banning smartphones in schools improves students' academic performance",
+        "angle": "claim as written",
+        "search_rank": 2,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Report on a Harvard CEPR/NWEA/Dartmouth study of 3.3 million students in 4,600 schools; 0.01 SD annual growth gain",
+        "main_point": "Strict pouch-based phone bans were linked to modest gains in annual growth, about 1\u20132 weeks of learning, though the study's authors say it is not a panacea.",
+        "concerns": "Secondary tech-site coverage. The effect is tiny and the design is observational, a before/after comparison. Dee says the estimates are small and sensitive. It notes workarounds such as laptops and out-of-school phone use."
+      },
+      {
+        "title": "Cellphone bans have little impact on academics or behavior, study finds",
+        "url": "https://edsource.org/2021/latest-news-in-brief/cellphone-bans-have-little-impact-on-academics-or-behavior-study-finds",
+        "snippet": "EdSource (2021) report that a study found little impact of cellphone bans on academics or behavior.",
+        "domain": "edsource.org",
+        "found_by": "Banning smartphones in schools improves students' academic performance",
+        "angle": "claim as written",
+        "search_rank": 3,
+        "fetched": false,
+        "relevance": 2,
+        "stance": "opposes",
+        "evidence_quality": 1,
+        "source_type": "news",
+        "evidence_basis": "Search snippet only; a 2021 brief says a study found little impact",
+        "main_point": "A 2021 brief reports that a study found cellphone bans had little effect on academics or behavior.",
+        "concerns": "Only a snippet, with no methods or data visible. It is dated (2021) and predates the newer large studies. The study is not identified."
+      },
+      {
+        "title": "New evidence shows school phone bans are gradually improving test scores",
+        "url": "https://www.bostonglobe.com/2026/11/17/nation/new-evidence-shows-school-phone-bans-are-gradually-improving-test-scores/",
+        "snippet": "Boston Globe (Nov 2026) report that new evidence shows phone bans are gradually improving test scores.",
+        "domain": "bostonglobe.com",
+        "found_by": "Banning smartphones in schools improves students' academic performance",
+        "angle": "claim as written",
+        "search_rank": 4,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "NYT article (via Boston Globe) on the Harvard CEPR study of 3.3 million students using MAP scores, compared with similar schools and with earlier studies",
+        "main_point": "Strict phone bans modestly improve math and reading growth, about 1\u20132 extra weeks a year, with gains seeming to build over time and similar across achievement levels.",
+        "concerns": "Secondary reporting. The design is observational and the effects are modest. Less strict bans show gains but with less confidence. Other studies found nonsignificant effects. It says out-of-school phone use may matter more. The headline slightly overstates the case."
+      },
+      {
+        "title": "Students Made More Math, Reading Progress After Their Schools Banned Phones",
+        "url": "https://www.edweek.org/technology/students-made-more-math-reading-progress-after-their-schools-banned-phones/2026/11",
+        "snippet": "Education Week (Nov 2026) reports math and reading progress after schools banned phones. This is the most direct match for the claim searched.",
+        "domain": "edweek.org",
+        "found_by": "Banning smartphones in schools improves students' academic performance",
+        "angle": "claim as written",
+        "search_rank": 5,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 3,
+        "source_type": "news",
+        "evidence_basis": "Reports Harvard CEPR analysis of 3.3M students, 4,600 schools, MAP scores, Yondr pouch schools vs. others; also cites other studies and an EdWeek survey",
+        "main_point": "Strict bell-to-bell phone bans were associated with about two extra weeks of annual math and reading growth, though other studies found mixed or null short-term effects.",
+        "concerns": "Secondary reporting of a study; Yondr data came from the pouch vendor; quasi-experimental comparison; modest effects; notes mixed prior findings and increased discipline."
+      },
+      {
+        "title": "School Cell Phone Bans and Student Achievement",
+        "url": "https://www.nber.org/digest/202512/school-cell-phone-bans-and-student-achievement",
+        "snippet": "NBER digest (Dec 2025). Per the search summary, a broad NBER-linked study of over 43,000 middle and high schools found no major impact on test scores.",
+        "domain": "nber.org",
+        "found_by": "Banning smartphones in schools improves students' academic performance",
+        "angle": "claim as written",
+        "search_rank": 6,
+        "fetched": true,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 4,
+        "source_type": "peer_reviewed",
+        "evidence_basis": "NBER working paper summary: one large Florida district, administrative data, difference-in-differences with smartphone ping data",
+        "main_point": "An all-day phone ban in a large Florida district raised test scores in year two (about 1 percentile), after no change in year one and a temporary rise in suspensions.",
+        "concerns": "Single district; a digest of a working paper that has not been peer reviewed; effect is small and delayed; the attendance mechanism is speculative; early discipline costs."
+      },
+      {
+        "title": "Smartphone bans in schools: impact research on students in Brazil",
+        "url": "https://news.stanford.edu/stories/2026/03/smartphone-bans-schools-impact-research-students-brazil",
+        "snippet": "Stanford News (Mar 2026) on smartphone bans in Brazil. Per the search summary, the research found improved standardized test scores in Brazil's largest public school district.",
+        "domain": "stanford.edu",
+        "found_by": "Banning smartphones in schools improves students' academic performance",
+        "angle": "claim as written",
+        "search_rank": 7,
+        "fetched": false,
+        "relevance": 3,
+        "stance": "supports",
+        "evidence_quality": 2,
+        "source_type": "news",
+        "evidence_basis": "Search snippet only; says research found improved test scores in Brazil's largest public school district",
+        "main_point": "Research on Brazil's largest public school district reportedly found smartphone bans improved standardized test scores.",
+        "concerns": "Snippet only; methods and effect size unknown; generalizability to other countries is unclear."
+      }
+    ],
+    "report": {
+      "overall": {
+        "summary": "The evidence points to a small positive effect at most, and it is not settled. The strongest designs are: a Florida district study (difference-in-differences) that found test gains only in year two [6]; a large Harvard CEPR before/after analysis that found about 0.01 SD of extra annual growth under strict pouch bans [2][4][5]; and a national Yondr-school study that found near-zero overall effects, with small high-school gains and tiny middle-school losses [1]. A college RCT found a 0.07 SD grade gain, but it tested class-time bans in India, not K-12 school-wide bans [0]. Effects look small, delayed, uneven and sensitive to method. The claim is partly supported as 'a modest, possibly cumulative benefit under strict bans', but not as a general finding that bans reliably improve performance.",
+        "confidence": "low",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "A large Harvard CEPR analysis of 3.3M students in 4,600 schools found strict locked-pouch bans were followed by about 0.01 SD more annual growth in math and reading, roughly 1\u20132 extra weeks of learning. Pre-ban trends in the two groups were not significantly different, and gains appeared to continue across years.",
+          "source_ids": [
+            2,
+            4,
+            5
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A Florida district study using administrative data found significantly higher test scores in the second year of an all-day ban (about 1.1 percentiles overall, with larger gains for males and for middle and high schoolers). Schools with larger drops in phone use were compared with those with smaller drops, which supports a causal reading.",
+          "source_ids": [
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "An RCT with about 17,000 college students found that collecting phones in class raised grades by 0.07 SD. The gain was about double that for low performers, and observers saw calmer classrooms. This is the strongest causal design here, but it covers a different population and a narrower intervention.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The authors of the studies that found small or null results say the findings don't necessarily contradict each other. All found small gains that grow over time. Jacob said the effects were 'quite similar' to the Harvard estimates, and that gains accumulating year after year could be meaningful.",
+          "source_ids": [
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A Stanford news item reports improved test scores in Brazil's largest public school district. Only a snippet is available, so the size and design are unknown.",
+          "source_ids": [
+            7
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "The national study of about 4,600 Yondr schools found 'close to zero' effects on achievement overall. High schools improved slightly, especially in math, and middle schools declined slightly. It also found little effect on attendance, attention or perceived bullying, and found suspensions up 16% in the first year.",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The positive national estimate is tiny (0.01 SD), observational (before/after, with schools matched to similar ones), and limited to pouch schools. Dee called the estimates 'small, sensitive and based on just a few years', and Jacob noted his team's similar positive effects were not statistically significant.",
+          "source_ids": [
+            2,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Phone use outside school, workarounds such as spare phones and laptops, and the fact that pouches cut on-campus phone use by only about 20% in geolocation data may limit what in-school bans can achieve.",
+          "source_ids": [
+            2,
+            4,
+            5
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Bans carry short-term costs. Suspensions rose 25% in the first month in the Florida district, and Dee reports temporary dips in student well-being. Test scores in Florida did not change in year one.",
+          "source_ids": [
+            1,
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The college RCT found little grade effect in science and engineering, and it does not test a school-wide ban.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A 2021 EdSource snippet reports little impact of cellphone bans on academics or behavior. The study isn't identified and the item predates the newer large studies, so it adds little.",
+          "source_ids": [
+            3
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Secondary summary from the researchers' own school, with promotional framing. The underlying RCT is the best causal design in the set, but it was run in Indian colleges."
+        },
+        {
+          "source_id": 1,
+          "note": "EdWeek reporting on a multi-university national study. The methods are not shown and only Yondr schools are covered. The teacher and leader perception survey is subjective."
+        },
+        {
+          "source_id": 2,
+          "note": "Tech-site coverage of the Harvard CEPR study. It is useful for the effect size and the caveats, but it is secondary."
+        },
+        {
+          "source_id": 3,
+          "note": "A snippet only, undated beyond 2021, with no identified study. Little weight."
+        },
+        {
+          "source_id": 4,
+          "note": "NYT piece via the Boston Globe. It is good at comparing the three studies, but it is secondary, and the headline slightly overstates the findings."
+        },
+        {
+          "source_id": 5,
+          "note": "EdWeek reporting on the Harvard study. It discloses that the Yondr data came from the vendor and that the comparison is quasi-experimental."
+        },
+        {
+          "source_id": 6,
+          "note": "Summary of an NBER working paper (not peer reviewed). Credible design, but it covers one district, and the attendance mechanism is speculative."
+        },
+        {
+          "source_id": 7,
+          "note": "Snippet only. The methods and effect size are unknown, so it should carry little weight."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Do school-wide phone bans raise K-12 test scores?",
+          "positions": [
+            {
+              "position": "Yes, modestly: strict bans yield about 0.01 SD of extra annual growth, with effects accumulating over time.",
+              "source_ids": [
+                2,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "position": "Overall effects are close to zero, with a small gain in high schools and a small loss in middle schools.",
+              "source_ids": [
+                1
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "The studies use different data (MAP student-level growth versus school-average scores versus one district), different comparison methods and different time windows. The effects are tiny, so statistical significance can flip depending on the data and design. Researchers on both sides say the point estimates are similar."
+        },
+        {
+          "issue": "How to interpret small effects",
+          "positions": [
+            {
+              "position": "A week or two of extra learning per year is cheap and may accumulate, so it matters.",
+              "source_ids": [
+                2,
+                4,
+                5
+              ]
+            },
+            {
+              "position": "The estimates are small and sensitive, and shouldn't be extrapolated.",
+              "source_ids": [
+                2,
+                4
+              ]
+            }
+          ],
+          "kind": "values",
+          "why": "People weigh cost-effectiveness and cumulative potential differently from statistical fragility, and they don't agree on what counts as a meaningful effect."
+        },
+        {
+          "issue": "Whether the college RCT bears on school bans",
+          "positions": [
+            {
+              "position": "The 0.07 SD grade gain is concrete evidence that removing phones improves performance.",
+              "source_ids": [
+                0
+              ]
+            },
+            {
+              "position": "It covers class-time bans for college students in India, so it is weak evidence about K-12 school-wide bans.",
+              "source_ids": [
+                0
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "'Ban' ranges from in-class collection to all-day lockable pouches, and 'academic performance' means course grades in one study and standardized test growth in others."
+        }
+      ],
+      "unresolved_questions": [
+        "Do effects accumulate over multiple years, as the Harvard and Florida studies suggest, or fade?",
+        "Are effects different for middle schools and high schools, given the conflicting national results?",
+        "Do less strict bans (for example, phones kept in bags) work, or only locked pouches?",
+        "How much do out-of-school phone use and laptop workarounds offset any in-school gains?",
+        "Do the Yondr schools differ from non-adopters in ways that matter, such as motivation or leadership?",
+        "Are the Brazil results large, and do they generalize?"
+      ],
+      "what_would_change_the_picture": [
+        "Randomized or clearly quasi-experimental K-12 evaluations of school-wide bans that run for several years.",
+        "Replication of the Harvard result with data from outside the vendor and with state test scores.",
+        "Evidence on how effects differ by grade level and by the strictness of the ban.",
+        "The full text and effect sizes of the Brazil study and the 2021 EdSource-reported study.",
+        "Evidence that the effects disappear, or that they grow, in later years."
+      ],
+      "limits_of_this_evidence_set": [
+        "Most sources are secondary news summaries, and the underlying papers are not available. Only one source is a primary research summary, and it is a non-peer-reviewed working paper.",
+        "Only two sources are snippets with no usable detail ([3] and [7]).",
+        "The strict-ban evidence is concentrated on Yondr pouch schools, so it may not apply to looser policies.",
+        "The college RCT is from India, and the Florida study covers a single district.",
+        "The effects are small and the follow-up is short, mostly 1\u20132 years, so long-term effects are unknown.",
+        "The sources contain little on outcomes beyond test scores, discipline, well-being and attendance."
+      ]
+    }
+  },
+  "baseline_unaided": {
+    "selected": [],
+    "report": {
+      "overall": {
+        "summary": "The claim is plausible but only partly supported. The best-known causal-leaning study (Beland & Murphy, England, 2015) found test-score gains after school phone bans, concentrated among low-achieving and disadvantaged students. Other work is weaker or null. Several observational and quasi-experimental studies, including a Norwegian study on wellbeing and later work in other countries, find little or no average effect on grades, though some find benefits for mental health or bullying. Most evidence is observational, bans vary a great deal in strictness and enforcement, and outcomes are measured differently. A fair reading is that bans may modestly help some students, especially lower achievers, but a general, large academic effect is not established. This is from memory with no sources checked, so details may be imperfect.",
+        "confidence": "low",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Beland & Murphy (2015, England) compared schools before and after bans and reported test-score improvements of roughly a few percent of a standard deviation overall, with larger gains for low-achieving students. This is among the more credible designs, though it relies on a difference-in-differences approach and on schools' self-reported ban timing.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Mechanisms are plausible. Phones distract students even when they are not used, and experiments show that the mere presence of a phone can reduce attention and working-memory performance (though replication of the 'brain drain' effect is mixed). Fewer interruptions and less off-task use could raise learning time.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Heavy in-class phone use is associated with lower grades in many correlational studies, and some teachers report calmer classrooms and better focus after bans. This is consistent with the claim but vulnerable to confounding.",
+          "source_ids": [],
+          "strength": "weak"
+        },
+        {
+          "point": "Some recent evaluations of bans (for example in parts of the US, Netherlands and elsewhere) report teacher-perceived improvements in focus and classroom climate, which could plausibly translate to learning over time.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Several larger or more recent studies, including work in Norway, Sweden-related analyses and a multi-country or UK survey-based study (Goodyear et al., 2025, on school phone policies in England), found no clear link between restrictive policies and better academic outcomes or wellbeing. Findings of null average effects on grades are common.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Gains in the best positive study were concentrated in lower-achieving students and absent for high achievers, so the claim 'improves students' academic performance' in general overstates it.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Bans are often adopted alongside other reforms, in schools with particular leadership or culture, so selection and confounding are serious. Few randomized trials exist, and short follow-up windows may miss or fail to show effects.",
+          "source_ids": [],
+          "strength": "moderate"
+        },
+        {
+          "point": "Students may offset bans by using phones heavily out of school, so total screen time and its effects on sleep and attention may not fall. Enforcement is often partial, diluting any effect.",
+          "source_ids": [],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [],
+      "disagreements": [
+        {
+          "issue": "Do bans raise test scores on average?",
+          "positions": [
+            {
+              "position": "Yes, modestly, especially for disadvantaged or low-achieving students.",
+              "source_ids": []
+            },
+            {
+              "position": "No detectable average effect once policy strictness, selection and context are accounted for.",
+              "source_ids": []
+            }
+          ],
+          "kind": "empirical",
+          "why": "Few rigorous designs exist, and results differ by country, ban type and outcome measure."
+        },
+        {
+          "issue": "What counts as a 'ban'?",
+          "positions": [
+            {
+              "position": "Only full bans (phones off and away all day) test the claim properly.",
+              "source_ids": []
+            },
+            {
+              "position": "Partial restrictions such as no use in class also count and are more realistic.",
+              "source_ids": []
+            }
+          ],
+          "kind": "definitional",
+          "why": "Policies range from locked pouches to rules about use during lessons, and surveys of school policy often misclassify enforcement."
+        },
+        {
+          "issue": "Should academic performance be the main criterion?",
+          "positions": [
+            {
+              "position": "Bans are justified mainly by attention, bullying, and wellbeing, so grades are an incomplete test.",
+              "source_ids": []
+            },
+            {
+              "position": "Policy should be judged on measurable learning outcomes.",
+              "source_ids": []
+            }
+          ],
+          "kind": "values",
+          "why": "People weigh autonomy, safety communication, equity, and wellbeing differently from test scores."
+        },
+        {
+          "issue": "Cross-sectional versus quasi-experimental evidence",
+          "positions": [
+            {
+              "position": "Survey comparisons of schools with and without bans are informative about real-world policy.",
+              "source_ids": []
+            },
+            {
+              "position": "Only before-and-after or randomized designs can separate effect from school differences.",
+              "source_ids": []
+            }
+          ],
+          "kind": "methodological",
+          "why": "Schools with bans differ systematically from those without."
+        }
+      ],
+      "unresolved_questions": [
+        "Are effects larger when enforcement is strict (phones physically stored) than when rules are loose?",
+        "Do any gains persist over several years, or fade as students adapt?",
+        "Do effects differ by age group, with primary versus secondary students responding differently?",
+        "Does the mechanism run through attention, reduced bullying, or social interaction, and does each matter for grades?",
+        "How do bans affect out-of-school phone use, sleep, and mental health?",
+        "What do the newest 2024-2026 evaluations, including those following national bans, show?"
+      ],
+      "what_would_change_the_picture": [
+        "Randomized or staggered-rollout trials of strictly enforced bans with standardized test outcomes.",
+        "Replication of the England finding in other countries with administrative data.",
+        "Large, well-identified evaluations of recent national or state bans showing consistent null or positive effects.",
+        "Evidence on enforcement intensity linking dose of restriction to outcomes.",
+        "Long-term follow-up showing persistence or fade-out of effects."
+      ],
+      "limits_of_this_evidence_set": [
+        "No sources were consulted; this relies on recalled knowledge, and study details, magnitudes and attributions may be inaccurate.",
+        "Research is sparse and heterogeneous, and much of it comes from a few countries, so generalization is uncertain.",
+        "Recent studies from 2025-2026 may exist that I cannot accurately recall.",
+        "The claim is general; effects likely depend on context, ban design, and student population."
+      ]
+    }
+  },
+  "seconds": 178.7
+}
