@@ -65,6 +65,12 @@ Full tables are in [eval/results/summary.md](eval/results/summary.md).
 | Gap between the set's lean and the lean of the strong sources found (0 = same) | **0.20** | 0.31 |
 | Sides represented only by weak sources | **0** | 0.14 per claim |
 
+**What this means.** The biggest difference is in the weak sources. Half of what relevance ranking returns is quality 2 or lower: marketing pages, opinion pieces, and articles with no cited evidence. The explorer almost never keeps those. It also covers more sides of each claim, about 2.4 of 3 versus 1.7. So relevance ranking usually leaves at least one side out entirely, which is the coverage gap Nguyen describes.
+
+The worry with seeking out more sides is false balance: giving a weak minority view as much space as the consensus. The gap row checks for that. If adding sides distorted the picture, the explorer's sets would lean further from what the strong sources say. Instead they lean closer (0.20 vs. 0.31), and no side in an explorer set rests only on weak sources. On average, diversity didn't cost proportion here.
+
+**Caveat:** the same assessor that rates quality also picks the explorer's sources, so these numbers partly grade the explorer by its own standard. Evaluation 2 is there to check the result without that problem.
+
 ### Do the cited sources back up the report?
 
 This follows Liu, Zhang & Liang (2023), who found that commercial AI search engines fully supported only 51.5% of their sentences with citations, and that 74.5% of their citations were accurate. Here, every cited point in a report was checked against the text of the sources it cites.
@@ -76,6 +82,12 @@ This follows Liu, Zhang & Liang (2023), who found that commercial AI search engi
 | Citations that support their point | 88% | 89% |
 
 The no-retrieval baseline cites nothing, so none of its claims can be checked.
+
+**What this means.** On faithfulness to citations, the two systems are about the same. Partial support (93% vs. 95%) and citation accuracy (88% vs. 89%) are nearly identical. The 52% vs. 60% gap in *full* support favors the baseline, and is the one place the explorer does worse.
+
+A likely reason: explorer reports combine findings across several sources, such as "reviews find X, but these trials found Y." A strict "fully supported" standard penalizes that kind of summary more than restating one page. So better retrieval improved *which* sources the model saw, but not how faithfully the model reported them. Those are separate problems.
+
+Both systems score higher on citation accuracy than the commercial engines in Liu et al. (88–89% vs. 74.5%). But here Claude did the checking, not human annotators, so the numbers aren't directly comparable.
 
 ### Blind comparison
 
@@ -93,12 +105,44 @@ A separate Claude instance scored the three reports from 1 to 5, without knowing
 
 The same report was picked best in both orders for 11 of 14 claims. Changing only the order moved a score by 0.25 points on average.
 
-### What stood out
+**What this means.** The explorer's biggest leads over the relevance-only baseline are:
 
-- **The settled false claims came out right.** All three systems rated MMR–autism and "10% of the brain" as *contradicted, high confidence*.
-- **False balance still got in.** In the first version, a missing "supports" side let a GPTZero marketing page (quality 2) into the set on AI detectors. A weak supporting source got into the MMR–autism set the same way. Requiring quality 3+ for the missing-side bonus fixed both, and changed nothing else.
-- **The explorer sometimes hedges too much.** On nuclear safety, it said "partly supported" while both baselines said "well supported." On AI detectors, it said "weakly supported" where the baselines said "contradicted." In both cases the text of its report is stronger than its verdict. Looking for disagreement can make a settled question look more open than it is.
-- **Better sources didn't mean better citations.** The explorer's sources were much stronger, but its points were fully supported by their citations no more often than the baseline's (52% vs. 60%). Retrieval improved the sources more than it improved how faithfully the model used them.
+- explaining why sources disagree: +1.0
+- treating opposing views fairly: +0.9
+- overall usefulness: +1.25
+
+These are the parts of the report that depend on having good sources from more than one side. Its smallest lead is on matching confidence to the evidence (+0.4), which fits the verdict results below.
+
+The no-retrieval baseline does reasonably well on most criteria (3.5–3.9) but scores 1.43 on transparency. So a model answering from memory can describe a debate fairly well, but the reader can't check any of it. Its weakness isn't what it says but whether what it says can be traced.
+
+Order effects were small: 0.25 points is well under the 1.25-point gap in overall usefulness. Whether the judge favors writing like its own can't be tested this way (see Limitations).
+
+### Where the verdicts differed
+
+Each report ends with a verdict: *well supported*, *partly supported*, *contested*, *weakly supported*, *contradicted*, or *insufficient evidence*. The explorer and the relevance-only baseline gave the same verdict on 7 of 14 claims. Here are the other 7:
+
+| Claim | Explorer | Relevance only |
+|---|---|---|
+| Chatbots frequently fabricate citations (mostly settled) | **well supported** | partly supported |
+| Fact-check labels reduce belief in misinformation | **well supported** | partly supported |
+| Social media causes teen depression | partly supported | contested |
+| Smartphone bans improve academic performance | contested | partly supported |
+| Remote work makes employees less productive | contested | partly supported |
+| AI detectors can reliably detect AI essays (mostly settled, false) | weakly supported | **contradicted** |
+| Nuclear power is one of the safest sources (mostly settled) | partly supported | **well supported** |
+
+**What this means.** The middle three are contested claims, and the two verdicts sit next to each other on the scale. Either is defensible, and the research on smartphone bans and remote work really is mixed. Fact-check labels is a judgment call too: the explorer's stronger verdict rests on the meta-analyses and large experiments it found, which the top search results mostly didn't include.
+
+The settled claims are where it matters:
+
+- **Chatbots fabricating citations:** the explorer was right where relevance ranking undersold it.
+- **AI detectors and nuclear safety:** the explorer was softer than the evidence supports. Both baselines got these right, and the explorer's own report text argues more strongly than its verdict does.
+
+That's the main cost of building a tool to look for disagreement: it can make a settled question look more open than it is. Huemer's argument is that when experts agree, you should defer to the consensus. The explorer didn't always do that.
+
+On the claims settled as false and chosen to test for false balance, MMR–autism and "we only use 10% of our brains," all three systems said *contradicted, high confidence*.
+
+The quality gate on the missing-side bonus came from this evaluation. In the first run, a GPTZero marketing page (quality 2) got into the AI-detector set only because the "supports" side was empty. A weak source got into the MMR–autism set the same way. Requiring quality 3+ for that bonus removed both and changed no other claim's set. Neither verdict changed, so the weak source wasn't what caused the hedging.
 
 ## Evaluation 2: Offline, no web search
 
@@ -119,7 +163,11 @@ The first evaluation leans on Claude for searching, judging quality, and judging
 | Correct verdict on claims that are false | 68% | 75% | **80%** |
 | Correct verdict *and* correct evidence (FEVER score) | 67% | 68% | **71%** |
 
-Stance-aware selection found the evidence on 4 claims that relevance ranking missed, and never the reverse. With 100 claims that isn't statistically significant (p = 0.12), so it's a consistent trend rather than proof. Most of the gain is on false claims. A likely reason is that the sentence refuting a claim often isn't the one that best matches the claim's wording.
+**What this means.** Every gain runs the same way, from relevance only to MMR to stance-aware, but the gains are small. Stance-aware selection found the evidence on 4 claims that relevance ranking missed, and never the reverse. With 100 claims that isn't statistically significant (p = 0.12), so it's a consistent trend, not proof.
+
+The gain is concentrated in false claims, where the correct verdict rate rose from 68% to 80%. On true claims, it slipped slightly, from 88% to 85%. That fits how keyword ranking works: the sentences that best match a false claim's wording tend to repeat it, while the sentence that refutes it often uses different words. Looking for the missing side brings that sentence in.
+
+This matters for the first evaluation. Here the evidence was marked by humans and the selection was scored without Claude, so the circularity caveat doesn't apply, and the result points the same direction. The effect is much smaller, though, partly because Wikipedia rarely disagrees with itself.
 
 ### How the language model behaved
 
@@ -129,7 +177,11 @@ The same experiment shows how the LLM handles missing evidence. These results ca
 - **It filled gaps from memory.** Told to use only the 5 sentences, it still gave the right answer 39–47% of the time when the evidence wasn't there. It admitted "not enough info" only 50–61% of the time.
 - **It was confident when wrong:** about 92/100 confidence when right, and about 84 when wrong.
 
-These connect to Hicks, Humphries & Slater on LLM output as "bullshit," and to Liu et al. on how hard it is to verify what generative search engines say.
+**What this means.** Answering from memory alone, the model was right 67% of the time, against 74–77% with evidence. So retrieval helps, but the model already knows much of Wikipedia. That's why it can "get the right answer" without the evidence. But on the claims that really can't be settled, it never said so: it rated 14 of those 20 as false and 6 as true.
+
+Its confidence also barely separates right from wrong, 92 vs. 84. So a reader can't use the model's stated confidence to tell which answers to trust.
+
+Even when told to stick to the evidence it was given, it went beyond it in roughly 40–50% of the cases where the evidence was missing. A grounded answer and a remembered one look exactly the same in the output. This is the behavior Hicks, Humphries & Slater describe: output aimed at sounding right rather than at tracking the evidence. It's also why a fluent answer with citations, as in Liu et al., isn't the same as a supported one.
 
 ## Limitations
 
