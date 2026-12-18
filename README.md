@@ -95,7 +95,6 @@ This is why a fluent answer isn't the same as a supported one, and why the app s
 - **AI grading AI.** The same AI model grades the sources, writes the reports, and reviews them. AI models tend to prefer their own writing, so Test 1 may flatter the app. Test 2 was added because it's checked against human answers instead.
 - **Small samples.** 14 real claims and 100 fact-checking claims show a direction, not proof.
 - **No real users.** I didn't test how actual people use it. A user study would have needed IRB approval.
-- **It can't fix distrust.** Nguyen argues that showing people more views can pop an epistemic bubble, but can make an echo chamber stronger. If someone distrusts every outside source, a better search tool won't change their mind.
 
 ## More detail
 
