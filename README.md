@@ -65,12 +65,32 @@ One claim takes about 2-4 minutes.
 - **citation check**: every cited point is checked against the text of the sources it cites, giving citation recall and precision in the style of Liu, Zhang & Liang (2023)
 - **before/after the stance-bonus gate**: for claims where gating the bonus changed the evidence set, the old and new sets and verdicts side by side
 
+`eval/METHODOLOGY.md` goes through each measure, the paper it comes from, and where this project's version differs. To hand-check the citation checker, run `python -m eval.spot_check make`, fill in the `human_support` column of `eval/results/spot_check.csv`, then run `python -m eval.spot_check score`.
+
 ### Known limitations
 
 - The same assessor labels quality and stance for both systems. That assessor also drives the explorer's selection, so the evidence-set metrics are partly circular.
 - The judge is the same model family that wrote the reports, and models tend to prefer their own writing (Panickssery et al. 2024). The citation check is also done by that model, though it at least looks at the source text.
 - Web search results change over time. The cached runs in `runs/` are the record of what was actually retrieved.
 - Paywalled pages and PDFs can't be read, so those are judged from their search snippet and weighted down.
+
+## Offline experiment (FEVER, no web search)
+
+The web experiment relies on Claude for searching, judging quality, and judging the result. The offline experiment removes all of that from retrieval and scoring:
+
+- **Corpus**: the June 2017 Wikipedia dump that FEVER (Thorne et al. 2018) was built on. Pages whose title appears in one of the sampled claims are kept, and every sentence goes into one shared index.
+- **Retrieval**: BM25 keyword search pulls 40 candidate sentences per claim.
+- **Selection** (5 sentences each): `top_k` (plain relevance ranking), `mmr` (Carbonell & Goldstein, no LLM), and `stance_aware` (MMR plus a bonus for a missing supporting/refuting stance, with stance labeled by Claude).
+- **Scoring**: FEVER's human labels. Evidence recall (is a full human-marked evidence set among the 5?), label accuracy, and FEVER score.
+- **LLM behavior**: a closed-book verdict from memory alone, how often the model gets the label right when the gold evidence wasn't in its 5 sentences, how often it admits NOT ENOUGH INFO, whether it cites the right sentence, and confidence when right vs. wrong.
+
+```
+# download into data/fever/ (about 1.7 GB):
+#   https://fever.ai/download/fever/paper_dev.jsonl
+#   https://fever.ai/download/fever/wiki-pages.zip
+.venv\Scripts\python -m offline.build_corpus --n 100
+.venv\Scripts\python -m offline.run              # -> offline/results/
+```
 
 ## Layout
 
@@ -80,6 +100,7 @@ explorer/   llm.py (CLI wrapper), retrieve.py, assess.py, selection.py,
 app.py      Flask UI       templates/index.html
 cli.py      command line
 eval/       claims.json, run_eval.py, judge.py, verify.py, reselect.py,
-            summarize.py, results/
+            spot_check.py, summarize.py, METHODOLOGY.md, results/
+offline/    build_corpus.py, bm25.py, select.py, run.py, results/  (FEVER)
 runs/       saved runs, one JSON per claim
 ```

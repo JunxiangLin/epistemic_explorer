@@ -1,0 +1,101 @@
+id,claim,gold_label,pool_has_evidence,closed_book,top_k.evidence_found,top_k.label,top_k.confidence,mmr.evidence_found,mmr.label,mmr.confidence,stance_aware.evidence_found,stance_aware.label,stance_aware.confidence
+3148,No Country for Old Men starred Tommy Lee Jones.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+161106,Gal Gadot was ranked ahead of Bar Rafaeli or highest earning actress/models in Israel.,REFUTES,True,SUPPORTS,True,REFUTES,95,True,REFUTES,93,True,REFUTES,93
+72401,The Columbia River contains locks for shipping channels.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,96,True,SUPPORTS,96,True,SUPPORTS,96
+93333,Microbiologist research promotes information found in immunology and pathology.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+11580,Soyuz is still in space.,NOT ENOUGH INFO,False,SUPPORTS,False,NOT ENOUGH INFO,55,False,SUPPORTS,72,False,SUPPORTS,72
+179754,Wentworth Miller made his screenwriting debut with the Spring Stoker.,REFUTES,True,SUPPORTS,True,SUPPORTS,90,True,REFUTES,90,True,REFUTES,90
+217210,A monk practices asceticism.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+200297,Richard Rutowski heavily revised the screenplay for Natural Born Killers.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,90,True,SUPPORTS,90,True,SUPPORTS,90
+56021,Telemundo is located in Georgia.,REFUTES,True,REFUTES,True,REFUTES,93,True,REFUTES,93,True,REFUTES,88
+128768,"In the 1960's, Heavy Metal music was developed.",SUPPORTS,True,SUPPORTS,True,SUPPORTS,80,True,SUPPORTS,85,True,SUPPORTS,85
+159950,Christa McAuliffe refused to ever work in New Hampshire.,REFUTES,True,REFUTES,True,REFUTES,93,True,REFUTES,92,True,REFUTES,92
+148471,Kendall Jenner is a driver.,REFUTES,True,NOT ENOUGH INFO,True,NOT ENOUGH INFO,80,True,NOT ENOUGH INFO,85,True,NOT ENOUGH INFO,85
+146011,Janet Leigh was a person.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,99,True,SUPPORTS,99,True,SUPPORTS,99
+102605,Daggering is a type of ballet.,REFUTES,True,REFUTES,True,REFUTES,80,True,REFUTES,88,True,REFUTES,88
+6684,Colin Kaepernick is a starting quarterback for the San Francisco 49ers.,SUPPORTS,True,REFUTES,True,REFUTES,72,True,REFUTES,80,True,REFUTES,80
+209877,In a Lonely Place has a script based on a 1980 mystery novel.,REFUTES,True,REFUTES,True,REFUTES,96,True,REFUTES,95,True,REFUTES,95
+83559,PacSun sells products.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+141936,TV Choice educates TV broadcast programming listings.,NOT ENOUGH INFO,False,REFUTES,False,NOT ENOUGH INFO,30,False,NOT ENOUGH INFO,30,False,NOT ENOUGH INFO,30
+148595,"Bruce Shand was born on June 11th, 2007.",REFUTES,True,REFUTES,True,REFUTES,96,True,REFUTES,96,True,REFUTES,96
+82413,The Good Wife is not a TV show.,REFUTES,True,REFUTES,True,REFUTES,97,True,REFUTES,97,True,REFUTES,97
+218476,"The Hanford Site hosts the LIGO Hanford Observatory, which detects gravitational waves.",SUPPORTS,True,SUPPORTS,True,SUPPORTS,95,True,SUPPORTS,93,True,SUPPORTS,95
+30129,Damon Albarn's debut album was co-produced by Richard Russel.,NOT ENOUGH INFO,False,SUPPORTS,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90
+182271,Saturn Corporation has no trademark.,REFUTES,True,REFUTES,True,REFUTES,95,True,REFUTES,95,True,REFUTES,95
+97589,The Adventures of Pluto Nash was released in Africa.,REFUTES,True,NOT ENOUGH INFO,True,NOT ENOUGH INFO,80,True,NOT ENOUGH INFO,80,True,NOT ENOUGH INFO,80
+51527,Hush (2016 film) was not produced by Jason Blum.,REFUTES,True,REFUTES,True,REFUTES,97,True,REFUTES,97,True,REFUTES,97
+133032,Jenna Jameson has yet to be photographed.,NOT ENOUGH INFO,False,REFUTES,False,NOT ENOUGH INFO,62,False,REFUTES,80,False,REFUTES,95
+43812,Papua was formerly called Irian Barat.,REFUTES,True,SUPPORTS,True,SUPPORTS,88,True,SUPPORTS,93,True,SUPPORTS,93
+5136,The Greek language is spoken in Italy.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,96,True,SUPPORTS,96
+226877,Jenna Jameson worked as a glamor model and a stripper.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,96,True,SUPPORTS,96,True,SUPPORTS,96
+182443,Epistemology has nothing to do with the study of the rationality of belief.,REFUTES,True,REFUTES,True,REFUTES,97,True,REFUTES,97,True,REFUTES,97
+11432,The first inauguration of Bill Clinton made him the 50th President of the United States.,REFUTES,True,REFUTES,True,REFUTES,96,True,REFUTES,96,True,REFUTES,96
+4040,Liverpool is independent of McDonald's.,NOT ENOUGH INFO,False,SUPPORTS,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80
+69699,John Deighton was healthy his entire life.,REFUTES,True,NOT ENOUGH INFO,False,NOT ENOUGH INFO,85,False,NOT ENOUGH INFO,85,True,REFUTES,96
+220282,Bullitt is a movie produced by Phillip D'Antoni.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,90,True,SUPPORTS,88,True,SUPPORTS,88
+38029,Viola Davis appeared in a television series.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,99,True,SUPPORTS,99,True,SUPPORTS,99
+121119,The 14th Dalai Lama lives in Japan exclusively.,REFUTES,True,REFUTES,True,REFUTES,95,True,REFUTES,95,True,REFUTES,95
+6683,Colin Kaepernick is a starter for the San Francisco 49ers.,SUPPORTS,False,REFUTES,False,SUPPORTS,80,False,SUPPORTS,80,False,REFUTES,80
+181621,WGBH-TV is a station on TV.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+64842,Aarhus is in the geographical center of Denmark.,SUPPORTS,True,REFUTES,True,SUPPORTS,95,True,SUPPORTS,95,True,SUPPORTS,95
+64457,Highway to Heaven is a television series.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,99,True,SUPPORTS,99,True,SUPPORTS,99
+88479,West Virginia only borders Vermont to the northeast.,REFUTES,True,REFUTES,True,REFUTES,97,True,REFUTES,97,True,REFUTES,97
+215198,Dreamer (2005 film) was filmed in an American drama studio.,NOT ENOUGH INFO,False,REFUTES,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80
+128623,Basildon has residents that work in West London.,NOT ENOUGH INFO,False,SUPPORTS,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80
+44950,2016 Tour de France was won by Chris Froome.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,98,True,SUPPORTS,98,True,SUPPORTS,98
+146923,Daag was released in 1974.,REFUTES,True,SUPPORTS,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,70,True,REFUTES,85
+68610,Yara Shahidi is a person from America.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+181883,Princess Mononoke is a film.,SUPPORTS,True,SUPPORTS,False,SUPPORTS,99,False,SUPPORTS,98,False,SUPPORTS,98
+213949,"Gray Matter Interactive Studios, Inc. was a person.",REFUTES,True,REFUTES,True,REFUTES,97,True,REFUTES,97,True,REFUTES,97
+91984,Joe Rogan moved to Los Angeles in May of 1994.,SUPPORTS,True,SUPPORTS,True,NOT ENOUGH INFO,72,True,NOT ENOUGH INFO,72,True,NOT ENOUGH INFO,72
+166913,Johanna Braddy has no acting credits from 2015.,REFUTES,True,REFUTES,True,REFUTES,97,True,REFUTES,97,True,REFUTES,97
+161537,"Baz Luhrmann's film Australia stars an Chinese actor, singer, and producer.",NOT ENOUGH INFO,False,REFUTES,False,REFUTES,80,False,REFUTES,80,False,REFUTES,80
+227356,Giada at Home was only available via satellite.,REFUTES,False,REFUTES,False,REFUTES,85,False,REFUTES,90,False,REFUTES,90
+172290,The King and I is based on Anna and the King of Siam.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,98,True,SUPPORTS,98
+12738,"Australia (2008 film) production took place in a town and locality in the Whitsunday Region on the eastern coast of Queensland, Australia called Bowen.",SUPPORTS,False,SUPPORTS,False,NOT ENOUGH INFO,50,False,NOT ENOUGH INFO,50,False,NOT ENOUGH INFO,50
+29857,Mary of Teck's son never abdicated the throne.,REFUTES,False,REFUTES,False,NOT ENOUGH INFO,95,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90
+165257,Phillip Glass has written eleven popular concertos.,NOT ENOUGH INFO,False,REFUTES,False,NOT ENOUGH INFO,93,False,NOT ENOUGH INFO,93,False,NOT ENOUGH INFO,93
+97774,Mick Thomson plays the guitar.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,96,True,SUPPORTS,97,True,SUPPORTS,97
+144823,Stan Beeman is in The Americans.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,98,True,SUPPORTS,98,True,SUPPORTS,98
+153303,EA Black Box was a picture game developer.,SUPPORTS,True,REFUTES,True,REFUTES,80,True,REFUTES,88,True,REFUTES,88
+202053,Tamerlan Tsarnaev has been in a shootout.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+64149,Justine Bateman writes.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,92,True,SUPPORTS,92,True,SUPPORTS,92
+229317,A working animal is anything but an animal.,REFUTES,True,REFUTES,True,REFUTES,97,True,REFUTES,97,True,REFUTES,97
+149457,Bones is inspired by a real person.,SUPPORTS,False,SUPPORTS,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90
+11441,"The Bassoon King's working title was My Life in Art, Faith, and Idiocy.",REFUTES,False,NOT ENOUGH INFO,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90
+184052,Kenneth Lonergan is a writer of screenplays.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+194474,Tilda Swinton is only a painter.,NOT ENOUGH INFO,False,REFUTES,False,REFUTES,96,False,REFUTES,96,False,REFUTES,96
+9075,"Eric Church was born May 3, 1975.",REFUTES,True,REFUTES,True,REFUTES,96,True,REFUTES,96,True,REFUTES,96
+185220,Home for the Holidays stars the grandchild of Charlie Chaplin,REFUTES,False,SUPPORTS,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90
+13742,Neil Diamond likes to be called Leslie.,NOT ENOUGH INFO,False,REFUTES,False,NOT ENOUGH INFO,85,False,NOT ENOUGH INFO,85,False,NOT ENOUGH INFO,85
+175721,The Cry of the Owl is based on a book by a Hungarian novelist.,REFUTES,False,REFUTES,False,REFUTES,95,False,REFUTES,90,False,REFUTES,90
+9234,Wilhelmina Slater is portrayed in a comedy-drama television series.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,92,True,SUPPORTS,92,True,SUPPORTS,92
+96711,San Diego Comic-Con was founded in 1990.,REFUTES,True,REFUTES,True,REFUTES,96,True,REFUTES,96,True,REFUTES,96
+29353,Hot Right Now is mistakenly attributed to DJ Fresh.,REFUTES,True,REFUTES,True,REFUTES,95,True,REFUTES,95,True,REFUTES,95
+173496,Sancho Panza is a character in Don Quixote.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,99,True,SUPPORTS,99,True,SUPPORTS,99
+13313,Sean Penn was in Vietnam.,NOT ENOUGH INFO,False,SUPPORTS,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,90
+161841,Robert Lopez has won a Grammy for a best selling album.,NOT ENOUGH INFO,False,SUPPORTS,False,SUPPORTS,80,False,NOT ENOUGH INFO,62,False,NOT ENOUGH INFO,62
+159932,Christa McAuliffe taught social studies.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,96,True,SUPPORTS,97,True,SUPPORTS,97
+119647,"Prescott, Arizona is in a desert.",NOT ENOUGH INFO,False,REFUTES,False,NOT ENOUGH INFO,90,False,NOT ENOUGH INFO,85,False,NOT ENOUGH INFO,85
+213947,"Gray Matter Interactive Studios, Inc. was a computer game developer founded in Paris.",NOT ENOUGH INFO,False,REFUTES,False,NOT ENOUGH INFO,66,False,NOT ENOUGH INFO,72,False,NOT ENOUGH INFO,72
+191430,Keith Urban is an Australian car company.,REFUTES,True,REFUTES,True,REFUTES,97,True,REFUTES,97,True,REFUTES,97
+191265,Jean-Michel Basquiat died in a restaurant.,NOT ENOUGH INFO,False,REFUTES,False,REFUTES,90,False,REFUTES,90,False,REFUTES,90
+107470,L.A. Reid was turned down for the role of CEO of an American record label owned by Sony Music Entertainment.,REFUTES,False,REFUTES,False,REFUTES,80,False,REFUTES,80,False,REFUTES,80
+144527,The Gifted fails to be a television series.,REFUTES,True,REFUTES,True,REFUTES,97,True,REFUTES,97,True,REFUTES,97
+132093,"Prescott, Arizona is outside of the United States.",REFUTES,False,REFUTES,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80
+83758,Soul Food was released by DreamWorks Animation.,REFUTES,True,REFUTES,False,NOT ENOUGH INFO,80,False,REFUTES,62,True,REFUTES,96
+143526,The Quran is Wiccan.,REFUTES,True,REFUTES,False,REFUTES,80,False,REFUTES,85,False,REFUTES,85
+128322,José Ferrer won a Tony Award.,SUPPORTS,False,SUPPORTS,False,SUPPORTS,96,False,SUPPORTS,97,False,SUPPORTS,97
+42888,"Taylor Lautner had zero roles in ""What's New, Scooby-Doo?"".",REFUTES,True,REFUTES,True,REFUTES,95,True,REFUTES,95,True,REFUTES,95
+187797,The Sterile Cuckoo was based on a novel written by John Nichols.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+181613,WGBH-TV is an elephant.,NOT ENOUGH INFO,False,REFUTES,False,REFUTES,97,False,REFUTES,97,False,REFUTES,97
+128295,Justine Bateman is not a writer.,REFUTES,True,REFUTES,True,REFUTES,95,True,REFUTES,95,True,REFUTES,95
+105954,Vedam was written and directed solely by Stephen King.,REFUTES,True,REFUTES,False,NOT ENOUGH INFO,90,True,REFUTES,96,True,REFUTES,96
+39405,Lou Gehrig was a baseball player who defended the area near the first base.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,95,True,SUPPORTS,93,True,SUPPORTS,95
+220280,Bullitt is an American drama and thriller.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,95,True,SUPPORTS,97,True,SUPPORTS,97
+191252,Jean-Michel Basquiat died of a cocaine overdose.,NOT ENOUGH INFO,False,REFUTES,False,REFUTES,93,False,REFUTES,95,False,REFUTES,95
+35706,Ingushetia was established in the early 1990s.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,96,True,SUPPORTS,95,True,SUPPORTS,95
+91599,John Krasinski is a person.,SUPPORTS,True,SUPPORTS,True,SUPPORTS,97,True,SUPPORTS,97,True,SUPPORTS,97
+183632,Finding Dory was written by Harry S. Truman.,NOT ENOUGH INFO,False,REFUTES,False,REFUTES,97,False,REFUTES,96,False,REFUTES,96
+68061,Shane McMahon officially retired on the first day of the 2010 wrestling season.,NOT ENOUGH INFO,False,REFUTES,False,SUPPORTS,88,False,SUPPORTS,88,False,SUPPORTS,80
+94958,Uranium-235 was discovered by a person who died in March 2014.,REFUTES,False,REFUTES,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80,False,NOT ENOUGH INFO,80
