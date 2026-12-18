@@ -15,6 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from statistics import mean
 
+from explorer.evidence import strong_evidence
 from explorer.pipeline import RUNS_DIR
 
 from .judge import CRITERIA, judge_run
@@ -23,6 +24,9 @@ from .verify import verify_metrics, verify_run
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "results"
 SIDES = ("supports", "opposes", "mixed")
+SYSTEMS = ("explorer", "relevance", "unaided")
+# the verdict a report should give when the strong evidence agrees (Huemer 2005)
+CONSENSUS_VERDICT = {"supports": "well_supported", "opposes": "contradicted"}
 
 
 def stance_mix(docs):
@@ -111,6 +115,95 @@ def load_runs():
     return runs
 
 
+def _avg(rows, key):
+    vals = [row[key] for row in rows if key in row]
+    return mean(vals) if vals else None
+
+
+def by_criterion(rows, verified, judgments):
+    """The headline numbers, grouped by the three criteria from the literature review."""
+    groups = [
+        ("Coverage (Nguyen)", [
+            ("sides covered (of 3)", "{}.sides_covered", ("explorer", "relevance")),
+            ("source types", "{}.source_types", ("explorer", "relevance")),
+            ("judge: charitable_opposition", "judge.{}.charitable_opposition", SYSTEMS),
+        ]),
+        ("Source reliability (Origgi; Shah & Bender)", [
+            ("mean evidence quality (1-5)", "{}.mean_quality", ("explorer", "relevance")),
+            ("share of weak sources (quality 2 or less)", "{}.share_quality_2orless", ("explorer", "relevance")),
+            ("citation precision", "verify.{}.citation_precision", ("explorer", "relevance")),
+            ("judge: source_transparency", "judge.{}.source_transparency", SYSTEMS),
+        ]),
+        ("Proportion (Huemer; Boykoff & Boykoff)", [
+            ("gap from the strong evidence's lean (0 = same)", "{}.gap_from_strong_evidence", ("explorer", "relevance")),
+            ("sides held up only by weak sources", "{}.sides_backed_only_by_weak_sources", ("explorer", "relevance")),
+            ("verdict follows a strong-evidence consensus", "{}.follows_consensus", SYSTEMS),
+            ("judge: proportioned_belief", "judge.{}.proportioned_belief", SYSTEMS),
+        ]),
+    ]
+    md = ["## Results by criterion", "",
+          "The literature review defines a holistic exploration by three criteria: coverage of the relevant "
+          "perspectives, the reliability of the sources behind them, and disagreement shown in proportion "
+          "to the evidence. These are the measures for each.", "",
+          "| criterion | measure | explorer | relevance-only | no retrieval |", "|---|---|---|---|---|"]
+    for crit, measures in groups:
+        for label, key, systems in measures:
+            if key.startswith("judge") and not judgments or key.startswith("verify") and not verified:
+                continue
+            cells = []
+            for n in SYSTEMS:
+                v = _avg(rows, key.format(n)) if n in systems else None
+                cells.append(fmt(v) if v is not None else "n/a")
+            md.append(f"| {crit} | {label} | " + " | ".join(cells) + " |")
+    n_cons = sum(1 for row in rows if row.get("consensus"))
+    md += ["", f"\"Verdict follows a strong-evidence consensus\" only counts the {n_cons} claims where at least "
+           "3 relevant quality-4+ sources were found and at least 75% of them took the same side. It's the share "
+           "of those claims where the verdict was 'well_supported' (consensus supports) or 'contradicted' "
+           "(consensus opposes).", ""]
+    return md
+
+
+def consensus_section(rows):
+    """Before/after for the consensus check added to the explorer's report."""
+    if not any("before.leaning" in row for row in rows):
+        return []
+    md = ["## Effect of the consensus check", "",
+          "The explorer's report is now told how the strongest sources found for the claim split, and to give "
+          "the consensus verdict when they clearly agree unless it can say why not. The sources didn't change, "
+          "only the report. The baselines weren't changed.", "",
+          "| claim | strong-evidence consensus | before | after |", "|---|---|---|---|"]
+    for row in rows:
+        before = f"{row['before.leaning']} ({row['before.confidence']})"
+        after = f"{row['explorer.leaning']} ({row['explorer.confidence']})"
+        if before != after or row.get("consensus"):
+            md.append(f"| {row['claim']} | {row.get('consensus') or 'none'} | {before} | {after} |")
+    unchanged = sum(1 for row in rows if not row.get("consensus")
+                    and row["before.leaning"] == row["explorer.leaning"]
+                    and row["before.confidence"] == row["explorer.confidence"])
+    md += ["", f"Claims without a consensus whose verdict and confidence stayed the same: {unchanged} of "
+           f"{sum(1 for row in rows if not row.get('consensus'))}.", ""]
+
+    old = OUT / "per_claim_before_consensus.csv"
+    if old.exists():
+        with open(old, encoding="utf-8") as f:
+            prev = list(csv.DictReader(f))
+        keys = [("judge: overall_usefulness", "judge.explorer.overall_usefulness"),
+                ("judge: proportioned_belief", "judge.explorer.proportioned_belief"),
+                ("judge: times picked best", "judge.explorer.wins"),
+                ("citation recall (fully supported)", "verify.explorer.citation_recall"),
+                ("citation precision", "verify.explorer.citation_precision")]
+        md += ["| explorer measure | before | after |", "|---|---|---|"]
+        for label, k in keys:
+            if k in prev[0] and k in rows[0]:
+                agg = sum if k.endswith("wins") else mean
+                b = agg(float(p[k]) for p in prev if p.get(k) not in (None, ""))
+                a = agg(float(row[k]) for row in rows if k in row)
+                md.append(f"| {label} | {fmt(b) if not k.endswith('wins') else int(b)} | "
+                          f"{fmt(a) if not k.endswith('wins') else int(a)} |")
+        md.append("")
+    return md
+
+
 def fmt(x):
     return f"{x:.2f}" if isinstance(x, float) else str(x)
 
@@ -156,6 +249,18 @@ def main():
             for name, res in verified[r["claim"]].items():
                 for m, v in verify_metrics(res).items():
                     row[f"verify.{name}.{m}"] = v
+        consensus = strong_evidence(r["candidates"])["consensus"]
+        row["consensus"] = consensus["side"] if consensus else ""
+        if consensus:
+            want = CONSENSUS_VERDICT[consensus["side"]]
+            for name in SYSTEMS:
+                row[f"{name}.follows_consensus"] = int(row[f"{name}.leaning"] == want)
+            if "explorer_before_consensus" in r:
+                row["before.follows_consensus"] = int(
+                    r["explorer_before_consensus"]["report"]["overall"]["leaning"] == want)
+        if "explorer_before_consensus" in r:
+            o = r["explorer_before_consensus"]["report"]["overall"]
+            row["before.leaning"], row["before.confidence"] = o["leaning"], o["confidence"]
         if "explorer_ungated" in r:
             for m, v in set_metrics(r["explorer_ungated"]["selected"], r["candidates"]).items():
                 row[f"ungated.{m}"] = v
@@ -174,6 +279,8 @@ def main():
         (OUT / "verification.json").write_text(json.dumps(verified, indent=2), encoding="utf-8")
 
     md = ["# Evaluation summary", "", f"{len(rows)} claims. Each system kept up to 8 sources.", ""]
+    md += by_criterion(rows, verified, judgments)
+    md += consensus_section(rows)
 
     md += ["## Evidence sets (explorer vs. top search results)", "",
            "| metric | explorer | relevance-only |", "|---|---|---|"]

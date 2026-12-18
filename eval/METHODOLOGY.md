@@ -49,6 +49,23 @@ the two differ. The differences are the honest limits of the results.
   - **No users are involved,** so this measures what a reader is shown, not what they come to
     believe. Draws et al. would say only the second is the real effect.
 
+### Consensus check (Huemer 2005)
+
+- **What he argues:** when experts agree, a non-expert should defer to the consensus. When they
+  don't, the non-expert should suspend judgment.
+- **What we do:** `explorer/evidence.py` counts the relevant quality-4+ sources found for a claim.
+  If there are at least 3 and at least 75% are on one side, the report is told to give the
+  consensus verdict ("well_supported" or "contradicted") unless it can say why not. With fewer
+  than 3 strong sources, the report gets no note. Otherwise it just gets the tally.
+  `verdict follows a strong-evidence consensus` scores this for all three systems.
+- **Differences that matter:**
+  - **"Experts" are high-quality sources,** as judged by Claude, not a survey of experts.
+  - **The thresholds (3 sources, 75%) are this project's choice.** On the 14 claims they flag
+    MMR-autism, AI detectors and nuclear safety.
+  - **Earlier wording caused hedging of its own.** A note saying "the evidence isn't clear" moved
+    verdicts on claims where most strong sources agreed, so the final version only gives counts
+    unless there's a consensus.
+
 ### Selection design (Carbonell & Goldstein 1998)
 
 - MMR trades relevance against redundancy. The explorer keeps that core, and adds evidence

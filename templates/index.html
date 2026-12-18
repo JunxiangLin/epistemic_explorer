@@ -73,6 +73,7 @@
   .dot.sel { background: var(--accent); }
   .muted { color: var(--muted); }
   @media (max-width: 800px) { .wrap { grid-template-columns: 1fr; } aside { display: none; } main { padding: 20px; } .cols { grid-template-columns: 1fr; } }
+.backing { font-size: 13px; margin: 2px 0 10px; }
 </style>
 </head>
 <body>
@@ -96,6 +97,9 @@
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// The model sees sources numbered from 0, but the list shows them from 1,
+// so shift any [n] it wrote into the text to match.
+const txt = s => esc(String(s ?? "").replace(/\[(\d+)\]/g, (_, n) => `[${+n + 1}]`));
 const LEANING = { well_supported: "Well supported", partly_supported: "Partly supported", contested: "Genuinely contested",
   weakly_supported: "Weakly supported", contradicted: "Contradicted by the evidence", insufficient_evidence: "Not enough evidence" };
 let current = null;
@@ -153,22 +157,38 @@ const quality = n => `<span class="q" title="evidence quality ${n}/5">${[1,2,3,4
 function reportHTML(r, sources, run) {
   const o = r.overall;
   const points = list => list.length ? list.map(p =>
-    `<div class="point"><span class="chip">${esc(p.strength)}</span> ${esc(p.point)} ${cites(p.source_ids)}</div>`).join("")
+    `<div class="point"><span class="chip">${esc(p.strength)}</span> ${txt(p.point)} ${cites(p.source_ids)}</div>`).join("")
     : '<div class="muted">None found in this evidence set.</div>';
-  const bullets = (title, list) => list && list.length ? `<h3>${title}</h3><ul class="plain">${list.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+  const bullets = (title, list) => list && list.length ? `<h3>${title}</h3><ul class="plain">${list.map(x => `<li>${txt(x)}</li>`).join("")}</ul>` : "";
   const notes = Object.fromEntries((r.source_reliability || []).map(x => [x.source_id, x.note]));
+
+  // What backs each side: how many sources, how many strong, what kinds (Shah & Bender)
+  const backing = side => {
+    const ds = (sources || []).filter(d => d.stance === side);
+    if (!sources || !sources.length) return "";
+    if (!ds.length) return '<div class="muted backing">No sources in this set take this side.</div>';
+    const types = {};
+    ds.forEach(d => types[d.source_type] = (types[d.source_type] || 0) + 1);
+    const strong = ds.filter(d => d.evidence_quality >= 4).length;
+    const list = Object.entries(types).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${n} ${t.replace(/_/g, " ")}`).join(", ");
+    return `<div class="muted backing">${ds.length} source${ds.length > 1 ? "s" : ""} (${strong} rated 4+/5): ${esc(list)}</div>`;
+  };
+  const se = run && run.strong_evidence;
+  const strongLine = se && se.n ? `<div class="muted backing">Strongest evidence found (quality 4+/5, ${se.n} sources):
+    ${se.counts.supports} support, ${se.counts.opposes} oppose, ${se.counts.mixed} mixed.${se.consensus ? " These largely agree." : ""}</div>` : "";
 
   let html = `
     <div style="margin-top:20px"><span class="verdict">${esc(LEANING[o.leaning] || o.leaning)} <small>· confidence ${esc(o.confidence)}</small></span></div>
-    <p class="summary">${esc(o.summary)}</p>
+    <p class="summary">${txt(o.summary)}</p>
+    ${strongLine}
     <div class="cols">
-      <div class="col for"><h4>Evidence for</h4>${points(r.supporting)}</div>
-      <div class="col against"><h4>Evidence against</h4>${points(r.opposing)}</div>
+      <div class="col for"><h4>Evidence for</h4>${backing("supports")}${points(r.supporting)}</div>
+      <div class="col against"><h4>Evidence against</h4>${backing("opposes")}${points(r.opposing)}</div>
     </div>`;
   if (r.disagreements.length) html += `<h3>Where sources disagree</h3>` + r.disagreements.map(d => `
-    <div class="dis"><div class="issue">${esc(d.issue)} <span class="chip">${esc(d.kind)}</span></div>
-    <ul>${d.positions.map(p => `<li>${esc(p.position)} ${cites(p.source_ids)}</li>`).join("")}</ul>
-    <div class="why">${esc(d.why)}</div></div>`).join("");
+    <div class="dis"><div class="issue">${txt(d.issue)} <span class="chip">${esc(d.kind)}</span></div>
+    <ul>${d.positions.map(p => `<li>${txt(p.position)} ${cites(p.source_ids)}</li>`).join("")}</ul>
+    <div class="why">${txt(d.why)}</div></div>`).join("");
   html += bullets("Unresolved questions", r.unresolved_questions);
   html += bullets("What would change the picture", r.what_would_change_the_picture);
   html += bullets("Limits of this evidence set", r.limits_of_this_evidence_set);
@@ -177,7 +197,7 @@ function reportHTML(r, sources, run) {
     sources.map((s, i) => `<tr id="src-${i}"><td class="meta">${i + 1}</td>
       <td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>
       <div class="meta">${esc(s.domain)} · ${esc(s.source_type.replace(/_/g, " "))}${s.fetched === false ? " · snippet only" : ""}</div>
-      ${notes[i] ? `<div class="meta" style="margin-top:4px">${esc(notes[i])}</div>` : ""}</td>
+      ${notes[i] ? `<div class="meta" style="margin-top:4px">${txt(notes[i])}</div>` : ""}</td>
       <td>${stanceChip(s.stance)}</td><td>${quality(s.evidence_quality)}</td></tr>`).join("")}</table>`;
 
   if (run && run.candidates) html += poolHTML(run);
@@ -204,7 +224,8 @@ function poolHTML(run) {
 async function downloadMd(e) {
   e.preventDefault();
   const md = await (await fetch("/api/markdown", { method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ claim: current.claim, report: current.report, selected: current.selected }) })).text();
+    body: JSON.stringify({ claim: current.claim, report: current.report, selected: current.selected,
+      strong_evidence: current.strong_evidence }) })).text();
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([md], { type: "text/markdown" }));
   a.download = current.claim.slice(0, 50).replace(/[^a-z0-9]+/gi, "-") + ".md";

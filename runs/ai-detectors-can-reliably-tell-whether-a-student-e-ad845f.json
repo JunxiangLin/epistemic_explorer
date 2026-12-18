@@ -1014,78 +1014,79 @@
   },
   "report": {
     "overall": {
-      "summary": "The claim, as stated, is poorly supported. Most sources say AI detectors are unreliable for judging student essays, especially in high-stakes use. The strongest evidence against it is [0], which found bias against non-native writers, and [7] and [2], which found large error-rate swings and weak robustness. The best case for the claim is [1], which found that one commercial detector (Pangram) had near-zero error on medium and long passages. That result does not cover student essays, and it may be framed to favor the vendor. The fair reading is that some newer detectors may be accurate under controlled conditions, but 'reliably' across detectors, student populations and evasion tactics is not shown.",
-      "confidence": "moderate",
-      "leaning": "weakly_supported"
+      "confidence": "high",
+      "leaning": "contradicted",
+      "summary": "The evidence does not support the claim that AI detectors can reliably tell whether a student essay was written by AI. The strongest sources show high or uneven false-positive rates, bias against non-native English writers, and sharp drops in accuracy when AI text is paraphrased or 'humanized' [0][2][4][7]. The best case for the claim is the audit in [1]. It found that one commercial detector (Pangram) had near-zero error rates on medium-to-long passages and held up against current humanizers. I don't depart from the 'contradicted' consensus, for three reasons. First, [1] covers six non-essay genres. Second, it is a summary with possible vendor-related concerns. Third, it covers one tool, and the same audit found other tools much worse. At most, the evidence supports a narrower claim: some top-tier detectors may work well under specific conditions, but 'AI detectors' as a class are not reliable for student essays, and certainly not reliable enough for high-stakes accusations."
     },
     "supporting": [
       {
-        "point": "In a controlled audit of 1,992 passages, the top commercial detector (Pangram) had essentially zero false positive and false negative rates on medium-to-long passages. Its false negative rate held up against the 'humanizer' tool tested. This shows that high accuracy is possible for at least one tool in some settings.",
+        "point": "A 1,992-passage audit found that one commercial detector, Pangram, had essentially zero false-positive and false-negative rates on medium-to-long passages. This held across four frontier LLMs and at both optimized and exogenously set thresholds. Its false-negative rate was also robust to current 'humanizers'. This shows that detection can work well in some conditions.",
         "source_ids": [
           1
         ],
         "strength": "moderate"
       },
       {
-        "point": "Detector performance depends on the score threshold, so policy makers can trade false positives against false negatives. Commercial tools beat the open-source baseline by a wide margin, so 'AI detectors' is not a uniform category and some tools are much better than others.",
+        "point": "The audit also found that commercial detectors significantly outperform open-source ones. This implies that performance varies by tool and that the worst results come from older or open-source systems. Some of the pessimistic findings may not carry over to the best current tools.",
         "source_ids": [
           1
         ],
         "strength": "moderate"
       },
       {
-        "point": "Two of the five commercial detectors tested on research papers performed well before the lexical-complexity attack. Longer text is also classified more reliably, with about 50 words suggested as a minimum. Together these suggest that detection can work under favorable conditions.",
+        "point": "In the University of Florida study, two of five detectors performed well before the lexical-complexity attack. This suggests that detection is feasible against unmodified, naive AI output.",
         "source_ids": [
-          7,
-          3
+          7
         ],
         "strength": "weak"
       },
       {
-        "point": "Even critical sources say detectors can be useful when paired with other evidence and human judgment. The synthesis says they play a role in preserving standards, and some teachers use them to start conversations.",
+        "point": "Detector accuracy is not zero. Longer texts (50 words or more) give more reliable results. Some reviewers think detectors still have a role in preserving standards when used as one input among several.",
         "source_ids": [
           3,
-          6,
-          4
+          6
         ],
         "strength": "weak"
       }
     ],
     "opposing": [
       {
-        "point": "Seven detectors consistently misclassified non-native English writing as AI-generated, while native writing was identified accurately. Prompting that made AI text more linguistically complex both removed the bias and evaded the detectors. A tool that flags constrained writing as AI cannot be called reliable for student populations.",
+        "point": "Seven detectors consistently misclassified non-native English writing (TOEFL essays) as AI-generated, while they accurately identified native-writer essays. The bias seems to track low perplexity and constrained vocabulary. This is a direct failure for student essays, and it is fairness-relevant. Simple prompting both removed the bias and evaded the detectors.",
         "source_ids": [
-          0,
+          0
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "Detectors are easy to evade. Asking the LLM to rewrite with more complex vocabulary made two initially good detectors largely useless. Perkins's testing found that accuracy fell further when AI text was manipulated to look more human. A cited evaluation reports average accuracy falling from 39.5% to 17.4% under simple evasion techniques.",
+        "source_ids": [
+          7,
+          4,
           5
         ],
         "strength": "strong"
       },
       {
-        "point": "Five commercial detectors on about 6,000 papers had false positive rates of 0.05-68.6% and false negative rates of 0.3-99.6%. The two that did well collapsed after a lexical-complexity rewrite. The authors judged the tools poorly suited for high-stakes academic use. The data are research papers, not student essays.",
+        "point": "Error rates vary widely and are often unacceptable. In the University of Florida study, false positives ranged from 0.05% to 68.6% and false negatives from 0.3% to 99.6%. The open-source RoBERTa detector misclassified roughly 30\u201378% of human text as AI. Binoculars was independently re-evaluated and performed worse than its authors' claims.",
         "source_ids": [
-          7
+          7,
+          1,
+          2
         ],
         "strength": "moderate"
       },
       {
-        "point": "An independent re-evaluation of the Binoculars detector on a large dataset (990k human texts, 340k AI texts) found it did not meet its claimed performance. The dataset includes older models, and only one detector was tested. OpenAI withdrew its own detector for low accuracy, citing a 26% detection rate and a 9% false positive rate.",
+        "point": "Real-world track record. OpenAI withdrew its own detector because of low accuracy (26% detection, 9% false positives). Students have been falsely accused, and UK ombudsman (OIA) cases involved second-language and autistic students. A leading academic-integrity researcher says the tools are 'not fit for purpose'. More than 40% of teachers still use them.",
         "source_ids": [
           2,
-          3
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "Researchers and practitioners report false accusations, and accuracy drops when AI text is manipulated or co-written with humans. A leading academic-integrity researcher calls the tools 'not fit for purpose'. These reports are partly anecdotal or secondhand, but they match the controlled studies.",
-        "source_ids": [
-          4,
           3,
+          4,
           5
         ],
         "strength": "moderate"
       },
       {
-        "point": "A qualitative synthesis of 2021-2024 peer-reviewed work finds frequent false positives, a lack of transparency, and fairness problems for multilingual writers. It adds no new data.",
+        "point": "A qualitative synthesis of 2021\u20132024 peer-reviewed work concludes that detectors frequently produce false positives and lack transparency, especially for multilingual writers.",
         "source_ids": [
           6
         ],
@@ -1095,91 +1096,50 @@
     "source_reliability": [
       {
         "source_id": 0,
-        "note": "Empirical, later peer-reviewed in Patterns. The samples are small, the TOEFL essays came from a forum, and the detectors are older (2023). It is the only source here that tests bias directly, so it is high quality but dated."
+        "note": "Peer-reviewed in Patterns (this is the preprint). Direct test on student-type essays. The samples are small, the TOEFL essays are of uncertain provenance, and the detectors are older. This is the most relevant empirical source for student essays."
       },
       {
         "source_id": 1,
-        "note": "The most current and rigorous accuracy audit here, covering several detectors and frontier LLMs. It has no student essays. The favorable result is for one vendor, and conflicts of interest are not disclosed. It is a summary only, so treat the near-zero error rates cautiously until replicated."
+        "note": "Rigorous design with several detectors, matched human text, humanizer tests and threshold analysis. It is the main pro-detector evidence. It is a summary only. It has no student essays, and the favorable result is limited to one vendor. Vendor conflicts are not disclosed. Its genres differ from student writing."
       },
       {
         "source_id": 2,
-        "note": "Independent re-analysis with public code. It tests only one detector, on a dataset that includes older models. Mozilla is an advocacy organization. It is useful as a check on vendor and author claims."
+        "note": "Independent re-evaluation of one detector (Binoculars) with public code. The data include older models such as GPT-2. Mozilla is an advocacy organization. The evidence is narrow but transparent."
       },
       {
         "source_id": 3,
-        "note": "A researcher at ETS, an assessment organization with possible interests. It is practical advice, and the underlying study is not shown. The OpenAI figures are secondhand."
+        "note": "A short advice piece from an ETS researcher, with little study detail. It is useful as expert caution but weak as evidence. ETS has its own institutional interests."
       },
       {
         "source_id": 4,
-        "note": "Journalism with anecdotes, a teacher poll and an expert quote. It is not systematic evidence of accuracy, and the excerpt is truncated."
+        "note": "Quality journalism with an anecdote, a poll and expert testimony. The detector evidence is summarized secondhand. The anecdotes are selective. It is useful for real-world harms, not for measuring accuracy."
       },
       {
         "source_id": 5,
-        "note": "An advocacy blog by a PhD candidate. It is useful for the real-world OIA cases. The 39.5% figure is unattributed and the language is strong, so rely on it mainly for pointers to primary studies."
+        "note": "An advocacy blog by a PhD candidate. It relays the Patterns result and other studies. The 39.5% figure is unattributed. Treat the numbers with caution. The OIA case summaries are informative."
       },
       {
         "source_id": 6,
-        "note": "A peer-reviewed qualitative synthesis with no new data, covering only 2021-2024. It is good as a summary of the literature's direction but weak on current detectors."
+        "note": "A qualitative synthesis with no new data. The coverage ends in 2024, so it misses newer detectors. It is moderate support for the broad pattern."
       },
       {
         "source_id": 7,
-        "note": "Secondary press coverage of a peer-reviewed security-conference paper. The headline numbers are wide ranges across detectors. It uses research papers rather than student essays."
+        "note": "Secondary report of a University of Florida IEEE S&P paper. The data are research papers, not student essays. The paper itself is not shown. Its adversarial design is informative about robustness."
       }
     ],
     "disagreements": [
       {
-        "issue": "Do current top detectors achieve near-zero error?",
-        "positions": [
-          {
-            "position": "Yes. Pangram shows essentially zero false positives and negatives on medium-to-long passages, even against humanizers.",
-            "source_ids": [
-              1
-            ]
-          },
-          {
-            "position": "No. Commercial detectors show wide error ranges, collapse under simple rewriting attacks, and some show high false positive rates.",
-            "source_ids": [
-              7,
-              4,
-              5
-            ]
-          }
-        ],
+        "issue": "Whether the best current detectors are reliable",
         "kind": "empirical",
-        "why": "The studies tested different detectors, at different times, on different text types (general genres vs. research papers) and with different attacks. Detectors vary hugely by vendor, so aggregate statements hide a wide spread."
-      },
-      {
-        "issue": "Is average accuracy the right standard for 'reliable'?",
         "positions": [
           {
-            "position": "Low aggregate false positive rates suffice if thresholds are set well.",
+            "position": "A top commercial detector (Pangram) achieves near-zero error on medium-to-long passages and resists humanizers.",
             "source_ids": [
               1
             ]
           },
           {
-            "position": "Reliability must hold for subgroups such as non-native writers. A tool that is accurate overall but biased is not reliable for students.",
-            "source_ids": [
-              0,
-              5,
-              6
-            ]
-          }
-        ],
-        "kind": "definitional",
-        "why": "'Reliable' can mean good overall error rates or acceptable error for every group affected. The two definitions give different answers from the same tools."
-      },
-      {
-        "issue": "Should detectors be used at all in discipline?",
-        "positions": [
-          {
-            "position": "Use them only with other evidence, such as multiple tools and process data.",
-            "source_ids": [
-              3
-            ]
-          },
-          {
-            "position": "They are unfit for high-stakes adjudication.",
+            "position": "Commercial detectors, even popular ones, show large false-positive and false-negative rates and collapse under simple evasion.",
             "source_ids": [
               7,
               4,
@@ -1187,29 +1147,71 @@
             ]
           }
         ],
-        "kind": "values",
-        "why": "The sources weigh the cost of a false accusation against the benefit of catching misuse differently, and that is a judgment about stakes rather than a measurable fact."
+        "why": "The studies test different detectors, different vintages, and different text types (news and reviews vs research papers vs essays). Many of the pessimistic results use older detectors. Tool-level variation is large, so 'detectors' is not a single category."
+      },
+      {
+        "issue": "What counts as 'reliable'",
+        "kind": "definitional",
+        "positions": [
+          {
+            "position": "Reliability means low error rates at a chosen threshold on unmodified text. By this standard, some tools pass.",
+            "source_ids": [
+              1
+            ]
+          },
+          {
+            "position": "Reliability means robustness to evasion, fairness across writer groups, and error rates low enough for high-stakes discipline. By this standard, detectors fail.",
+            "source_ids": [
+              0,
+              4,
+              5,
+              7
+            ]
+          }
+        ],
+        "why": "The same results can be read as 'works' or 'doesn't work' depending on whether adversarial use, subgroup fairness and the cost of a false accusation are part of the definition."
+      },
+      {
+        "issue": "Whether results from non-essay text transfer to student essays",
+        "kind": "methodological",
+        "positions": [
+          {
+            "position": "Results on news, reviews and papers are informative about detector capability in general.",
+            "source_ids": [
+              1,
+              7
+            ]
+          },
+          {
+            "position": "Student essays, especially by non-native writers, have different properties, so those results do not transfer.",
+            "source_ids": [
+              0,
+              5
+            ]
+          }
+        ],
+        "why": "Neither the favorable audit nor the Florida study used student essays. Only the Patterns study did, and it used older detectors and small samples."
       }
     ],
     "unresolved_questions": [
-      "Does Pangram's near-zero error rate hold on real student essays, including those by non-native English speakers?",
-      "Do newer detectors still show the non-native bias found in 2023 for older detectors?",
-      "How do detectors perform on mixed human-AI writing, which is probably the most common real use?",
-      "How robust are the best detectors to evasion techniques beyond the humanizer and lexical rewrite tested?",
-      "Are the favorable vendor results independently replicated?"
+      "How do the best current detectors (e.g. Pangram) perform on authentic student essays, including those by non-native writers, neurodivergent students and heavily edited drafts?",
+      "How well do detectors handle mixed human\u2013AI writing and grammar-tool use (e.g. Grammarly), which is the common real-world case?",
+      "Do independent, vendor-free evaluations replicate the near-zero error rates of the one favorable audit?",
+      "Is the non-native-writer bias fixed in newer detectors, or does it persist?",
+      "What base rate of AI use makes even a low false-positive rate produce many wrongful accusations in a given course?"
     ],
     "what_would_change_the_picture": [
-      "Independent replication of the near-zero error rates on real student essays, including from second-language writers",
-      "Evidence that current detectors show no bias against non-native writers",
-      "Evidence that top detectors resist several adaptive evasion attacks, not just one humanizer",
-      "Field data on false accusation rates when these tools are deployed in schools"
+      "Independent, preregistered evaluations on large corpora of verified student essays (including non-native writers) showing consistently very low false-positive rates for current detectors.",
+      "Replication of the near-zero error rates of the one top detector by researchers with no vendor ties, including against adaptive adversarial attacks.",
+      "Evidence that the fairness gap for non-native writers has disappeared in current commercial tools.",
+      "Evidence that detector accuracy holds on mixed-authorship or lightly edited AI text."
     ],
     "limits_of_this_evidence_set": [
-      "Eight sources were used, and two opposing, two mixed and two neutral documents were left out because their evidence quality was too low. Excluding them could skew the balance in either direction, and the excluded mixed documents might have added nuance or favorable results.",
-      "Only one source ([1]) offers a strong pro-detector result. It is a summary, has no student essays, and does not disclose possible vendor conflicts.",
-      "Several sources are secondary (news, blog) or truncated, so some figures could not be checked against the primary studies.",
-      "The studies span 2023 to 2026 and detector technology moves quickly. Older findings, such as the bias study [0] and the Binoculars test [2], may not describe current tools.",
-      "No source directly evaluates detectors on authentic, verified student essays across populations."
+      "Only eight sources are given, and several are secondary (news, blogs, an advice piece). Only [0], [1] and [2] describe a primary evaluation, and [1] is a summary only.",
+      "No source tests the best current detectors on authentic student essays. [0] used older detectors, [1] excluded essays, and [7] used research papers.",
+      "Two of the sources that oppose the claim, [5] and [3], give figures (39.5%, 61%) without full study details, so those numbers are second-hand.",
+      "The 2 opposing, 2 mixed and 2 neutral documents that were excluded for low evidence quality could not be assessed. They probably would not change the overall picture, given the consensus among the higher-quality sources.",
+      "The favorable evidence is limited to one vendor's tool in one audit, so a 'works well' claim cannot be generalized from it."
     ]
   },
   "baseline_relevance": {
@@ -1500,6 +1502,26 @@
         "All substantive sources lean skeptical. No vendor evidence or pro-detector research is represented.",
         "The set contains no dates for the studies, so currency against the latest detectors and LLMs is unknown."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      },
+      "opposes": {
+        "n": 4,
+        "strong": 0,
+        "types": {
+          "news": 3,
+          "industry": 1
+        }
+      },
+      "mixed": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      }
     }
   },
   "baseline_unaided": {
@@ -1984,6 +2006,245 @@
         "The favorable evidence rests on one working-paper summary [1] plus vendor marketing [3]. The unfavorable evidence includes one strong study [0], but it is aging, and much of the rest is news or advocacy.",
         "The sources span 2023\u20132026, and detector versions change quickly, so older results may not describe today's tools."
       ]
+    }
+  },
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The claim, as stated, is poorly supported. Most sources say AI detectors are unreliable for judging student essays, especially in high-stakes use. The strongest evidence against it is [0], which found bias against non-native writers, and [7] and [2], which found large error-rate swings and weak robustness. The best case for the claim is [1], which found that one commercial detector (Pangram) had near-zero error on medium and long passages. That result does not cover student essays, and it may be framed to favor the vendor. The fair reading is that some newer detectors may be accurate under controlled conditions, but 'reliably' across detectors, student populations and evasion tactics is not shown.",
+        "confidence": "moderate",
+        "leaning": "weakly_supported"
+      },
+      "supporting": [
+        {
+          "point": "In a controlled audit of 1,992 passages, the top commercial detector (Pangram) had essentially zero false positive and false negative rates on medium-to-long passages. Its false negative rate held up against the 'humanizer' tool tested. This shows that high accuracy is possible for at least one tool in some settings.",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Detector performance depends on the score threshold, so policy makers can trade false positives against false negatives. Commercial tools beat the open-source baseline by a wide margin, so 'AI detectors' is not a uniform category and some tools are much better than others.",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Two of the five commercial detectors tested on research papers performed well before the lexical-complexity attack. Longer text is also classified more reliably, with about 50 words suggested as a minimum. Together these suggest that detection can work under favorable conditions.",
+          "source_ids": [
+            7,
+            3
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Even critical sources say detectors can be useful when paired with other evidence and human judgment. The synthesis says they play a role in preserving standards, and some teachers use them to start conversations.",
+          "source_ids": [
+            3,
+            6,
+            4
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Seven detectors consistently misclassified non-native English writing as AI-generated, while native writing was identified accurately. Prompting that made AI text more linguistically complex both removed the bias and evaded the detectors. A tool that flags constrained writing as AI cannot be called reliable for student populations.",
+          "source_ids": [
+            0,
+            5
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "Five commercial detectors on about 6,000 papers had false positive rates of 0.05-68.6% and false negative rates of 0.3-99.6%. The two that did well collapsed after a lexical-complexity rewrite. The authors judged the tools poorly suited for high-stakes academic use. The data are research papers, not student essays.",
+          "source_ids": [
+            7
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "An independent re-evaluation of the Binoculars detector on a large dataset (990k human texts, 340k AI texts) found it did not meet its claimed performance. The dataset includes older models, and only one detector was tested. OpenAI withdrew its own detector for low accuracy, citing a 26% detection rate and a 9% false positive rate.",
+          "source_ids": [
+            2,
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Researchers and practitioners report false accusations, and accuracy drops when AI text is manipulated or co-written with humans. A leading academic-integrity researcher calls the tools 'not fit for purpose'. These reports are partly anecdotal or secondhand, but they match the controlled studies.",
+          "source_ids": [
+            4,
+            3,
+            5
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A qualitative synthesis of 2021-2024 peer-reviewed work finds frequent false positives, a lack of transparency, and fairness problems for multilingual writers. It adds no new data.",
+          "source_ids": [
+            6
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Empirical, later peer-reviewed in Patterns. The samples are small, the TOEFL essays came from a forum, and the detectors are older (2023). It is the only source here that tests bias directly, so it is high quality but dated."
+        },
+        {
+          "source_id": 1,
+          "note": "The most current and rigorous accuracy audit here, covering several detectors and frontier LLMs. It has no student essays. The favorable result is for one vendor, and conflicts of interest are not disclosed. It is a summary only, so treat the near-zero error rates cautiously until replicated."
+        },
+        {
+          "source_id": 2,
+          "note": "Independent re-analysis with public code. It tests only one detector, on a dataset that includes older models. Mozilla is an advocacy organization. It is useful as a check on vendor and author claims."
+        },
+        {
+          "source_id": 3,
+          "note": "A researcher at ETS, an assessment organization with possible interests. It is practical advice, and the underlying study is not shown. The OpenAI figures are secondhand."
+        },
+        {
+          "source_id": 4,
+          "note": "Journalism with anecdotes, a teacher poll and an expert quote. It is not systematic evidence of accuracy, and the excerpt is truncated."
+        },
+        {
+          "source_id": 5,
+          "note": "An advocacy blog by a PhD candidate. It is useful for the real-world OIA cases. The 39.5% figure is unattributed and the language is strong, so rely on it mainly for pointers to primary studies."
+        },
+        {
+          "source_id": 6,
+          "note": "A peer-reviewed qualitative synthesis with no new data, covering only 2021-2024. It is good as a summary of the literature's direction but weak on current detectors."
+        },
+        {
+          "source_id": 7,
+          "note": "Secondary press coverage of a peer-reviewed security-conference paper. The headline numbers are wide ranges across detectors. It uses research papers rather than student essays."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Do current top detectors achieve near-zero error?",
+          "positions": [
+            {
+              "position": "Yes. Pangram shows essentially zero false positives and negatives on medium-to-long passages, even against humanizers.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "position": "No. Commercial detectors show wide error ranges, collapse under simple rewriting attacks, and some show high false positive rates.",
+              "source_ids": [
+                7,
+                4,
+                5
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "The studies tested different detectors, at different times, on different text types (general genres vs. research papers) and with different attacks. Detectors vary hugely by vendor, so aggregate statements hide a wide spread."
+        },
+        {
+          "issue": "Is average accuracy the right standard for 'reliable'?",
+          "positions": [
+            {
+              "position": "Low aggregate false positive rates suffice if thresholds are set well.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "position": "Reliability must hold for subgroups such as non-native writers. A tool that is accurate overall but biased is not reliable for students.",
+              "source_ids": [
+                0,
+                5,
+                6
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "'Reliable' can mean good overall error rates or acceptable error for every group affected. The two definitions give different answers from the same tools."
+        },
+        {
+          "issue": "Should detectors be used at all in discipline?",
+          "positions": [
+            {
+              "position": "Use them only with other evidence, such as multiple tools and process data.",
+              "source_ids": [
+                3
+              ]
+            },
+            {
+              "position": "They are unfit for high-stakes adjudication.",
+              "source_ids": [
+                7,
+                4,
+                0
+              ]
+            }
+          ],
+          "kind": "values",
+          "why": "The sources weigh the cost of a false accusation against the benefit of catching misuse differently, and that is a judgment about stakes rather than a measurable fact."
+        }
+      ],
+      "unresolved_questions": [
+        "Does Pangram's near-zero error rate hold on real student essays, including those by non-native English speakers?",
+        "Do newer detectors still show the non-native bias found in 2023 for older detectors?",
+        "How do detectors perform on mixed human-AI writing, which is probably the most common real use?",
+        "How robust are the best detectors to evasion techniques beyond the humanizer and lexical rewrite tested?",
+        "Are the favorable vendor results independently replicated?"
+      ],
+      "what_would_change_the_picture": [
+        "Independent replication of the near-zero error rates on real student essays, including from second-language writers",
+        "Evidence that current detectors show no bias against non-native writers",
+        "Evidence that top detectors resist several adaptive evasion attacks, not just one humanizer",
+        "Field data on false accusation rates when these tools are deployed in schools"
+      ],
+      "limits_of_this_evidence_set": [
+        "Eight sources were used, and two opposing, two mixed and two neutral documents were left out because their evidence quality was too low. Excluding them could skew the balance in either direction, and the excluded mixed documents might have added nuance or favorable results.",
+        "Only one source ([1]) offers a strong pro-detector result. It is a summary, has no student essays, and does not disclose possible vendor conflicts.",
+        "Several sources are secondary (news, blog) or truncated, so some figures could not be checked against the primary studies.",
+        "The studies span 2023 to 2026 and detector technology moves quickly. Older findings, such as the bias study [0] and the Binoculars test [2], may not describe current tools.",
+        "No source directly evaluates detectors on authentic, verified student essays across populations."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 8,
+    "counts": {
+      "supports": 0,
+      "opposes": 7,
+      "mixed": 1
+    },
+    "consensus": {
+      "side": "opposes",
+      "share": 0.88
+    }
+  },
+  "profile": {
+    "supports": {
+      "n": 0,
+      "strong": 0,
+      "types": {}
+    },
+    "opposes": {
+      "n": 7,
+      "strong": 2,
+      "types": {
+        "peer_reviewed": 2,
+        "news": 2,
+        "advocacy": 1,
+        "industry": 1,
+        "blog_or_opinion": 1
+      }
+    },
+    "mixed": {
+      "n": 1,
+      "strong": 1,
+      "types": {
+        "peer_reviewed": 1
+      }
     }
   }
 }

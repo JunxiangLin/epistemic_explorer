@@ -1010,34 +1010,27 @@
   },
   "report": {
     "overall": {
-      "summary": "The evidence only partly supports the claim. Several sources show that awareness of deepfakes can make people distrust real video (the 'liar's dividend' mechanism). However, none of the sources measures a population-wide decline in trust in video over time. The strongest study [0] finds the liar's dividend works mainly for text scandals and mostly not for video. A UK survey [3] finds most people still trust online audiovisual content. The picture is of real but conditional and mostly experimental or anecdotal erosion, not a demonstrated significant undermining of trust.",
-      "confidence": "low",
+      "summary": "The evidence set only partly supports the claim. Experiments show that awareness of deepfakes, and warnings about them, can make people distrust real videos [1][5]. Real footage is sometimes dismissed as fake [4]. But the strongest study finds that false 'deepfake' claims worked mainly against text scandals, with little or no payoff against video [0][7]. A UK survey found most people still trust online audiovisual content [3]. Deepfakes also persuaded no more than other formats [2]. The sources don't measure a general, population-level decline in trust in video, so 'significantly undermined' is not directly tested. The better-supported version is narrower. Fear and awareness of deepfakes create a potential for doubt about real video, and that doubt shows up in some experimental and online-discourse settings. Large real-world erosion has not been shown.",
+      "confidence": "moderate",
       "leaning": "partly_supported"
     },
     "supporting": [
       {
-        "point": "Experiments show that informing people about deepfakes made them more likely to judge real political videos as fake, without improving their ability to detect manipulated ones. This is a direct mechanism for eroded trust in video, though it comes from the awareness of deepfakes rather than from deepfakes themselves.",
+        "point": "Informing people about deepfakes did not improve their detection of manipulated videos. It consistently led them to call videos fake, including real ones. This is a direct demonstration of trust erosion in video, though it comes from awareness of deepfakes rather than from deepfakes themselves.",
         "source_ids": [
           1
         ],
         "strength": "moderate"
       },
       {
-        "point": "Analysis of 4,869 tweets about the Russo-Ukrainian war found that much of the misinformation came from labelling real media as deepfakes. It also found conspiratorial scepticism, such as claims that leaders had been replaced by deepfakes. This is real-world evidence of distrust of authentic video, but it is qualitative and from a non-representative sample.",
+        "point": "In 4,869 tweets about the Russo-Ukrainian war, much of the misinformation came from real media being labelled as deepfakes. The tweets also showed deepfake-linked conspiracy beliefs, such as claims that leaders were dead or replaced. This is real-world evidence of the 'real footage dismissed as fake' mechanism.",
         "source_ids": [
           4
         ],
         "strength": "moderate"
       },
       {
-        "point": "Deepfakes can convince people of scandals that never occurred, with nearly 50% of a representative sample of 5,750 convinced. They are not more persuasive than text or audio. This shows video can deceive, which is a precondition for distrust, but it is not evidence of trust erosion.",
-        "source_ids": [
-          2
-        ],
-        "strength": "weak"
-      },
-      {
-        "point": "Public concern is very high: 90.4% of UK respondents and 85% of YouGov's US respondents are concerned about deepfakes. Over 91.8% of UK respondents worry that deepfakes increase distrust in information. This shows deepfakes are embedded in public consciousness, but it measures worry, not actual trust.",
+        "point": "Public awareness and worry about deepfakes are very high. In a UK survey, 90.4% were concerned and at least 91.8% feared increased distrust in information. In a US poll, 85% were concerned. This provides the conditions in which doubt about video could grow, though concern is not the same as lost trust.",
         "source_ids": [
           3,
           6
@@ -1045,17 +1038,24 @@
         "strength": "weak"
       },
       {
-        "point": "Feedback and warning interventions made participants more sceptical of subsequent videos. Legal scholars warn that real footage may be dismissed as possibly fake. This supports the concern but is mostly theoretical or based on small studies.",
+        "point": "A feedback experiment found that participants became more skeptical that later videos were authentic. This is consistent with the backfire/distrust pattern. The legal concern is that real footage will be dismissed as possibly fake.",
         "source_ids": [
-          5,
-          6
+          5
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "The liar's dividend is a plausible theoretical mechanism, and heightened awareness could give public figures a reason to falsely claim real content is fake. This is largely theory and anecdote.",
+        "source_ids": [
+          6,
+          7
         ],
         "strength": "weak"
       }
     ],
     "opposing": [
       {
-        "point": "In five pre-registered experiments with over 15,000 US adults, false claims of misinformation paid a liar's dividend primarily or exclusively for text scandals, not for video. This suggests video retains more evidentiary credibility than text.",
+        "point": "In five pre-registered experiments with over 15,000 US adults, false claims of misinformation paid a liar's dividend primarily, if not exclusively, against text scandals. Video scandals showed little or no such effect. This suggests video still carries more evidentiary weight than text.",
         "source_ids": [
           0,
           7
@@ -1063,68 +1063,67 @@
         "strength": "strong"
       },
       {
-        "point": "A nationally representative UK survey found that most people remained trustful of audiovisual content online. Exposure to harmful deepfakes was relatively low (about 15%, and 5.7% for high-profile political deepfakes). This cuts against a significant loss of trust.",
+        "point": "Most UK respondents remained trustful of online audiovisual content, despite high awareness and concern. Exposure to harmful deepfakes was relatively low, with 5.7% recalling high-profile political deepfakes. This cuts against a significant, broad loss of trust.",
         "source_ids": [
           3
         ],
         "strength": "moderate"
       },
       {
-        "point": "Deepfakes were no more persuasive than text headlines or audio, and they did not play the major role in the 2020 election that some feared. Prior research is cited as finding minimal direct effects. This suggests video is not uniquely undermined.",
+        "point": "Deepfakes convinced people of false scandals at similar rates to textual headlines or audio, nearly 50% in each case. So video's special power to deceive, which would drive a trust crisis, appears limited. Deepfakes are a threat comparable to earlier misinformation formats rather than a distinct one.",
         "source_ids": [
-          2,
-          1
+          2
         ],
         "strength": "moderate"
       },
       {
-        "point": "The Brennan Center essay frames the liar's dividend as a risk that could be reduced through norms, provenance technology and public literacy. It says the outcome 'need not upend democracy's epistemic foundations'.",
+        "point": "The experiments showing distrust of real videos are about information interventions. The authors note that prior research found minimal direct effects of deepfakes. So the erosion shown depends on how deepfakes are discussed, not on deepfakes themselves.",
         "source_ids": [
-          6
+          1
         ],
-        "strength": "weak"
+        "strength": "moderate"
       }
     ],
     "source_reliability": [
       {
         "source_id": 0,
-        "note": "Highest-quality source: peer-reviewed in APSR, pre-registered, large samples. It tests politician rebuttals in US vignettes, not general trust in video, and its snippet is truncated."
+        "note": "Peer-reviewed APSR paper with pre-registered experiments and a large sample. It is the strongest source here. It tests politician rebuttals rather than general trust, and it is US-only."
       },
       {
         "source_id": 1,
-        "note": "Peer-reviewed experiments, but only the abstract is visible. They show that awareness induces distrust, not that deepfakes have eroded trust."
+        "note": "Peer-reviewed, but only the abstract was available. Two online experiments. It is relevant to trust in video, though it tests the effect of warnings rather than of deepfakes."
       },
       {
         "source_id": 2,
-        "note": "Journalism about a non-peer-reviewed preprint. The sample is large and representative, but it measures belief in false content, not trust in video."
+        "note": "Secondary news report on a non-peer-reviewed preprint. The study is large and nationally representative. It measures belief in false content, not trust in video generally."
       },
       {
         "source_id": 3,
-        "note": "Large representative UK survey, but a preprint and self-reported. It is directly relevant because it measures trust in audiovisual content."
+        "note": "Nationally representative UK survey (N=1,403), but a preprint relying on self-report. Its finding of continued trust is useful counter-evidence."
       },
       {
         "source_id": 4,
-        "note": "Peer-reviewed qualitative study. Twitter data is not representative and cannot quantify the magnitude of trust loss."
+        "note": "Peer-reviewed qualitative analysis of non-representative Twitter data from one conflict. It shows the mechanisms but cannot gauge their scale."
       },
       {
         "source_id": 5,
-        "note": "Project-promotional blog post with sparse methods and small studies. It is useful mainly for framing and legal context."
+        "note": "Project-promotional blog with sparse methods and small samples. Treat it as suggestive only."
       },
       {
         "source_id": 6,
-        "note": "Policy essay from an advocacy think tank. It is largely theoretical and anecdotal about the actual erosion of trust."
+        "note": "Think-tank policy essay. Mostly theory and anecdote, plus a poll on concern. It is not evidence of actual trust erosion."
       },
       {
         "source_id": 7,
-        "note": "Authors' summary of the research in [0], so it is not independent corroboration. It makes thinly sourced assertions about real-world deepfake use."
+        "note": "Authors' own summary of the same research as [0], so it is not independent. It is useful for context but adds no new evidence weight."
       }
     ],
     "disagreements": [
       {
-        "issue": "Whether deepfakes erode trust in video specifically, or just in information generally",
+        "issue": "Whether deepfake awareness has actually reduced trust in real video",
         "positions": [
           {
-            "position": "Awareness of deepfakes leads people to dismiss real videos as fake, so trust in video is eroded.",
+            "position": "Awareness makes people dismiss real videos as fake, and real-world discourse shows real media being labelled deepfakes.",
             "source_ids": [
               1,
               4,
@@ -1132,81 +1131,79 @@
             ]
           },
           {
-            "position": "The liar's dividend is weak for video and strongest for text. Deepfakes are no worse than other formats, and people still broadly trust audiovisual content.",
+            "position": "Video remains resistant to liar's-dividend claims, and most people still trust audiovisual content.",
             "source_ids": [
               0,
-              2,
               3,
               7
             ]
           }
         ],
-        "kind": "empirical",
-        "why": "The sources measure different things. Some measure induced scepticism in a lab or online setting, while others measure political support after a rebuttal or general trust in a survey. Experimental vignettes may not match real-world trust."
+        "kind": "methodological",
+        "why": "The studies measure different things in different settings. Some are lab or vignette experiments that prime deepfake awareness. Others are population surveys of general trust, and one is a sample of Twitter posts. Each captures a different slice of 'trust in video evidence'."
       },
       {
-        "issue": "What counts as 'undermined public trust'",
+        "issue": "What counts as 'undermined trust' and 'significantly'",
         "positions": [
           {
-            "position": "High concern and fear about deepfakes, including concern about distrust, counts as a sign of undermined trust.",
+            "position": "High concern and fear of deepfakes, with distrust of information, already count as undermined trust.",
             "source_ids": [
               3,
               6
             ]
           },
           {
-            "position": "Trust should be measured through behaviour or judgments of real videos, and there concern does not equal distrust.",
+            "position": "Undermining requires measurable behavioural or evaluative shifts, such as discounting real videos or lower trust levels. These were mostly small or absent for video.",
             "source_ids": [
               0,
-              1,
               3
             ]
           }
         ],
         "kind": "definitional",
-        "why": "Concern about deepfakes, scepticism toward specific videos, and a general loss of trust in video are different constructs, and the sources treat them differently."
+        "why": "Concern about deepfakes, skepticism toward specific videos, and a general loss of confidence in video evidence are different constructs. The claim's wording does not say which one it means."
       },
       {
-        "issue": "Whether the harm comes from deepfakes themselves or from discourse about them",
+        "issue": "How much deepfakes themselves matter compared with the discourse about them",
         "positions": [
           {
-            "position": "The damage comes mainly from warnings and awareness, which can be weaponized.",
+            "position": "Deepfakes are no more persuasive than other formats, and effects stem from awareness rather than the technology.",
             "source_ids": [
               1,
-              4,
-              6
+              2
             ]
           },
           {
-            "position": "Deepfakes' direct persuasive effects are real but no larger than those of older methods.",
+            "position": "Deepfake technology is improving and spreading, so the problem is growing.",
             "source_ids": [
-              2
+              3,
+              6
             ]
           }
         ],
         "kind": "empirical",
-        "why": "If awareness is the driver, the claim that 'deepfakes' undermined trust is partly about the coverage of deepfakes. The sources do not separate technology from discourse."
+        "why": "Studies reflect different technology levels and periods, and none tracks trust over time as the technology improved."
       }
     ],
     "unresolved_questions": [
-      "Has trust in video evidence declined over time? No source offers longitudinal data.",
-      "Do real-world cases of politicians or defendants claiming 'deepfake' succeed outside survey experiments?",
-      "Is the weaker liar's dividend for video durable as deepfake realism improves and public awareness grows?",
-      "How does trust vary across countries, ages and levels of media literacy?",
-      "Do courts, jurors and journalists, as opposed to the general public, discount authentic video?"
+      "Has general trust in video evidence declined over time? None of the sources gives longitudinal data.",
+      "Does the weak liar's dividend for video persist as deepfakes become more realistic and common?",
+      "Do the experimental effects of deepfake warnings hold outside lab settings and outside the US and UK?",
+      "How common are false 'it's a deepfake' defences in courts, newsrooms and politics, and how often do they work?",
+      "How much does the distrust seen in Twitter discourse reflect the wider population?"
     ],
     "what_would_change_the_picture": [
-      "Longitudinal or repeated cross-sectional surveys showing falling trust in video evidence tied to deepfake awareness.",
-      "Field evidence of 'it's a deepfake' defences succeeding in elections, courts or journalism.",
-      "Replication of the warning-induced scepticism effect with representative samples and real-world exposure.",
-      "Experiments showing that the video liar's dividend grows as deepfake quality rises."
+      "Longitudinal or repeated cross-sectional trust measures showing a clear decline in trust in video since deepfakes became prominent.",
+      "Real-world audits showing that false deepfake claims succeed in politics, courts or journalism.",
+      "Replications of the liar's dividend experiments using more realistic or more frequent deepfake exposure, in which video claims succeed.",
+      "Cross-national evidence that the trust-eroding effect of deepfake warnings persists beyond a single survey session."
     ],
     "limits_of_this_evidence_set": [
-      "Most evidence is from US or UK samples and online survey experiments, with one Twitter study of a single conflict.",
-      "Several sources are summaries, blog posts or policy essays; [7] repeats the research in [0] rather than being independent.",
-      "Only abstracts or truncated excerpts are available for several sources, including [0], [1], [2], [5], [6] and [7].",
-      "No source tracks trust in video over time, so 'undermined' cannot be tested against a baseline.",
-      "The sources do not clearly separate the effect of actual deepfakes from the effect of discourse about them."
+      "No source directly measures population-level trust in video evidence over time.",
+      "The evidence is almost entirely from the US and UK, and mostly from online survey experiments or vignettes.",
+      "Sources [0] and [7] come from the same research program, so they should not be counted as independent confirmation.",
+      "Several sources are truncated or abstract-only, and some are non-peer-reviewed preprints, blogs or policy essays.",
+      "The set contains no independent source that clearly shows large trust erosion. The supportive evidence is indirect and comes from priming, warnings or online discourse."
     ]
   },
   "baseline_relevance": {
@@ -1525,6 +1522,29 @@
         "The sources span 2019 to 2026 and technology has changed. Older findings may not reflect the current situation.",
         "The sources mostly describe the liar's dividend and expert concern. None quantifies 'significantly'."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 5,
+        "strong": 0,
+        "types": {
+          "blog_or_opinion": 3,
+          "news": 1,
+          "other": 1
+        }
+      },
+      "opposes": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      },
+      "mixed": {
+        "n": 1,
+        "strong": 0,
+        "types": {
+          "news": 1
+        }
+      }
     }
   },
   "baseline_unaided": {
@@ -1669,5 +1689,243 @@
       ]
     }
   },
-  "seconds": 156.8
+  "seconds": 156.8,
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The evidence only partly supports the claim. Several sources show that awareness of deepfakes can make people distrust real video (the 'liar's dividend' mechanism). However, none of the sources measures a population-wide decline in trust in video over time. The strongest study [0] finds the liar's dividend works mainly for text scandals and mostly not for video. A UK survey [3] finds most people still trust online audiovisual content. The picture is of real but conditional and mostly experimental or anecdotal erosion, not a demonstrated significant undermining of trust.",
+        "confidence": "low",
+        "leaning": "partly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Experiments show that informing people about deepfakes made them more likely to judge real political videos as fake, without improving their ability to detect manipulated ones. This is a direct mechanism for eroded trust in video, though it comes from the awareness of deepfakes rather than from deepfakes themselves.",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Analysis of 4,869 tweets about the Russo-Ukrainian war found that much of the misinformation came from labelling real media as deepfakes. It also found conspiratorial scepticism, such as claims that leaders had been replaced by deepfakes. This is real-world evidence of distrust of authentic video, but it is qualitative and from a non-representative sample.",
+          "source_ids": [
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Deepfakes can convince people of scandals that never occurred, with nearly 50% of a representative sample of 5,750 convinced. They are not more persuasive than text or audio. This shows video can deceive, which is a precondition for distrust, but it is not evidence of trust erosion.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Public concern is very high: 90.4% of UK respondents and 85% of YouGov's US respondents are concerned about deepfakes. Over 91.8% of UK respondents worry that deepfakes increase distrust in information. This shows deepfakes are embedded in public consciousness, but it measures worry, not actual trust.",
+          "source_ids": [
+            3,
+            6
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Feedback and warning interventions made participants more sceptical of subsequent videos. Legal scholars warn that real footage may be dismissed as possibly fake. This supports the concern but is mostly theoretical or based on small studies.",
+          "source_ids": [
+            5,
+            6
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "In five pre-registered experiments with over 15,000 US adults, false claims of misinformation paid a liar's dividend primarily or exclusively for text scandals, not for video. This suggests video retains more evidentiary credibility than text.",
+          "source_ids": [
+            0,
+            7
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "A nationally representative UK survey found that most people remained trustful of audiovisual content online. Exposure to harmful deepfakes was relatively low (about 15%, and 5.7% for high-profile political deepfakes). This cuts against a significant loss of trust.",
+          "source_ids": [
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Deepfakes were no more persuasive than text headlines or audio, and they did not play the major role in the 2020 election that some feared. Prior research is cited as finding minimal direct effects. This suggests video is not uniquely undermined.",
+          "source_ids": [
+            2,
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The Brennan Center essay frames the liar's dividend as a risk that could be reduced through norms, provenance technology and public literacy. It says the outcome 'need not upend democracy's epistemic foundations'.",
+          "source_ids": [
+            6
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Highest-quality source: peer-reviewed in APSR, pre-registered, large samples. It tests politician rebuttals in US vignettes, not general trust in video, and its snippet is truncated."
+        },
+        {
+          "source_id": 1,
+          "note": "Peer-reviewed experiments, but only the abstract is visible. They show that awareness induces distrust, not that deepfakes have eroded trust."
+        },
+        {
+          "source_id": 2,
+          "note": "Journalism about a non-peer-reviewed preprint. The sample is large and representative, but it measures belief in false content, not trust in video."
+        },
+        {
+          "source_id": 3,
+          "note": "Large representative UK survey, but a preprint and self-reported. It is directly relevant because it measures trust in audiovisual content."
+        },
+        {
+          "source_id": 4,
+          "note": "Peer-reviewed qualitative study. Twitter data is not representative and cannot quantify the magnitude of trust loss."
+        },
+        {
+          "source_id": 5,
+          "note": "Project-promotional blog post with sparse methods and small studies. It is useful mainly for framing and legal context."
+        },
+        {
+          "source_id": 6,
+          "note": "Policy essay from an advocacy think tank. It is largely theoretical and anecdotal about the actual erosion of trust."
+        },
+        {
+          "source_id": 7,
+          "note": "Authors' summary of the research in [0], so it is not independent corroboration. It makes thinly sourced assertions about real-world deepfake use."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Whether deepfakes erode trust in video specifically, or just in information generally",
+          "positions": [
+            {
+              "position": "Awareness of deepfakes leads people to dismiss real videos as fake, so trust in video is eroded.",
+              "source_ids": [
+                1,
+                4,
+                5
+              ]
+            },
+            {
+              "position": "The liar's dividend is weak for video and strongest for text. Deepfakes are no worse than other formats, and people still broadly trust audiovisual content.",
+              "source_ids": [
+                0,
+                2,
+                3,
+                7
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "The sources measure different things. Some measure induced scepticism in a lab or online setting, while others measure political support after a rebuttal or general trust in a survey. Experimental vignettes may not match real-world trust."
+        },
+        {
+          "issue": "What counts as 'undermined public trust'",
+          "positions": [
+            {
+              "position": "High concern and fear about deepfakes, including concern about distrust, counts as a sign of undermined trust.",
+              "source_ids": [
+                3,
+                6
+              ]
+            },
+            {
+              "position": "Trust should be measured through behaviour or judgments of real videos, and there concern does not equal distrust.",
+              "source_ids": [
+                0,
+                1,
+                3
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "Concern about deepfakes, scepticism toward specific videos, and a general loss of trust in video are different constructs, and the sources treat them differently."
+        },
+        {
+          "issue": "Whether the harm comes from deepfakes themselves or from discourse about them",
+          "positions": [
+            {
+              "position": "The damage comes mainly from warnings and awareness, which can be weaponized.",
+              "source_ids": [
+                1,
+                4,
+                6
+              ]
+            },
+            {
+              "position": "Deepfakes' direct persuasive effects are real but no larger than those of older methods.",
+              "source_ids": [
+                2
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "If awareness is the driver, the claim that 'deepfakes' undermined trust is partly about the coverage of deepfakes. The sources do not separate technology from discourse."
+        }
+      ],
+      "unresolved_questions": [
+        "Has trust in video evidence declined over time? No source offers longitudinal data.",
+        "Do real-world cases of politicians or defendants claiming 'deepfake' succeed outside survey experiments?",
+        "Is the weaker liar's dividend for video durable as deepfake realism improves and public awareness grows?",
+        "How does trust vary across countries, ages and levels of media literacy?",
+        "Do courts, jurors and journalists, as opposed to the general public, discount authentic video?"
+      ],
+      "what_would_change_the_picture": [
+        "Longitudinal or repeated cross-sectional surveys showing falling trust in video evidence tied to deepfake awareness.",
+        "Field evidence of 'it's a deepfake' defences succeeding in elections, courts or journalism.",
+        "Replication of the warning-induced scepticism effect with representative samples and real-world exposure.",
+        "Experiments showing that the video liar's dividend grows as deepfake quality rises."
+      ],
+      "limits_of_this_evidence_set": [
+        "Most evidence is from US or UK samples and online survey experiments, with one Twitter study of a single conflict.",
+        "Several sources are summaries, blog posts or policy essays; [7] repeats the research in [0] rather than being independent.",
+        "Only abstracts or truncated excerpts are available for several sources, including [0], [1], [2], [5], [6] and [7].",
+        "No source tracks trust in video over time, so 'undermined' cannot be tested against a baseline.",
+        "The sources do not clearly separate the effect of actual deepfakes from the effect of discourse about them."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 10,
+    "counts": {
+      "supports": 1,
+      "opposes": 0,
+      "mixed": 9
+    },
+    "consensus": null
+  },
+  "profile": {
+    "supports": {
+      "n": 2,
+      "strong": 1,
+      "types": {
+        "peer_reviewed": 1,
+        "advocacy": 1
+      }
+    },
+    "opposes": {
+      "n": 1,
+      "strong": 0,
+      "types": {
+        "news": 1
+      }
+    },
+    "mixed": {
+      "n": 5,
+      "strong": 3,
+      "types": {
+        "peer_reviewed": 3,
+        "blog_or_opinion": 1,
+        "reference": 1
+      }
+    }
+  }
 }

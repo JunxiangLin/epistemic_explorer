@@ -7,6 +7,7 @@ import time
 from pathlib import Path
 
 from .assess import assess_all
+from .evidence import side_profile, strong_evidence
 from .retrieve import attach_text, gather_candidates, plan_queries
 from .selection import excluded_summary, relevance_only, select_diverse
 from .synthesize import synthesize, synthesize_unaided
@@ -46,7 +47,8 @@ def explore(claim, k=8, with_baselines=False, progress=print):
     excluded = excluded_summary(docs, chosen)
 
     progress("Writing the exploration")
-    report = synthesize(claim, chosen, excluded)
+    strong = strong_evidence(docs)
+    report = synthesize(claim, chosen, excluded, strong=strong)
 
     result = {
         "claim": claim,
@@ -54,6 +56,8 @@ def explore(claim, k=8, with_baselines=False, progress=print):
         "candidates": [_public(d) for d in docs],
         "selected": [_public(d) for d in chosen],
         "excluded": excluded,
+        "strong_evidence": strong,
+        "profile": side_profile(chosen),
         "report": report,
     }
 
@@ -62,6 +66,7 @@ def explore(claim, k=8, with_baselines=False, progress=print):
         top = relevance_only([d for d in docs if d["found_by"] == claim], k=k)
         result["baseline_relevance"] = {
             "selected": [_public(d) for d in top],
+            "profile": side_profile(top),
             "report": synthesize(claim, top),
         }
         progress("Running no-retrieval baseline")

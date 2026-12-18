@@ -29,6 +29,7 @@ One new claim takes about 2-4 minutes. Each run is saved as JSON in `runs/`, and
 .venv\Scripts\python -m eval.run_eval     # 14 claims x 3 systems, saved to runs/
 .venv\Scripts\python -m eval.summarize    # metrics, blind judge, citation check -> eval/results/
 .venv\Scripts\python -m eval.reselect     # redo selection on saved runs after changing selection.py
+.venv\Scripts\python -m eval.resynthesize # rewrite the explorer's reports on saved runs (same sources)
 ```
 
 `eval/claims.json` holds the claims. `eval/METHODOLOGY.md` explains each measure and the paper it comes from.
@@ -58,11 +59,11 @@ Then:
 ## Layout
 
 ```
-explorer/   llm.py (CLI wrapper), retrieve.py, assess.py, selection.py,
+explorer/   llm.py (CLI wrapper), retrieve.py, assess.py, selection.py, evidence.py,
             synthesize.py, report.py, pipeline.py
 app.py      Flask UI       templates/index.html
 cli.py      command line
-eval/       claims.json, run_eval.py, judge.py, verify.py, reselect.py,
+eval/       claims.json, run_eval.py, judge.py, verify.py, reselect.py, resynthesize.py,
             spot_check.py, summarize.py, METHODOLOGY.md, results/
 offline/    build_corpus.py, bm25.py, select.py, run.py, results/  (FEVER)
 runs/       saved runs, one JSON per claim

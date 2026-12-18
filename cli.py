@@ -21,7 +21,7 @@ def main():
 
     result = explore(args.claim, k=args.k, with_baselines=args.baselines,
                      progress=lambda m: print(f"> {m}", flush=True))
-    md = to_markdown(args.claim, result["report"], result["selected"])
+    md = to_markdown(args.claim, result["report"], result["selected"], result["strong_evidence"])
     if args.out:
         Path(args.out).write_text(md, encoding="utf-8")
         print(f"wrote {args.out}")

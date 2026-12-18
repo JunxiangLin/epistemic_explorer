@@ -1099,20 +1099,20 @@
   },
   "report": {
     "overall": {
-      "summary": "The evidence is contested. Higher-quality sources split: a skeptical narrative review [0] and Neumark's view as quoted in [7] say US evidence mostly shows job losses, especially for the least-skilled. A large event study [1][4] finds little change in total low-wage jobs for moderate increases, with some losses in tradable sectors. A meta-regression [3] finds little or no effect once publication bias is corrected. The claim is best read as 'sometimes, for some groups and at some levels', not as a general rule. The set cannot show how large effects are at high minimum wages. The CBO figure in [6] (0.8% job loss at $15, a point estimate) is a modelled projection, not a new finding.",
+      "summary": "The evidence is genuinely contested. The claim is partly supported: some evidence, especially for the least-skilled workers and for large increases, points to job losses. The strongest designs here (a bunching study of 138 state increases and a publication-bias meta-regression) find little or no aggregate disemployment for moderate increases. The claim is better stated as 'it can reduce employment in some cases, with effects that are often small and depend on the size of the increase, the group and the sector'. Only the abstracts of several sources were available, and a literature review from the skeptical side faces rebuttals from the other camp.",
       "confidence": "low",
       "leaning": "contested"
     },
     "supporting": [
       {
-        "point": "A literature review by a labor economist concludes that, especially for the US, evidence suggests minimum wages reduce jobs for low-skill workers. The strongest effects appear in studies focused on the least-skilled. The author concedes findings are not unanimous.",
+        "point": "A labor economist's review of accumulated US evidence concludes that higher minimum wages lead to fewer jobs. The effect is strongest in studies of the least-skilled workers, and low-skill jobs are the most likely to decline. The review itself admits that findings are 'not unanimous' and that some studies find no job loss.",
         "source_ids": [
           0
         ],
         "strength": "moderate"
       },
       {
-        "point": "Standard competitive-labor-market theory predicts that a binding wage floor reduces employment, and the historical economist consensus followed from this. Neumark is quoted saying most evidence shows disemployment effects, and that calling the evidence 'all over the map' is misleading.",
+        "point": "Standard competitive-market theory predicts that a binding wage floor reduces the quantity of labor demanded. This was the basis of a long-standing economist consensus, which was reported as 90% agreement in 1979.",
         "source_ids": [
           7,
           5,
@@ -1121,21 +1121,28 @@
         "strength": "moderate"
       },
       {
-        "point": "The Cornell curated list includes 19 studies finding negative effects, alongside 23 minimal-effect and 8 mixed. So a sizeable body of negative findings exists.",
+        "point": "Neumark and Wascher's survey of 102 studies is reported to show that 'most of the evidence says there are disemployment effects', although the estimates range from significantly negative to slightly positive. This is secondhand, since it comes from a Fed magazine summary.",
+        "source_ids": [
+          7
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The Cornell curated list puts 19 studies in the 'negative impact' category, so a substantial minority of the literature finds job loss. The list is curated, not systematic, and the negative group is not visible in the excerpt.",
         "source_ids": [
           2
         ],
         "strength": "weak"
       },
       {
-        "point": "CBO's central estimate, reported in an opinion piece, is that a $15 federal minimum wage would cost about 1.3 million jobs (0.8%) while raising pay for 17 million. The piece itself calls this speculative, and it adds no new evidence. It still shows that a mainstream scorekeeper expects some job loss at high levels.",
+        "point": "The CBO projected that a $15 federal minimum wage would cut employment by about 1.3 million jobs (0.8%) while raising pay for about 17 million workers. The source for this is an opinion piece, and it concedes the CBO estimates are speculative. It also supplies the value judgment that the trade-off is bad policy, which is not evidence.",
         "source_ids": [
           6
         ],
         "strength": "weak"
       },
       {
-        "point": "The bunching study found some reduced employment in tradable sectors. This partly qualifies its null result.",
+        "point": "The bunching study found some reduced employment in tradable sectors, which partly qualifies its overall null result.",
         "source_ids": [
           1,
           4
@@ -1145,7 +1152,7 @@
     ],
     "opposing": [
       {
-        "point": "A bunching-estimator study of 138 state increases (1979-2016) finds the overall number of low-wage jobs essentially unchanged over five years. It finds no disemployment even at higher minimum wage levels, and the lack of job loss is not explained by substituting between worker groups. It is a large, recent design, but still a working paper.",
+        "point": "A bunching-estimator study of 138 state minimum wage increases (1979-2016) finds that the overall number of low-wage jobs was essentially unchanged over five years. It also finds no evidence of disemployment at higher minimum wage levels. This is a large-sample design that directly compares missing jobs below the new minimum with excess jobs at or above it. The method is novel and contested, and the results are for moderate increases.",
         "source_ids": [
           1,
           4
@@ -1153,21 +1160,29 @@
         "strength": "strong"
       },
       {
-        "point": "A meta-regression of 64 US studies finds publication selection bias roughly as large as the average reported negative effect. Once it is corrected, little or no negative association remains. This directly challenges the claim that the literature as a whole shows job loss.",
+        "point": "A meta-regression of 64 US studies finds publication selection bias, estimated to be slightly larger than the average reported effect. Once it is corrected, little or no evidence of a negative association between minimum wages and employment remains. Only the abstract was available, the sample is of 2009-era studies, and Neumark and Wascher have contested the conclusions.",
         "source_ids": [
           3
         ],
         "strength": "moderate"
       },
       {
-        "point": "Several studies in the Cornell list, using county-level trend controls, find little or no disemployment in restaurants and retail. One argues that employment trends were already lower in states that later raised their minimum wages, so the negative estimates are biased.",
+        "point": "Several county-level restaurant and retail studies find little or no disemployment once geographically specific trends are controlled for. They suggest that the negative estimates in other studies reflect pre-existing downward trends in places that raise minimum wages. Their weight is limited because they come from a curated list and cover narrow sectors.",
         "source_ids": [
           2
         ],
         "strength": "moderate"
       },
       {
-        "point": "The research record 'goes both ways', with little consensus after about 60 years. Economist agreement on job loss fell from 90% to 73.5% by 2000. Two Seattle studies reached opposite conclusions.",
+        "point": "The bunching authors argue that conventional studies can give misleading results because of spurious employment changes higher up the wage distribution. This is a methodological challenge to the studies that find job losses.",
+        "source_ids": [
+          1,
+          4
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The research literature has produced little consensus, and the share of economists agreeing with the disemployment view fell from 90% to 73.5% between 1979 and 2000. Studies of the same laws, such as the Seattle ones, have produced opposite findings.",
         "source_ids": [
           5,
           7
@@ -1178,142 +1193,124 @@
     "source_reliability": [
       {
         "source_id": 0,
-        "note": "Peer-reviewed policy review, but single-author and narrative, not a formal meta-analysis. Author is on the skeptical side, and the review emphasizes disemployment findings. The snippet is truncated."
+        "note": "The IZA World of Labor review has decent quality, but it is a single-author narrative review, not a meta-analysis. The author is from the skeptical side and the text emphasizes the disemployment literature. The snippet is truncated."
       },
       {
         "source_id": 1,
-        "note": "NBER working paper with a novel but contested method and a large sample. Abstract only. Its critique of conventional methods is disputed."
+        "note": "This is a high-quality NBER working paper with a large sample and a new identification strategy. Only the abstract was seen, and the method is contested."
       },
       {
         "source_id": 2,
-        "note": "A curated list from a hosting center, with no quality weighting. Only the minimal-effect group is visible here. Counts (23/8/19) are not a vote that settles the question."
+        "note": "This is a curated list, not a systematic review. Quality is not weighed, and only the minimal-effect group is visible. It is useful as a map of the literature but not as a weighted estimate."
       },
       {
         "source_id": 3,
-        "note": "Meta-regression, abstract only. Its sample is 2009-era US studies, and its conclusions have been contested by Neumark and Wascher. Dated."
+        "note": "A peer-reviewed meta-regression that directly addresses publication bias. It is dated and has been contested. Only the abstract was available."
       },
       {
         "source_id": 4,
-        "note": "Earlier 2018 version of the same study as [1]. It is not independent evidence, so it should not be counted twice. It adds a Washington state administrative-data case study."
+        "note": "This is an earlier version of the study in [1], so it is not independent evidence. It adds the Washington state case study."
       },
       {
         "source_id": 5,
-        "note": "Magazine explainer, about 2018, so secondary and dated. Useful for describing the dispute. Its guide is described as skeptical of hikes."
+        "note": "A school magazine explainer (about 2018) that is useful for describing the state of the debate but is not primary evidence. It is truncated."
       },
       {
         "source_id": 6,
-        "note": "Opinion piece from a conservative outlet. Valuable only for relaying CBO numbers. Its policy conclusion is a value judgment."
+        "note": "An opinion piece from a conservative outlet. Its usefulness lies in reporting the CBO estimate, and the policy conclusion is a value judgment. The CBO figures are model-based projections, not observed outcomes."
       },
       {
         "source_id": 7,
-        "note": "Regional Fed magazine, 2014. Balanced, but dated and secondary, and the snippet is truncated before Belman and Wolfson's finding."
+        "note": "A Richmond Fed magazine overview from 2014 that is balanced but dated and truncated. Much of its content on the literature is secondhand."
       }
     ],
     "disagreements": [
       {
-        "issue": "Do conventional panel studies or bunching/trend-controlled designs give the right answer?",
-        "kind": "methodological",
-        "why": "Both sides use the same US minimum wage changes but differ on how to control for regional trends and where to measure employment. Estimates flip depending on that choice.",
+        "issue": "Do moderate minimum wage increases reduce overall employment?",
+        "kind": "empirical",
         "positions": [
           {
-            "position": "Conventional estimates, especially for teens and the least-skilled, show job loss. Newer designs may mask it.",
+            "position": "Yes, especially for the least-skilled workers, and most of the evidence indicates disemployment.",
             "source_ids": [
               0,
               7
             ]
           },
           {
-            "position": "Conventional studies can be misled by spurious trends and by employment changes higher in the wage distribution. Better controls reduce or eliminate the negative estimates.",
+            "position": "No. Low-wage job counts are essentially unchanged, and the negative estimates reflect bias or spurious trends.",
             "source_ids": [
               1,
               4,
+              3,
               2
             ]
           }
-        ]
+        ],
+        "why": "The studies reach different results from different samples, groups and time periods. The gap is also tied to how each side handles the methods."
       },
       {
-        "issue": "Does publication bias explain the negative findings?",
+        "issue": "Which research designs give credible estimates?",
         "kind": "methodological",
-        "why": "Meta-analytic bias corrections depend on modelling assumptions, and rival reviewers disagree on whether they are valid.",
         "positions": [
           {
-            "position": "Correcting for selection bias leaves little or no negative effect.",
+            "position": "Conventional panel studies that focus on the least-skilled groups find the clearest job losses.",
             "source_ids": [
-              3
-            ]
-          },
-          {
-            "position": "Most evidence still shows disemployment, and this meta-analysis is contested.",
-            "source_ids": [
-              7,
               0
             ]
-          }
-        ]
-      },
-      {
-        "issue": "Does the size of the increase matter?",
-        "kind": "empirical",
-        "why": "Most historical variation is in moderate increases, so evidence on very large increases is thin and partly projected.",
-        "positions": [
-          {
-            "position": "No disemployment even at higher levels in the covered sample, which is mostly moderate increases.",
-            "source_ids": [
-              1,
-              4
-            ]
           },
           {
-            "position": "Large increases such as $15 are expected to cost some jobs. CBO's figure is a model-based projection.",
+            "position": "The conventional designs are contaminated by spurious trends and publication selection. Bunching or local-trend controls give results close to zero.",
             "source_ids": [
-              6,
-              5
+              1,
+              2,
+              3,
+              4
             ]
           }
-        ]
+        ],
+        "why": "Each side questions the other's controls and identification. The dispute concerns what counts as a valid control group and how to correct for selective publication."
       },
       {
-        "issue": "Does 'reduces employment' mean any measurable loss, or a large loss that outweighs the gains?",
-        "kind": "definitional",
-        "why": "The claim is ambiguous. Sources judge it by different thresholds, and some also bring in policy values about trade-offs.",
+        "issue": "Does a small or concentrated job loss mean the claim is true?",
+        "kind": "values",
         "positions": [
           {
-            "position": "Even small job losses support the claim and create a policy trade-off.",
+            "position": "Even a modest loss, such as the CBO's 0.8% for a $15 wage, is a real cost that outweighs the gains.",
             "source_ids": [
-              0,
               6
             ]
           },
           {
-            "position": "Near-zero overall effects mean the claim is not supported in practice.",
+            "position": "The size and incidence of the effect matter, and some results show little or none, so a blanket claim is overstated.",
             "source_ids": [
               1,
-              3
+              5
             ]
           }
-        ]
+        ],
+        "why": "The claim is stated without a magnitude, so whether a small decline counts as 'reducing employment' depends on definitions and on how one weighs gains for those who keep their jobs against losses for those who do not."
       }
     ],
     "unresolved_questions": [
-      "How do employment effects vary with the size of the increase relative to the local median wage?",
-      "Are effects on hours, hiring, or tradable sectors present even when headcount is unchanged?",
-      "Do effects differ between the least-skilled or teen workers and the wider low-wage workforce?",
-      "Do the results hold up outside the US and for the very large increases now being tried?",
-      "What did the full Neumark and Wascher, Belman and Wolfson, and Cornell negative-effect studies show? Their details are truncated here."
+      "Do very large increases, such as $15, cause larger job losses than the moderate historical increases that the bunching study covers?",
+      "How big are the effects on hours worked, not just jobs, and how do they differ by sector?",
+      "How do the tradable-sector losses in the bunching study compare with the null in the aggregate?",
+      "Are the adjustments to minimum wages (higher prices, lower turnover, monopsony effects) enough to offset disemployment?",
+      "How did Neumark and Wascher respond to the meta-regression's conclusions?"
     ],
     "what_would_change_the_picture": [
-      "Replication of the bunching results with independent data and methods, or a credible rebuttal showing they miss job loss.",
-      "A formal, updated meta-analysis of post-2010 studies that accounts for publication bias and study design.",
-      "Clear evidence of job or hours losses at high minimum wages relative to local wages, in several settings.",
-      "Full-text review of the truncated sources, mainly the negative-effect group in [2] and the meta-analysis in [7]."
+      "Replication of the bunching results by independent researchers using other data and methods, or a credible rebuttal of them.",
+      "Full-text checks of the meta-regression and the reviews to see how they treat quality and selection.",
+      "Well-identified studies of large increases that show clear job or hours losses, or clear absence of them.",
+      "A systematic review that weights studies by quality in place of curated lists or narrative reviews."
     ],
     "limits_of_this_evidence_set": [
-      "Eight sources, and [1] and [4] are versions of one study, so independent evidence is thinner than it looks.",
-      "Several sources are abstracts or truncated snippets, so methods and effect sizes can't be checked.",
-      "Sources [3] and [7] are older. [5] and [7] are secondary summaries.",
-      "Six further documents were excluded for low evidence quality (1 supporting, 4 neutral, 1 opposing). Excluding them probably doesn't change the picture much, but this set is not the full literature.",
-      "Most evidence is about the US, and the strongest negative-effect evidence is not directly presented, only summarized by [0] and [7]."
+      "Only eight sources were provided. Several are truncated and show only abstracts or excerpts, so methods and results could not be checked.",
+      "[1] and [4] are two versions of the same study and are not independent. The three 'opposing' sources therefore amount to two independent studies, and they are all abstract-only.",
+      "Only one source [0] is a peer-reviewed review supporting the claim, and its author is known to be on the skeptical side. The other support is an opinion piece [6] and secondhand summaries [7].",
+      "Many of the sources are dated (2009, 2014, about 2018), and the evidence base excludes recent studies.",
+      "Documents left out for low evidence quality (1 supporting, 4 neutral, 1 opposing) are not reflected here. This is unlikely to change the picture much, since the full high-quality set is split 3 for and 3 against, as it is here.",
+      "The set is US-focused, so the findings may not apply elsewhere."
     ]
   },
   "baseline_relevance": {
@@ -1623,6 +1620,30 @@
         "No primary study with full methods or effect sizes is available, so strength can only be judged from abstracts and reviews.",
         "The sources are mostly US-focused, with international evidence available only through an unverified summary."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 1,
+        "strong": 1,
+        "types": {
+          "peer_reviewed": 1
+        }
+      },
+      "opposes": {
+        "n": 1,
+        "strong": 0,
+        "types": {
+          "government_or_ngo": 1
+        }
+      },
+      "mixed": {
+        "n": 3,
+        "strong": 0,
+        "types": {
+          "government_or_ngo": 2,
+          "reference": 1
+        }
+      }
     }
   },
   "baseline_unaided": {
@@ -1745,5 +1766,261 @@
       ]
     }
   },
-  "seconds": 175.6
+  "seconds": 175.6,
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The evidence is contested. Higher-quality sources split: a skeptical narrative review [0] and Neumark's view as quoted in [7] say US evidence mostly shows job losses, especially for the least-skilled. A large event study [1][4] finds little change in total low-wage jobs for moderate increases, with some losses in tradable sectors. A meta-regression [3] finds little or no effect once publication bias is corrected. The claim is best read as 'sometimes, for some groups and at some levels', not as a general rule. The set cannot show how large effects are at high minimum wages. The CBO figure in [6] (0.8% job loss at $15, a point estimate) is a modelled projection, not a new finding.",
+        "confidence": "low",
+        "leaning": "contested"
+      },
+      "supporting": [
+        {
+          "point": "A literature review by a labor economist concludes that, especially for the US, evidence suggests minimum wages reduce jobs for low-skill workers. The strongest effects appear in studies focused on the least-skilled. The author concedes findings are not unanimous.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Standard competitive-labor-market theory predicts that a binding wage floor reduces employment, and the historical economist consensus followed from this. Neumark is quoted saying most evidence shows disemployment effects, and that calling the evidence 'all over the map' is misleading.",
+          "source_ids": [
+            7,
+            5,
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The Cornell curated list includes 19 studies finding negative effects, alongside 23 minimal-effect and 8 mixed. So a sizeable body of negative findings exists.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "CBO's central estimate, reported in an opinion piece, is that a $15 federal minimum wage would cost about 1.3 million jobs (0.8%) while raising pay for 17 million. The piece itself calls this speculative, and it adds no new evidence. It still shows that a mainstream scorekeeper expects some job loss at high levels.",
+          "source_ids": [
+            6
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "The bunching study found some reduced employment in tradable sectors. This partly qualifies its null result.",
+          "source_ids": [
+            1,
+            4
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "A bunching-estimator study of 138 state increases (1979-2016) finds the overall number of low-wage jobs essentially unchanged over five years. It finds no disemployment even at higher minimum wage levels, and the lack of job loss is not explained by substituting between worker groups. It is a large, recent design, but still a working paper.",
+          "source_ids": [
+            1,
+            4
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "A meta-regression of 64 US studies finds publication selection bias roughly as large as the average reported negative effect. Once it is corrected, little or no negative association remains. This directly challenges the claim that the literature as a whole shows job loss.",
+          "source_ids": [
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Several studies in the Cornell list, using county-level trend controls, find little or no disemployment in restaurants and retail. One argues that employment trends were already lower in states that later raised their minimum wages, so the negative estimates are biased.",
+          "source_ids": [
+            2
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The research record 'goes both ways', with little consensus after about 60 years. Economist agreement on job loss fell from 90% to 73.5% by 2000. Two Seattle studies reached opposite conclusions.",
+          "source_ids": [
+            5,
+            7
+          ],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Peer-reviewed policy review, but single-author and narrative, not a formal meta-analysis. Author is on the skeptical side, and the review emphasizes disemployment findings. The snippet is truncated."
+        },
+        {
+          "source_id": 1,
+          "note": "NBER working paper with a novel but contested method and a large sample. Abstract only. Its critique of conventional methods is disputed."
+        },
+        {
+          "source_id": 2,
+          "note": "A curated list from a hosting center, with no quality weighting. Only the minimal-effect group is visible here. Counts (23/8/19) are not a vote that settles the question."
+        },
+        {
+          "source_id": 3,
+          "note": "Meta-regression, abstract only. Its sample is 2009-era US studies, and its conclusions have been contested by Neumark and Wascher. Dated."
+        },
+        {
+          "source_id": 4,
+          "note": "Earlier 2018 version of the same study as [1]. It is not independent evidence, so it should not be counted twice. It adds a Washington state administrative-data case study."
+        },
+        {
+          "source_id": 5,
+          "note": "Magazine explainer, about 2018, so secondary and dated. Useful for describing the dispute. Its guide is described as skeptical of hikes."
+        },
+        {
+          "source_id": 6,
+          "note": "Opinion piece from a conservative outlet. Valuable only for relaying CBO numbers. Its policy conclusion is a value judgment."
+        },
+        {
+          "source_id": 7,
+          "note": "Regional Fed magazine, 2014. Balanced, but dated and secondary, and the snippet is truncated before Belman and Wolfson's finding."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Do conventional panel studies or bunching/trend-controlled designs give the right answer?",
+          "kind": "methodological",
+          "why": "Both sides use the same US minimum wage changes but differ on how to control for regional trends and where to measure employment. Estimates flip depending on that choice.",
+          "positions": [
+            {
+              "position": "Conventional estimates, especially for teens and the least-skilled, show job loss. Newer designs may mask it.",
+              "source_ids": [
+                0,
+                7
+              ]
+            },
+            {
+              "position": "Conventional studies can be misled by spurious trends and by employment changes higher in the wage distribution. Better controls reduce or eliminate the negative estimates.",
+              "source_ids": [
+                1,
+                4,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "issue": "Does publication bias explain the negative findings?",
+          "kind": "methodological",
+          "why": "Meta-analytic bias corrections depend on modelling assumptions, and rival reviewers disagree on whether they are valid.",
+          "positions": [
+            {
+              "position": "Correcting for selection bias leaves little or no negative effect.",
+              "source_ids": [
+                3
+              ]
+            },
+            {
+              "position": "Most evidence still shows disemployment, and this meta-analysis is contested.",
+              "source_ids": [
+                7,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "issue": "Does the size of the increase matter?",
+          "kind": "empirical",
+          "why": "Most historical variation is in moderate increases, so evidence on very large increases is thin and partly projected.",
+          "positions": [
+            {
+              "position": "No disemployment even at higher levels in the covered sample, which is mostly moderate increases.",
+              "source_ids": [
+                1,
+                4
+              ]
+            },
+            {
+              "position": "Large increases such as $15 are expected to cost some jobs. CBO's figure is a model-based projection.",
+              "source_ids": [
+                6,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "issue": "Does 'reduces employment' mean any measurable loss, or a large loss that outweighs the gains?",
+          "kind": "definitional",
+          "why": "The claim is ambiguous. Sources judge it by different thresholds, and some also bring in policy values about trade-offs.",
+          "positions": [
+            {
+              "position": "Even small job losses support the claim and create a policy trade-off.",
+              "source_ids": [
+                0,
+                6
+              ]
+            },
+            {
+              "position": "Near-zero overall effects mean the claim is not supported in practice.",
+              "source_ids": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "unresolved_questions": [
+        "How do employment effects vary with the size of the increase relative to the local median wage?",
+        "Are effects on hours, hiring, or tradable sectors present even when headcount is unchanged?",
+        "Do effects differ between the least-skilled or teen workers and the wider low-wage workforce?",
+        "Do the results hold up outside the US and for the very large increases now being tried?",
+        "What did the full Neumark and Wascher, Belman and Wolfson, and Cornell negative-effect studies show? Their details are truncated here."
+      ],
+      "what_would_change_the_picture": [
+        "Replication of the bunching results with independent data and methods, or a credible rebuttal showing they miss job loss.",
+        "A formal, updated meta-analysis of post-2010 studies that accounts for publication bias and study design.",
+        "Clear evidence of job or hours losses at high minimum wages relative to local wages, in several settings.",
+        "Full-text review of the truncated sources, mainly the negative-effect group in [2] and the meta-analysis in [7]."
+      ],
+      "limits_of_this_evidence_set": [
+        "Eight sources, and [1] and [4] are versions of one study, so independent evidence is thinner than it looks.",
+        "Several sources are abstracts or truncated snippets, so methods and effect sizes can't be checked.",
+        "Sources [3] and [7] are older. [5] and [7] are secondary summaries.",
+        "Six further documents were excluded for low evidence quality (1 supporting, 4 neutral, 1 opposing). Excluding them probably doesn't change the picture much, but this set is not the full literature.",
+        "Most evidence is about the US, and the strongest negative-effect evidence is not directly presented, only summarized by [0] and [7]."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 6,
+    "counts": {
+      "supports": 3,
+      "opposes": 3,
+      "mixed": 0
+    },
+    "consensus": null
+  },
+  "profile": {
+    "supports": {
+      "n": 2,
+      "strong": 1,
+      "types": {
+        "peer_reviewed": 1,
+        "blog_or_opinion": 1
+      }
+    },
+    "opposes": {
+      "n": 3,
+      "strong": 3,
+      "types": {
+        "peer_reviewed": 3
+      }
+    },
+    "mixed": {
+      "n": 3,
+      "strong": 0,
+      "types": {
+        "reference": 1,
+        "news": 1,
+        "government_or_ngo": 1
+      }
+    }
+  }
 }

@@ -1065,36 +1065,29 @@
   },
   "report": {
     "overall": {
-      "summary": "The claim is well supported for self-reported belief and sharing intentions in online survey experiments. Pooled evidence from 21 experiments shows warning labels cut belief in false headlines by about 30%, and the effect persists among people who distrust fact-checkers [0][3]. Evidence from real platforms is thinner. It comes from X's Community Notes, which are crowd-sourced rather than professional labels. It shows reduced engagement and spread, not reduced belief [2][6]. Other sources add caveats: labeling only some posts can raise the perceived accuracy of unlabeled false posts [7], fact-checking-style corrections are less effective than other correction approaches [4], and the evidence for long-term and real-world effects is lacking [1]. The claim holds in controlled settings. It is less established for real feeds, for lasting effects, and for net effects across all content.",
+      "summary": "The claim is well supported for belief as measured in online survey experiments: warning/fact-check labels reduce perceived accuracy of false headlines (~30%) and sharing intentions (~25%), even among people who distrust fact-checkers [0][3]. Field evidence from X Community Notes shows reduced engagement and spread, but that measures behavior, not belief, and concerns crowd notes rather than professional labels [2][6]. Real-world durability and effects on belief outside the lab are not established, and labels on a subset of posts can backfire on unlabeled ones [7][1].",
       "confidence": "moderate",
       "leaning": "well_supported"
     },
     "supporting": [
       {
-        "point": "Pooled analysis of 21 experiments (N\u224814,000\u201316,000) found warning labels reduced belief in false headlines by nearly 30% and sharing intentions by nearly 25%. This is the strongest direct evidence for belief reduction.",
+        "point": "A pooled analysis of 21 experiments (~14,000 adults) found warning labels reduced belief in false headlines by nearly 30% and sharing intentions by nearly 25%. This is the most direct evidence on belief, though it comes from one research group's survey experiments.",
         "source_ids": [
-          0,
-          3
+          3,
+          0
         ],
         "strength": "strong"
       },
       {
-        "point": "The effect holds, though smaller, among people who distrust fact-checkers. Belief fell about 20% for the lowest-trust quartile and 12.9% at zero trust. Sharing fell 16.7% for the lowest-trust group. This addresses the worry that labels fail with skeptics.",
+        "point": "The effect persists among people who distrust fact-checkers: about 20% reduction in the lowest-trust quartile and 12.9% at zero trust. Sharing fell 16.7% in the lowest-trust group. The belief effect is therefore not confined to those who already trust fact-checkers.",
         "source_ids": [
-          0,
-          3
+          3,
+          0
         ],
         "strength": "moderate"
       },
       {
-        "point": "The pilot experiment in the implied-truth study found warnings produced a modest reduction in perceived accuracy of tagged false headlines compared with control. This is independent, peer-reviewed evidence of a direct effect on labeled items.",
-        "source_ids": [
-          7
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "Field data from X show that attaching community fact-checking notes reduces reposts, likes and spread of flagged posts. One study estimates a 46% reduction in reposts after notes are attached and another a 62% reduction in spread. Users also deleted flagged posts more often. This shows behavioral effects outside the lab, though not belief effects.",
+        "point": "Field data on X show that attaching crowd fact-checking notes reduced reposts, likes, replies and views, with lifetime reductions of about 5-13%. A separate difference-in-differences study found a 62% average reduction in spread and higher post deletion. These are real-platform behavioral outcomes that agree in direction with the experiments.",
         "source_ids": [
           2,
           6
@@ -1102,53 +1095,45 @@
         "strength": "moderate"
       },
       {
-        "point": "Literature reviews cited in the field studies state that experimental studies find labels decrease self-reported belief in and willingness to share misinformation.",
+        "point": "A meta-analysis of corrections finds that corrective messages have a moderate influence on belief in misinformation. This supports the general mechanism, though it is not specific to social media labels.",
         "source_ids": [
-          2,
-          6
+          4
         ],
         "strength": "weak"
       },
       {
-        "point": "A meta-analysis of corrections finds corrective messages have a moderate influence on belief in misinformation. This is consistent with the claim, though it is not specific to social media labels.",
+        "point": "Both field papers cite prior experimental literature as finding that labels decrease self-reported belief and willingness to share. This is consistent with the experiments, though it is secondhand here.",
         "source_ids": [
-          4
+          2,
+          6
         ],
         "strength": "weak"
       }
     ],
     "opposing": [
       {
-        "point": "Selective labeling can backfire. Unlabeled false headlines were rated as more accurate when other headlines carried warnings (the implied truth effect). Because fact-checking cannot cover everything, the net effect on belief in misinformation overall may be smaller than label-level effects suggest. The effect disappeared when some true headlines were also labeled as verified.",
+        "point": "The Implied Truth Effect experiments found that warning only a subset of false headlines raised the perceived accuracy of unlabeled false headlines. Labeling can therefore have a backfire side effect on belief in unlabeled misinformation. Only the abstract was seen, and the samples were MTurk.",
         "source_ids": [
           7
         ],
         "strength": "moderate"
       },
       {
-        "point": "Most evidence comes from lab or survey settings. A review notes a continuing evidence gap on durability over time and on effectiveness in real social media use.",
+        "point": "Lab results may not carry over to real feeds. A review notes an evidence gap on durability over time and on real-life effectiveness on social media.",
         "source_ids": [
           1
         ],
         "strength": "moderate"
       },
       {
-        "point": "The experimental pools used a high proportion of labeled false content, and the outcomes are perceived accuracy and sharing intentions, not real-world behavior. This may overstate effects in real feeds, where labels are rarer.",
-        "source_ids": [
-          0,
-          3
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "A meta-analysis found that fact-checking appeals were less effective than coherence appeals. Corrections are also harder for political content and for real-world misinformation than for health content or constructed misinformation. This suggests label effects may be weaker for the political, real-world content where labels are mostly used.",
+        "point": "Correction effects are weaker for politics and real-world misinformation than for health or constructed misinformation. Fact-checking-style appeals also underperformed coherence appeals.",
         "source_ids": [
           4
         ],
         "strength": "weak"
       },
       {
-        "point": "Field evidence measures engagement and diffusion rather than belief. It also concerns crowd-sourced notes, not professional labels. Lifetime reductions in views are small (5.5%), and notes may arrive too late to stop early viral spread.",
+        "point": "The field studies measure engagement and diffusion, not belief. Community notes may be too slow to catch the early, most viral phase. Lifetime reductions in views are small (5.5%).",
         "source_ids": [
           2,
           6
@@ -1159,92 +1144,90 @@
     "source_reliability": [
       {
         "source_id": 0,
-        "note": "Master's thesis from the lab of a leading researcher in this area. It pools the lab's own experiments, so independence is limited. The thesis was not journal peer reviewed, though the same work appears in Nature Human Behaviour per [3]. Strong sample sizes, but online survey outcomes."
+        "note": "MIT master's thesis with meta-analysis. Likely overlaps with the Martel & Rand data in [3], so it is not independent. Only the repository title was retrieved, so its content was not checked here."
       },
       {
         "source_id": 1,
-        "note": "Narrative review, and only the abstract was available. It is useful as a caveat on external validity but gives no quantitative estimates."
+        "note": "Narrative review, abstract only. Useful for the lab-vs-field caveat, but offers no quantitative estimate."
       },
       {
         "source_id": 2,
-        "note": "Published in PNAS with large-scale synthetic control analysis. It is observational and measures engagement, not belief. It covers community notes, not professional labels."
+        "note": "PNAS, large synthetic-control analysis. Observational, measures engagement, and covers community notes rather than professional labels."
       },
       {
         "source_id": 3,
-        "note": "Press-style digest of the Nature Human Behaviour paper. It is useful for effect sizes but is secondary and covers one research group. The reported N (14,133) differs from the thesis N (15,983), probably because of different versions or exclusions."
+        "note": "Secondary research digest of a Nature Human Behaviour study. It gives effect sizes but rests on one group's pooled survey experiments. Its n (14,133) differs from the 15,983 in [0], which likely reflects different study sets."
       },
       {
         "source_id": 4,
-        "note": "Meta-analysis of 2018, abstract only. It covers corrections in general rather than platform labels, so it is only indirectly relevant."
+        "note": "Peer-reviewed meta-analysis, but older (2018), abstract only, and not about social media labels."
       },
       {
         "source_id": 5,
-        "note": "Review of 81 papers, but only the abstract and references were visible. It reports no label-specific findings, so it adds almost nothing to the argument."
+        "note": "Systematic-style catalog of 81 papers that includes warning and fact-checking labels. Only the abstract was visible, so it adds no label-specific finding. Neutral."
       },
       {
         "source_id": 6,
-        "note": "Large quasi-experimental preprint. Confounding is possible and the intervention is community notes. It measures spread, not belief."
+        "note": "Preprint with a quasi-experimental design on a very large sample. Possible confounding, and it measures spread rather than belief."
       },
       {
         "source_id": 7,
-        "note": "Peer-reviewed in Management Science, with two experiments and a formal model. It uses MTurk samples and an artificial feed, and only the abstract was seen. It is by the same broad research network as [0]."
+        "note": "Peer-reviewed in Management Science, but MTurk samples and an artificial feed. Only the abstract was available."
       }
     ],
     "disagreements": [
       {
-        "issue": "Do labels reduce overall belief in misinformation, or only belief in the labeled items?",
+        "issue": "Do labels work outside survey experiments?",
         "positions": [
           {
-            "position": "Labels reduce belief in false headlines substantially, by about 30% on average.",
+            "position": "Yes. Observational X data show reduced spread and engagement after notes are attached.",
             "source_ids": [
-              0,
-              3
-            ]
-          },
-          {
-            "position": "Labels modestly reduce belief in tagged items but raise belief in untagged false items, so the net effect is uncertain when coverage is partial.",
-            "source_ids": [
-              7
-            ]
-          }
-        ],
-        "kind": "empirical",
-        "why": "The studies test different designs. The pooled experiments mostly compare labeled false headlines with controls. The implied-truth study also measures untagged false items. The pooled experiments had a high share of labeled false content, so they would capture the implied truth effect less."
-      },
-      {
-        "issue": "Whether lab effects generalize to real platforms",
-        "positions": [
-          {
-            "position": "Lab effects are large and consistent, and field data on X show behavioral reductions.",
-            "source_ids": [
-              0,
               2,
               6
             ]
           },
           {
-            "position": "There is an evidence gap on durability and real-life effectiveness.",
+            "position": "Evidence on durability and real-life settings remains thin, and lab effects may not transfer.",
             "source_ids": [
               1
             ]
           }
         ],
         "kind": "methodological",
-        "why": "Field studies measure engagement with community notes, not belief or professional labels, so the two kinds of evidence do not measure the same outcome."
+        "why": "Experiments measure self-reported accuracy and sharing intentions with high internal validity. Field studies measure behavior but rely on observational designs and do not measure belief."
       },
       {
-        "issue": "What counts as a fact-check label",
+        "issue": "Do labels reduce belief overall, given spillover to unlabeled content?",
         "positions": [
           {
-            "position": "Professional third-party warning labels, as tested in survey experiments.",
+            "position": "Labels cut belief in labeled false headlines by about 30%.",
             "source_ids": [
-              0,
               3,
-              7
+              0
             ]
           },
           {
-            "position": "Crowd-sourced community notes on X.",
+            "position": "Labeling a subset can raise perceived accuracy of unlabeled false content.",
+            "source_ids": [
+              7
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "The studies measure different targets, labeled versus unlabeled items. The net effect depends on label coverage, which differs from one platform to another."
+      },
+      {
+        "issue": "Are crowd notes valid evidence about professional fact-check labels?",
+        "positions": [
+          {
+            "position": "Community notes evidence supports the general idea that fact-check labels curb misinformation.",
+            "source_ids": [
+              2,
+              6
+            ]
+          },
+          {
+            "position": "Community notes are a different intervention, and engagement is not belief.",
             "source_ids": [
               2,
               6
@@ -1252,28 +1235,27 @@
           }
         ],
         "kind": "definitional",
-        "why": "Treating community notes as evidence for fact-check labels depends on whether the mechanism and trust dynamics are similar."
+        "why": "The claim says fact-check labels and belief. The field studies address a related intervention with a related outcome."
       }
     ],
     "unresolved_questions": [
-      "Do the belief reductions last beyond a single session, and do they decay with repeated exposure?",
-      "What is the net effect on belief in real feeds, where labels are rare and many false posts go unlabeled?",
-      "Do labels on real platforms change belief, or only sharing and engagement?",
-      "Do effects differ for professional labels versus community notes in the same setting?",
-      "How much of the pooled evidence comes from one research group, and do independent teams replicate the effect sizes?"
+      "How long do belief reductions last after exposure to a label?",
+      "What is the net effect on belief when only some false posts are labeled, at real-world label coverage?",
+      "Do labels change belief among real users in naturalistic feeds, as opposed to behavior such as reposting?",
+      "Do effects differ for professional fact-checks versus crowd notes in the same setting?"
     ],
     "what_would_change_the_picture": [
-      "Field experiments, such as platform A/B tests, that measure belief or accuracy judgments for real users exposed to labels.",
-      "Long-term follow-up studies showing belief reductions fade within days or weeks, or persist.",
-      "Replications of the pooled effect sizes by independent labs using lower, more realistic proportions of labeled content.",
-      "Evidence that implied-truth effects occur at scale on real platforms."
+      "Field experiments that measure belief directly, for example platform A/B tests with follow-up surveys.",
+      "Replications by independent groups, with samples that are not online survey panels.",
+      "Evidence of durable backfire or implied-truth effects at realistic labeling rates.",
+      "Full-text checks of the abstract-only sources, particularly [5] and [7]."
     ],
     "limits_of_this_evidence_set": [
-      "Four additional documents (one supporting, one mixed, two neutral) were left out because their evidence quality was too low. They could slightly alter the balance, though they are unlikely to outweigh the pooled experiments.",
-      "Several sources were available only as abstracts ([1], [4], [5], [7]), so methods and effect sizes could not be checked.",
-      "The strongest direct evidence on belief [0][3] comes from one research group's pooled studies, and [0] is a thesis, not a journal article.",
-      "No source here reports a randomized field test of professional fact-check labels on real platforms measuring belief.",
-      "Field evidence is about community notes, not professional labels, and concerns engagement, not belief."
+      "Several sources were abstract-only or returned no content ([0], [1], [4], [5], [7]), so their methods and results were not verified.",
+      "Sources [0] and [3] likely draw on overlapping studies, so they should not be counted as independent confirmation.",
+      "Both field studies concern X Community Notes and measure engagement, not belief or professional labels.",
+      "One supporting, one mixed and two neutral documents were left out because their evidence quality was low. The omitted mixed document could in principle bear on the caveats, but its content is unknown here.",
+      "Across all sources found, 5 of 7 high-quality ones support the claim and 2 are mixed, with none opposing. The excerpt here includes some of the mixed sources ([1], [7]) but cannot show the whole body of evidence."
     ]
   },
   "baseline_relevance": {
@@ -1590,6 +1572,27 @@
         "Sample is US-only as far as the sources show.",
         "The sources include no critical or null-result studies."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 6,
+        "strong": 1,
+        "types": {
+          "news": 3,
+          "peer_reviewed": 2,
+          "other": 1
+        }
+      },
+      "opposes": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      },
+      "mixed": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      }
     }
   },
   "baseline_unaided": {
@@ -1717,5 +1720,252 @@
       ]
     }
   },
-  "seconds": 129.5
+  "seconds": 129.5,
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The claim is well supported for self-reported belief and sharing intentions in online survey experiments. Pooled evidence from 21 experiments shows warning labels cut belief in false headlines by about 30%, and the effect persists among people who distrust fact-checkers [0][3]. Evidence from real platforms is thinner. It comes from X's Community Notes, which are crowd-sourced rather than professional labels. It shows reduced engagement and spread, not reduced belief [2][6]. Other sources add caveats: labeling only some posts can raise the perceived accuracy of unlabeled false posts [7], fact-checking-style corrections are less effective than other correction approaches [4], and the evidence for long-term and real-world effects is lacking [1]. The claim holds in controlled settings. It is less established for real feeds, for lasting effects, and for net effects across all content.",
+        "confidence": "moderate",
+        "leaning": "well_supported"
+      },
+      "supporting": [
+        {
+          "point": "Pooled analysis of 21 experiments (N\u224814,000\u201316,000) found warning labels reduced belief in false headlines by nearly 30% and sharing intentions by nearly 25%. This is the strongest direct evidence for belief reduction.",
+          "source_ids": [
+            0,
+            3
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "The effect holds, though smaller, among people who distrust fact-checkers. Belief fell about 20% for the lowest-trust quartile and 12.9% at zero trust. Sharing fell 16.7% for the lowest-trust group. This addresses the worry that labels fail with skeptics.",
+          "source_ids": [
+            0,
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The pilot experiment in the implied-truth study found warnings produced a modest reduction in perceived accuracy of tagged false headlines compared with control. This is independent, peer-reviewed evidence of a direct effect on labeled items.",
+          "source_ids": [
+            7
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Field data from X show that attaching community fact-checking notes reduces reposts, likes and spread of flagged posts. One study estimates a 46% reduction in reposts after notes are attached and another a 62% reduction in spread. Users also deleted flagged posts more often. This shows behavioral effects outside the lab, though not belief effects.",
+          "source_ids": [
+            2,
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Literature reviews cited in the field studies state that experimental studies find labels decrease self-reported belief in and willingness to share misinformation.",
+          "source_ids": [
+            2,
+            6
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "A meta-analysis of corrections finds corrective messages have a moderate influence on belief in misinformation. This is consistent with the claim, though it is not specific to social media labels.",
+          "source_ids": [
+            4
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Selective labeling can backfire. Unlabeled false headlines were rated as more accurate when other headlines carried warnings (the implied truth effect). Because fact-checking cannot cover everything, the net effect on belief in misinformation overall may be smaller than label-level effects suggest. The effect disappeared when some true headlines were also labeled as verified.",
+          "source_ids": [
+            7
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Most evidence comes from lab or survey settings. A review notes a continuing evidence gap on durability over time and on effectiveness in real social media use.",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The experimental pools used a high proportion of labeled false content, and the outcomes are perceived accuracy and sharing intentions, not real-world behavior. This may overstate effects in real feeds, where labels are rarer.",
+          "source_ids": [
+            0,
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A meta-analysis found that fact-checking appeals were less effective than coherence appeals. Corrections are also harder for political content and for real-world misinformation than for health content or constructed misinformation. This suggests label effects may be weaker for the political, real-world content where labels are mostly used.",
+          "source_ids": [
+            4
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Field evidence measures engagement and diffusion rather than belief. It also concerns crowd-sourced notes, not professional labels. Lifetime reductions in views are small (5.5%), and notes may arrive too late to stop early viral spread.",
+          "source_ids": [
+            2,
+            6
+          ],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Master's thesis from the lab of a leading researcher in this area. It pools the lab's own experiments, so independence is limited. The thesis was not journal peer reviewed, though the same work appears in Nature Human Behaviour per [3]. Strong sample sizes, but online survey outcomes."
+        },
+        {
+          "source_id": 1,
+          "note": "Narrative review, and only the abstract was available. It is useful as a caveat on external validity but gives no quantitative estimates."
+        },
+        {
+          "source_id": 2,
+          "note": "Published in PNAS with large-scale synthetic control analysis. It is observational and measures engagement, not belief. It covers community notes, not professional labels."
+        },
+        {
+          "source_id": 3,
+          "note": "Press-style digest of the Nature Human Behaviour paper. It is useful for effect sizes but is secondary and covers one research group. The reported N (14,133) differs from the thesis N (15,983), probably because of different versions or exclusions."
+        },
+        {
+          "source_id": 4,
+          "note": "Meta-analysis of 2018, abstract only. It covers corrections in general rather than platform labels, so it is only indirectly relevant."
+        },
+        {
+          "source_id": 5,
+          "note": "Review of 81 papers, but only the abstract and references were visible. It reports no label-specific findings, so it adds almost nothing to the argument."
+        },
+        {
+          "source_id": 6,
+          "note": "Large quasi-experimental preprint. Confounding is possible and the intervention is community notes. It measures spread, not belief."
+        },
+        {
+          "source_id": 7,
+          "note": "Peer-reviewed in Management Science, with two experiments and a formal model. It uses MTurk samples and an artificial feed, and only the abstract was seen. It is by the same broad research network as [0]."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Do labels reduce overall belief in misinformation, or only belief in the labeled items?",
+          "positions": [
+            {
+              "position": "Labels reduce belief in false headlines substantially, by about 30% on average.",
+              "source_ids": [
+                0,
+                3
+              ]
+            },
+            {
+              "position": "Labels modestly reduce belief in tagged items but raise belief in untagged false items, so the net effect is uncertain when coverage is partial.",
+              "source_ids": [
+                7
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "The studies test different designs. The pooled experiments mostly compare labeled false headlines with controls. The implied-truth study also measures untagged false items. The pooled experiments had a high share of labeled false content, so they would capture the implied truth effect less."
+        },
+        {
+          "issue": "Whether lab effects generalize to real platforms",
+          "positions": [
+            {
+              "position": "Lab effects are large and consistent, and field data on X show behavioral reductions.",
+              "source_ids": [
+                0,
+                2,
+                6
+              ]
+            },
+            {
+              "position": "There is an evidence gap on durability and real-life effectiveness.",
+              "source_ids": [
+                1
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "Field studies measure engagement with community notes, not belief or professional labels, so the two kinds of evidence do not measure the same outcome."
+        },
+        {
+          "issue": "What counts as a fact-check label",
+          "positions": [
+            {
+              "position": "Professional third-party warning labels, as tested in survey experiments.",
+              "source_ids": [
+                0,
+                3,
+                7
+              ]
+            },
+            {
+              "position": "Crowd-sourced community notes on X.",
+              "source_ids": [
+                2,
+                6
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "Treating community notes as evidence for fact-check labels depends on whether the mechanism and trust dynamics are similar."
+        }
+      ],
+      "unresolved_questions": [
+        "Do the belief reductions last beyond a single session, and do they decay with repeated exposure?",
+        "What is the net effect on belief in real feeds, where labels are rare and many false posts go unlabeled?",
+        "Do labels on real platforms change belief, or only sharing and engagement?",
+        "Do effects differ for professional labels versus community notes in the same setting?",
+        "How much of the pooled evidence comes from one research group, and do independent teams replicate the effect sizes?"
+      ],
+      "what_would_change_the_picture": [
+        "Field experiments, such as platform A/B tests, that measure belief or accuracy judgments for real users exposed to labels.",
+        "Long-term follow-up studies showing belief reductions fade within days or weeks, or persist.",
+        "Replications of the pooled effect sizes by independent labs using lower, more realistic proportions of labeled content.",
+        "Evidence that implied-truth effects occur at scale on real platforms."
+      ],
+      "limits_of_this_evidence_set": [
+        "Four additional documents (one supporting, one mixed, two neutral) were left out because their evidence quality was too low. They could slightly alter the balance, though they are unlikely to outweigh the pooled experiments.",
+        "Several sources were available only as abstracts ([1], [4], [5], [7]), so methods and effect sizes could not be checked.",
+        "The strongest direct evidence on belief [0][3] comes from one research group's pooled studies, and [0] is a thesis, not a journal article.",
+        "No source here reports a randomized field test of professional fact-check labels on real platforms measuring belief.",
+        "Field evidence is about community notes, not professional labels, and concerns engagement, not belief."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 7,
+    "counts": {
+      "supports": 5,
+      "opposes": 0,
+      "mixed": 2
+    },
+    "consensus": null
+  },
+  "profile": {
+    "supports": {
+      "n": 5,
+      "strong": 4,
+      "types": {
+        "peer_reviewed": 4,
+        "news": 1
+      }
+    },
+    "opposes": {
+      "n": 0,
+      "strong": 0,
+      "types": {}
+    },
+    "mixed": {
+      "n": 2,
+      "strong": 1,
+      "types": {
+        "reference": 1,
+        "peer_reviewed": 1
+      }
+    }
+  }
 }

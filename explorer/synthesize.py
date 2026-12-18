@@ -1,5 +1,6 @@
 """Turning a set of assessed documents into an epistemic exploration."""
 
+from .evidence import consensus_note
 from .llm import ask
 
 SYSTEM = (
@@ -90,13 +91,17 @@ def _source_block(i, d):
     return meta + body
 
 
-def synthesize(claim, docs, excluded=None):
+def synthesize(claim, docs, excluded=None, strong=None):
+    """strong is evidence.strong_evidence() over all candidates. The baselines
+    leave it out, so their prompts (and cached reports) stay the same."""
     sources = "\n\n".join(_source_block(i, d) for i, d in enumerate(docs))
     excluded_note = ""
     if excluded and excluded.get("below_quality_floor"):
         counts = ", ".join(f"{n} {s}" for s, n in excluded["below_quality_floor"].items())
         excluded_note = (f"\nFor context: {counts} other document(s) were found but left out "
                          "because their evidence quality was too low. If that matters, note it under 'limits of this evidence set'.\n")
+    if strong is not None:
+        excluded_note += consensus_note(strong)
 
     prompt = f"""CLAIM: {claim}
 

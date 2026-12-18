@@ -1389,6 +1389,29 @@
         "Sources overlap and likely draw on the same references (Beyerstein, James), so they are not fully independent confirmations.",
         "Quality ratings are at most 3/5, and some details differ across sources (e.g. the brain as 2% vs 3% of body weight, James's quote dated 1906, 1907 or 1908)."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      },
+      "opposes": {
+        "n": 8,
+        "strong": 0,
+        "types": {
+          "blog_or_opinion": 3,
+          "news": 2,
+          "reference": 1,
+          "government_or_ngo": 1,
+          "peer_reviewed": 1
+        }
+      },
+      "mixed": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      }
     }
   },
   "baseline_unaided": {
@@ -1493,5 +1516,242 @@
       ]
     }
   },
-  "seconds": 150.7
+  "seconds": 150.7,
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The claim is contradicted by every source supplied. They converge on the view that essentially all brain regions are used over a day and that no large dormant region exists. Lesion and stimulation evidence, imaging, energy cost and evolutionary reasoning all point the same way. The sources also explain why the myth persists: it began as a vague remark by William James, and it is easily confused with the true finding that many individual neurons fire sparsely. The set is consistent but mostly secondary or popular, with little primary data. Confidence therefore rests on the convergence of independent lines of argument, not on any single strong study.",
+        "confidence": "high",
+        "leaning": "contradicted"
+      },
+      "supporting": [
+        {
+          "point": "A kernel of truth may feed the myth. Many cortical neurons spike rarely, and a small minority produces most of the activity. This is a fact about sparse firing within active circuits, not evidence that 90% of the brain is unused. Source [1] says explicitly that it is not that 90% of the brain goes unused. Halgren in [2] makes a similar point. This is the only partial support the sources offer, and they treat it as a source of confusion.",
+          "source_ids": [
+            1,
+            2
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "William James did say people use only 'a small part of our possible mental and physical resources', the probable seed of the myth. That is a claim about untapped potential and effort, not about unused brain tissue. Sources [3], [4] and [7] note that James gave no percentage and made no anatomical claim, so it does not support the 10% figure.",
+          "source_ids": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Clinical neurology: losing far less than 90% of the brain is catastrophic, and no brain area can be destroyed by stroke or trauma without some functional deficit. If most of the brain were idle, damage to it should be trivial.",
+          "source_ids": [
+            5,
+            6
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "Direct electrical stimulation during neurosurgery has found no dormant areas, because every point stimulated elicits some percept, emotion or movement. Functional mapping has also assigned functions to a vast number of regions, and no quiet areas awaiting new assignments have emerged.",
+          "source_ids": [
+            5,
+            6
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "Imaging with PET and fMRI shows activity throughout the brain, including during sleep and in people with degenerative disease. Not everything is active at once, but over a typical day all areas are used, much as all muscles are used over a day.",
+          "source_ids": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Energy and evolutionary argument: the brain is about 2% of body mass but uses about 20% of calories, and this changes little across tasks or sleep. Natural selection is unlikely to have permitted such costly tissue to sit mostly idle. Energy-budget estimates imply that the average neuron spikes less than once per second, which is low but not zero.",
+          "source_ids": [
+            1,
+            2,
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Plasticity and the apparent counterexamples are consistent with full use. The brain adapts to injury, for example after hemisphere removal in early childhood. Reserve capacity lies in neuroplasticity, not in unused regions. 'Silent cortex' and the difficulty of finding lesion effects probably led early researchers to misread regions as unused.",
+          "source_ids": [
+            2,
+            3,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The myth's history is documented as a self-help and popular-culture meme, not a scientific finding. It began with James's vague remark and was popularised in the 1920s-30s with a falsely precise percentage. It persists widely: about half of college-educated people in Rio and about half of teachers across cultures endorse it. This shows prevalence, not truth.",
+          "source_ids": [
+            0,
+            4,
+            7
+          ],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Wikipedia is a crowd-edited secondary summary. Its origin stories are partly speculative, but it cites Scientific American and textbook authors. Useful for history, less so for evidence."
+        },
+        {
+          "source_id": 1,
+          "note": "Popular-science magazine with numbered references to recording and energy-budget literature. Its nuance on sparse firing is the most technically informative item here. The energy-based estimates are theoretical."
+        },
+        {
+          "source_id": 2,
+          "note": "MIT McGovern Institute explainer quoting a graduate student. Institutionally credible but cites no primary data. Some remarks on cognitive limits are speculative."
+        },
+        {
+          "source_id": 3,
+          "note": "Short piece by a credentialed neurobiologist. No explicit citations, and its fMRI claim is stated rather than demonstrated. A reasonable expert summary."
+        },
+        {
+          "source_id": 4,
+          "note": "Nature Neuroscience editorial, a high-prestige venue. It addresses origins and prevalence rather than presenting evidence about brain use, so it is strong on why the myth persists and weaker on whether it is false."
+        },
+        {
+          "source_id": 5,
+          "note": "Brief popular article relying on Beyerstein and a textbook. It repeats the same lines of evidence as [6], so it is not independent of it."
+        },
+        {
+          "source_id": 6,
+          "note": "Beyerstein's expert explainer is the fullest presentation of the lesion, stimulation, imaging and evolutionary arguments. Older and sparsely cited, but authoritative and widely echoed."
+        },
+        {
+          "source_id": 7,
+          "note": "APS lesson plan. It cites prevalence surveys and explains the PET logic, but shows no actual data. It gives James's original passage, which is useful for the origin question."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "What does 'use' mean in 'use 10% of the brain'?",
+          "positions": [
+            {
+              "position": "Use means any activity over a typical day. On this definition essentially all regions are used and the claim is false.",
+              "source_ids": [
+                3,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "position": "Use could mean the share of neurons that are highly active at a given moment. Under that reading a minority of neurons does most of the spiking, though this does not support the myth in its popular form.",
+              "source_ids": [
+                1,
+                2
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "The claim is true or false depending on whether 'use' means regional activity over a day or the fraction of individual neurons firing heavily. The sources disagree in emphasis rather than in facts."
+        },
+        {
+          "issue": "Where did the myth originate?",
+          "positions": [
+            {
+              "position": "It is a misreading of William James's remarks about untapped mental and physical resources, then popularised by the self-help movement.",
+              "source_ids": [
+                0,
+                3,
+                4,
+                7
+              ]
+            },
+            {
+              "position": "It may come from misunderstood neuroscience: 'silent cortex', interneurons or glia taken as spare tissue, and Lashley's failure to find lesion effects.",
+              "source_ids": [
+                0,
+                4
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "The origin is uncertain, and the sources themselves say so. The explanations are not mutually exclusive, and none is conclusively documented."
+        },
+        {
+          "issue": "Is there any limit or untapped reserve in the brain?",
+          "positions": [
+            {
+              "position": "Reserve capacity lies in plasticity and learning, not in unused tissue. Some problems may lie beyond human cognition, but this is still contested.",
+              "source_ids": [
+                2,
+                3
+              ]
+            },
+            {
+              "position": "The 10% claim is used by self-help and paranormal proponents to imply a large untapped reservoir of potential. The sources reject that inference.",
+              "source_ids": [
+                4,
+                6
+              ]
+            }
+          ],
+          "kind": "values",
+          "why": "This is partly about what counts as 'potential'. The sources agree there is no unused tissue but differ in how they frame the room for improvement."
+        }
+      ],
+      "unresolved_questions": [
+        "How much of the brain is active at any single moment, and does that vary much across tasks? The sources say the brain's energy use changes little across tasks, but they give no quantitative breakdown.",
+        "What do the many quiet cortical neurons contribute? Source [1] describes sparse coding, but the sources do not settle how these neurons are used.",
+        "What are the limits of human cognition, and can brainpower be raised? Source [2] calls the first question contested and gives no firm answer, and source [3] points to learning and exercise for the second.",
+        "Source [7] mentions a man who has only 10% of his brain, and source [2] mentions hemisphere removal. How much tissue loss can be tolerated, and with what deficits? The sources do not give the data."
+      ],
+      "what_would_change_the_picture": [
+        "Replicated whole-brain imaging or recording showing large regions that stay silent across a wide range of behaviours, sleep and stimulation.",
+        "Lesion studies showing that large areas of the brain, possibly around 90%, can be removed without functional loss, which would contradict the clinical-neurology argument.",
+        "A definition of 'use' that is agreed and measurable, such as a threshold of firing rate or energy use, applied consistently across studies."
+      ],
+      "limits_of_this_evidence_set": [
+        "All eight sources oppose the claim, so there is no steelman of the 10% position to weigh. The agreement is real, but it does not reflect a balanced sample.",
+        "The sources are mostly secondary or popular. Only [4] comes from a peer-reviewed venue, and it is an editorial. None presents primary imaging, lesion or recording data, and the original studies were not examined.",
+        "Several sources are truncated, so some arguments and caveats may be missing. Beyerstein is cited in [0], [5] and [6], so these sources are not independent.",
+        "Source [3] carries an issue date of November 2026, later than the other sources. This does not alter the substance but is worth noting when judging currency.",
+        "The sources give no precise figures for how much of the brain is active at any moment, and their treatment of sparse neuronal firing is theoretical and based on energy estimates."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 1,
+    "counts": {
+      "supports": 0,
+      "opposes": 1,
+      "mixed": 0
+    },
+    "consensus": null
+  },
+  "profile": {
+    "supports": {
+      "n": 0,
+      "strong": 0,
+      "types": {}
+    },
+    "opposes": {
+      "n": 8,
+      "strong": 0,
+      "types": {
+        "news": 3,
+        "reference": 2,
+        "government_or_ngo": 1,
+        "fact_check": 1,
+        "peer_reviewed": 1
+      }
+    },
+    "mixed": {
+      "n": 0,
+      "strong": 0,
+      "types": {}
+    }
+  }
 }

@@ -24,7 +24,7 @@
         },
         {
           "id": 2,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 3,
@@ -34,7 +34,7 @@
         },
         {
           "id": 3,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 5,
@@ -48,17 +48,7 @@
         },
         {
           "id": 4,
-          "support": "none",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": false
-            }
-          ]
-        },
-        {
-          "id": 5,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 2,
@@ -67,7 +57,7 @@
           ]
         },
         {
-          "id": 6,
+          "id": 5,
           "support": "partial",
           "citations": [
             {
@@ -77,7 +67,7 @@
           ]
         },
         {
-          "id": 7,
+          "id": 6,
           "support": "partial",
           "citations": [
             {
@@ -91,8 +81,8 @@
           ]
         },
         {
-          "id": 8,
-          "support": "full",
+          "id": 7,
+          "support": "partial",
           "citations": [
             {
               "source_id": 6,
@@ -101,9 +91,27 @@
           ]
         },
         {
+          "id": 8,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
           "id": 9,
           "support": "none",
           "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
             {
               "source_id": 1,
               "supports": false
@@ -115,9 +123,33 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 0,
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
               "supports": false
             },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
             {
               "source_id": 3,
               "supports": true
@@ -125,7 +157,7 @@
           ]
         },
         {
-          "id": 11,
+          "id": 13,
           "support": "full",
           "citations": [
             {
@@ -133,11 +165,41 @@
               "supports": true
             },
             {
-              "source_id": 7,
+              "source_id": 3,
               "supports": true
             },
             {
               "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
               "supports": true
             }
           ]
@@ -153,7 +215,7 @@
         true,
         true
       ],
-      "n_points": 12
+      "n_points": 17
     },
     "relevance": {
       "points": [
@@ -369,7 +431,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 1,
+              "source_id": 2,
               "supports": true
             }
           ]
@@ -386,10 +448,14 @@
         },
         {
           "id": 2,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
-              "source_id": 2,
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 7,
               "supports": true
             }
           ]
@@ -399,7 +465,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 7,
+              "source_id": 4,
               "supports": true
             }
           ]
@@ -409,7 +475,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 4,
+              "source_id": 1,
               "supports": true
             }
           ]
@@ -419,7 +485,11 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 1,
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 7,
               "supports": true
             }
           ]
@@ -429,7 +499,11 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 3,
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 4,
               "supports": true
             }
           ]
@@ -446,7 +520,7 @@
         },
         {
           "id": 8,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 6,
@@ -459,38 +533,18 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 4,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 10,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 11,
-          "support": "full",
-          "citations": [
-            {
               "source_id": 0,
               "supports": true
             },
             {
               "source_id": 2,
-              "supports": true
+              "supports": false
             }
           ]
         },
         {
-          "id": 12,
-          "support": "full",
+          "id": 10,
+          "support": "partial",
           "citations": [
             {
               "source_id": 0,
@@ -505,7 +559,35 @@
               "supports": true
             },
             {
+              "source_id": 4,
+              "supports": true
+            },
+            {
               "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 7,
               "supports": true
             }
           ]
@@ -515,35 +597,17 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 0,
+              "source_id": 1,
               "supports": true
             },
             {
-              "source_id": 2,
+              "source_id": 3,
               "supports": true
             }
           ]
         },
         {
           "id": 14,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": true
-            },
-            {
-              "source_id": 4,
-              "supports": false
-            },
-            {
-              "source_id": 6,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 15,
           "support": "partial",
           "citations": [
             {
@@ -556,24 +620,6 @@
             },
             {
               "source_id": 7,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 16,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 1,
-              "supports": true
-            },
-            {
-              "source_id": 3,
-              "supports": true
-            },
-            {
-              "source_id": 0,
               "supports": false
             }
           ]
@@ -589,7 +635,7 @@
         true,
         true
       ],
-      "n_points": 17
+      "n_points": 15
     },
     "relevance": {
       "points": [
@@ -806,16 +852,6 @@
         },
         {
           "id": 2,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 2,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 3,
           "support": "full",
           "citations": [
             {
@@ -829,16 +865,26 @@
           ]
         },
         {
-          "id": 4,
+          "id": 3,
           "support": "partial",
           "citations": [
             {
               "source_id": 5,
               "supports": true
-            },
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
             {
               "source_id": 6,
-              "supports": false
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
             }
           ]
         },
@@ -868,14 +914,10 @@
         },
         {
           "id": 7,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 2,
-              "supports": true
-            },
-            {
-              "source_id": 1,
               "supports": true
             }
           ]
@@ -885,14 +927,14 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 6,
+              "source_id": 1,
               "supports": true
             }
           ]
         },
         {
           "id": 9,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 1,
@@ -914,10 +956,6 @@
           "citations": [
             {
               "source_id": 0,
-              "supports": true
-            },
-            {
-              "source_id": 2,
               "supports": true
             },
             {
@@ -953,10 +991,6 @@
               "supports": true
             },
             {
-              "source_id": 1,
-              "supports": true
-            },
-            {
               "source_id": 3,
               "supports": true
             }
@@ -971,21 +1005,21 @@
               "supports": true
             },
             {
-              "source_id": 4,
-              "supports": true
-            },
-            {
-              "source_id": 6,
+              "source_id": 2,
               "supports": true
             }
           ]
         },
         {
           "id": 14,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
-              "source_id": 2,
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
               "supports": true
             }
           ]
@@ -1240,25 +1274,7 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 3,
-              "supports": true
-            },
-            {
-              "source_id": 4,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 3,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 6,
-              "supports": true
-            },
-            {
-              "source_id": 7,
+              "source_id": 1,
               "supports": true
             },
             {
@@ -1268,7 +1284,35 @@
           ]
         },
         {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
           "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
           "support": "full",
           "citations": [
             {
@@ -1278,7 +1322,7 @@
           ]
         },
         {
-          "id": 5,
+          "id": 6,
           "support": "partial",
           "citations": [
             {
@@ -1288,7 +1332,17 @@
           ]
         },
         {
-          "id": 6,
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
           "support": "partial",
           "citations": [
             {
@@ -1302,28 +1356,8 @@
           ]
         },
         {
-          "id": 7,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 1,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 8,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": true
-            }
-          ]
-        },
-        {
           "id": 9,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 0,
@@ -1337,10 +1371,14 @@
         },
         {
           "id": 10,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
               "supports": true
             }
           ]
@@ -1350,14 +1388,14 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 1,
+              "source_id": 0,
               "supports": true
             }
           ]
         },
         {
           "id": 12,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 1,
@@ -1370,9 +1408,15 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 3,
-              "supports": false
-            },
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
             {
               "source_id": 4,
               "supports": true
@@ -1380,39 +1424,11 @@
           ]
         },
         {
-          "id": 14,
+          "id": 15,
           "support": "partial",
           "citations": [
             {
               "source_id": 3,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 15,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": true
-            },
-            {
-              "source_id": 3,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 16,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 2,
-              "supports": true
-            },
-            {
-              "source_id": 0,
               "supports": true
             }
           ]
@@ -1428,7 +1444,7 @@
         true,
         true
       ],
-      "n_points": 17
+      "n_points": 16
     },
     "relevance": {
       "points": [
@@ -1549,7 +1565,7 @@
         },
         {
           "id": 1,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 1,
@@ -1563,10 +1579,6 @@
           "citations": [
             {
               "source_id": 7,
-              "supports": true
-            },
-            {
-              "source_id": 3,
               "supports": true
             }
           ]
@@ -1582,24 +1594,16 @@
             {
               "source_id": 6,
               "supports": true
-            },
-            {
-              "source_id": 4,
-              "supports": true
             }
           ]
         },
         {
           "id": 4,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 0,
               "supports": true
-            },
-            {
-              "source_id": 5,
-              "supports": false
             }
           ]
         },
@@ -1610,12 +1614,38 @@
             {
               "source_id": 7,
               "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
             }
           ]
         },
         {
           "id": 6,
-          "support": "partial",
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
           "citations": [
             {
               "source_id": 2,
@@ -1624,19 +1654,9 @@
             {
               "source_id": 3,
               "supports": true
-            }
-          ]
-        },
-        {
-          "id": 7,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 4,
-              "supports": true
             },
             {
-              "source_id": 3,
+              "source_id": 4,
               "supports": true
             },
             {
@@ -1647,7 +1667,7 @@
         },
         {
           "id": 8,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 6,
@@ -1657,7 +1677,7 @@
         },
         {
           "id": 9,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 1,
@@ -1667,7 +1687,7 @@
         },
         {
           "id": 10,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 7,
@@ -1678,7 +1698,7 @@
               "supports": true
             },
             {
-              "source_id": 5,
+              "source_id": 0,
               "supports": true
             }
           ]
@@ -1695,10 +1715,14 @@
         },
         {
           "id": 12,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 4,
               "supports": true
             },
             {
@@ -1706,17 +1730,21 @@
               "supports": true
             },
             {
-              "source_id": 6,
+              "source_id": 7,
               "supports": true
             }
           ]
         },
         {
           "id": 13,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
-              "source_id": 3,
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 7,
               "supports": true
             }
           ]
@@ -1726,15 +1754,11 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 7,
-              "supports": true
-            },
-            {
-              "source_id": 4,
-              "supports": true
-            },
-            {
               "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
               "supports": true
             }
           ]
@@ -1884,11 +1908,11 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 0,
-              "supports": false
+              "source_id": 3,
+              "supports": true
             },
             {
-              "source_id": 3,
+              "source_id": 0,
               "supports": true
             }
           ]
@@ -1898,22 +1922,26 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 0,
-              "supports": false
+              "source_id": 3,
+              "supports": true
             },
             {
-              "source_id": 3,
+              "source_id": 0,
               "supports": true
             }
           ]
         },
         {
           "id": 2,
-          "support": "none",
+          "support": "partial",
           "citations": [
             {
-              "source_id": 7,
-              "supports": false
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
             }
           ]
         },
@@ -1922,11 +1950,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 2,
-              "supports": true
-            },
-            {
-              "source_id": 6,
+              "source_id": 4,
               "supports": true
             }
           ]
@@ -1950,24 +1974,14 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 4,
+              "source_id": 7,
               "supports": true
             }
           ]
         },
         {
           "id": 6,
-          "support": "none",
-          "citations": [
-            {
-              "source_id": 7,
-              "supports": false
-            }
-          ]
-        },
-        {
-          "id": 7,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 1,
@@ -1976,22 +1990,8 @@
           ]
         },
         {
-          "id": 8,
-          "support": "none",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": false
-            },
-            {
-              "source_id": 3,
-              "supports": false
-            }
-          ]
-        },
-        {
-          "id": 9,
-          "support": "partial",
+          "id": 7,
+          "support": "full",
           "citations": [
             {
               "source_id": 4,
@@ -2000,7 +2000,7 @@
           ]
         },
         {
-          "id": 10,
+          "id": 8,
           "support": "partial",
           "citations": [
             {
@@ -2014,26 +2014,50 @@
           ]
         },
         {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
           "id": 11,
           "support": "full",
           "citations": [
             {
-              "source_id": 0,
-              "supports": false
+              "source_id": 3,
+              "supports": true
             },
             {
-              "source_id": 3,
+              "source_id": 0,
               "supports": true
             }
           ]
         },
         {
           "id": 12,
-          "support": "none",
+          "support": "full",
           "citations": [
             {
               "source_id": 7,
-              "supports": false
+              "supports": true
             }
           ]
         },
@@ -2041,10 +2065,6 @@
           "id": 13,
           "support": "partial",
           "citations": [
-            {
-              "source_id": 0,
-              "supports": false
-            },
             {
               "source_id": 2,
               "supports": true
@@ -2057,35 +2077,7 @@
         },
         {
           "id": 14,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 1,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 15,
           "support": "partial",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": false
-            },
-            {
-              "source_id": 3,
-              "supports": true
-            },
-            {
-              "source_id": 7,
-              "supports": false
-            }
-          ]
-        },
-        {
-          "id": 16,
-          "support": "full",
           "citations": [
             {
               "source_id": 2,
@@ -2099,16 +2091,16 @@
         }
       ],
       "readable": [
-        false,
         true,
         true,
         true,
         true,
         true,
         true,
-        false
+        true,
+        true
       ],
-      "n_points": 17
+      "n_points": 15
     },
     "relevance": {
       "points": [
@@ -2136,7 +2128,7 @@
             },
             {
               "source_id": 6,
-              "supports": false
+              "supports": true
             },
             {
               "source_id": 0,
@@ -2146,11 +2138,11 @@
         },
         {
           "id": 2,
-          "support": "none",
+          "support": "partial",
           "citations": [
             {
               "source_id": 6,
-              "supports": false
+              "supports": true
             },
             {
               "source_id": 5,
@@ -2174,7 +2166,7 @@
           "citations": [
             {
               "source_id": 6,
-              "supports": false
+              "supports": true
             },
             {
               "source_id": 0,
@@ -2238,13 +2230,13 @@
             },
             {
               "source_id": 6,
-              "supports": false
+              "supports": true
             }
           ]
         },
         {
           "id": 9,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 3,
@@ -2256,7 +2248,7 @@
             },
             {
               "source_id": 6,
-              "supports": false
+              "supports": true
             }
           ]
         },
@@ -2274,7 +2266,7 @@
             },
             {
               "source_id": 6,
-              "supports": false
+              "supports": true
             }
           ]
         },
@@ -2284,7 +2276,7 @@
           "citations": [
             {
               "source_id": 6,
-              "supports": false
+              "supports": true
             },
             {
               "source_id": 5,
@@ -2300,7 +2292,7 @@
         true,
         true,
         false,
-        false,
+        true,
         true
       ],
       "n_points": 12
@@ -2311,7 +2303,7 @@
       "points": [
         {
           "id": 0,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 0,
@@ -2324,7 +2316,7 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 2,
+              "source_id": 0,
               "supports": true
             }
           ]
@@ -2341,14 +2333,10 @@
         },
         {
           "id": 3,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
-              "source_id": 5,
-              "supports": true
-            },
-            {
-              "source_id": 7,
+              "source_id": 2,
               "supports": true
             }
           ]
@@ -2358,15 +2346,11 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 1,
+              "source_id": 5,
               "supports": true
             },
             {
-              "source_id": 4,
-              "supports": true
-            },
-            {
-              "source_id": 6,
+              "source_id": 7,
               "supports": true
             }
           ]
@@ -2383,73 +2367,7 @@
         },
         {
           "id": 6,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 5,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 7,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 8,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": true
-            },
-            {
-              "source_id": 3,
-              "supports": false
-            }
-          ]
-        },
-        {
-          "id": 9,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 1,
-              "supports": true
-            },
-            {
-              "source_id": 2,
-              "supports": true
-            },
-            {
-              "source_id": 5,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 10,
-          "support": "none",
-          "citations": [
-            {
-              "source_id": 0,
-              "supports": false
-            },
-            {
-              "source_id": 2,
-              "supports": false
-            }
-          ]
-        },
-        {
-          "id": 11,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 1,
@@ -2466,7 +2384,41 @@
           ]
         },
         {
-          "id": 12,
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
           "support": "partial",
           "citations": [
             {
@@ -2475,6 +2427,38 @@
             },
             {
               "source_id": 3,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": false
+            },
+            {
+              "source_id": 6,
               "supports": true
             }
           ]
@@ -2490,6 +2474,52 @@
             {
               "source_id": 4,
               "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": false
+            },
+            {
+              "source_id": 5,
+              "supports": true
             }
           ]
         }
@@ -2504,7 +2534,7 @@
         true,
         true
       ],
-      "n_points": 14
+      "n_points": 17
     },
     "relevance": {
       "points": [
@@ -2748,30 +2778,6 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 4,
-              "supports": true
-            },
-            {
-              "source_id": 2,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 1,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 6,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 2,
-          "support": "full",
-          "citations": [
-            {
               "source_id": 0,
               "supports": true
             },
@@ -2782,11 +2788,35 @@
           ]
         },
         {
-          "id": 3,
-          "support": "full",
+          "id": 1,
+          "support": "partial",
           "citations": [
             {
               "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
               "supports": true
             }
           ]
@@ -2796,11 +2826,7 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 2,
-              "supports": true
-            },
-            {
-              "source_id": 5,
+              "source_id": 1,
               "supports": true
             }
           ]
@@ -2810,11 +2836,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 4,
-              "supports": true
-            },
-            {
-              "source_id": 2,
+              "source_id": 5,
               "supports": true
             }
           ]
@@ -2824,18 +2846,14 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 1,
-              "supports": true
-            },
-            {
-              "source_id": 2,
+              "source_id": 6,
               "supports": true
             }
           ]
         },
         {
           "id": 7,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 6,
@@ -2845,44 +2863,30 @@
         },
         {
           "id": 8,
-          "support": "none",
+          "support": "partial",
           "citations": [
             {
+              "source_id": 0,
+              "supports": true
+            },
+            {
               "source_id": 6,
-              "supports": false
+              "supports": true
             }
           ]
         },
         {
           "id": 9,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
-              "source_id": 6,
-              "supports": true
-            },
-            {
               "source_id": 3,
-              "supports": false
-            },
-            {
-              "source_id": 0,
               "supports": true
             }
           ]
         },
         {
           "id": 10,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 3,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 11,
           "support": "full",
           "citations": [
             {
@@ -2902,7 +2906,7 @@
         true,
         true
       ],
-      "n_points": 12
+      "n_points": 11
     },
     "relevance": {
       "points": [
@@ -3600,17 +3604,17 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 2,
+              "source_id": 7,
               "supports": true
             }
           ]
         },
         {
           "id": 3,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
-              "source_id": 6,
+              "source_id": 2,
               "supports": true
             }
           ]
@@ -3620,11 +3624,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 1,
-              "supports": true
-            },
-            {
-              "source_id": 4,
+              "source_id": 6,
               "supports": true
             }
           ]
@@ -3645,20 +3645,24 @@
         },
         {
           "id": 6,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
-              "source_id": 3,
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
               "supports": true
             }
           ]
         },
         {
           "id": 7,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
-              "source_id": 2,
+              "source_id": 3,
               "supports": true
             }
           ]
@@ -3668,25 +3672,21 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 5,
-              "supports": true
-            },
-            {
-              "source_id": 7,
+              "source_id": 2,
               "supports": true
             }
           ]
         },
         {
           "id": 9,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
-              "source_id": 0,
+              "source_id": 1,
               "supports": true
             },
             {
-              "source_id": 7,
+              "source_id": 4,
               "supports": true
             }
           ]
@@ -3696,15 +3696,11 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 1,
+              "source_id": 5,
               "supports": true
             },
             {
-              "source_id": 4,
-              "supports": true
-            },
-            {
-              "source_id": 2,
+              "source_id": 7,
               "supports": true
             }
           ]
@@ -3714,7 +3710,11 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 3,
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 7,
               "supports": true
             }
           ]
@@ -3724,11 +3724,19 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 7,
+              "source_id": 1,
               "supports": true
             },
             {
-              "source_id": 0,
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 2,
               "supports": true
             }
           ]
@@ -3738,7 +3746,25 @@
           "support": "partial",
           "citations": [
             {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
               "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
               "supports": true
             },
             {
@@ -3748,27 +3774,9 @@
           ]
         },
         {
-          "id": 14,
-          "support": "partial",
-          "citations": [
-            {
-              "source_id": 6,
-              "supports": true
-            },
-            {
-              "source_id": 5,
-              "supports": true
-            }
-          ]
-        },
-        {
           "id": 15,
           "support": "partial",
           "citations": [
-            {
-              "source_id": 0,
-              "supports": true
-            },
             {
               "source_id": 6,
               "supports": true
@@ -3777,14 +3785,14 @@
         },
         {
           "id": 16,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 1,
               "supports": true
             },
             {
-              "source_id": 3,
+              "source_id": 5,
               "supports": true
             }
           ]
@@ -3955,28 +3963,20 @@
       "points": [
         {
           "id": 0,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 2,
-              "supports": true
-            },
-            {
-              "source_id": 0,
-              "supports": false
-            },
-            {
-              "source_id": 5,
               "supports": true
             }
           ]
         },
         {
           "id": 1,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
-              "source_id": 2,
+              "source_id": 1,
               "supports": true
             }
           ]
@@ -3986,7 +3986,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 1,
+              "source_id": 2,
               "supports": true
             }
           ]
@@ -3998,16 +3998,12 @@
             {
               "source_id": 3,
               "supports": true
-            },
-            {
-              "source_id": 0,
-              "supports": false
             }
           ]
         },
         {
           "id": 4,
-          "support": "none",
+          "support": "partial",
           "citations": [
             {
               "source_id": 0,
@@ -4015,27 +4011,41 @@
             },
             {
               "source_id": 4,
-              "supports": false
+              "supports": true
             }
           ]
         },
         {
           "id": 5,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 2,
               "supports": true
             },
             {
-              "source_id": 6,
+              "source_id": 5,
               "supports": true
             }
           ]
         },
         {
           "id": 6,
-          "support": "full",
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
           "citations": [
             {
               "source_id": 3,
@@ -4044,32 +4054,8 @@
           ]
         },
         {
-          "id": 7,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 5,
-              "supports": true
-            }
-          ]
-        },
-        {
           "id": 8,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 6,
-              "supports": true
-            },
-            {
-              "source_id": 2,
-              "supports": true
-            }
-          ]
-        },
-        {
-          "id": 9,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 1,
@@ -4077,6 +4063,20 @@
             },
             {
               "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": false
+            },
+            {
+              "source_id": 1,
               "supports": true
             }
           ]
@@ -4090,26 +4090,26 @@
               "supports": false
             },
             {
-              "source_id": 2,
+              "source_id": 4,
               "supports": true
             },
             {
               "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 2,
               "supports": true
             }
           ]
         },
         {
           "id": 11,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 2,
               "supports": true
-            },
-            {
-              "source_id": 0,
-              "supports": false
             }
           ]
         },
@@ -4122,7 +4122,11 @@
               "supports": false
             },
             {
-              "source_id": 3,
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 6,
               "supports": true
             }
           ]
@@ -4132,11 +4136,7 @@
           "support": "partial",
           "citations": [
             {
-              "source_id": 0,
-              "supports": false
-            },
-            {
-              "source_id": 3,
+              "source_id": 1,
               "supports": true
             }
           ]
@@ -4146,28 +4146,22 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 3,
+              "source_id": 7,
               "supports": true
             }
           ]
         },
         {
           "id": 15,
-          "support": "none",
+          "support": "partial",
           "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
             {
               "source_id": 0,
               "supports": false
-            }
-          ]
-        },
-        {
-          "id": 16,
-          "support": "full",
-          "citations": [
-            {
-              "source_id": 1,
-              "supports": true
             }
           ]
         }
@@ -4177,12 +4171,12 @@
         true,
         true,
         true,
-        false,
+        true,
         true,
         true,
         true
       ],
-      "n_points": 17
+      "n_points": 16
     },
     "relevance": {
       "points": [
@@ -4485,7 +4479,7 @@
       "points": [
         {
           "id": 0,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 0,
@@ -4498,7 +4492,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 7,
+              "source_id": 3,
               "supports": true
             }
           ]
@@ -4508,7 +4502,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 4,
+              "source_id": 7,
               "supports": true
             }
           ]
@@ -4528,7 +4522,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 3,
+              "source_id": 4,
               "supports": true
             }
           ]
@@ -4582,6 +4576,10 @@
               "supports": true
             },
             {
+              "source_id": 3,
+              "supports": true
+            },
+            {
               "source_id": 7,
               "supports": true
             }
@@ -4602,6 +4600,10 @@
             {
               "source_id": 6,
               "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
             }
           ]
         },
@@ -4610,11 +4612,11 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 0,
+              "source_id": 3,
               "supports": true
             },
             {
-              "source_id": 3,
+              "source_id": 0,
               "supports": true
             }
           ]
@@ -4623,6 +4625,10 @@
           "id": 12,
           "support": "full",
           "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
             {
               "source_id": 1,
               "supports": true
@@ -4640,13 +4646,25 @@
             {
               "source_id": 0,
               "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
             }
           ]
         },
         {
           "id": 14,
-          "support": "partial",
+          "support": "full",
           "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
             {
               "source_id": 6,
               "supports": true
@@ -5257,14 +5275,10 @@
       "points": [
         {
           "id": 0,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
-              "source_id": 4,
-              "supports": true
-            },
-            {
-              "source_id": 0,
+              "source_id": 2,
               "supports": true
             }
           ]
@@ -5274,8 +5288,12 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 2,
+              "source_id": 4,
               "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": false
             }
           ]
         },
@@ -5331,38 +5349,30 @@
         },
         {
           "id": 7,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
-              "source_id": 4,
+              "source_id": 6,
               "supports": true
             }
           ]
         },
         {
           "id": 8,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
               "source_id": 4,
-              "supports": true
-            },
-            {
-              "source_id": 0,
-              "supports": true
-            },
-            {
-              "source_id": 2,
               "supports": true
             }
           ]
         },
         {
           "id": 9,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
-              "source_id": 1,
+              "source_id": 7,
               "supports": true
             }
           ]
@@ -5379,14 +5389,14 @@
         },
         {
           "id": 11,
-          "support": "partial",
+          "support": "full",
           "citations": [
             {
-              "source_id": 7,
+              "source_id": 4,
               "supports": true
             },
             {
-              "source_id": 4,
+              "source_id": 0,
               "supports": true
             }
           ]
@@ -5396,7 +5406,7 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 2,
+              "source_id": 1,
               "supports": true
             }
           ]
@@ -5406,7 +5416,11 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 1,
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
               "supports": true
             }
           ]
@@ -5416,7 +5430,11 @@
           "support": "full",
           "citations": [
             {
-              "source_id": 5,
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
               "supports": true
             },
             {
@@ -5427,11 +5445,15 @@
         },
         {
           "id": 15,
-          "support": "full",
+          "support": "partial",
           "citations": [
             {
               "source_id": 3,
               "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
             }
           ]
         }
@@ -5441,7 +5463,7 @@
         true,
         true,
         true,
-        false,
+        true,
         true,
         true,
         true

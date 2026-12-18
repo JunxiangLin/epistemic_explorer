@@ -76,7 +76,7 @@ def run(run_id):
 @app.post("/api/markdown")
 def markdown():
     r = request.get_json(force=True)
-    return to_markdown(r["claim"], r["report"], r["selected"]), 200, {
+    return to_markdown(r["claim"], r["report"], r["selected"], r.get("strong_evidence")), 200, {
         "Content-Type": "text/markdown; charset=utf-8"}
 
 

@@ -980,41 +980,35 @@
   },
   "report": {
     "overall": {
-      "summary": "The claim that echo chambers on social media are a *major* driver of polarization is contested and, on the strongest causal evidence here, weakly supported. Descriptive work shows like-minded exposure and selective engagement are common, and some computational studies using homophily-based definitions find polarization effects [0][2]. But the best causal tests, large Meta-collaboration field experiments, found that cutting like-minded exposure by about a third, or switching to chronological feeds, did not measurably change polarization over the study period [1][3]. Demographic evidence also cuts against a dominant role for the internet [5]. These causal tests are short-term, cover one platform and a single election, so they cannot rule out small or cumulative effects. Much of the dispute turns on how 'echo chamber' is defined and measured [0].",
+      "summary": "The claim that echo chambers on social media are a major driver of political polarization is contested and, on the best causal evidence here, weakly supported. Descriptively, like-minded exposure and selective engagement are real and common. But the strongest causal tests, preregistered field experiments on Facebook and Instagram, found that cutting like-minded exposure or removing algorithmic ranking did not measurably change polarization over a short period. A systematic review attributes the disagreement mostly to how echo chambers are defined and measured. Long-run, cumulative effects and non-US contexts remain largely untested in these sources.",
       "confidence": "moderate",
-      "leaning": "weakly_supported"
+      "leaning": "contested"
     },
     "supporting": [
       {
-        "point": "Like-minded content is common. Platform-wide Facebook data show it makes up the majority of what US users see, so the precondition for echo chambers exists.",
-        "source_ids": [
-          1
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "A systematic review of 112 studies finds that work defining echo chambers by homophily and using computational social science methods tends to confirm the echo chamber hypothesis and polarization effects.",
-        "source_ids": [
-          0
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "Large-scale observational data (about 47M posts, 170M users) show users prefer politically congenial news and that engagement varies by political leaning. This is evidence of selective exposure, but it does not show a causal effect on polarization.",
+        "point": "Echo-chamber-like behavior is real and common. Facebook users engage preferentially with congruent news, and political bias shapes commenting and liking. This supports the premise of selective exposure, not the polarization effect itself.",
         "source_ids": [
           2
         ],
         "strength": "weak"
       },
       {
-        "point": "Some subgroups do live in real bubbles, such as some conservative Facebook users, and about 20.6% of users get over 75% of exposure from like-minded sources. This suggests echo chambers could matter for a minority, though the interviewee says these users selected into them.",
+        "point": "Studies that define echo chambers by homophily and use data-driven computational methods tend to confirm both echo chambers and polarization effects on social media.",
         "source_ids": [
-          7
+          0
         ],
-        "strength": "weak"
+        "strength": "moderate"
       },
       {
-        "point": "The view that echo chambers amplify extremism is widely held, including by academics and public figures. This is a popular belief rather than evidence, and the review itself says the empirical work is more nuanced.",
+        "point": "Like-minded sources make up the majority of what Facebook users see, and about a fifth of users get over 75% of exposure from like-minded sources. Some conservative users appear to be in real bubbles that they selected into. So the phenomenon exists at scale, even if its effect is not shown.",
+        "source_ids": [
+          1,
+          7
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The echo-chamber-drives-polarization view is described as conventional wisdom among academics and the public. This reflects the plausibility and influence of the claim, not evidence for it.",
         "source_ids": [
           4
         ],
@@ -1023,171 +1017,164 @@
     ],
     "opposing": [
       {
-        "point": "A preregistered field experiment (n=23,377) cut like-minded exposure by about one-third. It increased cross-cutting exposure and reduced incivility, but had no measurable effect on eight attitudinal measures, including affective polarization. The estimates are described as precise.",
+        "point": "A preregistered field experiment (n=23,377) cut like-minded exposure by about one-third during the 2020 US election. It had no measurable effect on eight attitudinal measures, including affective polarization and ideological extremity. The authors describe the results as precisely estimated.",
         "source_ids": [
           1
         ],
         "strength": "strong"
       },
       {
-        "point": "A randomized experiment on Facebook and Instagram that replaced algorithmic feeds with chronological ones changed exposure substantially but did not significantly change issue or affective polarization over 3 months.",
+        "point": "A randomized experiment on Facebook and Instagram moved users to chronological feeds. This changed exposure substantially, but it did not alter issue or affective polarization over three months. That undercuts the idea that algorithmic curation is a major polarizing mechanism.",
         "source_ids": [
-          3
+          3,
+          7
         ],
         "strength": "strong"
       },
       {
-        "point": "ANES demographic evidence shows polarization rose most among older groups, who use the internet and social media least. This argues against the internet being the main driver, though the authors do not rule out some role.",
+        "point": "Content-exposure studies and surveys that cover the full media diet tend to reject the echo chamber hypothesis. Cross-cutting exposure on social media is more common than assumed, and ranking algorithms have limited effects on ideological balance.",
+        "source_ids": [
+          0,
+          4
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "Polarization has risen most among older demographic groups who use the internet and social media least. This argues against the internet being the main driver, though the authors do not rule out some role.",
         "source_ids": [
           5
         ],
         "strength": "moderate"
       },
       {
-        "point": "Behavioral data on audiences and traffic suggest that selective exposure to partisan news reaches only a minority, and that claims of echo chamber effects are overstated. The data are dated (2017) and focus on exposure, not effects.",
+        "point": "Echo chambers capture the experience of only a minority of the public. Partisan media audiences are small relative to mainstream and entertainment audiences. This is a summary by researchers, and its data are dated (2017).",
         "source_ids": [
           6
         ],
         "strength": "weak"
-      },
-      {
-        "point": "Empirical work finds cross-cutting interactions more frequent than commonly believed, more diverse news exposure than in other media, and little algorithmic impact on ideological balance. Weak ties may expand exposure to diverse information.",
-        "source_ids": [
-          4
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "The systematic review finds that content-exposure studies and surveys covering the full media diet reject the echo chamber hypothesis.",
-        "source_ids": [
-          0
-        ],
-        "strength": "moderate"
       }
     ],
     "source_reliability": [
       {
         "source_id": 0,
-        "note": "Highest-quality source here: a systematic review of 112 studies. It is an arXiv preprint, mostly US-focused, and only the abstract and intro are shown. Its value lies in explaining why the literature disagrees."
+        "note": "The most useful source: a systematic review of 112 studies that explains why findings conflict. It is a preprint, mostly US-focused, and the included studies are heterogeneous."
       },
       {
         "source_id": 1,
-        "note": "Strong design (platform-wide data plus preregistered experiment). Limits: Meta collaboration, one platform, 2020 election, short duration, and a modest intervention rather than eliminating echo chambers."
+        "note": "A high-quality Nature paper combining platform-wide data with a preregistered experiment. Limitations: one platform, one election period, a Meta collaboration, and a test of only a modest reduction in exposure."
       },
       {
         "source_id": 2,
-        "note": "Large observational preprint. It measures selective engagement, not causal polarization effects, and its framing assumes echo chambers drive divisions. Weak for the causal claim."
+        "note": "A large observational preprint. It measures selective engagement, not causal effects on polarization, and its framing presupposes that echo chambers drive divisions. It is the only supporting source, and it supports the premise rather than the causal claim."
       },
       {
         "source_id": 3,
-        "note": "Randomized experiment, credible. It tests feed algorithms rather than echo chambers directly, so it is indirect evidence. Short window and Meta partnership."
+        "note": "A Science randomized experiment with a 3-month follow-up. It tests feed algorithms rather than echo chambers directly. It is short-term and was run with Meta."
       },
       {
         "source_id": 4,
-        "note": "Authoritative narrative review (Barber\u00e1), but not systematic, and only the intro is visible. It is mixed and favors nuance."
+        "note": "A reputable narrative review by Barber\u00e1. It is not systematic and mostly covers the US. The visible part is the intro, which frames the debate and cites mostly pre-2020 findings."
       },
       {
         "source_id": 5,
-        "note": "A press release on a credible economics study. The demographic comparison is indirect, so it is suggestive only, and the authors do not exclude an internet role."
+        "note": "A university press release summarizing a well-regarded economics study. The demographic comparison is indirect, and the study is US-only."
       },
       {
         "source_id": 6,
-        "note": "Blog by respected political scientists summarizing the literature. Dated data, and it addresses exposure prevalence more than polarization effects."
+        "note": "A blog by prominent political scientists. It is credible in authorship but brief, dated, and focused on exposure rather than effects."
       },
       {
         "source_id": 7,
-        "note": "Interview with a co-author of the Meta studies, so it is self-reporting and a secondary source. It largely repeats [1] and [3] and adds little independent evidence."
+        "note": "An interview with a co-author of the Meta studies. It is a secondary, self-reported summary, so it largely duplicates [1] and [3] and adds little independent weight."
       }
     ],
     "disagreements": [
       {
         "issue": "Do echo chambers exist and polarize on social media?",
+        "kind": "methodological",
+        "why": "The review attributes the split to how echo chambers are defined and measured. Homophily-based, data-driven network studies find echo chambers and polarization. Full-media-diet exposure studies and surveys find diverse exposure and reject the hypothesis.",
         "positions": [
           {
-            "position": "Yes. Homophily-based, computational studies find echo chambers and polarization effects.",
+            "position": "Yes. Homophily-based computational studies of network and engagement data confirm echo chambers and polarization effects.",
             "source_ids": [
               0,
               2
             ]
           },
           {
-            "position": "No or overstated. Exposure studies, surveys, and experiments find limited prevalence or no polarizing effect.",
+            "position": "No, or only for a minority. Studies of full media exposure, surveys and experiments find diverse exposure and no attitude change.",
             "source_ids": [
               0,
               1,
               3,
-              6
-            ]
-          }
-        ],
-        "kind": "methodological",
-        "why": "The review attributes the split to differing operationalizations: network and engagement data on homophily tend to find echo chambers, while studies of full media exposure and experiments do not."
-      },
-      {
-        "issue": "What counts as an 'echo chamber'",
-        "positions": [
-          {
-            "position": "Network homophily or engagement with like-minded sources is enough.",
-            "source_ids": [
-              0,
-              2
-            ]
-          },
-          {
-            "position": "An echo chamber requires isolation from cross-cutting information across the whole media diet, which is rarer.",
-            "source_ids": [
-              0,
               4,
               6
             ]
           }
-        ],
-        "kind": "definitional",
-        "why": "Under a loose definition echo chambers are nearly everywhere, and under a strict one they are a minority experience. The same data can support either reading."
+        ]
       },
       {
-        "issue": "Does a null result from reducing like-minded exposure show echo chambers are not a major driver?",
+        "issue": "Does widespread like-minded exposure show a causal effect on polarization?",
+        "kind": "empirical",
+        "why": "Observational prevalence and engagement data cannot separate the effect of exposure from people choosing congenial content. Experiments that change exposure find no attitude change, and the observational work does not test that causal step.",
         "positions": [
           {
-            "position": "Yes. The effects are precisely estimated nulls on many outcomes.",
+            "position": "Prevalence and selective engagement suggest echo chambers shape ideological divisions.",
+            "source_ids": [
+              2
+            ]
+          },
+          {
+            "position": "Prevalence is not impact: reducing like-minded exposure did not change attitudes.",
+            "source_ids": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "issue": "Do short-term field experiments adequately test the claim?",
+        "kind": "methodological",
+        "why": "The experiments are preregistered and precise, but they covered three months or less, one election, and one company's platforms. Whether they capture cumulative or long-run effects is a judgment about study design.",
+        "positions": [
+          {
+            "position": "They are precise and preregistered, so the null results are informative.",
+            "source_ids": [
+              1,
+              3
+            ]
+          },
+          {
+            "position": "They are short, tested a modest intervention during one election, and were done with Meta, so cumulative long-term effects may be missed.",
             "source_ids": [
               1,
               3,
               7
             ]
-          },
-          {
-            "position": "Not necessarily. The studies tested a modest, short-term change on one platform during an election, so cumulative or long-run effects remain untested.",
-            "source_ids": [
-              1,
-              3,
-              0
-            ]
           }
-        ],
-        "kind": "empirical",
-        "why": "The experiments are strong for causal inference, but their scope (about three months, one platform, a partial intervention) limits how far the nulls generalize."
+        ]
       }
     ],
     "unresolved_questions": [
-      "Do long-term, cumulative exposures over years have effects that 3-month experiments cannot detect?",
-      "Does the evidence generalize beyond US Facebook and Instagram to other platforms, multi-party systems, and countries outside the Global North?",
-      "Which direction does causation run: does polarization drive people into echo chambers, or the reverse?",
-      "Do small minorities in strong echo chambers drive disproportionate political effects, such as activism or radicalization?",
-      "How much do Meta's data access and collaboration constrain what could be tested?"
+      "Do cumulative, years-long exposure effects exist that three-month experiments cannot detect?",
+      "Does causation run from polarization to echo chambers (people choosing like-minded networks) rather than the reverse?",
+      "Do results from US Facebook and Instagram generalize to other platforms, to multiparty systems, and to the Global North versus elsewhere?",
+      "Does a minority of highly engaged, heavily segregated users account for disproportionate polarization effects that average treatment effects hide?",
+      "How much of the disagreement would disappear if researchers shared a single definition of 'echo chamber'?"
     ],
     "what_would_change_the_picture": [
-      "Independent long-duration experiments across platforms finding polarization effects from sustained changes in exposure.",
-      "Evidence of heterogeneous effects, large for highly isolated users, that the average nulls hide.",
-      "Continuous algorithmic audits, such as those enabled by the DSA, with causal designs outside the US.",
-      "Evidence that polarization rose in step with social media adoption across cohorts and countries, once confounders were controlled."
+      "Long-term or multi-platform experiments, or independent replications without platform partnership, showing attitude effects from changed exposure.",
+      "Causal evidence that selecting into homogeneous networks (not just feed content) increases extremity, especially among heavy users.",
+      "Evidence from non-US, multiparty settings, for example using DSA-enabled data access.",
+      "A standardized definition and measurement of echo chambers that reconciles the homophily-based and exposure-based literatures."
     ],
     "limits_of_this_evidence_set": [
-      "Four other documents (1 opposing, 1 neutral, 2 mixed) were omitted for low evidence quality. Their content is unknown to this analysis, so the picture could be slightly skewed, though omitting a mix of stances makes a large distortion unlikely.",
-      "Several sources show only abstracts or introductions ([0], [1], [3], [4], [6], [7]), so methods and effect sizes could not be checked.",
-      "Evidence is heavily US- and Facebook-centered. The key experiments share the same Meta collaboration, 2020 election period, and research team, so they are not fully independent.",
-      "No source here tests long-run effects, other platforms such as X, TikTok or YouTube, or multi-party systems.",
-      "[7] largely repeats [1] and [3], so it should not be counted as independent corroboration."
+      "Only one of the eight sources supports the claim, and it measures selective engagement rather than causal effects on polarization. Across all the high-quality sources found, 1 supports, 3 oppose and 5 are mixed, so the full literature is more mixed than the eight sources here.",
+      "Four other documents (1 opposing, 1 neutral, 2 mixed) were excluded for low evidence quality. Excluding them probably does not change the conclusion, but I did not read them.",
+      "Several sources are shown only as abstracts or introductions, so details like effect sizes and subgroup results are not visible.",
+      "Sources [1], [3] and [7] draw on the same Meta collaboration, so they are not independent confirmations.",
+      "The evidence is US-centered and mostly covers Facebook around the 2020 election."
     ]
   },
   "baseline_relevance": {
@@ -1512,6 +1499,31 @@
         "The set contains no strong source supporting the claim, and no source quantifies the relative contribution of echo chambers against other causes.",
         "Preprints are labelled 'peer_reviewed' in the metadata despite being arXiv papers, so their evidence quality ratings should be read cautiously."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 1,
+        "strong": 0,
+        "types": {
+          "peer_reviewed": 1
+        }
+      },
+      "opposes": {
+        "n": 4,
+        "strong": 2,
+        "types": {
+          "peer_reviewed": 2,
+          "other": 1,
+          "government_or_ngo": 1
+        }
+      },
+      "mixed": {
+        "n": 2,
+        "strong": 1,
+        "types": {
+          "peer_reviewed": 2
+        }
+      }
     }
   },
   "baseline_unaided": {
@@ -1650,5 +1662,254 @@
       ]
     }
   },
-  "seconds": 180.0
+  "seconds": 180.0,
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The claim that echo chambers on social media are a *major* driver of polarization is contested and, on the strongest causal evidence here, weakly supported. Descriptive work shows like-minded exposure and selective engagement are common, and some computational studies using homophily-based definitions find polarization effects [0][2]. But the best causal tests, large Meta-collaboration field experiments, found that cutting like-minded exposure by about a third, or switching to chronological feeds, did not measurably change polarization over the study period [1][3]. Demographic evidence also cuts against a dominant role for the internet [5]. These causal tests are short-term, cover one platform and a single election, so they cannot rule out small or cumulative effects. Much of the dispute turns on how 'echo chamber' is defined and measured [0].",
+        "confidence": "moderate",
+        "leaning": "weakly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Like-minded content is common. Platform-wide Facebook data show it makes up the majority of what US users see, so the precondition for echo chambers exists.",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A systematic review of 112 studies finds that work defining echo chambers by homophily and using computational social science methods tends to confirm the echo chamber hypothesis and polarization effects.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Large-scale observational data (about 47M posts, 170M users) show users prefer politically congenial news and that engagement varies by political leaning. This is evidence of selective exposure, but it does not show a causal effect on polarization.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Some subgroups do live in real bubbles, such as some conservative Facebook users, and about 20.6% of users get over 75% of exposure from like-minded sources. This suggests echo chambers could matter for a minority, though the interviewee says these users selected into them.",
+          "source_ids": [
+            7
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "The view that echo chambers amplify extremism is widely held, including by academics and public figures. This is a popular belief rather than evidence, and the review itself says the empirical work is more nuanced.",
+          "source_ids": [
+            4
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "A preregistered field experiment (n=23,377) cut like-minded exposure by about one-third. It increased cross-cutting exposure and reduced incivility, but had no measurable effect on eight attitudinal measures, including affective polarization. The estimates are described as precise.",
+          "source_ids": [
+            1
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "A randomized experiment on Facebook and Instagram that replaced algorithmic feeds with chronological ones changed exposure substantially but did not significantly change issue or affective polarization over 3 months.",
+          "source_ids": [
+            3
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "ANES demographic evidence shows polarization rose most among older groups, who use the internet and social media least. This argues against the internet being the main driver, though the authors do not rule out some role.",
+          "source_ids": [
+            5
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Behavioral data on audiences and traffic suggest that selective exposure to partisan news reaches only a minority, and that claims of echo chamber effects are overstated. The data are dated (2017) and focus on exposure, not effects.",
+          "source_ids": [
+            6
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Empirical work finds cross-cutting interactions more frequent than commonly believed, more diverse news exposure than in other media, and little algorithmic impact on ideological balance. Weak ties may expand exposure to diverse information.",
+          "source_ids": [
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The systematic review finds that content-exposure studies and surveys covering the full media diet reject the echo chamber hypothesis.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Highest-quality source here: a systematic review of 112 studies. It is an arXiv preprint, mostly US-focused, and only the abstract and intro are shown. Its value lies in explaining why the literature disagrees."
+        },
+        {
+          "source_id": 1,
+          "note": "Strong design (platform-wide data plus preregistered experiment). Limits: Meta collaboration, one platform, 2020 election, short duration, and a modest intervention rather than eliminating echo chambers."
+        },
+        {
+          "source_id": 2,
+          "note": "Large observational preprint. It measures selective engagement, not causal polarization effects, and its framing assumes echo chambers drive divisions. Weak for the causal claim."
+        },
+        {
+          "source_id": 3,
+          "note": "Randomized experiment, credible. It tests feed algorithms rather than echo chambers directly, so it is indirect evidence. Short window and Meta partnership."
+        },
+        {
+          "source_id": 4,
+          "note": "Authoritative narrative review (Barber\u00e1), but not systematic, and only the intro is visible. It is mixed and favors nuance."
+        },
+        {
+          "source_id": 5,
+          "note": "A press release on a credible economics study. The demographic comparison is indirect, so it is suggestive only, and the authors do not exclude an internet role."
+        },
+        {
+          "source_id": 6,
+          "note": "Blog by respected political scientists summarizing the literature. Dated data, and it addresses exposure prevalence more than polarization effects."
+        },
+        {
+          "source_id": 7,
+          "note": "Interview with a co-author of the Meta studies, so it is self-reporting and a secondary source. It largely repeats [1] and [3] and adds little independent evidence."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Do echo chambers exist and polarize on social media?",
+          "positions": [
+            {
+              "position": "Yes. Homophily-based, computational studies find echo chambers and polarization effects.",
+              "source_ids": [
+                0,
+                2
+              ]
+            },
+            {
+              "position": "No or overstated. Exposure studies, surveys, and experiments find limited prevalence or no polarizing effect.",
+              "source_ids": [
+                0,
+                1,
+                3,
+                6
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "The review attributes the split to differing operationalizations: network and engagement data on homophily tend to find echo chambers, while studies of full media exposure and experiments do not."
+        },
+        {
+          "issue": "What counts as an 'echo chamber'",
+          "positions": [
+            {
+              "position": "Network homophily or engagement with like-minded sources is enough.",
+              "source_ids": [
+                0,
+                2
+              ]
+            },
+            {
+              "position": "An echo chamber requires isolation from cross-cutting information across the whole media diet, which is rarer.",
+              "source_ids": [
+                0,
+                4,
+                6
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "Under a loose definition echo chambers are nearly everywhere, and under a strict one they are a minority experience. The same data can support either reading."
+        },
+        {
+          "issue": "Does a null result from reducing like-minded exposure show echo chambers are not a major driver?",
+          "positions": [
+            {
+              "position": "Yes. The effects are precisely estimated nulls on many outcomes.",
+              "source_ids": [
+                1,
+                3,
+                7
+              ]
+            },
+            {
+              "position": "Not necessarily. The studies tested a modest, short-term change on one platform during an election, so cumulative or long-run effects remain untested.",
+              "source_ids": [
+                1,
+                3,
+                0
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "The experiments are strong for causal inference, but their scope (about three months, one platform, a partial intervention) limits how far the nulls generalize."
+        }
+      ],
+      "unresolved_questions": [
+        "Do long-term, cumulative exposures over years have effects that 3-month experiments cannot detect?",
+        "Does the evidence generalize beyond US Facebook and Instagram to other platforms, multi-party systems, and countries outside the Global North?",
+        "Which direction does causation run: does polarization drive people into echo chambers, or the reverse?",
+        "Do small minorities in strong echo chambers drive disproportionate political effects, such as activism or radicalization?",
+        "How much do Meta's data access and collaboration constrain what could be tested?"
+      ],
+      "what_would_change_the_picture": [
+        "Independent long-duration experiments across platforms finding polarization effects from sustained changes in exposure.",
+        "Evidence of heterogeneous effects, large for highly isolated users, that the average nulls hide.",
+        "Continuous algorithmic audits, such as those enabled by the DSA, with causal designs outside the US.",
+        "Evidence that polarization rose in step with social media adoption across cohorts and countries, once confounders were controlled."
+      ],
+      "limits_of_this_evidence_set": [
+        "Four other documents (1 opposing, 1 neutral, 2 mixed) were omitted for low evidence quality. Their content is unknown to this analysis, so the picture could be slightly skewed, though omitting a mix of stances makes a large distortion unlikely.",
+        "Several sources show only abstracts or introductions ([0], [1], [3], [4], [6], [7]), so methods and effect sizes could not be checked.",
+        "Evidence is heavily US- and Facebook-centered. The key experiments share the same Meta collaboration, 2020 election period, and research team, so they are not fully independent.",
+        "No source here tests long-run effects, other platforms such as X, TikTok or YouTube, or multi-party systems.",
+        "[7] largely repeats [1] and [3], so it should not be counted as independent corroboration."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 9,
+    "counts": {
+      "supports": 1,
+      "opposes": 3,
+      "mixed": 5
+    },
+    "consensus": null
+  },
+  "profile": {
+    "supports": {
+      "n": 1,
+      "strong": 1,
+      "types": {
+        "peer_reviewed": 1
+      }
+    },
+    "opposes": {
+      "n": 5,
+      "strong": 2,
+      "types": {
+        "peer_reviewed": 2,
+        "news": 1,
+        "blog_or_opinion": 1,
+        "other": 1
+      }
+    },
+    "mixed": {
+      "n": 2,
+      "strong": 2,
+      "types": {
+        "peer_reviewed": 2
+      }
+    }
+  }
 }

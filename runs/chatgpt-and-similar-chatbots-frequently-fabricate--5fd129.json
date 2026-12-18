@@ -979,44 +979,51 @@
   },
   "report": {
     "overall": {
-      "summary": "The claim is well supported for the narrow case of asking a chatbot to produce references from memory without retrieval tools. The two best sources are empirical studies. [0] found 55% of GPT-3.5 citations and 18% of GPT-4 citations were fabricated. [1] found that no model tested exceeded a 0.475 citation existence rate in closed-book prompts, though much of the remainder was 'Unresolved' rather than confirmed fabricated. 'Frequently' fits older or weaker models and constrained closed-book prompts best. It fits less well for newer models or tool-assisted use, and the sources don't measure those. The news and opinion sources mostly give anecdotes or indirect evidence. [3] and [4] measure fake references in published papers, and the link to chatbots is inferred. [2] concerns unsupported statements, not fabricated citations.",
+      "summary": "The claim is well supported for the 2023-era ChatGPT models and for closed-book prompting. The two empirical studies are the strongest evidence. Source [0] found that 55% of GPT-3.5 citations and 18% of GPT-4 citations were fabricated. Source [1] found that no model, GPT-4o included, had a citation-level existence rate above 0.475, though many of its non-verified citations are only 'unresolved'. 'Frequently' therefore holds for GPT-3.5 and for constrained closed-book use. It holds less clearly for newer models, for GPT-4 in typical use, or for tools with retrieval. The remaining sources are anecdotal, explanatory, or measure related but different things. Sources [3] and [4] audit published papers, and [2] measures unsupported medical statements. None of the sources estimates how often real users encounter fabricated citations.",
       "confidence": "moderate",
       "leaning": "well_supported"
     },
     "supporting": [
       {
-        "point": "A direct audit of 636 citations from 84 ChatGPT-written literature reviews found 55% of GPT-3.5 citations and 18% of GPT-4 citations were fabricated. Among real citations, 43% (GPT-3.5) and 24% (GPT-4) had substantive errors. This is the strongest evidence that ChatGPT itself fabricates citations at non-trivial rates.",
+        "point": "A systematic check of 636 citations from 84 ChatGPT-written literature reviews found that 55% of GPT-3.5 citations and 18% of GPT-4 citations were fabricated. Among real citations, 43% (GPT-3.5) and 24% (GPT-4) had substantive errors. This is the most direct quantitative evidence for the claim about ChatGPT specifically.",
         "source_ids": [
           0
         ],
         "strength": "strong"
       },
       {
-        "point": "A large study of 17,443 citations across four models, including GPT-4o and Claude Sonnet, found no model exceeded a 0.475 existence rate. Outputs stayed well-formatted, so fakes look legitimate. This shows the problem extends beyond ChatGPT to 'similar chatbots' and persisted in newer models. Caveat: the 36\u201361% 'Unresolved' share is not confirmed fabrication, and a 100-citation audit suggests only a substantial fraction of it is fabricated.",
+        "point": "A larger study covered 17,443 citations from four models, including GPT-4o and Claude Sonnet. No model exceeded a 0.475 citation-level existence rate, and 36\u201361% of citations were 'Unresolved'. A 100-citation audit suggests many of those are fabricated. This extends the finding beyond ChatGPT to 'similar chatbots' and to a more recent OpenAI model.",
         "source_ids": [
           1
         ],
         "strength": "moderate"
       },
       {
-        "point": "A Lancet audit of about 97 million references in biomedical papers found about 4,046 likely fabricated references, with the rate rising roughly 12-fold from 2023 to 2025. The timing is consistent with LLM use, and the authors cite earlier estimates of 30\u201369% fabrication for LLM-generated biomedical references. This is indirect support. It shows real-world consequences, not the chatbot rate.",
+        "point": "Source [1] also found that outputs stayed well-formed and format-compliant while verifiability dropped. This matches the mechanism described in [5]: fabricated citations look legitimate, so they are hard to spot without checking.",
         "source_ids": [
-          3,
-          4
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "Anecdotal cases agree with the systematic data: ChatGPT cited a nonexistent Washington Post article, a lawyer was fined over ChatGPT-made legal citations, and Galactica invented papers. Explainers say the cause is next-token generation, not retrieval, so fabrication is expected by design. These are illustrative, not frequency estimates.",
-        "source_ids": [
-          6,
-          7,
+          1,
           5
         ],
         "strength": "weak"
       },
       {
-        "point": "A medical-domain evaluation found that even GPT-4 with retrieval had 30% of statements unsupported and nearly half of responses not fully supported. This shows source-grounding problems persist with retrieval. It does not measure fabricated citations specifically.",
+        "point": "Journalism and expert commentary give documented real-world cases. These include a ChatGPT-invented Washington Post source, a lawyer fined for fake legal citations made up by ChatGPT, and Galactica's invented papers. They show that the behaviour occurs and has consequences, but they cannot show how often it occurs.",
+        "source_ids": [
+          6,
+          7
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "The explanations in [6] and [7] agree: models predict plausible text rather than retrieve records, so invented references are an expected failure mode rather than a rare glitch. This supports the idea that fabrication is structural, though it is an explanation and not a measured rate.",
+        "source_ids": [
+          6,
+          7
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "A Stanford-authored study of medical queries found that even GPT-4 with retrieval left about 30% of statements unsupported, and nearly half of responses were not fully supported. This shows that unreliable sourcing persists with retrieval, but the metric is unsupported claims and invalid URLs, not fabricated citations as such.",
         "source_ids": [
           2
         ],
@@ -1025,14 +1032,21 @@
     ],
     "opposing": [
       {
-        "point": "Fabrication fell sharply from GPT-3.5 to GPT-4 (55% to 18%). 'Frequently' therefore depends heavily on model version, and rates may be lower for current models or tools with retrieval or search. The sources contain no direct test of recent ChatGPT products.",
+        "point": "Fabrication fell sharply between model generations (55% for GPT-3.5, 18% for GPT-4). 'Frequently' is therefore much stronger for older models, and the 2023 data may not describe current systems. The sources here contain no 2025\u20132026 measurement for ChatGPT products.",
         "source_ids": [
           0
         ],
         "strength": "moderate"
       },
       {
-        "point": "The absolute rate of fabricated references in published papers is very small (about 4,000 of 97 million), and the sources do not prove those references came from chatbots. They could come from paper mills or misconduct. This weakens the use of [3] and [4] as evidence of how often chatbots fabricate.",
+        "point": "The 'Unresolved' category in [1] is not confirmed fabrication. It rests on a small 100-citation audit with moderate agreement (kappa 0.63), and verification used only Crossref and Semantic Scholar, which can miss real works. The closed-book, constrained prompts may overstate real-world rates. Fabrication rates in [1] are therefore uncertain.",
+        "source_ids": [
+          1
+        ],
+        "strength": "moderate"
+      },
+      {
+        "point": "The audit of published biomedical literature found about 4,000 fabricated references among 97.1M, which is a very low absolute rate. Linking them to chatbots is inference, not demonstrated. The audit therefore does not show that chatbots 'frequently' fabricate. It shows only that fake references reach the literature, and that the number is growing.",
         "source_ids": [
           3,
           4
@@ -1040,155 +1054,128 @@
         "strength": "moderate"
       },
       {
-        "point": "[1] used constrained closed-book prompts (temporal windows, non-disclosure, survey-style breadth) and counted many 'Unresolved' citations that may be real works missed by Crossref and Semantic Scholar. Its low existence rates may overstate fabrication in typical use. Label agreement was only moderate (kappa 0.63).",
+        "point": "The test conditions (short literature-review prompts, closed-book prompts with temporal or non-disclosure constraints) may not match how most people use chatbots. Retrieval-enabled or browsing tools are not tested for fabricated citations in [0] or [1]. The sources give no figure for how often ordinary use produces fabricated citations.",
         "source_ids": [
+          0,
           1
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "[0] used short literature-review prompts on 42 topics from 2023 models. Rates may not generalize to other tasks, such as a user supplying a claim and asking for a source.",
-        "source_ids": [
-          0
         ],
         "strength": "weak"
       }
     ],
     "source_reliability": [
       {
-        "source_id": 0,
-        "note": "Peer-reviewed empirical study with an explicit method and multi-database verification. It is the best direct evidence but dated (2023 models). Only the abstract was visible."
+        "note": "Best direct evidence: a systematic count with multi-database verification. Only the abstract was visible, the data are from 2023 models, and the prompts were short literature reviews. It is the main basis for the claim.",
+        "source_id": 0
       },
       {
-        "source_id": 1,
-        "note": "Large-scale empirical study, but a preprint despite the 'peer_reviewed' label. It tests GPT-4o, not ChatGPT products as deployed. Its large 'Unresolved' category is uncertain."
+        "note": "Large sample and a deterministic verification pipeline, plus a human audit. It is a preprint with moderate label agreement. A large share of its results is 'Unresolved' rather than confirmed fabricated. It tests GPT-4o and other models, not ChatGPT products.",
+        "source_id": 1
       },
       {
-        "source_id": 2,
-        "note": "Secondary summary by the preprint's own authors. It concerns medical statement support and URL validity, not fabricated citations. It uses an LLM grader, validated against physicians."
+        "note": "Secondary summary of the authors' own preprint. It concerns unsupported statements and URL validity, not fabricated citations directly, and it uses an LLM as grader. Relevant but indirect.",
+        "source_id": 2
       },
       {
-        "source_id": 3,
-        "note": "News report on a Lancet audit with 91% verification precision. It is credible on the prevalence of fake references in papers, but the LLM link is inferred and the absolute rate is low."
+        "note": "Secondary reporting from a search summary only. It describes an audit of published papers, not chatbot output. The numbers are useful for context, but the LLM link is inferred.",
+        "source_id": 3
       },
       {
-        "source_id": 4,
-        "note": "News interview relying mainly on the study's lead author. It includes speculation ('tip of the iceberg') and a personal anecdote. It is not independent of [3]."
+        "note": "A news interview centred on the lead author's statements. The 'tip of the iceberg' claim is speculation, and the AI attribution is not established. The author's own anecdote of an AI tool inserting a fake citation is illustrative only.",
+        "source_id": 4
       },
       {
-        "source_id": 5,
-        "note": "Blog post with no systematic data and an unverified MAHA-report attribution. Low weight."
+        "note": "Dev.to blog post with anecdotes and no systematic data. The MAHA report example is not shown to be ChatGPT-caused. It is low-weight evidence.",
+        "source_id": 5
       },
       {
-        "source_id": 6,
-        "note": "Explainer journalism with a credible outlet but anecdotal examples. It is useful for mechanism, not frequency."
+        "note": "Explainer journalism with documented examples, but no rates. It is useful for the mechanism and for the existence of the problem, not for frequency.",
+        "source_id": 6
       },
       {
-        "source_id": 7,
-        "note": "Republished interview with an expert. It is anecdotal, from 2023, and is a duplicate of another document, so it adds no independent evidence."
+        "note": "Expert interview on anecdotal cases. It is a republication of an interview, so it is not independent evidence, and it comes from 2023. It is hosted by the expert's own university. It explains mechanism and does not quantify.",
+        "source_id": 7
       }
     ],
     "disagreements": [
       {
-        "issue": "Does 'frequently' hold for current chatbots?",
+        "issue": "How to interpret 'frequently' given the improvement from GPT-3.5 to GPT-4",
         "positions": [
           {
-            "position": "Yes. Fabrication or unverifiable citations remain common even in newer models. [1] found no model above 0.475 existence, and [0] says 'problems remain' for GPT-4.",
+            "position": "Fabrication is common: 55% for GPT-3.5, and under 0.475 existence rates even for newer models under constrained prompts.",
             "source_ids": [
               0,
               1
             ]
           },
           {
-            "position": "Only partly. GPT-4 fabricated 18% vs 55% for GPT-3.5, so the rate depends on the model and may fall further. No source tests the latest tool-assisted ChatGPT.",
+            "position": "The GPT-4 rate of 18% is much lower, and the paper itself says GPT-4 is a major improvement. 'Frequently' depends on which model and how it is used.",
             "source_ids": [
-              0
-            ]
-          }
-        ],
-        "kind": "empirical",
-        "why": "The studies test different models, dates and prompting setups, and the field changes quickly, so the rates measured don't transfer cleanly to current products."
-      },
-      {
-        "issue": "Does 'Unresolved' count as fabricated?",
-        "positions": [
-          {
-            "position": "A substantial fraction of unresolved citations are fabricated, per a 100-citation audit.",
-            "source_ids": [
-              1
-            ]
-          },
-          {
-            "position": "Unresolved is not proven fabrication. Database coverage gaps may account for some, and the audit is small with moderate agreement.",
-            "source_ids": [
-              1
-            ]
-          }
-        ],
-        "kind": "methodological",
-        "why": "Automated verification through Crossref and Semantic Scholar can't distinguish a nonexistent paper from one missing from the databases."
-      },
-      {
-        "issue": "Do fake references in published papers show chatbot fabrication?",
-        "positions": [
-          {
-            "position": "The 12-fold rise after 2023 and the 'uncritical use of AI writing tools' point to LLM involvement, and an author's own AI tool inserted a fake citation.",
-            "source_ids": [
-              3,
-              4
-            ]
-          },
-          {
-            "position": "The same sources also cite paper mills and misconduct, and they do not trace the fake references to chatbots. The rate is also very low.",
-            "source_ids": [
-              3
-            ]
-          }
-        ],
-        "kind": "methodological",
-        "why": "An audit of published papers measures outcomes downstream of many causes, not chatbot output directly."
-      },
-      {
-        "issue": "What counts as a 'fabricated citation'?",
-        "positions": [
-          {
-            "position": "A reference to a work that does not exist, as measured in [0] and [3].",
-            "source_ids": [
-              0,
-              3
-            ]
-          },
-          {
-            "position": "A broader view that includes unsupported statements, invalid URLs or erroneous details, as in [2] and the citation errors in [0].",
-            "source_ids": [
-              2,
               0
             ]
           }
         ],
         "kind": "definitional",
-        "why": "Wholesale invention, a real author attached to an invented paper, wrong details on a real paper, and an unsupported claim all get counted as 'bad citations'. Their rates differ."
+        "why": "'Frequently' has no threshold. An 18% fabrication rate counts as frequent to some readers and not to others. The rate also varies by model version and prompt."
+      },
+      {
+        "issue": "Whether unverifiable citations count as fabricated",
+        "positions": [
+          {
+            "position": "A large share of unresolved citations are probably fabricated, based on a small human audit.",
+            "source_ids": [
+              1
+            ]
+          },
+          {
+            "position": "Unresolved citations are not definitively fabricated. Database coverage gaps and a small audit leave real uncertainty.",
+            "source_ids": [
+              1
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "Automated verification through Crossref and Semantic Scholar cannot separate non-existent works from works missing from the databases. The 100-citation audit is small and has only moderate agreement."
+      },
+      {
+        "issue": "Whether evidence of fake references in published literature shows chatbot fabrication",
+        "positions": [
+          {
+            "position": "AI is fabricating citations that are entering the biomedical literature and growing 12-fold in three years.",
+            "source_ids": [
+              4
+            ]
+          },
+          {
+            "position": "The audit measures fake references in papers, not chatbot output. The AI link is inferred, and the absolute rate is small.",
+            "source_ids": [
+              3
+            ]
+          }
+        ],
+        "kind": "empirical",
+        "why": "An audit of published papers can find fake references, but it cannot show how they were produced. Without that, it measures a downstream effect, not the rate at which chatbots fabricate."
       }
     ],
     "unresolved_questions": [
-      "What is the fabrication rate for current ChatGPT versions, especially with web search or retrieval enabled?",
-      "How often do ordinary users, not researchers using benchmark prompts, receive fabricated citations?",
-      "What share of the 4,046 fake references in published biomedical papers came from chatbots, as opposed to paper mills or misconduct?",
-      "What fraction of 'Unresolved' citations in [1] are real works that the databases missed?",
-      "Do rates differ across disciplines, such as law, medicine and humanities, and across obscure and well-known topics?"
+      "What is the fabrication rate for current ChatGPT products, especially with browsing or retrieval, in realistic use?",
+      "How many of the 'Unresolved' citations in [1] are truly fabricated, and how many are real works missing from the databases?",
+      "How much of the fake-reference growth in published papers comes from chatbots as opposed to other causes?",
+      "How does fabrication vary by field, by obscure versus well-known topics, and by prompt type?",
+      "How do users actually prompt for citations, and how often do they check them?"
     ],
     "what_would_change_the_picture": [
-      "A replication of [0] on current ChatGPT models with and without search, showing fabrication under about 5%, would weaken 'frequently' for current tools.",
-      "Evidence that fabrication stays high (about 30% or more) in current retrieval-enabled products would strengthen the claim.",
-      "A direct audit linking fake references in published papers to chatbot use would make [3] and [4] stronger evidence.",
-      "A larger human-verified audit of the 'Unresolved' citations in [1] would clarify how many are truly fabricated."
+      "A recent, large, independently verified study of current ChatGPT versions in realistic use showing low fabrication rates would weaken 'frequently'.",
+      "A replication of [0] on newer models, or with retrieval enabled, would show whether the GPT-3.5 to GPT-4 decline has continued.",
+      "A larger human audit of 'Unresolved' citations would settle how much of [1]'s result is truly fabrication.",
+      "Forensic evidence tying fake references in published papers to chatbot use would strengthen the real-world case in [3] and [4]."
     ],
     "limits_of_this_evidence_set": [
-      "Only two sources ([0], [1]) measure fabrication rates directly, and only [0] tests ChatGPT. The other sources are news, blog or secondary summaries that give anecdotes or indirect measures.",
-      "The direct data is from 2023 models (GPT-3.5, GPT-4) and GPT-4o. Nothing covers the 2025\u20132026 products available now.",
-      "Several texts were truncated, and for [0] only the abstract was available, so methods could not be checked.",
-      "[4] and [3] cover the same study, and [7] duplicates another document, so the number of independent sources is smaller than it looks.",
-      "3 supporting and 1 mixed document were left out because their evidence quality was too low. They would likely add more anecdotal support and would probably not change the conclusion, but their content is unknown."
+      "Only two sources are empirical studies of citation fabrication ([0] and [1]). The rest are news, blog, and secondary summaries. The conclusion rests on these two.",
+      "Source [0] covers 2023 models only. Source [1] tests GPT-4o and does not test ChatGPT products or retrieval-enabled use. No source covers current models as of late 2026.",
+      "Source [0] is visible only as an abstract, and several others are truncated or search summaries only (for example [3]), so methods could not be checked fully.",
+      "Three supporting sources and one mixed source were left out because their evidence quality was too low. Since those were supporting or mixed, the omission probably does not change the direction of the conclusion, but it means the pool shown here may not represent all available material.",
+      "[7] is a republication of an interview and adds no independent evidence.",
+      "No source quantifies how often ordinary users meet fabricated citations, so 'frequently' is supported only under study conditions."
     ]
   },
   "baseline_relevance": {
@@ -1456,6 +1443,26 @@
         "Only the abstract of the key study is visible, so sampling and verification methods can't be checked.",
         "There is no evidence on chatbots other than ChatGPT, so 'similar chatbots' is untested here."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 5,
+        "strong": 1,
+        "types": {
+          "peer_reviewed": 3,
+          "reference": 2
+        }
+      },
+      "opposes": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      },
+      "mixed": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      }
     }
   },
   "baseline_unaided": {
@@ -1578,5 +1585,252 @@
       ]
     }
   },
-  "seconds": 145.0
+  "seconds": 145.0,
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The claim is well supported for the narrow case of asking a chatbot to produce references from memory without retrieval tools. The two best sources are empirical studies. [0] found 55% of GPT-3.5 citations and 18% of GPT-4 citations were fabricated. [1] found that no model tested exceeded a 0.475 citation existence rate in closed-book prompts, though much of the remainder was 'Unresolved' rather than confirmed fabricated. 'Frequently' fits older or weaker models and constrained closed-book prompts best. It fits less well for newer models or tool-assisted use, and the sources don't measure those. The news and opinion sources mostly give anecdotes or indirect evidence. [3] and [4] measure fake references in published papers, and the link to chatbots is inferred. [2] concerns unsupported statements, not fabricated citations.",
+        "confidence": "moderate",
+        "leaning": "well_supported"
+      },
+      "supporting": [
+        {
+          "point": "A direct audit of 636 citations from 84 ChatGPT-written literature reviews found 55% of GPT-3.5 citations and 18% of GPT-4 citations were fabricated. Among real citations, 43% (GPT-3.5) and 24% (GPT-4) had substantive errors. This is the strongest evidence that ChatGPT itself fabricates citations at non-trivial rates.",
+          "source_ids": [
+            0
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "A large study of 17,443 citations across four models, including GPT-4o and Claude Sonnet, found no model exceeded a 0.475 existence rate. Outputs stayed well-formatted, so fakes look legitimate. This shows the problem extends beyond ChatGPT to 'similar chatbots' and persisted in newer models. Caveat: the 36\u201361% 'Unresolved' share is not confirmed fabrication, and a 100-citation audit suggests only a substantial fraction of it is fabricated.",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "A Lancet audit of about 97 million references in biomedical papers found about 4,046 likely fabricated references, with the rate rising roughly 12-fold from 2023 to 2025. The timing is consistent with LLM use, and the authors cite earlier estimates of 30\u201369% fabrication for LLM-generated biomedical references. This is indirect support. It shows real-world consequences, not the chatbot rate.",
+          "source_ids": [
+            3,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Anecdotal cases agree with the systematic data: ChatGPT cited a nonexistent Washington Post article, a lawyer was fined over ChatGPT-made legal citations, and Galactica invented papers. Explainers say the cause is next-token generation, not retrieval, so fabrication is expected by design. These are illustrative, not frequency estimates.",
+          "source_ids": [
+            6,
+            7,
+            5
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "A medical-domain evaluation found that even GPT-4 with retrieval had 30% of statements unsupported and nearly half of responses not fully supported. This shows source-grounding problems persist with retrieval. It does not measure fabricated citations specifically.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "Fabrication fell sharply from GPT-3.5 to GPT-4 (55% to 18%). 'Frequently' therefore depends heavily on model version, and rates may be lower for current models or tools with retrieval or search. The sources contain no direct test of recent ChatGPT products.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The absolute rate of fabricated references in published papers is very small (about 4,000 of 97 million), and the sources do not prove those references came from chatbots. They could come from paper mills or misconduct. This weakens the use of [3] and [4] as evidence of how often chatbots fabricate.",
+          "source_ids": [
+            3,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "[1] used constrained closed-book prompts (temporal windows, non-disclosure, survey-style breadth) and counted many 'Unresolved' citations that may be real works missed by Crossref and Semantic Scholar. Its low existence rates may overstate fabrication in typical use. Label agreement was only moderate (kappa 0.63).",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "[0] used short literature-review prompts on 42 topics from 2023 models. Rates may not generalize to other tasks, such as a user supplying a claim and asking for a source.",
+          "source_ids": [
+            0
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Peer-reviewed empirical study with an explicit method and multi-database verification. It is the best direct evidence but dated (2023 models). Only the abstract was visible."
+        },
+        {
+          "source_id": 1,
+          "note": "Large-scale empirical study, but a preprint despite the 'peer_reviewed' label. It tests GPT-4o, not ChatGPT products as deployed. Its large 'Unresolved' category is uncertain."
+        },
+        {
+          "source_id": 2,
+          "note": "Secondary summary by the preprint's own authors. It concerns medical statement support and URL validity, not fabricated citations. It uses an LLM grader, validated against physicians."
+        },
+        {
+          "source_id": 3,
+          "note": "News report on a Lancet audit with 91% verification precision. It is credible on the prevalence of fake references in papers, but the LLM link is inferred and the absolute rate is low."
+        },
+        {
+          "source_id": 4,
+          "note": "News interview relying mainly on the study's lead author. It includes speculation ('tip of the iceberg') and a personal anecdote. It is not independent of [3]."
+        },
+        {
+          "source_id": 5,
+          "note": "Blog post with no systematic data and an unverified MAHA-report attribution. Low weight."
+        },
+        {
+          "source_id": 6,
+          "note": "Explainer journalism with a credible outlet but anecdotal examples. It is useful for mechanism, not frequency."
+        },
+        {
+          "source_id": 7,
+          "note": "Republished interview with an expert. It is anecdotal, from 2023, and is a duplicate of another document, so it adds no independent evidence."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Does 'frequently' hold for current chatbots?",
+          "positions": [
+            {
+              "position": "Yes. Fabrication or unverifiable citations remain common even in newer models. [1] found no model above 0.475 existence, and [0] says 'problems remain' for GPT-4.",
+              "source_ids": [
+                0,
+                1
+              ]
+            },
+            {
+              "position": "Only partly. GPT-4 fabricated 18% vs 55% for GPT-3.5, so the rate depends on the model and may fall further. No source tests the latest tool-assisted ChatGPT.",
+              "source_ids": [
+                0
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "The studies test different models, dates and prompting setups, and the field changes quickly, so the rates measured don't transfer cleanly to current products."
+        },
+        {
+          "issue": "Does 'Unresolved' count as fabricated?",
+          "positions": [
+            {
+              "position": "A substantial fraction of unresolved citations are fabricated, per a 100-citation audit.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "position": "Unresolved is not proven fabrication. Database coverage gaps may account for some, and the audit is small with moderate agreement.",
+              "source_ids": [
+                1
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "Automated verification through Crossref and Semantic Scholar can't distinguish a nonexistent paper from one missing from the databases."
+        },
+        {
+          "issue": "Do fake references in published papers show chatbot fabrication?",
+          "positions": [
+            {
+              "position": "The 12-fold rise after 2023 and the 'uncritical use of AI writing tools' point to LLM involvement, and an author's own AI tool inserted a fake citation.",
+              "source_ids": [
+                3,
+                4
+              ]
+            },
+            {
+              "position": "The same sources also cite paper mills and misconduct, and they do not trace the fake references to chatbots. The rate is also very low.",
+              "source_ids": [
+                3
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "An audit of published papers measures outcomes downstream of many causes, not chatbot output directly."
+        },
+        {
+          "issue": "What counts as a 'fabricated citation'?",
+          "positions": [
+            {
+              "position": "A reference to a work that does not exist, as measured in [0] and [3].",
+              "source_ids": [
+                0,
+                3
+              ]
+            },
+            {
+              "position": "A broader view that includes unsupported statements, invalid URLs or erroneous details, as in [2] and the citation errors in [0].",
+              "source_ids": [
+                2,
+                0
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "Wholesale invention, a real author attached to an invented paper, wrong details on a real paper, and an unsupported claim all get counted as 'bad citations'. Their rates differ."
+        }
+      ],
+      "unresolved_questions": [
+        "What is the fabrication rate for current ChatGPT versions, especially with web search or retrieval enabled?",
+        "How often do ordinary users, not researchers using benchmark prompts, receive fabricated citations?",
+        "What share of the 4,046 fake references in published biomedical papers came from chatbots, as opposed to paper mills or misconduct?",
+        "What fraction of 'Unresolved' citations in [1] are real works that the databases missed?",
+        "Do rates differ across disciplines, such as law, medicine and humanities, and across obscure and well-known topics?"
+      ],
+      "what_would_change_the_picture": [
+        "A replication of [0] on current ChatGPT models with and without search, showing fabrication under about 5%, would weaken 'frequently' for current tools.",
+        "Evidence that fabrication stays high (about 30% or more) in current retrieval-enabled products would strengthen the claim.",
+        "A direct audit linking fake references in published papers to chatbot use would make [3] and [4] stronger evidence.",
+        "A larger human-verified audit of the 'Unresolved' citations in [1] would clarify how many are truly fabricated."
+      ],
+      "limits_of_this_evidence_set": [
+        "Only two sources ([0], [1]) measure fabrication rates directly, and only [0] tests ChatGPT. The other sources are news, blog or secondary summaries that give anecdotes or indirect measures.",
+        "The direct data is from 2023 models (GPT-3.5, GPT-4) and GPT-4o. Nothing covers the 2025\u20132026 products available now.",
+        "Several texts were truncated, and for [0] only the abstract was available, so methods could not be checked.",
+        "[4] and [3] cover the same study, and [7] duplicates another document, so the number of independent sources is smaller than it looks.",
+        "3 supporting and 1 mixed document were left out because their evidence quality was too low. They would likely add more anecdotal support and would probably not change the conclusion, but their content is unknown."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 2,
+    "counts": {
+      "supports": 2,
+      "opposes": 0,
+      "mixed": 0
+    },
+    "consensus": null
+  },
+  "profile": {
+    "supports": {
+      "n": 8,
+      "strong": 2,
+      "types": {
+        "news": 4,
+        "peer_reviewed": 2,
+        "other": 1,
+        "blog_or_opinion": 1
+      }
+    },
+    "opposes": {
+      "n": 0,
+      "strong": 0,
+      "types": {}
+    },
+    "mixed": {
+      "n": 0,
+      "strong": 0,
+      "types": {}
+    }
+  }
 }

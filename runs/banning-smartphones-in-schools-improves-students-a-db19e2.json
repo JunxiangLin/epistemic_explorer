@@ -996,34 +996,41 @@
   },
   "report": {
     "overall": {
-      "summary": "The evidence suggests that school phone bans have small, conditional and slow-to-appear effects on academic performance, if any. The strongest causal design (Florida, [0]) finds a modest test-score gain only in year two, after a year with no gain and more discipline problems. The national pouch-policy study [2] finds almost no average test-score effect over three years, apart from a slight high-school math bump. A rapid meta-analysis [3] reports a small pooled effect that is mostly driven by social outcomes rather than academics. Observational and scoping evidence [1,4,5,6] mostly finds no attainment difference, but these designs cannot establish causation either way. The claim is therefore partly supported at best: bans may help modestly under strict enforcement and after an adjustment period, but a general improvement in academic performance is not established.",
-      "confidence": "low",
-      "leaning": "contested"
+      "summary": "The evidence does not clearly support the claim that bans improve academic performance. The best causal evidence, two difference-in-differences studies of strict pouch or all-day bans, finds effects that are null or small and delayed. A Florida district shows about 1 percentile of test-score gain only in year two, after a year of rising discipline [0]. A national pouch study of ~43,000 schools finds almost zero average test-score effect over three years, with a possible small high-school math gain [2]. A rapid meta-analysis reports a small positive pooled effect, but it mixes academic and social outcomes and rests on only five studies [3]. Cross-sectional UK data and a scoping review find no attainment difference between ban and permissive schools [1][4][5][6]. Those designs are weaker for causal inference, but they point the same way. A fair reading is that the effects are small, delayed, context-dependent and uncertain, and that a ban is not a reliable lever for achievement by itself.",
+      "confidence": "moderate",
+      "leaning": "weakly_supported"
     },
     "supporting": [
       {
-        "point": "A difference-in-differences study of a large Florida district with an all-day ban found test scores rose significantly in year two. The gain was about 1.1 percentiles overall, 1.3 for middle and high school students and 1.4 for male students. It also found fewer unexcused absences. Phone pings fell by roughly two-thirds, which supports the claim that the ban changed behaviour.",
+        "point": "Florida district study with administrative data and a difference-in-differences design using smartphone ping data: usage fell by about two-thirds. Test scores rose significantly in year two, about 1.1 percentiles on average. The gain was larger for boys (1.4) and for middle and high school students (1.3).",
         "source_ids": [
           0
         ],
         "strength": "moderate"
       },
       {
-        "point": "The national pre-registered quasi-experiment of about 43,000 schools found a slight bump in high-school math scores. It also found that disciplinary problems faded and well-being rose by year three. This suggests benefits may emerge with persistence.",
+        "point": "The Florida study also found fewer unexcused absences in the most-affected schools. This suggests a possible indirect route to better outcomes, though the mechanism is speculative.",
         "source_ids": [
-          2
+          0
         ],
         "strength": "weak"
       },
       {
-        "point": "A rapid meta-analysis of five studies found a significant but modest pooled effect (d=0.162) and recommended bans. The academic-specific effect is smaller than the social effect.",
+        "point": "The rapid review and meta-analysis pooled five quantitative studies and found a significant but modest positive effect (d=0.162). It is stronger for social well-being than for academic performance, and the authors recommend bans alongside educational measures.",
         "source_ids": [
           3
         ],
         "strength": "weak"
       },
       {
-        "point": "The scoping review found four studies with slight academic improvements under bans. In two of them the improvement applied only to disadvantaged or low-achieving students. The Scientific American piece cites an economist (Beland) who reports improved performance from bans.",
+        "point": "The national pouch study found a slight bump in high-school math scores, and discipline and well-being improved by year three. This suggests gains may appear as schools adjust.",
+        "source_ids": [
+          2
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Some individual studies in the scoping review found slight academic gains from bans. Two of the four found them only for disadvantaged or low-achieving students. A UK economist co-author also reports gains from bans.",
         "source_ids": [
           5,
           7
@@ -1033,7 +1040,14 @@
     ],
     "opposing": [
       {
-        "point": "An English cross-sectional study of 30 schools found no difference in English and Maths attainment or in disruptive behaviour between schools with restrictive and permissive policies. Bans only slightly reduced phone use, by about 40 minutes a day in school. The design is observational and underpowered, with few permissive schools, so it is suggestive rather than decisive.",
+        "point": "The largest quasi-experimental study (~43,000 schools, pre-registered) found almost zero average test-score difference over three years. It also found no effect on attendance or attention. In the first year, discipline rose and well-being fell.",
+        "source_ids": [
+          2
+        ],
+        "strength": "strong"
+      },
+      {
+        "point": "The English cross-sectional study of 30 schools found no difference in English and Maths attainment or disruptive behaviour between restrictive and permissive policy schools. Bans reduced phone use by only about 40 minutes a day, and total use stayed at 4\u20136 hours. It is observational, so it cannot show causation.",
         "source_ids": [
           1,
           4,
@@ -1042,59 +1056,60 @@
         "strength": "moderate"
       },
       {
-        "point": "The large national pouch study found almost zero average effect on test scores, attendance or attention over three years. Discipline rose and well-being fell at first. This is the largest quasi-experimental dataset in the set.",
-        "source_ids": [
-          2
-        ],
-        "strength": "strong"
-      },
-      {
-        "point": "The scoping review found three studies with no academic difference, including two with very large samples (Norway, Sweden). It also notes that several jurisdictions reversed bans because they were hard to maintain. Its conclusions are limited by half the studies being unreviewed theses and by its being only a blog summary.",
+        "point": "The scoping review found three studies with no achievement difference. Two of these used very large samples (Norway and Sweden). Authors note little evidence overall, and several jurisdictions reversed bans.",
         "source_ids": [
           5
         ],
-        "strength": "weak"
+        "strength": "moderate"
       },
       {
-        "point": "The Florida study found no significant score change in year one, and suspensions rose 25 percent (Black male students saw a 30 percent rise in in-school suspensions). Any academic gain comes after a costly adjustment period.",
+        "point": "Even the supportive Florida study found no significant test-score change in year one, and suspensions rose 25% at the start. The gains were small (~1 percentile).",
         "source_ids": [
           0
         ],
         "strength": "moderate"
+      },
+      {
+        "point": "The researchers link heavier phone use to lower attainment. They argue that school-only bans do not cut overall use enough to help, so a ban is not shown to cause better achievement.",
+        "source_ids": [
+          1,
+          4
+        ],
+        "strength": "weak"
       }
     ],
     "source_reliability": [
       {
         "source_id": 0,
-        "note": "Strongest single-district causal design with administrative data. It is a digest of a working paper, covers one district, and the attendance mechanism is speculative. Effects are small."
+        "note": "NBER working paper digest, single large district, not peer reviewed. Strong design (administrative data, difference-in-differences, objective phone-use measure), but generalizability is limited. Effects are small and delayed."
       },
       {
         "source_id": 1,
-        "note": "Press release repost of a Lancet Regional Health Europe paper. Cross-sectional with few permissive schools, so it cannot support causal claims. It duplicates [4]."
+        "note": "Press-release duplicate of source 4. Do not count it as independent evidence. Underlying Lancet Regional Health Europe study is observational and cross-sectional."
       },
       {
         "source_id": 2,
-        "note": "Press release from the authors' institution on a large, pre-registered quasi-experiment. High quality design, but it covers only pouch policies and is not randomized."
+        "note": "Stanford press release on a large, pre-registered quasi-experimental NBER study. The most robust national evidence here, but it covers only pouch policies, and the release summarizes the methods."
       },
       {
         "source_id": 3,
-        "note": "Systematic review but based on only five studies. The pooled effect mixes academic and social outcomes, so it says little about academics specifically."
+        "note": "Rapid review of only five studies. The pooled effect mixes academic and social domains, so it says little about academics specifically."
       },
       {
         "source_id": 4,
-        "note": "University press release on the same study as [1]. Not independent of [1] or [6], so it should not be counted as separate confirmation."
+        "note": "University press release with institutional framing. The design is cross-sectional with only 10 permissive schools. Academic outcomes were secondary and teacher-reported."
       },
       {
         "source_id": 5,
-        "note": "Blog summary of an unpublished scoping review. Mixed study quality and many theses. Useful for mapping the literature, weak for estimating effects."
+        "note": "Blog summary of an unpublished scoping review. About half the included studies are unreviewed theses. It is useful for mapping the literature but not for effect sizes."
       },
       {
         "source_id": 6,
-        "note": "Secondary blog summary of the same observational study. Attainment was teacher-reported, and academics were a secondary outcome."
+        "note": "Blog summary of the same Goodyear study as sources 1 and 4, not independent. It notes that attainment was teacher-reported and that few schools were completely phone-free."
       },
       {
         "source_id": 7,
-        "note": "Journalism that includes vendor marketing claims (Yondr) and relies on author interviews. Useful context but weak evidence."
+        "note": "Journalism with some company (Yondr) marketing claims. Useful context, but not primary evidence. The snippet is truncated."
       }
     ],
     "disagreements": [
@@ -1102,87 +1117,95 @@
         "issue": "Do bans raise test scores?",
         "positions": [
           {
-            "position": "Yes, modestly, after a delay (about 1 percentile in year two).",
+            "position": "Yes, modestly, after an adjustment period (about 1 percentile in year two).",
             "source_ids": [
               0,
               3
             ]
           },
           {
-            "position": "No meaningful average effect (national pouch study, English cross-section, Norway and Sweden studies).",
+            "position": "No meaningful average effect over three years, apart from a possible small high-school math gain.",
+            "source_ids": [
+              2
+            ]
+          },
+          {
+            "position": "No difference between ban and permissive schools.",
             "source_ids": [
               1,
-              2,
-              5
+              4,
+              5,
+              6
             ]
           }
         ],
         "kind": "empirical",
-        "why": "The studies differ in the strictness of the ban, the time horizon and the population. The Florida district was a single site with a strict all-day ban, and its gain only appeared in year two. The national study found essentially no average effect over three years. Differences in follow-up length and in how well bans were enforced could explain the split."
+        "why": "The studies differ in context (one Florida district versus a national sample versus England), time horizon, and policy strictness (pouches, all-day storage, and loosely defined restrictive policies). They also differ in design: difference-in-differences versus cross-sectional comparison."
       },
       {
-        "issue": "What counts as evidence of an effect",
+        "issue": "How much weight cross-sectional comparisons deserve",
         "positions": [
           {
-            "position": "Quasi-experimental difference-in-differences designs with administrative outcomes are most credible.",
+            "position": "They show bans are insufficient on their own.",
+            "source_ids": [
+              1,
+              4,
+              6
+            ]
+          },
+          {
+            "position": "They cannot support causal claims and have few permissive schools. Quasi-experimental designs are better.",
+            "source_ids": [
+              0,
+              2
+            ]
+          }
+        ],
+        "kind": "methodological",
+        "why": "School policies are not randomly assigned, so schools that choose bans may differ in other ways. Those differences can bias cross-sectional comparisons in either direction."
+      },
+      {
+        "issue": "What counts as a 'ban' and what the ultimate goal is",
+        "positions": [
+          {
+            "position": "Strict all-day storage or pouches are a distinct, stronger treatment.",
             "source_ids": [
               0,
               2
             ]
           },
           {
-            "position": "Cross-sectional comparisons across policy types are informative about whether bans change overall phone use.",
+            "position": "Reviews pool partial and full bans, which blurs the comparison.",
             "source_ids": [
-              1,
-              4,
-              6
+              3,
+              5
             ]
           }
         ],
-        "kind": "methodological",
-        "why": "Cross-sectional designs cannot separate the policy from school differences. Difference-in-differences designs are better at causal inference but cover limited samples or policy types."
-      },
-      {
-        "issue": "Whether a ban is the right unit of intervention",
-        "positions": [
-          {
-            "position": "Strict in-school restrictions reduce distraction and can help learning.",
-            "source_ids": [
-              0,
-              3
-            ]
-          },
-          {
-            "position": "School bans alone are insufficient because overall phone use, much of it outside school, is unaffected.",
-            "source_ids": [
-              1,
-              4
-            ]
-          }
-        ],
-        "kind": "values",
-        "why": "The positions weigh the plausible benefit of reduced in-school distraction against the view that the problem lies in total phone use. They also differ on how much weight to give small effects."
+        "kind": "definitional",
+        "why": "Policy intensity and enforcement vary widely, so 'ban' covers very different treatments. Some outcomes, such as well-being and bullying, may also matter to policymakers even where academic effects are weak."
       }
     ],
     "unresolved_questions": [
-      "Do the year-two gains in Florida persist and replicate in other districts with different policies?",
-      "Is the benefit concentrated among particular groups, such as boys, low achievers or disadvantaged students?",
-      "Is the mechanism reduced distraction, better attendance or something else?",
-      "How much does enforcement strictness (full-day pouch versus partial restriction) matter?",
-      "Do test scores capture the learning effects that bans might have?"
+      "Do small year-two gains in Florida persist or grow in later years, and do they generalize beyond one district?",
+      "Why did the national pouch study find near-zero test effects when the Florida study found a small positive one?",
+      "Are effects concentrated among specific groups, such as boys, disadvantaged students, or high-school math students?",
+      "Does enforcement intensity or the reduction in total phone use mediate any academic benefit?",
+      "What are the longer-run costs of early disciplinary spikes?"
     ],
     "what_would_change_the_picture": [
-      "Multi-district replications showing consistent year-two or year-three test-score gains.",
-      "Randomized or staggered-rollout evaluations with long follow-up.",
-      "Peer-reviewed publication of the Florida and national working papers, and of the scoping review, with their full methods.",
-      "Evidence separating the effects of strict enforcement from those of policies that are only nominal."
+      "Multi-year follow-ups showing test gains growing or persisting across several districts and states.",
+      "Randomized or staggered-rollout studies with objective measures of phone use and learning.",
+      "Peer-reviewed publication of the Florida and national studies with robustness checks.",
+      "Evidence that gains come through specific mechanisms such as attendance or reduced distraction.",
+      "A larger, better-identified set of studies for the meta-analysis, with academic outcomes pooled separately."
     ],
     "limits_of_this_evidence_set": [
-      "Several sources are press releases or blog summaries rather than the papers themselves, and [1], [4] and [6] describe the same study, so they are not independent.",
-      "The two strongest causal studies are working papers (NBER) and are not peer reviewed, and one covers a single district.",
-      "Most evidence comes from the US and England. Policies, enforcement and populations vary widely.",
-      "One opposing and two mixed documents were left out for low evidence quality, which may slightly bias the picture.",
-      "Several sources are truncated, so some findings and caveats may be missing."
+      "Of the eight sources, sources 1, 4 and 6 describe the same single English study, so independent evidence is thinner than the count suggests.",
+      "Several sources are press releases, blog posts or news pieces rather than the underlying papers. The Florida and national studies are working papers.",
+      "Three other items (one opposing, two mixed) were excluded for low evidence quality, which could slightly skew the picture.",
+      "The sources are mostly from the US, England and Europe. Little evidence comes from other settings, and the scoping review found none from Australia.",
+      "The effects are measured over short horizons (up to about three years). Long-run academic effects are unknown."
     ]
   },
   "baseline_relevance": {
@@ -1539,6 +1562,28 @@
         "The effects are small and the follow-up is short, mostly 1\u20132 years, so long-term effects are unknown.",
         "The sources contain little on outcomes beyond test scores, discipline, well-being and attendance."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 6,
+        "strong": 1,
+        "types": {
+          "news": 5,
+          "peer_reviewed": 1
+        }
+      },
+      "opposes": {
+        "n": 2,
+        "strong": 0,
+        "types": {
+          "news": 2
+        }
+      },
+      "mixed": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      }
     }
   },
   "baseline_unaided": {
@@ -1679,5 +1724,234 @@
       ]
     }
   },
-  "seconds": 178.7
+  "seconds": 178.7,
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The evidence suggests that school phone bans have small, conditional and slow-to-appear effects on academic performance, if any. The strongest causal design (Florida, [0]) finds a modest test-score gain only in year two, after a year with no gain and more discipline problems. The national pouch-policy study [2] finds almost no average test-score effect over three years, apart from a slight high-school math bump. A rapid meta-analysis [3] reports a small pooled effect that is mostly driven by social outcomes rather than academics. Observational and scoping evidence [1,4,5,6] mostly finds no attainment difference, but these designs cannot establish causation either way. The claim is therefore partly supported at best: bans may help modestly under strict enforcement and after an adjustment period, but a general improvement in academic performance is not established.",
+        "confidence": "low",
+        "leaning": "contested"
+      },
+      "supporting": [
+        {
+          "point": "A difference-in-differences study of a large Florida district with an all-day ban found test scores rose significantly in year two. The gain was about 1.1 percentiles overall, 1.3 for middle and high school students and 1.4 for male students. It also found fewer unexcused absences. Phone pings fell by roughly two-thirds, which supports the claim that the ban changed behaviour.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The national pre-registered quasi-experiment of about 43,000 schools found a slight bump in high-school math scores. It also found that disciplinary problems faded and well-being rose by year three. This suggests benefits may emerge with persistence.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "A rapid meta-analysis of five studies found a significant but modest pooled effect (d=0.162) and recommended bans. The academic-specific effect is smaller than the social effect.",
+          "source_ids": [
+            3
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "The scoping review found four studies with slight academic improvements under bans. In two of them the improvement applied only to disadvantaged or low-achieving students. The Scientific American piece cites an economist (Beland) who reports improved performance from bans.",
+          "source_ids": [
+            5,
+            7
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "An English cross-sectional study of 30 schools found no difference in English and Maths attainment or in disruptive behaviour between schools with restrictive and permissive policies. Bans only slightly reduced phone use, by about 40 minutes a day in school. The design is observational and underpowered, with few permissive schools, so it is suggestive rather than decisive.",
+          "source_ids": [
+            1,
+            4,
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The large national pouch study found almost zero average effect on test scores, attendance or attention over three years. Discipline rose and well-being fell at first. This is the largest quasi-experimental dataset in the set.",
+          "source_ids": [
+            2
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "The scoping review found three studies with no academic difference, including two with very large samples (Norway, Sweden). It also notes that several jurisdictions reversed bans because they were hard to maintain. Its conclusions are limited by half the studies being unreviewed theses and by its being only a blog summary.",
+          "source_ids": [
+            5
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "The Florida study found no significant score change in year one, and suspensions rose 25 percent (Black male students saw a 30 percent rise in in-school suspensions). Any academic gain comes after a costly adjustment period.",
+          "source_ids": [
+            0
+          ],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Strongest single-district causal design with administrative data. It is a digest of a working paper, covers one district, and the attendance mechanism is speculative. Effects are small."
+        },
+        {
+          "source_id": 1,
+          "note": "Press release repost of a Lancet Regional Health Europe paper. Cross-sectional with few permissive schools, so it cannot support causal claims. It duplicates [4]."
+        },
+        {
+          "source_id": 2,
+          "note": "Press release from the authors' institution on a large, pre-registered quasi-experiment. High quality design, but it covers only pouch policies and is not randomized."
+        },
+        {
+          "source_id": 3,
+          "note": "Systematic review but based on only five studies. The pooled effect mixes academic and social outcomes, so it says little about academics specifically."
+        },
+        {
+          "source_id": 4,
+          "note": "University press release on the same study as [1]. Not independent of [1] or [6], so it should not be counted as separate confirmation."
+        },
+        {
+          "source_id": 5,
+          "note": "Blog summary of an unpublished scoping review. Mixed study quality and many theses. Useful for mapping the literature, weak for estimating effects."
+        },
+        {
+          "source_id": 6,
+          "note": "Secondary blog summary of the same observational study. Attainment was teacher-reported, and academics were a secondary outcome."
+        },
+        {
+          "source_id": 7,
+          "note": "Journalism that includes vendor marketing claims (Yondr) and relies on author interviews. Useful context but weak evidence."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Do bans raise test scores?",
+          "positions": [
+            {
+              "position": "Yes, modestly, after a delay (about 1 percentile in year two).",
+              "source_ids": [
+                0,
+                3
+              ]
+            },
+            {
+              "position": "No meaningful average effect (national pouch study, English cross-section, Norway and Sweden studies).",
+              "source_ids": [
+                1,
+                2,
+                5
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "The studies differ in the strictness of the ban, the time horizon and the population. The Florida district was a single site with a strict all-day ban, and its gain only appeared in year two. The national study found essentially no average effect over three years. Differences in follow-up length and in how well bans were enforced could explain the split."
+        },
+        {
+          "issue": "What counts as evidence of an effect",
+          "positions": [
+            {
+              "position": "Quasi-experimental difference-in-differences designs with administrative outcomes are most credible.",
+              "source_ids": [
+                0,
+                2
+              ]
+            },
+            {
+              "position": "Cross-sectional comparisons across policy types are informative about whether bans change overall phone use.",
+              "source_ids": [
+                1,
+                4,
+                6
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "Cross-sectional designs cannot separate the policy from school differences. Difference-in-differences designs are better at causal inference but cover limited samples or policy types."
+        },
+        {
+          "issue": "Whether a ban is the right unit of intervention",
+          "positions": [
+            {
+              "position": "Strict in-school restrictions reduce distraction and can help learning.",
+              "source_ids": [
+                0,
+                3
+              ]
+            },
+            {
+              "position": "School bans alone are insufficient because overall phone use, much of it outside school, is unaffected.",
+              "source_ids": [
+                1,
+                4
+              ]
+            }
+          ],
+          "kind": "values",
+          "why": "The positions weigh the plausible benefit of reduced in-school distraction against the view that the problem lies in total phone use. They also differ on how much weight to give small effects."
+        }
+      ],
+      "unresolved_questions": [
+        "Do the year-two gains in Florida persist and replicate in other districts with different policies?",
+        "Is the benefit concentrated among particular groups, such as boys, low achievers or disadvantaged students?",
+        "Is the mechanism reduced distraction, better attendance or something else?",
+        "How much does enforcement strictness (full-day pouch versus partial restriction) matter?",
+        "Do test scores capture the learning effects that bans might have?"
+      ],
+      "what_would_change_the_picture": [
+        "Multi-district replications showing consistent year-two or year-three test-score gains.",
+        "Randomized or staggered-rollout evaluations with long follow-up.",
+        "Peer-reviewed publication of the Florida and national working papers, and of the scoping review, with their full methods.",
+        "Evidence separating the effects of strict enforcement from those of policies that are only nominal."
+      ],
+      "limits_of_this_evidence_set": [
+        "Several sources are press releases or blog summaries rather than the papers themselves, and [1], [4] and [6] describe the same study, so they are not independent.",
+        "The two strongest causal studies are working papers (NBER) and are not peer reviewed, and one covers a single district.",
+        "Most evidence comes from the US and England. Policies, enforcement and populations vary widely.",
+        "One opposing and two mixed documents were left out for low evidence quality, which may slightly bias the picture.",
+        "Several sources are truncated, so some findings and caveats may be missing."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 6,
+    "counts": {
+      "supports": 2,
+      "opposes": 3,
+      "mixed": 1
+    },
+    "consensus": null
+  },
+  "profile": {
+    "supports": {
+      "n": 2,
+      "strong": 2,
+      "types": {
+        "peer_reviewed": 2
+      }
+    },
+    "opposes": {
+      "n": 4,
+      "strong": 2,
+      "types": {
+        "news": 1,
+        "peer_reviewed": 1,
+        "blog_or_opinion": 1,
+        "other": 1
+      }
+    },
+    "mixed": {
+      "n": 2,
+      "strong": 1,
+      "types": {
+        "peer_reviewed": 1,
+        "news": 1
+      }
+    }
+  }
 }

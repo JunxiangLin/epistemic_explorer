@@ -1,0 +1,5675 @@
+{
+  "Social media use causes depression in teenagers": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 12
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": false
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": false
+            },
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": false
+            },
+            {
+              "source_id": 4,
+              "supports": false
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "n_points": 17
+    }
+  },
+  "Echo chambers on social media are a major driver of political polarization": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": false
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": false
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 17
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "n_points": 13
+    }
+  },
+  "Deepfakes have significantly undermined public trust in video evidence": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 15
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 15
+    }
+  },
+  "ChatGPT and similar chatbots frequently fabricate citations": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": false
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 17
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "n_points": 8
+    }
+  },
+  "AI detectors can reliably tell whether a student essay was written by AI": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 15
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "n_points": 10
+    }
+  },
+  "Fact-check labels on social media posts reduce belief in misinformation": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "n_points": 17
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": false
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": false
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": false
+            },
+            {
+              "source_id": 5,
+              "supports": false
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "n_points": 12
+    }
+  },
+  "Banning smartphones in schools improves students' academic performance": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 2,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 14
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "n_points": 17
+    }
+  },
+  "The MMR vaccine causes autism": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": false
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 12
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": false
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "n_points": 7
+    }
+  },
+  "Humans only use 10 percent of their brains": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 14
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": false
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 17
+    }
+  },
+  "Raising the minimum wage reduces employment": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 17
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "n_points": 12
+    }
+  },
+  "Moderate alcohol consumption is good for heart health": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 4,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "n_points": 17
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "n_points": 20
+    }
+  },
+  "Remote work makes employees less productive": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 15
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": false
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "n_points": 16
+    }
+  },
+  "Intermittent fasting extends human lifespan": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": false
+            },
+            {
+              "source_id": 5,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "none",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": false
+            },
+            {
+              "source_id": 3,
+              "supports": false
+            },
+            {
+              "source_id": 4,
+              "supports": false
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 15
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 12
+    }
+  },
+  "Nuclear power is one of the safest sources of electricity": {
+    "explorer": {
+      "points": [
+        {
+          "id": 0,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 7,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 3,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "n_points": 16
+    },
+    "relevance": {
+      "points": [
+        {
+          "id": 0,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 0,
+              "supports": true
+            },
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 6,
+              "supports": true
+            },
+            {
+              "source_id": 7,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 5,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": false
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "support": "partial",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            },
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 4,
+              "supports": true
+            },
+            {
+              "source_id": 0,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 2,
+              "supports": true
+            },
+            {
+              "source_id": 5,
+              "supports": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "support": "full",
+          "citations": [
+            {
+              "source_id": 1,
+              "supports": true
+            }
+          ]
+        }
+      ],
+      "readable": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_points": 14
+    }
+  }
+}

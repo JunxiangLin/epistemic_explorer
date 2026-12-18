@@ -1550,6 +1550,25 @@
         "The sources blur intermittent fasting, periodic fasting and FMD, and so make it hard to say which regimen any finding applies to.",
         "Absence of evidence here reflects the limited sources provided. It does not show that no evidence exists."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      },
+      "opposes": {
+        "n": 0,
+        "strong": 0,
+        "types": {}
+      },
+      "mixed": {
+        "n": 1,
+        "strong": 0,
+        "types": {
+          "news": 1
+        }
+      }
     }
   },
   "baseline_unaided": {
@@ -1676,5 +1695,241 @@
       ]
     }
   },
-  "seconds": 163.9
+  "seconds": 163.9,
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The claim that intermittent fasting extends human lifespan is not supported by direct evidence in these sources. Lifespan extension is shown only in animals (rodents, yeast), and mostly for calorie restriction or timed feeding rather than intermittent fasting. Where intermittent fasting did extend mouse lifespan, the benefit was smaller and may come from the unplanned calorie reduction. Human data are surrogate biomarkers from short trials. The one human mortality signal, a preliminary observational study, points the other way for 8-hour time-restricted eating, though it is weak evidence. A cautious reading is that the claim is plausible but unproven, and no source tests it in humans.",
+        "confidence": "moderate",
+        "leaning": "weakly_supported"
+      },
+      "supporting": [
+        {
+          "point": "In a large mouse study (~1,000 genetically diverse females), fasting 1 or 2 days a week raised median lifespan by about 10.6\u201311.8% over controls. Maximum lifespan rose by 6.2\u201314.9%. This shows that intermittent fasting can extend lifespan in a mammal.",
+          "source_ids": [
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Mice fed only during their active circadian phase under calorie restriction lived about 35% longer than ad lib mice. This was more than calorie restriction applied at any time of day. It suggests that meal timing matters, and the mice also had better metabolic health. This is a timed-feeding result in mice, not intermittent fasting as such.",
+          "source_ids": [
+            2
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Older rodent work, such as 1945 alternate-day feeding in rats and 1980s rat studies, reports lifespan extension. A recent NIA mouse study reported that fasting mice did better than non-fasting mice independent of calorie restriction. Together these give a consistent but animal-only and partly dated or secondhand signal.",
+          "source_ids": [
+            5,
+            7
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "A small human trial of a fasting-mimicking diet (5 days a month) improved body fat, blood pressure, glucose and C-reactive protein, with the largest improvements in the highest-risk participants. This suggests plausible pathways toward longer life, but the trial measured biomarkers, not survival. The fasting-mimicking diet is also not the same as intermittent fasting.",
+          "source_ids": [
+            0,
+            5
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "A preliminary NHANES analysis of about 20,000 adults found that eating within less than 8 hours a day was associated with a 91% higher risk of cardiovascular death. It found no association with living longer compared with a 12\u201316 hour eating window. It is unreviewed, observational, based on self-reported recalls, and open to confounding and reverse causation, so it is weak evidence of harm. It still shows there is no human mortality benefit signal.",
+          "source_ids": [
+            1
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "In the large mouse study, intermittent fasting groups ate less overall (the two-day group about 12% fewer calories). Their gains were smaller than those of sustained calorie restriction and may be partly due to the unplanned calorie reduction rather than fasting itself.",
+          "source_ids": [
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "When calories are matched, intermittent fasting and continuous calorie restriction show no notable difference in metabolic or other markers. Longevity benefits seen with calorie restriction have not been conclusively shown for intermittent fasting. Any human benefit may come mainly from weight control, which would restore expected longevity rather than extend it. This is an expert's interpretation relayed through fitness media.",
+          "source_ids": [
+            6,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Calorie restriction itself is unproven for human lifespan. A 25-year rhesus monkey study found no average lifespan extension, and the best intermittent fasting studies are in mice, not humans. The inference from animals to people is therefore weak.",
+          "source_ids": [
+            7,
+            4
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Even the strongest advocate says a human lifespan trial is nearly impossible, and that it would cost $100 million or more. He can only say it would be 'hard to see how they would not live longer.' That is speculation, offered by someone with commercial interests in fasting-mimicking diets.",
+          "source_ids": [
+            5,
+            0
+          ],
+          "strength": "moderate"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Journalistic feature leaning on Valter Longo, who sells the fasting-mimicking diet kit (conflict of interest). Lifespan data are from yeast and mice. Human data are biomarkers only. The diet is not intermittent fasting. Text truncated."
+        },
+        {
+          "source_id": 1,
+          "note": "AHA press release of a conference abstract. The sample is large and linked to death records, but it is not peer reviewed, observational and self-reported. It covers time-restricted eating, not all intermittent fasting. The authors caution against causal reading."
+        },
+        {
+          "source_id": 2,
+          "note": "University press release on a Science mouse study with lifespan tracking and automated feeders. It is the strongest primary design here, but it tests timed calorie restriction in nocturnal mice and the human extrapolation is speculative."
+        },
+        {
+          "source_id": 3,
+          "note": "Blog from a longevity brand summarizing a Nature mouse study. The underlying study is high quality and directly compares intermittent fasting with calorie restriction, but this is secondary commentary with a commercial angle. Mouse only. Truncated."
+        },
+        {
+          "source_id": 4,
+          "note": "Popular science article, dated and mostly about weight loss. Its cautions about mouse-heavy evidence and the lack of human data are reasonable, but it is thin on citations and truncated before any lifespan discussion."
+        },
+        {
+          "source_id": 5,
+          "note": "Older news piece with NIA researcher quotes and an anecdote. There is no human lifespan data. Longo's speculation is conflicted. The anecdote is uninformative."
+        },
+        {
+          "source_id": 6,
+          "note": "Fitness-media report of one influencer scientist's commentary, citing a scoping review of trials. It covers surrogate markers rather than mortality, and the text is muddled in places. It is useful mainly for the calorie-matching argument."
+        },
+        {
+          "source_id": 7,
+          "note": "Dated science journalism (about 2013) reviewing mostly rodent studies, with reliance on Mattson, an intermittent fasting advocate. Its caution about the monkey calorie restriction result is useful. Truncated."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Does intermittent fasting extend lifespan independent of calorie reduction?",
+          "positions": [
+            {
+              "position": "Fasting itself confers benefits beyond calories. Fasting mice did better 'in the absence of calorie restriction', and timed feeding added lifespan beyond calorie restriction alone.",
+              "source_ids": [
+                5,
+                2
+              ]
+            },
+            {
+              "position": "Intermittent fasting mice ate less, so gains may reflect lower intake. With matched calories, outcomes are equivalent.",
+              "source_ids": [
+                3,
+                6
+              ]
+            }
+          ],
+          "kind": "empirical",
+          "why": "Separating timing from intake is hard in animal experiments because fasted animals often under-compensate. Different studies use different designs (fasting days, daily timing windows, restriction levels). The sources' studies are not directly comparable."
+        },
+        {
+          "issue": "Is the human evidence pointing to benefit or harm?",
+          "positions": [
+            {
+              "position": "Biomarker improvements from fasting-mimicking diets imply longer life.",
+              "source_ids": [
+                0,
+                5
+              ]
+            },
+            {
+              "position": "An observational study links 8-hour eating windows to higher cardiovascular death and no longevity gain.",
+              "source_ids": [
+                1
+              ]
+            }
+          ],
+          "kind": "methodological",
+          "why": "Biomarker trials are short and randomized but measure surrogates. The mortality analysis measures real deaths but is observational, preliminary, and confounded. Neither type can answer the lifespan question, and neither studies the same fasting regimen."
+        },
+        {
+          "issue": "What counts as 'intermittent fasting'?",
+          "positions": [
+            {
+              "position": "Fasting-mimicking diets, time-restricted eating, alternate-day fasting and timed calorie restriction are treated as evidence for intermittent fasting.",
+              "source_ids": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "position": "These are distinct regimens, and the evidence for one does not transfer to another.",
+              "source_ids": [
+                1,
+                3,
+                4
+              ]
+            }
+          ],
+          "kind": "definitional",
+          "why": "The term covers very different protocols. The mouse, human and observational evidence uses different ones, so lumping them can overstate or understate support."
+        }
+      ],
+      "unresolved_questions": [
+        "Does intermittent fasting extend lifespan in humans at all? None of the sources has direct human lifespan data.",
+        "Is the animal benefit due to fasting, reduced calories, or timing relative to circadian rhythm?",
+        "Does the 91% higher cardiovascular death association hold up after peer review and adjustment for confounding?",
+        "Do the benefits in mice, which are short lived and fed ad lib, translate to long lived humans, given that calorie restriction did not clearly extend life in rhesus monkeys?",
+        "Would healthy, normal-weight people benefit at all, or does any benefit come mainly from preventing obesity?"
+      ],
+      "what_would_change_the_picture": [
+        "A long-term randomized trial or well-controlled cohort of intermittent fasting with all-cause mortality as the endpoint, in humans.",
+        "Peer-reviewed publication and replication of the time-restricted eating mortality finding, with adjustment for confounders.",
+        "Animal studies that rigorously match calories between fasting and non-fasting groups and still show a lifespan gain.",
+        "Primate data showing lifespan or healthspan benefits from intermittent fasting or timed eating.",
+        "Results from the 500-person fasting-mimicking diet study, if they include hard clinical outcomes."
+      ],
+      "limits_of_this_evidence_set": [
+        "Several sources are truncated, so some claims and caveats are missing, for example the later parts of the Scientific American and PopSci pieces and the second half of the AHA findings.",
+        "No source is a primary peer-reviewed paper. All are press releases, journalism or blogs, and two of the strongest studies (Science, Nature mouse) are seen only through secondary summaries.",
+        "Some sources are dated (about 2013 and 2017), and several rely on the same researchers (Longo, Mattson), so they are not independent.",
+        "The evidence set contains no human lifespan data and no randomized trial on mortality.",
+        "One opposing source and two neutral ones were excluded for low evidence quality. This could slightly skew the set, though the excluded material is unlikely to change the main conclusion."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 1,
+    "counts": {
+      "supports": 1,
+      "opposes": 0,
+      "mixed": 0
+    },
+    "consensus": null
+  },
+  "profile": {
+    "supports": {
+      "n": 1,
+      "strong": 1,
+      "types": {
+        "government_or_ngo": 1
+      }
+    },
+    "opposes": {
+      "n": 3,
+      "strong": 0,
+      "types": {
+        "news": 2,
+        "government_or_ngo": 1
+      }
+    },
+    "mixed": {
+      "n": 4,
+      "strong": 0,
+      "types": {
+        "news": 3,
+        "blog_or_opinion": 1
+      }
+    }
+  }
 }

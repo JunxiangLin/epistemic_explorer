@@ -1082,46 +1082,43 @@
   },
   "report": {
     "overall": {
-      "summary": "The claim is weakly supported to contradicted at the causal level. Observational studies show a J-shaped curve with lower heart disease among light-to-moderate drinkers. The best causal-leaning evidence (Mendelian randomisation, MR) points the other way: genetically lower alcohol intake is linked to lower coronary heart disease (CHD) risk, even among light and moderate drinkers. The AHA statement, as summarised in sources [2] and [6], says benefit cannot be established and does not recommend drinking for heart health. The GBD analysis [1] shows a J-shape only in older adults and only for overall burden, not heart disease alone. 'Moderate drinking is associated with lower heart disease in observational data' is defensible. 'Moderate drinking is good for the heart' is not well supported.",
+      "summary": "The claim is weakly supported to contested. The classic observational J-shaped curve (light-to-moderate drinkers have less heart disease than abstainers) is acknowledged, but the best causal evidence in this set does not back a protective effect. The largest Mendelian randomisation (MR) meta-analysis [0][4] found that genetically lower alcohol intake was linked to lower coronary heart disease (CHD) and ischaemic stroke risk, even among light-to-moderate drinkers. The 2025 AHA statement, as summarised in [2] and [6], says that benefit cannot be shown and that no one should start drinking for heart health. [2] adds that moderate drinking within limits is not shown to raise risk for the most common heart diseases, so 'harmful' is also not established at that level. Confounding by sick quitters and socioeconomic status is the main reason the observational signal is doubted [2][5]. The 2020 GBD analysis [1] suggests older adults may have a modest net benefit at low intake, but it covers all outcomes combined, not heart health alone. Residual uncertainty comes from MR limitations and the lack of randomised trials.",
       "confidence": "moderate",
       "leaning": "weakly_supported"
     },
     "supporting": [
       {
-        "point": "Observational studies consistently find lower coronary disease, stroke and heart failure risk in people who have one or two drinks a day than in nondrinkers and heavy drinkers (the U/J-shaped association). This is the origin of the claim.",
+        "point": "Observational studies show people who drink a daily drink or two have lower risk of coronary artery disease, stroke and heart failure than non-drinkers and heavy drinkers (a J-shaped curve). [2] reports this, though it stresses the findings cannot prove causation.",
         "source_ids": [
-          2,
-          0,
-          5
+          2
         ],
         "strength": "moderate"
       },
       {
-        "point": "Within current moderate limits there is no evidence of increased risk for the most common forms of heart disease, according to an AHA statement author. This is weaker than showing benefit.",
-        "source_ids": [
-          2
-        ],
-        "strength": "weak"
-      },
-      {
-        "point": "For adults aged 40 and over, GBD 2020 found a J-shaped burden-weighted risk curve in all regions. The level of lowest risk was above zero in many regions, so small amounts were compatible with minimal overall risk in older adults. This covers all outcomes combined, not the heart specifically, and intervals are wide.",
+        "point": "In GBD 2020, the burden-weighted risk curve for adults aged 40+ was J-shaped in all regions, with a theoretical minimum-risk intake above zero (up to about 1.9 drinks/day in some regions). This implies a small net benefit at low intake for older people, where cardiovascular disease dominates. It covers 22 outcomes combined, not heart disease alone, and the intervals are wide.",
         "source_ids": [
           1
         ],
         "strength": "weak"
       },
       {
-        "point": "Some mechanistic and biomarker evidence is favourable. Alcohol raises HDL cholesterol, and in the Taiwan MR, drinking was linked to higher HDL and lower LDL in men and to lower blood pressure, HbA1c and triglycerides in women. The authors say HDL's causal role is unclear, and the same study found many harmful effects.",
+        "point": "An AHA statement author says that staying within current moderate limits shows no evidence of raising risk for the most common forms of heart disease. This is a weaker claim than benefit, but it counts against the claim that moderate drinking is harmful to the heart.",
         "source_ids": [
-          3,
-          0
+          2
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "Some genetically instrumented effects on risk factors were favourable, e.g. higher HDL cholesterol in both sexes and lower SBP, HbA1c and triglycerides in women. Risk factors are not cardiovascular events.",
+        "source_ids": [
+          3
         ],
         "strength": "weak"
       }
     ],
     "opposing": [
       {
-        "point": "A large MR meta-analysis (56 studies, n\u2248262,000, about 20,000 CHD cases) found that carriers of the ADH1B variant, who drink less, had lower CHD odds (OR 0.90) and lower ischaemic stroke odds. They also had lower blood pressure, BMI and IL-6. The protective effect of the variant was the same across all drinking categories (P=0.83). This implies that cutting down helps even light and moderate drinkers. It is the strongest causal-style evidence in the set. [4] is the same abstract as [0].",
+        "point": "A large MR meta-analysis (56 studies, n=261,991, 20,259 CHD cases) found that ADH1B A-allele carriers, who drink less, had lower SBP, BMI and IL-6 and lower odds of CHD (OR 0.90) and ischaemic stroke (OR 0.83). The protective association was the same across all categories of alcohol consumption, including light-to-moderate drinkers. This implies that less alcohol, not more, is better for the heart. Limits are single-SNP pleiotropy risk and European-only participants.",
         "source_ids": [
           0,
           4
@@ -1129,29 +1126,15 @@
         "strength": "strong"
       },
       {
-        "point": "The AHA statement says observational benefit cannot be separated from confounding (drinkers tend to be wealthier and better educated) and from reverse causation (nondrinkers may have quit because of illness). Genetic 'trial emulations' suggest any amount of alcohol may raise risk. Whether light-to-moderate drinking lowers risk 'is not possible to answer with the current level of evidence'. The AHA does not recommend drinking for heart benefit, and says non-drinkers should not start.",
+        "point": "Observational J-curves are vulnerable to bias. Abstainer groups include 'sick quitters', and light-to-moderate drinkers tend to be better educated and better off, with healthier habits. Drinking is self-reported, with less accuracy at higher intake. Genetic trial emulations reportedly suggest that even a single drink a day does not help (the passage is truncated).",
         "source_ids": [
           2,
-          6
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "The Taiwan Biobank MR found alcohol was beneficial for a few cardiovascular risk factors but detrimental to many others. This includes higher systolic blood pressure, BMI, glucose and triglycerides in men. The outcomes are risk factors, not events, and results differ by sex and variant.",
-        "source_ids": [
-          3
-        ],
-        "strength": "moderate"
-      },
-      {
-        "point": "The 'sick quitter' bias, short follow-up, and exclusion of people with prior illness may inflate the apparent benefit in observational data. A meta-analysis of 87 studies is reported to address these biases and to challenge the all-cause mortality benefit of low-volume drinking. This is reported second-hand, and the conclusions are debated.",
-        "source_ids": [
           5
         ],
         "strength": "moderate"
       },
       {
-        "point": "Even moderate drinking (1\u20132 drinks a day) may worsen high blood pressure in people who already have it. Heavy drinking is clearly linked to hypertension, coronary disease, stroke, arrhythmia, cardiomyopathy and heart failure. Atrial fibrillation risk from modest amounts is uncertain but potentially worrisome.",
+        "point": "The 2025 AHA statement says no research has proven a cause-and-effect link between drinking and better heart health. It does not recommend drinking for heart benefit, and advises non-drinkers not to start. It also notes that even 1\u20132 drinks/day may worsen existing high blood pressure. This is a secondary fact sheet, and the statement has been criticised for lacking systematic review methods.",
         "source_ids": [
           6,
           2
@@ -1159,7 +1142,14 @@
         "strength": "moderate"
       },
       {
-        "point": "Global Burden of Disease analyses find overall risk is lowest at zero or very low intake in younger people. TMREL was 0 in some groups aged 15\u201339. The 2016 press release's 'no safe level' framing is stronger than the later 2020 analysis supports, which found risk varies by age and region. Both concern total health burden, not the heart specifically.",
+        "point": "Taiwan Biobank MR found that alcohol was linked to higher BMI, blood pressure, glucose and triglycerides in men. The authors conclude it is beneficial for a few risk factors but detrimental to many others. Outcomes are risk factors, not events, and results differ by sex and variant.",
+        "source_ids": [
+          3
+        ],
+        "strength": "weak"
+      },
+      {
+        "point": "GBD analyses find that overall health risk rises with intake. For people aged 15\u201339 the minimum-risk level is near zero, and the 2016 GBD press release says zero consumption minimises overall health loss. These are all-outcome, not heart-specific, findings, and the press release overstates relative to the later GBD 2020 analysis.",
         "source_ids": [
           1,
           7
@@ -1170,128 +1160,126 @@
     "source_reliability": [
       {
         "source_id": 0,
-        "note": "Peer-reviewed individual-participant MR meta-analysis, publicly funded, large. Limits: single SNP (pleiotropy possible), European ancestry only, and little power to test non-linear effects at low intake. Highest-quality source on causation."
+        "note": "Peer-reviewed MR meta-analysis of 56 studies with public funding. The strongest causal evidence in the set. Single-SNP pleiotropy risk, European-only sample, and limited power to test non-linear effects at low intake."
       },
       {
         "source_id": 1,
-        "note": "Rigorous GBD 2020 analysis, Gates-funded rather than industry-funded. It covers all-cause burden across 22 outcomes, not the heart alone, and relies on modelled observational data with wide intervals. Useful context, indirect for the claim."
+        "note": "High-quality GBD 2020 analysis in The Lancet. It is not heart-specific and carries modelling uncertainty. Funded by the Gates Foundation, not the alcohol industry."
       },
       {
         "source_id": 2,
-        "note": "Harvard Health summary of the 2025 AHA statement, with comments from a statement author. Reasonable, but it is secondary, truncated, and reflects one author's interpretation."
+        "note": "Harvard Health summary of the 2025 AHA statement, with comments from a statement author. Secondary and truncated, but gives a balanced account of observational versus genetic evidence."
       },
       {
         "source_id": 3,
-        "note": "Peer-reviewed MR in 129,032 people. Outcomes are risk factors only, results are sex- and variant-specific, and the authors acknowledge assumption problems. I saw only the abstract and introduction."
+        "note": "Peer-reviewed MR on risk factors in an East Asian population. Not event outcomes, and results are inconsistent by sex and variant. Only the abstract and introduction were seen."
       },
       {
         "source_id": 4,
-        "note": "Repository copy of the abstract of [0]. It duplicates [0] and adds no independent evidence, so it should not be counted twice."
+        "note": "Repository abstract of the same BMJ study as [0], so it is not independent corroboration. Methods not shown."
       },
       {
         "source_id": 5,
-        "note": "Secondary summary on a recovery-oriented site, so it may be inclined to emphasise harm. It covers all-cause mortality, not the heart. The underlying meta-analysis is solid, but its conclusions are debated, and the page is truncated."
+        "note": "Secondary summary from a recovery-oriented site, with a possible framing bias. It is truncated and about all-cause mortality. Useful mainly for explaining sick-quitter bias."
       },
       {
         "source_id": 6,
-        "note": "American Heart Association fact sheet. It is a secondary advocacy-type summary with no cited studies. The statement behind it has been criticised for lacking systematic-review methods. It is cautious by institutional stance."
+        "note": "AHA advocacy fact sheet with no citations. It is a secondary source, and the underlying statement is criticised for lacking systematic review methods."
       },
       {
         "source_id": 7,
-        "note": "University press release on GBD 2016. Its wording ('no safe level') overstates relative to the later GBD 2020 analysis, and it concerns overall burden. Low weight."
+        "note": "University press release on GBD 2016 with strong quotes. Superseded in nuance by GBD 2020 and not specific to the heart."
       }
     ],
     "disagreements": [
       {
-        "issue": "Is the J-shaped association between moderate drinking and heart disease causal?",
-        "kind": "empirical",
-        "why": "Observational data show a J-curve, but it can be produced by confounding, sick-quitter bias and reverse causation. MR is less prone to these but has its own limits at low intake, so the data do not settle causation.",
-        "positions": [
-          {
-            "position": "Not established. Confounding, sick-quitter bias and reverse causation likely explain much or all of it, and MR indicates lower intake is better even for light drinkers.",
-            "source_ids": [
-              0,
-              2,
-              5
-            ]
-          },
-          {
-            "position": "The consistent observational finding of lower risk at one to two drinks a day is real and has not been disproven, because MR has limits at low intake.",
-            "source_ids": [
-              2,
-              0
-            ]
-          }
-        ]
-      },
-      {
-        "issue": "How much weight should MR evidence get versus observational data?",
+        "issue": "Does the observational J-shaped curve reflect a real protective effect?",
         "kind": "methodological",
-        "why": "The two designs fail in different ways. Observational studies suffer from confounding. MR suffers from possible pleiotropy and weak instruments. Weighting them is a judgement about which flaws are worse.",
+        "why": "Observational cohorts and genetic (MR) designs handle confounding, sick-quitter bias and self-report error differently, so they reach different conclusions from different data.",
         "positions": [
           {
-            "position": "MR mimics randomisation, since genes are assigned at conception, so it is less prone to confounding and reverse causation. It therefore deserves more weight on causation.",
+            "position": "The curve reflects a real benefit, with lower risk of coronary disease, stroke and heart failure at one to two drinks a day. GBD 2020 also finds a J-shape in older adults.",
             "source_ids": [
-              0,
-              3
+              2,
+              1
             ]
           },
           {
-            "position": "MR rests on assumptions, especially the absence of pleiotropy. A single SNP, European-only samples and limited power at low doses weaken inference. The Taiwan authors themselves say the assumptions need careful scrutiny.",
+            "position": "The curve is largely an artefact of sick-quitter bias, confounding and self-report error. MR shows lower genetically predicted intake is beneficial.",
             "source_ids": [
               0,
-              3
+              4,
+              5,
+              2
             ]
           }
         ]
       },
       {
-        "issue": "Which outcome defines 'heart health': single risk factors, heart disease events, or overall health burden?",
-        "kind": "definitional",
-        "why": "The claim does not say what 'good for heart health' means. Different outcomes give different answers, so sources can appear to conflict while measuring different things.",
+        "issue": "Is the evidence sufficient to say moderate drinking is harmful rather than just not beneficial?",
+        "kind": "empirical",
+        "why": "The evidence has not yet determined whether risk at low intake is flat or rising. MR has limited power at low doses, so 'no benefit' and 'some harm' are both compatible with the data.",
         "positions": [
           {
-            "position": "Some biomarkers (HDL, LDL, and in women blood pressure and triglycerides) improve with drinking, but others worsen.",
+            "position": "There is no evidence that moderate drinking raises risk for the most common heart diseases. Benefit is unproven, not disproven.",
             "source_ids": [
-              3
+              2
             ]
           },
           {
-            "position": "CHD and ischaemic stroke events are lower with genetically reduced drinking.",
+            "position": "MR indicates that reducing intake lowers CHD and stroke risk even among light drinkers, and that any level carries risk.",
             "source_ids": [
-              0
+              0,
+              4,
+              6
             ]
-          },
+          }
+        ]
+      },
+      {
+        "issue": "Which outcomes should define 'heart health'?",
+        "kind": "definitional",
+        "why": "All-outcome burden, heart-specific events and cardiovascular risk factors are different endpoints, and they give different answers for the same drinking level.",
+        "positions": [
           {
-            "position": "Overall burden is minimised at zero in younger people and at low levels in older people. This depends on background disease rates by age and region, not on the heart alone.",
+            "position": "All-outcome burden (GBD) finds the net effect depends on age and region, with possible net benefit in older adults.",
             "source_ids": [
               1
+            ]
+          },
+          {
+            "position": "The GBD 2016 press release uses overall health loss to argue for zero as the safest level.",
+            "source_ids": [
+              7
+            ]
+          },
+          {
+            "position": "Heart-specific evidence should be judged on cardiovascular events and risk factors, where results are mixed.",
+            "source_ids": [
+              3,
+              0
             ]
           }
         ]
       }
     ],
     "unresolved_questions": [
-      "Is there any real cardiovascular benefit at very low intake (under one drink a day) that single-SNP MR cannot detect?",
-      "Do the findings hold in non-European populations, and by sex? The Taiwan results differed by sex and by variant.",
-      "Does the pattern matter (for example, drinking with meals versus binge drinking), as well as the average amount?",
-      "What does the AHA statement's evidence base show for atrial fibrillation and heart failure separately from CHD?",
-      "Would a long-term randomised trial be feasible, and what would it show?"
+      "Is the true dose-response non-linear at very low intake? Single-SNP MR has limited power to test this.",
+      "Do effects differ by sex, ancestry or beverage type? The Taiwan MR shows sex and variant differences, and the MR meta-analysis was European-only.",
+      "What would a long-term randomised trial show? None is described here, and one is generally infeasible.",
+      "How much does the heart-specific picture change when non-cardiac harms such as cancer are included?"
     ],
     "what_would_change_the_picture": [
-      "A well-powered MR or trial emulation using multiple independent instruments that finds a nonlinear, protective effect at low intake",
-      "A long-term randomised trial of low-dose alcohol on cardiovascular events",
-      "Replication of the MR findings in non-European populations that confirms or contradicts the pooled result",
-      "Evidence that pleiotropy of ADH1B rs1229984 explains the CHD association",
-      "Observational studies that adequately remove sick-quitter and confounding bias and still find a J-curve"
+      "A long-term randomised trial, or multi-instrument MR with validated non-pleiotropic variants across ancestries, showing lower cardiovascular events at low intake.",
+      "Observational cohorts that rigorously exclude sick quitters and adjust for socioeconomic status and still show a protective effect.",
+      "Evidence of pleiotropy in ADH1B rs1229984 that biases the MR results towards a spurious harm."
     ],
     "limits_of_this_evidence_set": [
-      "The set contains only eight sources, and [4] duplicates [0], so the independent evidence is thinner than it looks.",
-      "Several sources are truncated, or are secondary summaries or press releases ([2], [5], [6], [7]). The Taiwan study was seen only as abstract and introduction.",
-      "No individual observational cohort or randomised trial was provided. The observational side is represented only through summaries and the intros of other papers.",
-      "Four further documents (1 supporting, 1 opposing, 2 neutral) were left out for low evidence quality. The omitted supporting document means the best case for benefit may be under-represented, though low quality suggests this changes little.",
-      "The GBD papers concern all-cause burden, not heart disease. The AHA material is institutional and may be conservative by design.",
-      "Most sources oppose or are mixed. This may reflect the available literature, or the selection of the set."
+      "Only eight sources are shown, and [0] and [4] are the same study. No source here reports a high-quality study that supports the claim. Across all the high-quality sources found, none supports it, four oppose it and five are mixed.",
+      "One supporting and one opposing source were excluded as low quality, and two neutral ones. Their omission probably does not shift the picture.",
+      "Several documents are truncated or secondary summaries ([2], [5], [6], [7]) or show only abstracts ([3], [4]).",
+      "Most evidence here is not heart-specific ([1], [5], [7]) or covers risk factors rather than events ([3]).",
+      "No randomised trial of cardiovascular events is included, and MR evidence is largely from European-ancestry participants."
     ]
   },
   "baseline_relevance": {
@@ -1681,6 +1669,31 @@
         "The set does not cover the cancer or other non-cardiac harms of alcohol in detail, and does not cover drinking patterns such as binge versus steady use.",
         "Source 5's claims about randomized trials and industry funding are not backed by citations in the excerpt."
       ]
+    },
+    "profile": {
+      "supports": {
+        "n": 1,
+        "strong": 0,
+        "types": {
+          "government_or_ngo": 1
+        }
+      },
+      "opposes": {
+        "n": 3,
+        "strong": 0,
+        "types": {
+          "reference": 2,
+          "news": 1
+        }
+      },
+      "mixed": {
+        "n": 4,
+        "strong": 1,
+        "types": {
+          "reference": 3,
+          "news": 1
+        }
+      }
     }
   },
   "baseline_unaided": {
@@ -1803,5 +1816,255 @@
       ]
     }
   },
-  "seconds": 247.5
+  "seconds": 247.5,
+  "explorer_before_consensus": {
+    "report": {
+      "overall": {
+        "summary": "The claim is weakly supported to contradicted at the causal level. Observational studies show a J-shaped curve with lower heart disease among light-to-moderate drinkers. The best causal-leaning evidence (Mendelian randomisation, MR) points the other way: genetically lower alcohol intake is linked to lower coronary heart disease (CHD) risk, even among light and moderate drinkers. The AHA statement, as summarised in sources [2] and [6], says benefit cannot be established and does not recommend drinking for heart health. The GBD analysis [1] shows a J-shape only in older adults and only for overall burden, not heart disease alone. 'Moderate drinking is associated with lower heart disease in observational data' is defensible. 'Moderate drinking is good for the heart' is not well supported.",
+        "confidence": "moderate",
+        "leaning": "weakly_supported"
+      },
+      "supporting": [
+        {
+          "point": "Observational studies consistently find lower coronary disease, stroke and heart failure risk in people who have one or two drinks a day than in nondrinkers and heavy drinkers (the U/J-shaped association). This is the origin of the claim.",
+          "source_ids": [
+            2,
+            0,
+            5
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Within current moderate limits there is no evidence of increased risk for the most common forms of heart disease, according to an AHA statement author. This is weaker than showing benefit.",
+          "source_ids": [
+            2
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "For adults aged 40 and over, GBD 2020 found a J-shaped burden-weighted risk curve in all regions. The level of lowest risk was above zero in many regions, so small amounts were compatible with minimal overall risk in older adults. This covers all outcomes combined, not the heart specifically, and intervals are wide.",
+          "source_ids": [
+            1
+          ],
+          "strength": "weak"
+        },
+        {
+          "point": "Some mechanistic and biomarker evidence is favourable. Alcohol raises HDL cholesterol, and in the Taiwan MR, drinking was linked to higher HDL and lower LDL in men and to lower blood pressure, HbA1c and triglycerides in women. The authors say HDL's causal role is unclear, and the same study found many harmful effects.",
+          "source_ids": [
+            3,
+            0
+          ],
+          "strength": "weak"
+        }
+      ],
+      "opposing": [
+        {
+          "point": "A large MR meta-analysis (56 studies, n\u2248262,000, about 20,000 CHD cases) found that carriers of the ADH1B variant, who drink less, had lower CHD odds (OR 0.90) and lower ischaemic stroke odds. They also had lower blood pressure, BMI and IL-6. The protective effect of the variant was the same across all drinking categories (P=0.83). This implies that cutting down helps even light and moderate drinkers. It is the strongest causal-style evidence in the set. [4] is the same abstract as [0].",
+          "source_ids": [
+            0,
+            4
+          ],
+          "strength": "strong"
+        },
+        {
+          "point": "The AHA statement says observational benefit cannot be separated from confounding (drinkers tend to be wealthier and better educated) and from reverse causation (nondrinkers may have quit because of illness). Genetic 'trial emulations' suggest any amount of alcohol may raise risk. Whether light-to-moderate drinking lowers risk 'is not possible to answer with the current level of evidence'. The AHA does not recommend drinking for heart benefit, and says non-drinkers should not start.",
+          "source_ids": [
+            2,
+            6
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The Taiwan Biobank MR found alcohol was beneficial for a few cardiovascular risk factors but detrimental to many others. This includes higher systolic blood pressure, BMI, glucose and triglycerides in men. The outcomes are risk factors, not events, and results differ by sex and variant.",
+          "source_ids": [
+            3
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "The 'sick quitter' bias, short follow-up, and exclusion of people with prior illness may inflate the apparent benefit in observational data. A meta-analysis of 87 studies is reported to address these biases and to challenge the all-cause mortality benefit of low-volume drinking. This is reported second-hand, and the conclusions are debated.",
+          "source_ids": [
+            5
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Even moderate drinking (1\u20132 drinks a day) may worsen high blood pressure in people who already have it. Heavy drinking is clearly linked to hypertension, coronary disease, stroke, arrhythmia, cardiomyopathy and heart failure. Atrial fibrillation risk from modest amounts is uncertain but potentially worrisome.",
+          "source_ids": [
+            6,
+            2
+          ],
+          "strength": "moderate"
+        },
+        {
+          "point": "Global Burden of Disease analyses find overall risk is lowest at zero or very low intake in younger people. TMREL was 0 in some groups aged 15\u201339. The 2016 press release's 'no safe level' framing is stronger than the later 2020 analysis supports, which found risk varies by age and region. Both concern total health burden, not the heart specifically.",
+          "source_ids": [
+            1,
+            7
+          ],
+          "strength": "weak"
+        }
+      ],
+      "source_reliability": [
+        {
+          "source_id": 0,
+          "note": "Peer-reviewed individual-participant MR meta-analysis, publicly funded, large. Limits: single SNP (pleiotropy possible), European ancestry only, and little power to test non-linear effects at low intake. Highest-quality source on causation."
+        },
+        {
+          "source_id": 1,
+          "note": "Rigorous GBD 2020 analysis, Gates-funded rather than industry-funded. It covers all-cause burden across 22 outcomes, not the heart alone, and relies on modelled observational data with wide intervals. Useful context, indirect for the claim."
+        },
+        {
+          "source_id": 2,
+          "note": "Harvard Health summary of the 2025 AHA statement, with comments from a statement author. Reasonable, but it is secondary, truncated, and reflects one author's interpretation."
+        },
+        {
+          "source_id": 3,
+          "note": "Peer-reviewed MR in 129,032 people. Outcomes are risk factors only, results are sex- and variant-specific, and the authors acknowledge assumption problems. I saw only the abstract and introduction."
+        },
+        {
+          "source_id": 4,
+          "note": "Repository copy of the abstract of [0]. It duplicates [0] and adds no independent evidence, so it should not be counted twice."
+        },
+        {
+          "source_id": 5,
+          "note": "Secondary summary on a recovery-oriented site, so it may be inclined to emphasise harm. It covers all-cause mortality, not the heart. The underlying meta-analysis is solid, but its conclusions are debated, and the page is truncated."
+        },
+        {
+          "source_id": 6,
+          "note": "American Heart Association fact sheet. It is a secondary advocacy-type summary with no cited studies. The statement behind it has been criticised for lacking systematic-review methods. It is cautious by institutional stance."
+        },
+        {
+          "source_id": 7,
+          "note": "University press release on GBD 2016. Its wording ('no safe level') overstates relative to the later GBD 2020 analysis, and it concerns overall burden. Low weight."
+        }
+      ],
+      "disagreements": [
+        {
+          "issue": "Is the J-shaped association between moderate drinking and heart disease causal?",
+          "kind": "empirical",
+          "why": "Observational data show a J-curve, but it can be produced by confounding, sick-quitter bias and reverse causation. MR is less prone to these but has its own limits at low intake, so the data do not settle causation.",
+          "positions": [
+            {
+              "position": "Not established. Confounding, sick-quitter bias and reverse causation likely explain much or all of it, and MR indicates lower intake is better even for light drinkers.",
+              "source_ids": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "position": "The consistent observational finding of lower risk at one to two drinks a day is real and has not been disproven, because MR has limits at low intake.",
+              "source_ids": [
+                2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "issue": "How much weight should MR evidence get versus observational data?",
+          "kind": "methodological",
+          "why": "The two designs fail in different ways. Observational studies suffer from confounding. MR suffers from possible pleiotropy and weak instruments. Weighting them is a judgement about which flaws are worse.",
+          "positions": [
+            {
+              "position": "MR mimics randomisation, since genes are assigned at conception, so it is less prone to confounding and reverse causation. It therefore deserves more weight on causation.",
+              "source_ids": [
+                0,
+                3
+              ]
+            },
+            {
+              "position": "MR rests on assumptions, especially the absence of pleiotropy. A single SNP, European-only samples and limited power at low doses weaken inference. The Taiwan authors themselves say the assumptions need careful scrutiny.",
+              "source_ids": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "issue": "Which outcome defines 'heart health': single risk factors, heart disease events, or overall health burden?",
+          "kind": "definitional",
+          "why": "The claim does not say what 'good for heart health' means. Different outcomes give different answers, so sources can appear to conflict while measuring different things.",
+          "positions": [
+            {
+              "position": "Some biomarkers (HDL, LDL, and in women blood pressure and triglycerides) improve with drinking, but others worsen.",
+              "source_ids": [
+                3
+              ]
+            },
+            {
+              "position": "CHD and ischaemic stroke events are lower with genetically reduced drinking.",
+              "source_ids": [
+                0
+              ]
+            },
+            {
+              "position": "Overall burden is minimised at zero in younger people and at low levels in older people. This depends on background disease rates by age and region, not on the heart alone.",
+              "source_ids": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "unresolved_questions": [
+        "Is there any real cardiovascular benefit at very low intake (under one drink a day) that single-SNP MR cannot detect?",
+        "Do the findings hold in non-European populations, and by sex? The Taiwan results differed by sex and by variant.",
+        "Does the pattern matter (for example, drinking with meals versus binge drinking), as well as the average amount?",
+        "What does the AHA statement's evidence base show for atrial fibrillation and heart failure separately from CHD?",
+        "Would a long-term randomised trial be feasible, and what would it show?"
+      ],
+      "what_would_change_the_picture": [
+        "A well-powered MR or trial emulation using multiple independent instruments that finds a nonlinear, protective effect at low intake",
+        "A long-term randomised trial of low-dose alcohol on cardiovascular events",
+        "Replication of the MR findings in non-European populations that confirms or contradicts the pooled result",
+        "Evidence that pleiotropy of ADH1B rs1229984 explains the CHD association",
+        "Observational studies that adequately remove sick-quitter and confounding bias and still find a J-curve"
+      ],
+      "limits_of_this_evidence_set": [
+        "The set contains only eight sources, and [4] duplicates [0], so the independent evidence is thinner than it looks.",
+        "Several sources are truncated, or are secondary summaries or press releases ([2], [5], [6], [7]). The Taiwan study was seen only as abstract and introduction.",
+        "No individual observational cohort or randomised trial was provided. The observational side is represented only through summaries and the intros of other papers.",
+        "Four further documents (1 supporting, 1 opposing, 2 neutral) were left out for low evidence quality. The omitted supporting document means the best case for benefit may be under-represented, though low quality suggests this changes little.",
+        "The GBD papers concern all-cause burden, not heart disease. The AHA material is institutional and may be conservative by design.",
+        "Most sources oppose or are mixed. This may reflect the available literature, or the selection of the set."
+      ]
+    }
+  },
+  "strong_evidence": {
+    "n": 9,
+    "counts": {
+      "supports": 0,
+      "opposes": 4,
+      "mixed": 5
+    },
+    "consensus": null
+  },
+  "profile": {
+    "supports": {
+      "n": 0,
+      "strong": 0,
+      "types": {}
+    },
+    "opposes": {
+      "n": 6,
+      "strong": 3,
+      "types": {
+        "peer_reviewed": 3,
+        "other": 1,
+        "advocacy": 1,
+        "news": 1
+      }
+    },
+    "mixed": {
+      "n": 2,
+      "strong": 2,
+      "types": {
+        "peer_reviewed": 1,
+        "reference": 1
+      }
+    }
+  }
 }
