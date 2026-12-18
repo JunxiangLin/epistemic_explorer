@@ -6,7 +6,10 @@ primary research, fact-checks), so the candidate pool isn't only whatever
 ranks highest for one phrasing.
 """
 
+import hashlib
+import json
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 from urllib.parse import urlparse
 
 import requests
@@ -131,11 +134,28 @@ def _safe_search(query):
 HEADERS = {"User-Agent": "Mozilla/5.0 (claim-explorer research tool)"}
 
 
+PAGE_CACHE = Path(__file__).resolve().parent.parent / ".cache" / "pages"
+
+
 def fetch_page(url, max_chars=6000):
     """Pull the main article text and the page's real title.
 
     Returns ("", None) if the page can't be read (paywall, PDF, blocked).
+    Successful reads are cached so later steps (like the citation check)
+    see the same text the report was written from.
     """
+    cached = PAGE_CACHE / (hashlib.sha256(url.encode()).hexdigest()[:24] + ".json")
+    if cached.exists():
+        hit = json.loads(cached.read_text(encoding="utf-8"))
+        return hit["text"], hit["title"]
+    text, title = _fetch_page(url, max_chars)
+    if text:
+        PAGE_CACHE.mkdir(parents=True, exist_ok=True)
+        cached.write_text(json.dumps({"url": url, "text": text, "title": title}), encoding="utf-8")
+    return text, title
+
+
+def _fetch_page(url, max_chars):
     try:
         resp = requests.get(url, headers=HEADERS, timeout=15)
         if resp.status_code != 200 or "html" not in resp.headers.get("content-type", ""):

@@ -9,8 +9,12 @@ Two ways to pick k documents from the candidate pool:
   not already in the set.
 
 An even split between "for" and "against" isn't the goal. That would hand
-a blog post the same weight as a meta-analysis. So there's a quality floor,
-and a missing stance only gets a bonus if a document clears that floor.
+a blog post the same weight as a meta-analysis (Boykoff & Boykoff's
+"balance as bias"). So there's a quality floor for getting in at all, and
+a higher bar for the missing-stance bonus: a weak source can still be
+picked on its own merits, but it doesn't get pulled in just because its
+side is empty. The first eval run had a vendor's marketing page fill the
+empty "supports" slot on the AI detector claim, which is what this fixes.
 """
 
 import re
@@ -19,6 +23,7 @@ QUALITY_FLOOR = 2
 MIN_RELEVANCE = 2
 
 STANCE_BONUS = 0.35
+STANCE_BONUS_MIN_QUALITY = 3
 TYPE_BONUS = 0.12
 DOMAIN_REPEAT_PENALTY = 0.3
 REDUNDANCY_PENALTY = 0.25
@@ -47,7 +52,7 @@ def _similarity(a, b):
     return len(ta & tb) / len(ta | tb)
 
 
-def select_diverse(docs, k=8):
+def select_diverse(docs, k=8, stance_bonus_min_quality=STANCE_BONUS_MIN_QUALITY):
     pool = [d for d in docs
             if d["relevance"] >= MIN_RELEVANCE and d["evidence_quality"] >= QUALITY_FLOOR]
     chosen = []
@@ -58,7 +63,8 @@ def select_diverse(docs, k=8):
 
         def score(d):
             s = base_value(d)
-            if d["stance"] in BALANCED_STANCES and d["stance"] not in stances:
+            if (d["stance"] in BALANCED_STANCES and d["stance"] not in stances
+                    and d["evidence_quality"] >= stance_bonus_min_quality):
                 s += STANCE_BONUS
             if d["source_type"] not in types:
                 s += TYPE_BONUS

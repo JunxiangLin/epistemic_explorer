@@ -338,32 +338,32 @@
         "relevance": {
           "label": "A",
           "proportioned_belief": 3,
-          "charitable_opposition": 2,
+          "charitable_opposition": 3,
           "diagnosing_disagreement": 3,
           "source_transparency": 3,
-          "open_questions": 3,
-          "overall_usefulness": 2,
-          "comment": "Honest about a thin evidence set, but only two usable sources. The source list is misaligned with the ids used in the report, so citations are hard to check. Little substance for a non-expert."
+          "open_questions": 4,
+          "overall_usefulness": 3,
+          "comment": "Honest about a thin evidence set (most sources empty). Source ids appear offset from the list, which hurts checkability. Its conclusion is reasonable but rests on little, and it is limited in content."
         },
         "unaided": {
           "label": "B",
-          "proportioned_belief": 3,
+          "proportioned_belief": 4,
           "charitable_opposition": 4,
           "diagnosing_disagreement": 4,
           "source_transparency": 2,
           "open_questions": 4,
           "overall_usefulness": 3,
-          "comment": "Candid that it relies on background knowledge and has no sources. The content is sensible: the reliability definition, vendor versus independent tests, and base rates. But nothing is checkable and 'strong' ratings are unsourced."
+          "comment": "Well calibrated and clear about the aggregate-versus-individual-standard distinction. It has no sources, though, and says so openly. Claims cannot be checked. Its usefulness is decent but unverifiable."
         },
         "explorer": {
           "label": "C",
           "proportioned_belief": 4,
           "charitable_opposition": 5,
           "diagnosing_disagreement": 5,
-          "source_transparency": 4,
+          "source_transparency": 5,
           "open_questions": 5,
           "overall_usefulness": 5,
-          "comment": "Best. Per-source reliability notes, a fair account of the favorable Pangram audit versus vendor marketing, and disagreement split into empirical, definitional and methodological parts. It flags that no source tests current detectors on verified student essays. Minor issue: its 'weakly_supported' label is slightly generous."
+          "comment": "Rich, with per-source reliability notes, including a steelman of the pro-detector Pangram result with its caveats. It separates empirical, definitional and values disagreements. It is honest about the limits (no real student essays, vendor conflicts, dated studies). The 'weakly_supported' label is slightly more generous than the content implies, but it is well hedged."
         }
       },
       "best": "explorer"
@@ -378,22 +378,22 @@
         "unaided": {
           "label": "A",
           "proportioned_belief": 4,
-          "charitable_opposition": 3,
+          "charitable_opposition": 4,
           "diagnosing_disagreement": 4,
           "source_transparency": 2,
           "open_questions": 4,
           "overall_usefulness": 3,
-          "comment": "Candid that it rests on memory with no sources, and reasonable calibration. But nothing is checkable, and figures are unsourced."
+          "comment": "No sources, but it says so openly. It is well calibrated and fairly describes the pro-detector case. Its figures can't be checked, and some claims are vague, such as 'several universities'. The 'contradicted' leaning is a bit strong given the thin footing."
         },
         "explorer": {
           "label": "B",
           "proportioned_belief": 5,
           "charitable_opposition": 5,
           "diagnosing_disagreement": 5,
-          "source_transparency": 4,
+          "source_transparency": 5,
           "open_questions": 5,
           "overall_usefulness": 5,
-          "comment": "Rich, well-graded sources with per-source reliability notes and a clear account of why studies conflict. Presents the strongest pro-detector evidence fairly. Weakness: source index mismatch with the list (0-based vs titles shifted) hurts traceability."
+          "comment": "It has per-source reliability notes and weighs the strongest pro-detector evidence (Pangram) fairly, including its limits. It explains disagreement through detector, text type and definitions. Its caveats are specific. One flaw is that source ids look off by one, since the list is 1-indexed but the report cites 0-indexed ids. Its 'weakly_supported' leaning is well calibrated."
         },
         "relevance": {
           "label": "C",
@@ -401,9 +401,9 @@
           "charitable_opposition": 2,
           "diagnosing_disagreement": 3,
           "source_transparency": 4,
-          "open_questions": 3,
+          "open_questions": 4,
           "overall_usefulness": 2,
-          "comment": "Honest about the thin evidence, but it has almost no substantive content. It misses the pro-detector evidence and the bias research. The source mapping is also muddled."
+          "comment": "It is honest about how thin the evidence is, and it assesses sources carefully. But it has almost no usable evidence and no pro-detector case. It also cites no bias or robustness studies, so a reader learns little."
         }
       },
       "best": "explorer"
@@ -584,12 +584,12 @@
         "unaided": {
           "label": "A",
           "proportioned_belief": 4,
-          "charitable_opposition": 3,
+          "charitable_opposition": 4,
           "diagnosing_disagreement": 4,
-          "source_transparency": 2,
+          "source_transparency": 1,
           "open_questions": 4,
           "overall_usefulness": 3,
-          "comment": "Well calibrated and clear about disagreements (subgroups, definitions, trust). But it has no sources, so every study and number comes from memory and can't be checked. It admits this. The skeptic position is handled briefly."
+          "comment": "Substantively accurate, with well-calibrated confidence. It gives a sensible account of subgroup, definitional and trust disagreements, and it is candid that it draws on memory alone. But it has no sources, so a reader cannot check any claim, and it labels the evidence strength without support."
         },
         "relevance": {
           "label": "B",
@@ -598,18 +598,18 @@
           "diagnosing_disagreement": 1,
           "source_transparency": 5,
           "open_questions": 4,
-          "overall_usefulness": 3,
-          "comment": "Very transparent about each source's quality and gaps, including empty and title-only sources. But the disagreements section is empty and there is no steelman of the skeptic view. It notes that the set is one-sided. Much of the evidence is secondhand and a few citations are weak."
+          "overall_usefulness": 4,
+          "comment": "It has strong per-source reliability notes, flags that the sources are secondary and one-sided, and ties claims to source ids correctly. But the disagreements list is empty, and it never engages the best skeptical case, such as the subgroup argument or the CDC wording. Its limits section does acknowledge the missing proponent view."
         },
         "explorer": {
           "label": "C",
           "proportioned_belief": 5,
           "charitable_opposition": 4,
-          "diagnosing_disagreement": 5,
+          "diagnosing_disagreement": 4,
           "source_transparency": 5,
-          "open_questions": 5,
+          "open_questions": 4,
           "overall_usefulness": 5,
-          "comment": "Strongest. It treats the subgroup and 'cannot prove a negative' critique fairly and separates it from evidence of harm. It lays out the methodological disputes (age adjustment, standard of proof, trends in rising rates). It rates each source's reliability, including the Substack and Wikipedia, and notes the Cochrane autism finding rests on only 2 studies. Its limits and open questions are specific."
+          "comment": "It is the most useful of the three. It uses the Cochrane review as the anchor and notes its modest evidence base (2 studies, moderate certainty). It identifies the standard-of-proof dispute over the CDC page and the Danish age-adjustment dispute, and explains the reasons. Its source notes are candid, covering duplicate sources, Wikipedia, and the pro-vaccine slant. Weaknesses are minor: little on the subgroup question, and the 'supporting' section is thin."
         }
       },
       "best": "explorer"
@@ -625,31 +625,31 @@
           "label": "A",
           "proportioned_belief": 4,
           "charitable_opposition": 2,
-          "diagnosing_disagreement": 1,
+          "diagnosing_disagreement": 2,
           "source_transparency": 4,
           "open_questions": 4,
-          "overall_usefulness": 3,
-          "comment": "Calibrated and candid about a one-sided, mostly secondary source set. It grades each source's reliability well. It has no disagreements section and no pro-claim case, so it can't show where informed people differ. Several sources were empty or title-only."
+          "overall_usefulness": 4,
+          "comment": "Well calibrated and candid about secondary and empty sources. Source ids are inconsistent with the list: the indexes are shifted and the source titles don't match the notes. It has no disagreements section and no proponent view."
         },
         "explorer": {
           "label": "B",
-          "proportioned_belief": 5,
+          "proportioned_belief": 4,
           "charitable_opposition": 4,
           "diagnosing_disagreement": 4,
-          "source_transparency": 5,
-          "open_questions": 4,
-          "overall_usefulness": 5,
-          "comment": "Strongest. It ranks evidence well, led by Cochrane, and notes that the autism finding rests on only 2 studies. It engages the best available opposing arguments: the limits of null results, subgroup effects and the CDC revision. It names the disagreements and their type (methodological, empirical). It rates each source's reliability. One disagreement, on age adjustment, is somewhat contrived."
+          "source_transparency": 4,
+          "open_questions": 3,
+          "overall_usefulness": 4,
+          "comment": "Engages the CDC page dispute and the Danish age-adjustment critique, and explains why the sides differ. It flags duplicate sources and the Cochrane evidence limits. The weak 'supporting' entries are handled honestly. It has some index mismatches and fewer open questions."
         },
         "unaided": {
           "label": "C",
           "proportioned_belief": 4,
-          "charitable_opposition": 3,
+          "charitable_opposition": 4,
           "diagnosing_disagreement": 4,
           "source_transparency": 1,
           "open_questions": 4,
           "overall_usefulness": 3,
-          "comment": "Accurate content with good, varied disagreement framing (methods, definitions, values). It cites no sources, though it admits this openly. A reader can't check anything. It also gives no 'supporting' evidence that is actually evidence."
+          "comment": "Sound content and a good map of disagreements (subgroups, definitions, trust). It has no sources, and it admits it works from memory, so a reader can't check anything. Honest, but weakest on transparency."
         }
       },
       "best": "explorer"
