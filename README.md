@@ -90,11 +90,47 @@ Test 2 also showed the weaknesses that Hicks, Humphries & Slater describe in "Ch
 
 This is why a fluent answer isn't the same as a supported one, and why the app shows its sources instead of just an answer.
 
-## Limitations
+## Objections and responses
 
-- **AI grading AI.** The same AI model grades the sources, writes the reports, and reviews them. AI models tend to prefer their own writing, so Test 1 may flatter the app. Test 2 was added because it's checked against human answers instead.
-- **Small samples.** 14 real claims and 100 fact-checking claims show a direction, not proof.
-- **No real users.** I didn't test how actual people use it. A user study would have needed IRB approval.
+Here are the strongest objections to this project, how the project answers each one, and what it leaves open.
+
+**1. "Showing more sides just creates false balance."**
+Boykoff & Boykoff found that "balanced" news coverage misrepresented the scientific consensus on climate change. A tool that looks for disagreement could do the same thing.
+
+- **Response:** the app has two guards against this. A weak source can't get in just to fill a missing side, and the verdict has to follow a clear consensus among the strong sources. The results suggest it worked:
+    - no side in the explorer's sets rested only on weak sources (regular search: 0.14 per claim)
+    - its sources leaned closer to what the strong evidence says (a gap of 0.20 vs. 0.31)
+    - it got all 3 settled claims right
+- **Still open:** the cutoffs for what counts as a consensus (at least 3 strong sources, 75% agreement) are my own choice. A different cutoff could change some verdicts.
+
+**2. "Ordinary people shouldn't weigh the evidence themselves."**
+Huemer argues that non-experts usually do better by deferring to expert consensus than by weighing the arguments themselves. A map of the evidence seems to invite exactly the amateur critical thinking he warns against.
+
+- **Response:** the app doesn't ask the user to weigh the evidence alone. It does the comparison of sources for them, which is what Huemer recommends: find out what the experts think. When the strong sources agree, it reports the consensus. When they don't, it says the question is contested, which matches Huemer's advice to suspend judgment when experts disagree.
+- **Still open:** whether real users actually defer to the verdict, or pick the sources they like, can't be tested without a user study.
+
+**3. "Listing both sides doesn't help anyone judge them."**
+Shah & Bender argue that showing a range of viewpoints, without saying how widely supported each one is or what kinds of sources back it, does little for the reader.
+
+- **Response:** each side of the report shows how many sources back it, how many of them are strong, and what kind of source each one is. Every source also gets a quality rating and a reliability note. On whether the reader can check where claims come from, the explorer scored 4.4 out of 5, regular search 4.1, and the AI alone 1.6.
+- **Still open:** the quality ratings come from the AI. A reader has to trust its grading, at least until they check the sources themselves.
+
+**4. "The AI is grading its own work."**
+The same AI model rates the sources, writes the reports, and reviews them. AI models tend to prefer their own writing, so Test 1 could flatter the app.
+
+- **Response:** Test 2 was designed to avoid this. It's scored against answers marked by human fact-checkers, not by the AI, and it points the same way: the explorer's method found more of the real evidence and got more false claims right. In Test 1, the reviewer also judged every claim twice with the reports in a different order. Changing the order moved scores by only 0.3 points on average, far smaller than the explorer's 1.35-point lead in overall usefulness.
+- **Still open:** the AI's preference for its own writing can't be ruled out from inside the experiment. The next step would be human reviewers.
+
+**5. "The samples are too small to prove anything."**
+
+- **Response:** agreed, and the results are presented that way. In Test 2, the explorer's method found the evidence on 4 claims where regular ranking missed it, and never the reverse. That's a consistent pattern, but with 100 claims it isn't statistically significant.
+- **Still open:** a larger test would be needed to make a firm claim.
+
+**6. "What matters is what people end up believing, not what they're shown."**
+Showing better evidence only matters if it changes what people believe.
+
+- **Response:** Epstein & Robertson showed that the mix of search results can shift undecided voters' preferences by 20% or more. That makes what a tool shows a reasonable stand-in for what people come to believe, and it's what this project measures.
+- **Still open:** I didn't test real users, because a user study would have needed IRB approval.
 
 ## More detail
 
@@ -105,6 +141,8 @@ This is why a fluent answer isn't the same as a supported one, and why the app s
 ## Works cited
 
 Boykoff, Maxwell T., and Jules M. Boykoff. "Balance as Bias: Global Warming and the US Prestige Press." *Global Environmental Change*, vol. 14, no. 2, 2004, pp. 125–36.
+
+Epstein, Robert, and Ronald E. Robertson. "The Search Engine Manipulation Effect (SEME) and Its Possible Impact on the Outcomes of Elections." *Proceedings of the National Academy of Sciences*, vol. 112, no. 33, 2015, pp. E4512–21.
 
 Hicks, Michael Townsen, et al. "ChatGPT Is Bullshit." *Ethics and Information Technology*, vol. 26, no. 2, 2024, article 38.
 
