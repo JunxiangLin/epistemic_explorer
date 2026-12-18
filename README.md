@@ -131,7 +131,7 @@ Each report ends with a verdict: *well supported*, *partly supported*, *conteste
 | AI detectors can reliably detect AI essays (mostly settled, false) | weakly supported | **contradicted** |
 | Nuclear power is one of the safest sources (mostly settled) | partly supported | **well supported** |
 
-**What this means.** The middle three are contested claims, and the two verdicts sit next to each other on the scale. Either is defensible, and the research on smartphone bans and remote work really is mixed. Fact-check labels is a judgment call too: the explorer's stronger verdict rests on the meta-analyses and large experiments it found, which the top search results mostly didn't include.
+**What this means.** The middle three are contested claims, and the two verdicts sit next to each other on the scale. Either is defensible, and the research on smartphone bans and remote work really is mixed. Fact-check labels is a judgment call too: the explorer's set was six peer-reviewed studies (including a meta-analysis) and two other sources. Half of the top search results were news write-ups, two of them duplicates of the same article, plus two quality-1 pages.
 
 The settled claims are where it matters:
 
