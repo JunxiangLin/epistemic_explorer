@@ -1,4 +1,4 @@
-"""Local web UI for the claim explorer.
+"""Local web UI for Epistemic Explorer.
 
     python app.py      then open http://localhost:5000
 """

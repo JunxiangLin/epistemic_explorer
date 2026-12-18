@@ -131,7 +131,7 @@ def _safe_search(query):
         return []
 
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (claim-explorer research tool)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (epistemic-explorer research tool)"}
 
 
 PAGE_CACHE = Path(__file__).resolve().parent.parent / ".cache" / "pages"

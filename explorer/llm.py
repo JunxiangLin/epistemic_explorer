@@ -18,7 +18,7 @@ CACHE_DIR = Path(__file__).resolve().parent.parent / ".cache" / "llm"
 
 # Run from an empty folder so the CLI doesn't pick up a CLAUDE.md or
 # project settings from wherever the app happens to be launched.
-_WORKDIR = Path(tempfile.gettempdir()) / "claim-explorer-cwd"
+_WORKDIR = Path(tempfile.gettempdir()) / "epistemic-explorer-cwd"
 _WORKDIR.mkdir(exist_ok=True)
 
 
